@@ -18,7 +18,7 @@
     "origin": "adapted",
     "reviewRef": "R-TH-01",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "categories": [
       {
         "id": "zh",
@@ -103,7 +103,7 @@
     "origin": "adapted",
     "reviewRef": "R-TH-01",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "categories": [
       {
         "id": "zh",
@@ -188,7 +188,7 @@
     "origin": "adapted",
     "reviewRef": "R-TH-01",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "categories": [
       {
         "id": "zh",
@@ -283,7 +283,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -315,7 +315,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -347,7 +347,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -379,7 +379,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -411,7 +411,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -443,7 +443,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -475,7 +475,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -508,7 +508,7 @@
     "reviewRef": "R-TH-04",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -540,7 +540,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -572,7 +572,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -603,7 +603,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -642,7 +642,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -681,7 +681,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -720,7 +720,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -759,7 +759,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -798,7 +798,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -837,7 +837,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "o1",
@@ -880,7 +880,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "o1",
@@ -919,7 +919,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "o1",
@@ -965,7 +965,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -1003,7 +1003,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",

@@ -17,7 +17,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -56,7 +56,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -95,8 +95,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-08",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -135,8 +135,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-08",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -175,7 +175,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -214,7 +214,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -253,7 +253,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -292,8 +292,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-08",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",

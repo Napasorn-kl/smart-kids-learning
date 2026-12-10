@@ -17,8 +17,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -57,8 +57,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "modelAnswer": "เป็นคนมีน้ำใจนักประชาธิปไตย กล้าแสดงความคิดเห็น และยอมรับเสียงส่วนใหญ่",
     "keyConcepts": ["กล้าแสดงความคิดเห็น", "ยอมรับเสียงส่วนใหญ่"],
     "rubric": [
@@ -95,8 +95,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -135,8 +135,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "o1",

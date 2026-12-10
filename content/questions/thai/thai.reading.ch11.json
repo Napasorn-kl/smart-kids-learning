@@ -17,8 +17,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -57,8 +57,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -97,8 +97,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -137,8 +137,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "modelAnswer": "ขอช้อนกลางจากผู้ให้บริการ หรือใช้ช้อนที่ยังไม่ได้ใช้ตักแบ่งอาหาร",
     "keyConcepts": ["ขอช้อนกลาง", "ไม่ใช้ช้อนตัวเองตักอาหารรวม"],
     "rubric": [
@@ -175,8 +175,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "modelAnswer": "ดูจากมารยาท โดยเฉพาะมารยาทในการรับประทานอาหาร",
     "keyConcepts": ["มารยาท", "การรับประทานอาหาร"],
     "rubric": [

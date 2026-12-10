@@ -17,8 +17,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -57,8 +57,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "modelAnswer": "เพราะในสมัยนั้นไม่อนุญาตให้ผู้หญิงเข้าร่วมการแข่งขัน",
     "keyConcepts": ["สมัยก่อน", "ไม่อนุญาตให้ผู้หญิงแข่ง"],
     "rubric": [
@@ -95,8 +95,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -136,8 +136,8 @@
     "origin": "adapted",
     "reviewRef": "R-TH-07",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -176,8 +176,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-TH-07",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
