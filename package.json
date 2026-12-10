@@ -10,7 +10,7 @@
     "dev": "npm run content:build && vite",
     "content:build": "tsx scripts/build-content.ts",
     "prebuild": "npm run content:build",
-    "build": "tsc -b && vite build",
+    "build": "tsx scripts/third-party-notices.ts && tsc -b && vite build",
     "preview": "vite preview",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
@@ -22,10 +22,10 @@
     "test:e2e": "npm run build:playground && playwright test",
     "build:playground": "npm run content:build && vite build --mode playground --outDir dist-playground",
     "build:review": "tsx scripts/build-content.ts --drafts && vite build --outDir dist-review && npm run content:build",
-    "content:review": "tsx scripts/review-sheet.ts"
+    "content:review": "tsx scripts/review-sheet.ts",
+    "content:audit": "tsx scripts/content-audit.ts"
   },
   "dependencies": {
-    "@fontsource/noto-sans-sc": "5.3.2",
     "@fontsource/nunito": "5.3.1",
     "@fontsource/prompt": "5.3.1",
     "@fontsource/sarabun": "5.3.1",
@@ -40,6 +40,7 @@
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
     "@eslint/js": "9.39.5",
+    "@fontsource/noto-sans-sc": "5.3.2",
     "@playwright/test": "1.63.0",
     "@tailwindcss/vite": "4.3.5",
     "@testing-library/jest-dom": "8.0.0",

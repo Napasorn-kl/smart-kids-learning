@@ -6,9 +6,18 @@
 @import '@fontsource/nunito/400.css';
 @import '@fontsource/nunito/700.css';
 @import '@fontsource/nunito/800.css';
-@import '@fontsource/noto-sans-sc/500.css';
 
 @import 'tailwindcss';
+
+/* Chinese: one small subset of Noto Sans SC 500 (SIL OFL 1.1) with only the characters used on this
+   site — scripts/subset-zh-font.py. Weight range = no faux-bold. */
+@font-face {
+  font-family: 'Noto Sans SC';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('../assets/fonts/noto-sans-sc-subset.woff2') format('woff2');
+}
 
 /* Design tokens — docs/DESIGN_SYSTEM.md §2–4 */
 @theme {
