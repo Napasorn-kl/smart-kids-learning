@@ -1,3 +1,4 @@
+import { MixedText } from '@/components/ui/MixedText';
 import { Sparkles } from 'lucide-react';
 import type { ComponentType } from 'react';
 import { Card } from '@/components/ui/Card';
@@ -50,13 +51,13 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
       case 'heading':
         return (
           <h3 key={i} className="text-xl font-semibold">
-            {b.text}
+            <MixedText text={b.text} />
           </h3>
         );
       case 'paragraph':
         return (
           <p key={i} lang={b.lang} className="text-lg whitespace-pre-line">
-            {b.text}
+            {b.lang ? b.text : <MixedText text={b.text} />}
           </p>
         );
       case 'keyPoints':
@@ -65,7 +66,9 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
             <h4 className="mb-2 font-display font-semibold">ประเด็นสำคัญ</h4>
             <ul className="list-disc space-y-1 pl-6 text-lg">
               {b.items.map((t) => (
-                <li key={t}>{t}</li>
+                <li key={t}>
+                  <MixedText text={t} />
+                </li>
               ))}
             </ul>
           </Card>
@@ -79,8 +82,12 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
               </span>
             )}
             <div>
-              <h4 className="font-display text-lg font-semibold">{b.title}</h4>
-              <p>{b.body}</p>
+              <h4 className="font-display text-lg font-semibold">
+                <MixedText text={b.title} />
+              </h4>
+              <p>
+                <MixedText text={b.body} />
+              </p>
             </div>
           </Card>
         );
@@ -95,7 +102,7 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
                 <tr>
                   {b.columns.map((c) => (
                     <th key={c} scope="col" className="px-4 py-3 font-display font-semibold">
-                      {c}
+                      <MixedText text={c} />
                     </th>
                   ))}
                 </tr>
@@ -105,7 +112,7 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
                   <tr key={r} className="border-t border-line">
                     {row.map((cell, c) => (
                       <td key={c} className="px-4 py-3">
-                        {cell}
+                        <MixedText text={cell} />
                       </td>
                     ))}
                   </tr>
@@ -135,7 +142,7 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
   return (
     <article aria-labelledby={`lesson-${lesson.id}`} className="grid gap-5">
       <h2 id={`lesson-${lesson.id}`} className="text-2xl font-bold">
-        {lesson.title}
+        <MixedText text={lesson.title} />
       </h2>
       {lesson.blocks.map(render)}
     </article>

@@ -80,3 +80,18 @@ describe('lesson widgets', () => {
     expect(msgs).toEqual(['interactive component "no-such-widget" ไม่มีอยู่']);
   });
 });
+
+describe('MixedText', () => {
+  it('marks Chinese runs inside Thai text with lang="zh"', async () => {
+    const { MixedText } = await import('@/components/ui/MixedText');
+    const { container } = render(<MixedText text="第十二课 水果和蔬菜 ผลไม้และผัก" />);
+    const zh = container.querySelectorAll('[lang="zh"]');
+    expect([...zh].map((e) => e.textContent)).toEqual(['第十二课 水果和蔬菜']);
+    expect(container.textContent).toBe('第十二课 水果和蔬菜 ผลไม้และผัก');
+  });
+  it('leaves text without Chinese alone', async () => {
+    const { MixedText } = await import('@/components/ui/MixedText');
+    const { container } = render(<MixedText text="อากาศ air" />);
+    expect(container.querySelector('[lang]')).toBeNull();
+  });
+});

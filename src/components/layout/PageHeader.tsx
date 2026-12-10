@@ -1,3 +1,4 @@
+import { MixedText } from '@/components/ui/MixedText';
 import { ArrowLeft } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router';
@@ -25,7 +26,9 @@ export function PageHeader({ title, subtitle, back, actions, icon }: Props) {
       <div className="flex flex-wrap items-center gap-4">
         {icon}
         <div className="min-w-0 flex-1">
-          <h1 className="text-[1.75rem] font-bold sm:text-4xl">{title}</h1>
+          <h1 className="text-[1.75rem] font-bold sm:text-4xl">
+            <MixedText text={title} />
+          </h1>
           {subtitle && <p className="mt-1 text-muted">{subtitle}</p>}
         </div>
         {actions}

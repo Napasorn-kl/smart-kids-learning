@@ -8,6 +8,13 @@ const pages = [
   '/practice/thai/all',
   '/progress',
   '/settings',
+  '/offline',
+  '/exam/science',
+  '/review/all',
+  '/learn/thai/thai.grammar',
+  '/learn/chinese/chinese.l12',
+  '/learn/english/english.vocab',
+  '/learn/social/social.environment',
   '/nope',
 ];
 
@@ -64,8 +71,9 @@ test('touch targets in navigation are at least 48px', async ({ page }) => {
 });
 
 test('no horizontal scrolling', async ({ page }) => {
-  for (const path of ['/', '/subjects/history']) {
+  for (const path of ['/', '/subjects/history', '/learn/chinese/chinese.l12', '/settings']) {
     await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth - window.innerWidth,
     );
@@ -96,4 +104,44 @@ test('keyboard: skip link moves focus to main content', async ({ page }) => {
   await expect(skip).toBeFocused();
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/#main$/);
+});
+
+// Smallest phone and iPad portrait, in addition to the three projects (DESIGN_SYSTEM §5).
+for (const [name, viewport] of [
+  ['small phone 320×640', { width: 320, height: 640 }],
+  ['iPad portrait 768×1024', { width: 768, height: 1024 }],
+] as const)
+  test(`no horizontal scrolling on ${name}`, async ({ browser }, info) => {
+    test.skip(info.project.name !== 'desktop', 'viewport set explicitly; run once');
+    const page = await browser.newPage({ viewport });
+    for (const path of [
+      '/',
+      '/subjects/thai',
+      '/learn/thai/thai.grammar',
+      '/practice/english/all',
+      '/exam/chinese',
+      '/progress',
+      '/settings',
+    ]) {
+      await page.goto(path);
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - window.innerWidth,
+      );
+      expect(overflow, path).toBeLessThanOrEqual(0);
+    }
+    await page.close();
+  });
+
+test('Chinese text inside Thai headings is marked lang="zh"', async ({ page }) => {
+  await page.goto('/learn/chinese/chinese.l12');
+  await expect(page.getByRole('heading', { level: 1 }).locator('[lang="zh"]')).toHaveText(
+    '第十二课 水果和蔬菜',
+  );
+});
+
+test('third-party licence notices are served (not swallowed by the SPA)', async ({ request }) => {
+  const r = await request.get('/third-party-notices.txt');
+  expect(r.ok()).toBe(true);
+  expect(await r.text()).toContain('SIL Open Font License');
 });
