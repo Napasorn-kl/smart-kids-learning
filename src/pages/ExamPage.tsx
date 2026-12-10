@@ -71,6 +71,7 @@ function Exam({ subject, questions }: { subject: Subject; questions: Question[] 
           maxScore: s.maxScore,
           total: s.total,
           finishedAt: at,
+          byTopic: s.byTopic.map(({ topicId, score, maxScore }) => ({ topicId, score, maxScore })),
         },
       });
       save(done);

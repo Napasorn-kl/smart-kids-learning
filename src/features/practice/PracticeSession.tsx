@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/Button';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { maxScore, QuestionPlayer, type Question } from '@/features/question-engine';
 import { ResultsView } from '@/features/results/ResultsView';
-import type { AnsweredItem } from '@/features/results/summary';
+import { summarize, type AnsweredItem } from '@/features/results/summary';
 import { useSession } from '@/features/session/context';
 
 interface Props {
@@ -66,16 +66,18 @@ export function PracticeSession({
   const finish = (all: AnsweredItem[]) => {
     const at = Date.now();
     setFinishedAt(at);
+    const sum = summarize(all);
     dispatch({
       type: 'attempt',
       attempt: {
         kind: 'practice',
         subjectId: questions[0]!.subjectId,
         topicId,
-        score: all.reduce((s, i) => s + i.result.score, 0),
-        maxScore: all.reduce((s, i) => s + i.result.maxScore, 0),
+        score: sum.score,
+        maxScore: sum.maxScore,
         total: questions.length,
         finishedAt: at,
+        byTopic: sum.byTopic.map(({ topicId, score, maxScore }) => ({ topicId, score, maxScore })),
       },
     });
   };

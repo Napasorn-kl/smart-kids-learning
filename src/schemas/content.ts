@@ -117,16 +117,23 @@ const lessonBlockSchema = z.discriminatedUnion('type', [
   z.strictObject({ type: z.literal('miniQuiz'), questionIds: z.array(idSchema).min(1) }),
 ]);
 
-export const lessonSchema = z.strictObject({
-  id: idSchema,
-  curriculumId: idSchema,
-  subjectId: subjectIdSchema,
-  title: safeText(120),
-  topicIds: z.array(idSchema).min(1),
-  blocks: z.array(lessonBlockSchema).min(1),
-  sources: z.array(z.object({ sourceId: z.string(), pages: z.array(z.number().int()) })).optional(),
-  ...statusFields,
-});
+export const lessonSchema = z
+  .strictObject({
+    id: idSchema,
+    curriculumId: idSchema,
+    subjectId: subjectIdSchema,
+    title: safeText(120),
+    topicIds: z.array(idSchema).min(1),
+    blocks: z.array(lessonBlockSchema).min(1),
+    sources: z
+      .array(z.object({ sourceId: z.string(), pages: z.array(z.number().int()) }))
+      .optional(),
+    ...statusFields,
+  })
+  .refine((l) => l.id.startsWith(`${l.subjectId}.`), {
+    message: 'id บทเรียนต้องขึ้นต้นด้วยรหัสวิชา เช่น science.air (ใช้นับบทเรียนที่อ่านจบ)',
+    path: ['id'],
+  });
 export type Lesson = z.infer<typeof lessonSchema>;
 
 /* ---------- Questions ---------- */

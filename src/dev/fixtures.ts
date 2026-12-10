@@ -236,7 +236,7 @@ export const fixtureQuestions: Question[] = [
 /** SAMPLE lesson for the playground (science, chapter "air"). */
 export const fixtureLessons: Lesson[] = [
   {
-    id: 'fx-lesson-air',
+    id: 'science.fx-air',
     curriculumId: 'p3-2569-t2-midterm',
     subjectId: 'science',
     title: '(ตัวอย่าง) อากาศรอบตัวเรา',

@@ -30,6 +30,8 @@ export interface ExamState {
 
 export interface AttemptRecord {
   kind: 'practice' | 'exam';
+  /** Per-topic score of this attempt (for topic accuracy on the progress page). */
+  byTopic?: { topicId: string; score: number; maxScore: number }[];
   subjectId: SubjectId;
   topicId?: string;
   score: number;
@@ -38,8 +40,20 @@ export interface AttemptRecord {
   finishedAt: number;
 }
 
+export type FontScale = 'normal' | 'large' | 'xlarge';
+
+export interface Prefs {
+  fontScale: FontScale;
+}
+
 export interface SessionState {
   wrong: Record<string, WrongEntry>;
+  /** Unfinished (or just-submitted) exam per subject. Kept on this device only — not exported. */
   exams: Partial<Record<SubjectId, ExamState>>;
   attempts: AttemptRecord[];
+  /** lessonId → epoch ms when the child marked it as finished. */
+  lessons: Record<string, number>;
+  /** Encouragement only — separate from scores (PROJECT_REQUIREMENTS §4 Results). */
+  stars: number;
+  prefs: Prefs;
 }
