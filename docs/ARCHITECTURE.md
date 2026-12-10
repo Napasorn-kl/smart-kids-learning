@@ -63,7 +63,7 @@ smart-kids-learning/
 │  ├─ lessons/<subjectId>/<lessonId>.json    # สรุปบทเรียน (block-based)
 │  ├─ questions/<subjectId>/<topicId>.json   # คลังคำถาม
 │  └─ flashcards/<subjectId>.json
-├─ public/  icons/ illustrations/ fonts/ _headers _redirects
+├─ public/  icons/ illustrations/ _headers _redirects   (ฟอนต์ bundle ผ่าน @fontsource → dist/assets, ไม่ inline เป็น data: เพราะ CSP)
 ├─ scripts/
 │  ├─ validate-content.ts      # Zod + กฎเชิงตรรกะ (ID ซ้ำ, เฉลยอยู่ในตัวเลือก ฯลฯ)
 │  ├─ build-content.ts         # กรองเฉพาะ publication=approved|published → src/generated/

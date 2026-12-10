@@ -1,0 +1,95 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test } from '@playwright/test';
+
+const pages = [
+  '/',
+  '/subjects',
+  '/subjects/chinese',
+  '/practice/thai/all',
+  '/progress',
+  '/settings',
+  '/nope',
+];
+
+for (const path of pages) {
+  test(`a11y: no serious/critical axe violations on ${path}`, async ({ page }) => {
+    await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    const results = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+    const serious = results.violations.filter(
+      (v) => v.impact === 'serious' || v.impact === 'critical',
+    );
+    expect(
+      serious.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`),
+    ).toEqual([]);
+  });
+}
+
+test('no CSP violations, console errors or third-party requests', async ({ page, baseURL }) => {
+  const errors: string[] = [];
+  const external: string[] = [];
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('request', (r) => {
+    if (!r.url().startsWith(baseURL!) && !r.url().startsWith('data:')) external.push(r.url());
+  });
+  for (const path of ['/', '/subjects/chinese', '/settings']) {
+    await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  }
+  expect(errors).toEqual([]);
+  expect(external).toEqual([]);
+});
+
+test('production security headers are served', async ({ page }) => {
+  const res = await page.goto('/');
+  const h = res!.headers();
+  expect(h['content-security-policy']).toContain("default-src 'self'");
+  expect(h['x-content-type-options']).toBe('nosniff');
+  expect(h['referrer-policy']).toBe('no-referrer');
+});
+
+test('touch targets in navigation are at least 48px', async ({ page }) => {
+  await page.goto('/');
+  const links = page.locator('nav:visible a');
+  const n = await links.count();
+  expect(n).toBeGreaterThan(0);
+  for (let i = 0; i < n; i++) {
+    const box = await links.nth(i).boundingBox();
+    expect(box!.height).toBeGreaterThanOrEqual(48);
+    expect(box!.width).toBeGreaterThanOrEqual(48);
+  }
+});
+
+test('no horizontal scrolling', async ({ page }) => {
+  for (const path of ['/', '/subjects/history']) {
+    await page.goto(path);
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+  }
+});
+
+test('Thai, English and Chinese fonts are loaded', async ({ page }) => {
+  await page.goto('/subjects/chinese');
+  await page.evaluate(() => document.fonts.ready);
+  const loaded = await page.evaluate(() =>
+    ['Sarabun', 'Prompt', 'Nunito', 'Noto Sans SC'].map((f) => [
+      f,
+      document.fonts.check(`16px "${f}"`, f === 'Noto Sans SC' ? '水果' : 'ก'),
+    ]),
+  );
+  for (const [font, ok] of loaded) expect(ok, `${font} loaded`).toBe(true);
+});
+
+test('keyboard: skip link moves focus to main content', async ({ page }) => {
+  await page.goto('/');
+  await page.keyboard.press('Tab');
+  const skip = page.getByRole('link', { name: 'ข้ามไปยังเนื้อหา' });
+  await expect(skip).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/#main$/);
+});

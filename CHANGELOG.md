@@ -5,6 +5,10 @@
 ## [Unreleased]
 
 ### Added
+- Phase 4: แอป React 19 + Vite 8 + TypeScript 6 + Tailwind 4 พร้อมหน้าเปล่าทุก route, layout มือถือ/แท็บเล็ต/เดสก์ท็อป, design tokens, ฟอนต์ไทย/อังกฤษ/จีนแบบ self-host
+- Phase 4: Zod schema เนื้อหา, `validate:content`, `build-content` (ส่งเฉพาะข้อ verified+approved), `check:sensitive`
+- Phase 4: security headers/CSP สำหรับ Cloudflare Pages, SPA fallback
+- Phase 4: Vitest + Testing Library, Playwright + axe, GitHub Actions CI, skill `add-content`
 - Phase 3: เอกสารโปรเจกต์ — `CLAUDE.md`, `PROJECT_REQUIREMENTS.md`, `docs/ARCHITECTURE.md`, `docs/CONTENT_SCHEMA.md`, `docs/DESIGN_SYSTEM.md`, `docs/SECURITY.md`, `docs/TEST_PLAN.md`, `docs/DEPLOYMENT.md`
 - Phase 1–2: `docs/CONTENT_INVENTORY.md`, `docs/CURRICULUM_MAP.md`, `docs/CONTENT_REVIEW.md`, `TASKS.md`
 - เริ่ม repository: `README.md`, `.gitignore` (กันไฟล์ PDF และ secrets)

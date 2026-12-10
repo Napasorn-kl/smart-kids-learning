@@ -1,0 +1,53 @@
+{
+  "id": "chinese",
+  "curriculumId": "p3-2569-t2-midterm",
+  "title": "ภาษาจีน",
+  "shortTitle": "จีน",
+  "lang": "zh",
+  "icon": "pen-tool",
+  "scope": ["第十二课 水果和蔬菜", "第十三课 我喜欢快餐", "คำศัพท์ ตัวอักษรจีน พินอิน ความหมาย บทสนทนา"],
+  "chapters": [
+    {
+      "id": "chinese.l12",
+      "title": "第十二课 水果和蔬菜",
+      "topics": [
+        {
+          "id": "chinese.l12.vocab",
+          "title": "คำศัพท์บทที่ 12"
+        }
+      ]
+    },
+    {
+      "id": "chinese.l13",
+      "title": "第十三课 我喜欢快餐",
+      "topics": [
+        {
+          "id": "chinese.l13.vocab",
+          "title": "คำศัพท์บทที่ 13"
+        }
+      ]
+    },
+    {
+      "id": "chinese.skills",
+      "title": "ทักษะภาษาจีน",
+      "topics": [
+        {
+          "id": "chinese.hanzi.strokes",
+          "title": "ลำดับขีด"
+        },
+        {
+          "id": "chinese.hanzi.components",
+          "title": "ส่วนประกอบตัวอักษร"
+        },
+        {
+          "id": "chinese.pinyin.tones",
+          "title": "พินอินและวรรณยุกต์"
+        },
+        {
+          "id": "chinese.dialogue",
+          "title": "บทสนทนา"
+        }
+      ]
+    }
+  ]
+}

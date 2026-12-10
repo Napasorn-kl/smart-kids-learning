@@ -1,0 +1,68 @@
+{
+  "id": "history",
+  "curriculumId": "p3-2569-t2-midterm",
+  "title": "ประวัติศาสตร์",
+  "shortTitle": "ประวัติ",
+  "lang": "th",
+  "icon": "landmark",
+  "scope": [
+    "การสถาปนาอาณาจักร",
+    "พระมหากษัตริย์ผู้สถาปนาอาณาจักรสำคัญของไทย",
+    "พระราชประวัติและพระราชกรณียกิจ",
+    "เหตุการณ์สำคัญ และการวิเคราะห์เหตุและผล"
+  ],
+  "chapters": [
+    {
+      "id": "history.founding",
+      "title": "การสถาปนาอาณาจักร",
+      "topics": [
+        {
+          "id": "history.founding.factors",
+          "title": "ปัจจัยการตั้งถิ่นฐานและสถาปนาอาณาจักร"
+        }
+      ]
+    },
+    {
+      "id": "history.kings",
+      "title": "พระมหากษัตริย์ผู้สถาปนาอาณาจักร",
+      "topics": [
+        {
+          "id": "history.kings.sukhothai",
+          "title": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+        },
+        {
+          "id": "history.kings.ayutthaya",
+          "title": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+        },
+        {
+          "id": "history.kings.thonburi",
+          "title": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+        },
+        {
+          "id": "history.kings.rattanakosin",
+          "title": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช (รัตนโกสินทร์)"
+        }
+      ]
+    },
+    {
+      "id": "history.events",
+      "title": "เหตุการณ์สำคัญ",
+      "topics": [
+        {
+          "id": "history.events.timeline",
+          "title": "ลำดับเหตุการณ์"
+        }
+      ]
+    },
+    {
+      "id": "history.analysis",
+      "title": "การวิเคราะห์",
+      "topics": [
+        {
+          "id": "history.analysis.cause-effect",
+          "title": "เหตุและผล"
+        }
+      ]
+    }
+  ]
+}

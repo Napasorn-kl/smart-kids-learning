@@ -1,0 +1,57 @@
+{
+  "id": "social",
+  "curriculumId": "p3-2569-t2-midterm",
+  "title": "สังคมศึกษา",
+  "shortTitle": "สังคม",
+  "lang": "th",
+  "icon": "globe",
+  "scope": ["หน้าที่และมารยาทชาวพุทธ", "สิ่งแวดล้อมทางธรรมชาติและสิ่งแวดล้อมทางสังคม", "ทรัพยากรธรรมชาติ"],
+  "chapters": [
+    {
+      "id": "social.buddhism",
+      "title": "หน้าที่และมารยาทชาวพุทธ",
+      "topics": [
+        {
+          "id": "social.buddhism.duties",
+          "title": "หน้าที่ชาวพุทธ"
+        },
+        {
+          "id": "social.buddhism.etiquette",
+          "title": "มารยาทชาวพุทธ"
+        }
+      ]
+    },
+    {
+      "id": "social.environment",
+      "title": "สิ่งแวดล้อม",
+      "topics": [
+        {
+          "id": "social.environment.natural",
+          "title": "สิ่งแวดล้อมทางธรรมชาติ"
+        },
+        {
+          "id": "social.environment.social",
+          "title": "สิ่งแวดล้อมทางสังคม"
+        },
+        {
+          "id": "social.environment.7r",
+          "title": "การจัดการสิ่งแวดล้อม 7R"
+        }
+      ]
+    },
+    {
+      "id": "social.resources",
+      "title": "ทรัพยากรธรรมชาติ",
+      "topics": [
+        {
+          "id": "social.resources.types",
+          "title": "ประเภทของทรัพยากรธรรมชาติ"
+        },
+        {
+          "id": "social.resources.conservation",
+          "title": "การใช้และอนุรักษ์ทรัพยากร"
+        }
+      ]
+    }
+  ]
+}
