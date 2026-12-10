@@ -2033,9 +2033,9 @@
   -    c. eating
   -    d. playing
 - ข้อย่อย 2: What animals do they hunt? They hunt ___.
-  -    a. cubs
-  -    b. zebras
-  -    c. antelopes
+  -    a. lions and cubs
+  -    b. zebras and lions
+  -    c. antelopes and cubs
   - **✔ d. zebras and antelopes**
 - ข้อย่อย 3: How do they kill the animals? They kill them ___.
   -    a. with their feet
@@ -2045,4 +2045,4 @@
 
 - อธิบาย: คำตอบอยู่ในย่อหน้าแรก
 - คำใบ้: อ่านย่อหน้าแรกให้ละเอียด
-- ที่มา: SRC-EN-KEY หน้า 16 King of the Beasts (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-06
+- ที่มา: SRC-EN-KEY หน้า 16 King of the Beasts (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-06 R-QA-01

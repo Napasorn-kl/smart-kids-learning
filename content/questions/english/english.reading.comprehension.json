@@ -413,7 +413,7 @@
       "item": "King of the Beasts"
     },
     "origin": "adapted",
-    "reviewRef": "R-EN-06",
+    "reviewRef": "R-EN-06 R-QA-01",
     "verification": "verified",
     "publication": "approved",
     "passage": {
@@ -480,17 +480,17 @@
         "options": [
           {
             "id": "a",
-            "text": "cubs",
+            "text": "lions and cubs",
             "lang": "en"
           },
           {
             "id": "b",
-            "text": "zebras",
+            "text": "zebras and lions",
             "lang": "en"
           },
           {
             "id": "c",
-            "text": "antelopes",
+            "text": "antelopes and cubs",
             "lang": "en"
           },
           {
