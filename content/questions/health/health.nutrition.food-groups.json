@@ -17,7 +17,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "categories": [
       {
         "id": "g1",
@@ -113,7 +113,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "categories": [
       {
         "id": "g1",
@@ -205,7 +205,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -245,7 +245,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -284,7 +284,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -323,7 +323,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -362,7 +362,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -402,7 +402,7 @@
     "origin": "adapted",
     "reviewRef": "R-HE-03",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -430,7 +430,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -457,7 +457,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "สิ่งที่กินเข้าไปแล้วช่วยให้ร่างกายเจริญเติบโต และซ่อมแซมส่วนที่สึกหรอ",
     "keyConcepts": ["สิ่งที่รับประทาน", "ร่างกายเจริญเติบโต / ซ่อมแซม"],
     "rubric": [

@@ -18,7 +18,7 @@
     "origin": "adapted",
     "reviewRef": "R-HE-02",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "categories": [
       {
         "id": "milk",
@@ -92,7 +92,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -132,7 +132,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -173,7 +173,7 @@
     "reviewRef": "R-HE-01",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -213,7 +213,7 @@
     "origin": "adapted",
     "tags": ["keep-order"],
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -252,7 +252,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "เพราะฟันแท้เป็นฟันชุดสุดท้าย อยู่กับเราตลอดชีวิต ถ้าหลุดหรือหักจะไม่งอกขึ้นใหม่",
     "keyConcepts": ["ฟันชุดสุดท้าย / อยู่ตลอดชีวิต", "หลุดแล้วไม่งอกใหม่"],
     "rubric": [

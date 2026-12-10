@@ -17,7 +17,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "categories": [
       {
         "id": "yes",
@@ -86,7 +86,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -125,7 +125,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -164,7 +164,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "o1",
@@ -214,7 +214,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -253,7 +253,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -291,7 +291,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -330,7 +330,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "กินอาหารหลากหลายชนิด · ผักครึ่งหนึ่ง อย่างอื่นครึ่งหนึ่ง · กินในปริมาณที่เหมาะสม (หรือ ไม่กินหวานจัด มันจัด เค็มจัด · ดื่มนมหรือน้ำสะอาด)",
     "keyConcepts": ["หลากหลาย", "ผักครึ่งหนึ่ง", "ปริมาณเหมาะสม", "ไม่หวาน มัน เค็มจัด / ดื่มน้ำสะอาด"],
     "rubric": [
