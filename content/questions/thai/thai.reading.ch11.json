@@ -1,0 +1,198 @@
+[
+  {
+    "id": "th-r11-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch11",
+    "type": "mcq",
+    "prompt": "การใช้ช้อนกลางมีประโยชน์อย่างไร",
+    "explanation": "ช้อนกลางใช้ตักอาหารแบ่งใส่จานตนเอง ไม่ให้น้ำลายและเชื้อโรคปนในอาหารที่กินร่วมกัน",
+    "hint": "คิดถึงเชื้อโรค",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 6,
+      "item": "ข้อ ๓"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07 R-QA-01",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทำให้กินได้เร็วขึ้น ไม่ต้องรอคนอื่น"
+      },
+      {
+        "id": "ข",
+        "text": "ช่วยให้ถูกสุขอนามัย ไม่แพร่เชื้อโรคถึงกัน"
+      },
+      {
+        "id": "ค",
+        "text": "ทำให้อาหารอร่อยขึ้น และร้อนนานขึ้น"
+      },
+      {
+        "id": "ง",
+        "text": "ทำให้ล้างจานน้อยลง ไม่ต้องใช้ช้อนเยอะ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-r11-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch11",
+    "type": "mcq",
+    "prompt": "ในงานค็อกเทล เพราะเหตุใดจึงไม่ควรยืนกินที่โต๊ะวางอาหาร",
+    "explanation": "ควรตักอาหารแล้วถอยออกมา เพื่อให้คนอื่นตักอาหารได้สะดวก",
+    "hint": "คิดถึงคนที่รออยู่ข้างหลัง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 6,
+      "item": "ข้อ ๕"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เพราะอาหารจะหมดเร็ว"
+      },
+      {
+        "id": "ข",
+        "text": "เพราะขวางทางคนอื่นที่จะมาตักอาหาร"
+      },
+      {
+        "id": "ค",
+        "text": "เพราะโต๊ะสูงเกินไป"
+      },
+      {
+        "id": "ง",
+        "text": "เพราะเจ้าภาพไม่ชอบ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-r11-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch11",
+    "type": "mcq",
+    "prompt": "งานค็อกเทลไม่จัดที่นั่งให้ทุกคน เพื่ออะไร",
+    "explanation": "งานค็อกเทลเน้นการพบปะสังสรรค์ แขกจึงยืนและเดินคุยกับคนอื่นได้",
+    "hint": "งานเลี้ยงแบบยืน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 6,
+      "item": "ข้อ ๖"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เพื่อประหยัดเก้าอี้"
+      },
+      {
+        "id": "ข",
+        "text": "เพื่อให้แขกเดินพบปะพูดคุยกันได้ทั่วถึง"
+      },
+      {
+        "id": "ค",
+        "text": "เพื่อให้แขกกลับบ้านเร็ว"
+      },
+      {
+        "id": "ง",
+        "text": "เพื่อให้แขกไม่ต้องกินอาหาร"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-r11-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch11",
+    "type": "short_answer",
+    "prompt": "ถ้าเขาเสิร์ฟอาหารที่กินร่วมกันโดยไม่มีช้อนกลาง ควรทำอย่างไร",
+    "explanation": "ไม่ควรใช้ช้อนที่เข้าปากแล้วตักอาหารที่กินร่วมกัน",
+    "hint": "ขอสิ่งที่ขาดไป",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 6,
+      "item": "ข้อ ๗"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ขอช้อนกลางจากผู้ให้บริการ หรือใช้ช้อนที่ยังไม่ได้ใช้ตักแบ่งอาหาร",
+    "keyConcepts": ["ขอช้อนกลาง", "ไม่ใช้ช้อนตัวเองตักอาหารรวม"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "th-r11-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch11",
+    "type": "short_answer",
+    "prompt": "เราจะดูว่าคนได้รับการอบรมสั่งสอนมาดีหรือไม่ ได้จากอะไร",
+    "explanation": "กิริยามารยาทบนโต๊ะอาหารบอกได้ว่าคนนั้นได้รับการอบรมมาดีหรือไม่",
+    "hint": "บทนี้พูดเรื่องโต๊ะอาหาร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 6,
+      "item": "ข้อ ๔"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ดูจากมารยาท โดยเฉพาะมารยาทในการรับประทานอาหาร",
+    "keyConcepts": ["มารยาท", "การรับประทานอาหาร"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

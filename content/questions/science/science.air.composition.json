@@ -1,0 +1,548 @@
+[
+  {
+    "id": "sci-aircomp-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "แก๊สชนิดใดมีอยู่ในอากาศมากที่สุด",
+    "explanation": "ในอากาศมีแก๊สไนโตรเจนมากที่สุด ประมาณร้อยละ 78 รองลงมาคือแก๊สออกซิเจน ประมาณร้อยละ 21",
+    "hint": "นึกถึงตัวเลข 78 กับ 21 ว่าเป็นของแก๊สอะไร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สอาร์กอน"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-aircomp-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "ในอากาศมีแก๊สไนโตรเจนอยู่ประมาณร้อยละเท่าไร",
+    "explanation": "แก๊สไนโตรเจนมีอยู่ในอากาศประมาณร้อยละ 78 หรือเกือบ 4 ใน 5 ส่วนของอากาศ",
+    "hint": "เป็นแก๊สที่มีมากที่สุดในอากาศ ตัวเลขจึงต้องมากที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 9,
+      "item": "ข้อ 17"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ร้อยละ 21"
+      },
+      {
+        "id": "ข",
+        "text": "ร้อยละ 40"
+      },
+      {
+        "id": "ค",
+        "text": "ร้อยละ 65"
+      },
+      {
+        "id": "ง",
+        "text": "ร้อยละ 78"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-aircomp-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "แก๊สที่มีอยู่ในอากาศประมาณร้อยละ 0.93 เป็นอันดับที่ 3 คือแก๊สชนิดใด",
+    "explanation": "เรียงจากมากไปน้อย: ไนโตรเจน 78% ออกซิเจน 21% อาร์กอน 0.93% คาร์บอนไดออกไซด์ 0.04% แก๊สอาร์กอนจึงอยู่อันดับที่ 3",
+    "hint": "เป็นแก๊สเฉื่อย ไม่ค่อยทำปฏิกิริยากับสารอื่น",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 7,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-02",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สอาร์กอน"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-aircomp-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "แก๊สที่มีอยู่ในอากาศเพียงประมาณร้อยละ 0.04 แต่พืชต้องใช้สร้างอาหาร คือแก๊สชนิดใด",
+    "explanation": "แก๊สคาร์บอนไดออกไซด์มีในอากาศน้อยมาก (ประมาณร้อยละ 0.04) แต่สำคัญมาก เพราะพืชใช้ในการสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร",
+    "hint": "พืชหายใจออกแก๊สนี้น้อย แต่ใช้มันตอนสร้างอาหารในใบ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 7,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-02",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สไฮโดรเจน"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-aircomp-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่ส่วนประกอบของ “อากาศแห้ง”",
+    "explanation": "อากาศแห้ง คืออากาศที่ไม่นับไอน้ำ จึงมีแต่แก๊สต่าง ๆ เช่น ไนโตรเจน ออกซิเจน อาร์กอน รวมถึงแก๊สปริมาณน้อยอย่างมีเทนและโอโซน ส่วนไอน้ำไม่นับรวมในอากาศแห้ง",
+    "hint": "คำว่า “แห้ง” แปลว่าไม่มีสิ่งใด",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ไอน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สมีเทน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สโอโซน"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สไนโตรเจน"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-aircomp-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "อากาศประกอบด้วยสิ่งใดบ้าง",
+    "explanation": "อากาศเป็นของผสม มีทั้งแก๊สไนโตรเจน ออกซิเจน คาร์บอนไดออกไซด์ แก๊สอื่น ๆ และไอน้ำ ข้อที่ครบที่สุดจึงถูก",
+    "hint": "เลือกข้อที่บอกส่วนประกอบได้ครบที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 11"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ออกซิเจนอย่างเดียว ไม่มีแก๊สอื่นปนอยู่เลย"
+      },
+      {
+        "id": "ข",
+        "text": "ไนโตรเจน และออกซิเจน เท่านั้น ไม่มีไอน้ำ"
+      },
+      {
+        "id": "ค",
+        "text": "คาร์บอนไดออกไซด์ และไอน้ำ เท่านั้น ไม่มีออกซิเจน"
+      },
+      {
+        "id": "ง",
+        "text": "ไนโตรเจน ออกซิเจน คาร์บอนไดออกไซด์ ไอน้ำ และแก๊สอื่น ๆ"
+      }
+    ],
+    "answer": "ง",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "sci-aircomp-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "อากาศที่ไม่มีไอน้ำผสมอยู่เลย หรือมีน้อยมาก เรียกว่าอะไร",
+    "explanation": "อากาศที่ไม่มีไอน้ำหรือมีไอน้ำน้อยมาก เรียกว่า อากาศแห้ง ส่วนอากาศที่มีไอน้ำมากเรียกว่า อากาศชื้น",
+    "hint": "ตรงข้ามกับคำว่า “ชื้น”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อากาศชื้น"
+      },
+      {
+        "id": "ข",
+        "text": "อากาศดิบ"
+      },
+      {
+        "id": "ค",
+        "text": "อากาศแล้ง"
+      },
+      {
+        "id": "ง",
+        "text": "อากาศแห้ง"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-aircomp-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "ในอากาศมีไอน้ำผสมอยู่ประมาณร้อยละเท่าไร",
+    "explanation": "ไอน้ำในอากาศมีไม่คงที่ บางวันแทบไม่มี บางวันมีมาก แต่โดยทั่วไปอยู่ระหว่างร้อยละ 0 ถึง 4",
+    "hint": "ไอน้ำในอากาศมีปริมาณน้อย เลือกช่วงตัวเลขที่น้อยที่สุด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 14"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "0 – 4"
+      },
+      {
+        "id": "ข",
+        "text": "5 – 8"
+      },
+      {
+        "id": "ค",
+        "text": "9 – 12"
+      },
+      {
+        "id": "ง",
+        "text": "13 – 15"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-aircomp-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "น้ำที่อยู่ในอากาศ อยู่ในลักษณะใด",
+    "explanation": "น้ำในอากาศอยู่ในรูปของไอน้ำ ซึ่งเป็นแก๊สที่มองไม่เห็น เมื่อไอน้ำเย็นลงจึงกลายเป็นเมฆ หมอก ฝน หรือน้ำค้าง",
+    "hint": "น้ำที่ระเหยขึ้นไปในอากาศจะมองไม่เห็น",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 9,
+      "item": "ข้อ 19"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "หิมะ"
+      },
+      {
+        "id": "ข",
+        "text": "ไอน้ำ"
+      },
+      {
+        "id": "ค",
+        "text": "น้ำฝน"
+      },
+      {
+        "id": "ง",
+        "text": "น้ำค้าง"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-aircomp-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นส่วนประกอบของอากาศทั้งหมด",
+    "explanation": "อากาศประกอบด้วยแก๊สต่าง ๆ ไอน้ำ และฝุ่นละออง ส่วนแมลงเป็นสิ่งมีชีวิต และลมคืออากาศที่เคลื่อนที่ ไม่ใช่ส่วนประกอบ",
+    "hint": "ตรวจทุกคำในตัวเลือก ต้องเป็นส่วนประกอบของอากาศครบทุกคำ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 9,
+      "item": "ข้อ 22"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สต่าง ๆ ฝุ่นละออง ไอน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สต่าง ๆ แมลง ควัน"
+      },
+      {
+        "id": "ค",
+        "text": "ฝุ่น ควัน ขี้เถ้า"
+      },
+      {
+        "id": "ง",
+        "text": "ไอน้ำ ลม ควัน"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-aircomp-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "ส่วนประกอบใดของอากาศช่วยเจือจางแก๊สออกซิเจน ไม่ให้เข้มข้นเกินไป",
+    "explanation": "แก๊สไนโตรเจนมีอยู่มากถึงร้อยละ 78 จึงช่วยเจือจางแก๊สออกซิเจน ทำให้สิ่งมีชีวิตหายใจได้อย่างปลอดภัย และไฟไม่ลุกไหม้รุนแรงเกินไป",
+    "hint": "แก๊สที่มีมากที่สุดในอากาศ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 7,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-02",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      },
+      {
+        "id": "ง",
+        "text": "ไอน้ำ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-aircomp-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "ordering",
+    "prompt": "เรียงลำดับแก๊สในอากาศแห้ง จากปริมาณมากที่สุดไปน้อยที่สุด",
+    "explanation": "ไนโตรเจนประมาณ 78% → ออกซิเจนประมาณ 21% → อาร์กอนประมาณ 0.93% → คาร์บอนไดออกไซด์ประมาณ 0.04%",
+    "hint": "จำตัวเลข 78, 21, 0.93, 0.04",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 5,
+      "item": "ตอบคำถาม ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "items": [
+      {
+        "id": "s1",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "s2",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "s3",
+        "text": "แก๊สอาร์กอน"
+      },
+      {
+        "id": "s4",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4"]
+  },
+  {
+    "id": "sci-aircomp-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "fill_blank",
+    "prompt": "ในอากาศมี {{1}} ประมาณร้อยละ 78 และมี {{2}} ประมาณร้อยละ 21",
+    "explanation": "แก๊สไนโตรเจนมีมากที่สุด (ประมาณร้อยละ 78) รองลงมาคือแก๊สออกซิเจน (ประมาณร้อยละ 21)",
+    "hint": "แก๊สที่เราใช้หายใจมีน้อยกว่าแก๊สที่ช่วยเจือจาง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 5,
+      "item": "เติมคำ ข้อ 1–2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "แก๊สไนโตรเจน",
+        "acceptedAnswers": ["ไนโตรเจน"],
+        "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+      },
+      {
+        "id": "2",
+        "answer": "แก๊สออกซิเจน",
+        "acceptedAnswers": ["ออกซิเจน"],
+        "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+      }
+    ]
+  },
+  {
+    "id": "sci-aircomp-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "short_answer",
+    "prompt": "นอกจากแก๊สต่าง ๆ แล้ว ในอากาศยังมีส่วนประกอบอะไรอีกบ้าง บอกมาอย่างน้อย 2 อย่าง",
+    "explanation": "อากาศไม่ได้มีแต่แก๊ส ยังมีไอน้ำและฝุ่นละอองขนาดเล็กลอยปนอยู่ด้วย",
+    "hint": "นึกถึงสิ่งที่ทำให้ท้องฟ้าขมุกขมัว และสิ่งที่กลายเป็นเมฆ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 5,
+      "item": "ตอบคำถาม ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ไอน้ำ (ความชื้น) และฝุ่นละออง เช่น เขม่าควัน และฝุ่น PM 2.5",
+    "keyConcepts": ["ไอน้ำ หรือ ความชื้น", "ฝุ่นละออง / เขม่าควัน / PM 2.5"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

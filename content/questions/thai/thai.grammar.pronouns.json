@@ -1,0 +1,232 @@
+[
+  {
+    "id": "th-pr-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.pronouns",
+    "type": "classification",
+    "prompt": "จัดคำสรรพนามตามบุรุษ",
+    "explanation": "บุรุษที่ 1 แทนผู้พูด · บุรุษที่ 2 แทนผู้ฟัง · บุรุษที่ 3 แทนคนที่ถูกพูดถึง",
+    "hint": "ใครพูด ใครฟัง ใครถูกพูดถึง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "p1",
+        "label": "บุรุษที่ 1 (ผู้พูด)"
+      },
+      {
+        "id": "p2",
+        "label": "บุรุษที่ 2 (ผู้ฟัง)"
+      },
+      {
+        "id": "p3",
+        "label": "บุรุษที่ 3 (ผู้ถูกพูดถึง)"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "ฉัน"
+      },
+      {
+        "id": "i2",
+        "text": "ผม"
+      },
+      {
+        "id": "i3",
+        "text": "เรา"
+      },
+      {
+        "id": "i4",
+        "text": "เธอ (คนที่เราพูดด้วย)"
+      },
+      {
+        "id": "i5",
+        "text": "คุณ"
+      },
+      {
+        "id": "i6",
+        "text": "เขา"
+      },
+      {
+        "id": "i7",
+        "text": "พวกเขา"
+      },
+      {
+        "id": "i8",
+        "text": "มัน"
+      }
+    ],
+    "answer": {
+      "i1": "p1",
+      "i2": "p1",
+      "i3": "p1",
+      "i4": "p2",
+      "i5": "p2",
+      "i6": "p3",
+      "i7": "p3",
+      "i8": "p3"
+    }
+  },
+  {
+    "id": "th-pr-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.pronouns",
+    "type": "mcq",
+    "prompt": "คำสรรพนาม คือคำชนิดใด",
+    "explanation": "สรรพนามใช้แทนคำนาม เช่น แทนชื่อคนด้วย เขา เธอ",
+    "hint": "สรรพ = แทน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "คำที่ใช้แทนคำนาม เพื่อไม่ต้องพูดคำนามนั้นซ้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "คำที่แสดงการกระทำ เพื่อบอกว่าใครทำอะไร"
+      },
+      {
+        "id": "ค",
+        "text": "คำที่บอกลักษณะ เพื่อขยายคำนามให้ชัดเจน"
+      },
+      {
+        "id": "ง",
+        "text": "คำที่ใช้เชื่อมประโยค เพื่อให้ประโยคต่อกัน"
+      }
+    ],
+    "answer": "ก",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "th-pr-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.pronouns",
+    "type": "mcq",
+    "prompt": "เติมคำสรรพนามให้เหมาะสม: แดงไปโรงเรียน แล้ว___ก็ไปห้องสมุด (แทน แดง)",
+    "explanation": "ใช้ “เขา” ซึ่งเป็นสรรพนามบุรุษที่ 3",
+    "hint": "ดูว่าแทนใคร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เขา"
+      },
+      {
+        "id": "ข",
+        "text": "ฉัน"
+      },
+      {
+        "id": "ค",
+        "text": "คุณ"
+      },
+      {
+        "id": "ง",
+        "text": "เรา"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-pr-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.pronouns",
+    "type": "mcq",
+    "prompt": "เติมคำสรรพนามให้เหมาะสม: “___ชื่อต้นกล้า” ต้นกล้าแนะนำตัว",
+    "explanation": "ใช้ “ผม” ซึ่งเป็นสรรพนามบุรุษที่ 1",
+    "hint": "ดูว่าแทนใคร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผม"
+      },
+      {
+        "id": "ข",
+        "text": "เขา"
+      },
+      {
+        "id": "ค",
+        "text": "คุณ"
+      },
+      {
+        "id": "ง",
+        "text": "พวกเขา"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-pr-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.pronouns",
+    "type": "mcq",
+    "prompt": "เติมคำสรรพนามให้เหมาะสม: ครูถามนักเรียนว่า “___ทำการบ้านเสร็จหรือยัง”",
+    "explanation": "ใช้ “เธอ” ซึ่งเป็นสรรพนามบุรุษที่ 2",
+    "hint": "ดูว่าแทนใคร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เธอ"
+      },
+      {
+        "id": "ข",
+        "text": "ฉัน"
+      },
+      {
+        "id": "ค",
+        "text": "มัน"
+      },
+      {
+        "id": "ง",
+        "text": "เขา"
+      }
+    ],
+    "answer": "ก"
+  }
+]

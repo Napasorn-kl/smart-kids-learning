@@ -1,0 +1,937 @@
+[
+  {
+    "id": "zh-l12-py-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “和”",
+    "explanation": "hé (เสียง 2) แปลว่า และ",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "hē"
+      },
+      {
+        "id": "ข",
+        "text": "hé"
+      },
+      {
+        "id": "ค",
+        "text": "hě"
+      },
+      {
+        "id": "ง",
+        "text": "hè"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-l12-py-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “都”",
+    "explanation": "dōu (เสียง 1) แปลว่า ล้วน / ทั้งหมด",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "dōu"
+      },
+      {
+        "id": "ข",
+        "text": "yá"
+      },
+      {
+        "id": "ค",
+        "text": "dū"
+      },
+      {
+        "id": "ง",
+        "text": "dà"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l12-py-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “水”",
+    "explanation": "shuǐ (เสียง 3) แปลว่า น้ำ — ใช้ sh ไม่ใช่ s หรือ zh",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "zhuǐ"
+      },
+      {
+        "id": "ข",
+        "text": "suǐ"
+      },
+      {
+        "id": "ค",
+        "text": "cuǐ"
+      },
+      {
+        "id": "ง",
+        "text": "shuǐ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-l12-py-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “吃”",
+    "explanation": "chī (เสียง 1) แปลว่า กิน",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "chì"
+      },
+      {
+        "id": "ข",
+        "text": "chí"
+      },
+      {
+        "id": "ค",
+        "text": "chī"
+      },
+      {
+        "id": "ง",
+        "text": "chǐ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-l12-py-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “每天”",
+    "explanation": "měi tiān แปลว่า ทุกวัน (míng tiān = พรุ่งนี้, zuó tiān = เมื่อวาน)",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "měi tiān"
+      },
+      {
+        "id": "ข",
+        "text": "míng tiān"
+      },
+      {
+        "id": "ค",
+        "text": "měi tiào"
+      },
+      {
+        "id": "ง",
+        "text": "zuó tiān"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l12-py-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “蔬菜”",
+    "explanation": "shū cài แปลว่า ผัก",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "shī cài"
+      },
+      {
+        "id": "ข",
+        "text": "shū cài"
+      },
+      {
+        "id": "ค",
+        "text": "shū chài"
+      },
+      {
+        "id": "ง",
+        "text": "chū cǎi"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-l12-py-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “水果”",
+    "explanation": "shuǐ guǒ แปลว่า ผลไม้ (guǒ zhī = น้ำผลไม้)",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "shuǐ guǒ"
+      },
+      {
+        "id": "ข",
+        "text": "guǒ shí"
+      },
+      {
+        "id": "ค",
+        "text": "guǒ zhī"
+      },
+      {
+        "id": "ง",
+        "text": "zhuǐ guǒ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l12-py-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “苹果”",
+    "explanation": "píng guǒ แปลว่า แอปเปิล",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "píng guǒ"
+      },
+      {
+        "id": "ข",
+        "text": "pīng gǔo"
+      },
+      {
+        "id": "ค",
+        "text": "píng gǒu"
+      },
+      {
+        "id": "ง",
+        "text": "pēng guǒ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l12-py-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “香蕉”",
+    "explanation": "xiāng jiāo แปลว่า กล้วยหอม",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "xiāng jiāo"
+      },
+      {
+        "id": "ข",
+        "text": "xiōng jiāo"
+      },
+      {
+        "id": "ค",
+        "text": "jiāng xiào"
+      },
+      {
+        "id": "ง",
+        "text": "xiàng jiāo"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l12-py-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “黄瓜”",
+    "explanation": "huáng guā แปลว่า แตงกวา (xī guā = แตงโม)",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "huáng guā"
+      },
+      {
+        "id": "ข",
+        "text": "xī guā"
+      },
+      {
+        "id": "ค",
+        "text": "cǎo méi"
+      },
+      {
+        "id": "ง",
+        "text": "huǎng guā"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l12-py-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “胡萝卜”",
+    "explanation": "hú luó bo แปลว่า แครอท (bo อ่านเสียงเบา)",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 11"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-05",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "xī hóng shì"
+      },
+      {
+        "id": "ข",
+        "text": "píng guǒ zhī"
+      },
+      {
+        "id": "ค",
+        "text": "hú luó bo"
+      },
+      {
+        "id": "ง",
+        "text": "hàn bǎo bāo"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-l12-mean-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "matching",
+    "prompt": "จับคู่คำภาษาไทยกับคำภาษาจีน บทที่ 12 (ชุดที่ 1)",
+    "explanation": "黄瓜 แตงกวา · 每天 ทุกวัน · 蔬菜 ผัก · 水果 ผลไม้",
+    "hint": "水 = น้ำ, 果 = ผล → 水果",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 12–15"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "แตงกวา"
+      },
+      {
+        "id": "l2",
+        "text": "ทุกวัน"
+      },
+      {
+        "id": "l3",
+        "text": "ผัก"
+      },
+      {
+        "id": "l4",
+        "text": "ผลไม้"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "黄瓜",
+        "lang": "zh"
+      },
+      {
+        "id": "r2",
+        "text": "每天",
+        "lang": "zh"
+      },
+      {
+        "id": "r3",
+        "text": "蔬菜",
+        "lang": "zh"
+      },
+      {
+        "id": "r4",
+        "text": "水果",
+        "lang": "zh"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "zh-l12-mean-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "matching",
+    "prompt": "จับคู่คำภาษาไทยกับคำภาษาจีน บทที่ 12 (ชุดที่ 2)",
+    "explanation": "香蕉 กล้วยหอม · 胡萝卜 แครอท · 苹果 แอปเปิล · 吃 กิน",
+    "hint": "吃 มีส่วนประกอบ 口 (ปาก)",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 3,
+      "item": "ข้อ 16–19"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "กล้วยหอม"
+      },
+      {
+        "id": "l2",
+        "text": "แครอท"
+      },
+      {
+        "id": "l3",
+        "text": "แอปเปิล"
+      },
+      {
+        "id": "l4",
+        "text": "กิน"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "香蕉",
+        "lang": "zh"
+      },
+      {
+        "id": "r2",
+        "text": "胡萝卜",
+        "lang": "zh"
+      },
+      {
+        "id": "r3",
+        "text": "苹果",
+        "lang": "zh"
+      },
+      {
+        "id": "r4",
+        "text": "吃",
+        "lang": "zh"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "zh-l12-th-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“吃” (chī) แปลว่าอะไร",
+    "explanation": "吃 อ่านว่า chī แปลว่า กิน",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผลไม้"
+      },
+      {
+        "id": "ข",
+        "text": "แอปเปิล"
+      },
+      {
+        "id": "ค",
+        "text": "กล้วยหอม"
+      },
+      {
+        "id": "ง",
+        "text": "กิน"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-l12-th-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“水” (shuǐ) แปลว่าอะไร",
+    "explanation": "水 อ่านว่า shuǐ แปลว่า น้ำ",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผัก"
+      },
+      {
+        "id": "ข",
+        "text": "แตงกวา"
+      },
+      {
+        "id": "ค",
+        "text": "น้ำ"
+      },
+      {
+        "id": "ง",
+        "text": "กล้วยหอม"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-l12-th-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“每天” (měi tiān) แปลว่าอะไร",
+    "explanation": "每天 อ่านว่า měi tiān แปลว่า ทุกวัน",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กิน"
+      },
+      {
+        "id": "ข",
+        "text": "ทุกวัน"
+      },
+      {
+        "id": "ค",
+        "text": "แตงกวา"
+      },
+      {
+        "id": "ง",
+        "text": "แครอท"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-l12-th-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“水果” (shuǐ guǒ) แปลว่าอะไร",
+    "explanation": "水果 อ่านว่า shuǐ guǒ แปลว่า ผลไม้",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผลไม้"
+      },
+      {
+        "id": "ข",
+        "text": "กิน"
+      },
+      {
+        "id": "ค",
+        "text": "น้ำ"
+      },
+      {
+        "id": "ง",
+        "text": "ทุกวัน"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l12-th-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“苹果” (píng guǒ) แปลว่าอะไร",
+    "explanation": "苹果 อ่านว่า píng guǒ แปลว่า แอปเปิล",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทุกวัน"
+      },
+      {
+        "id": "ข",
+        "text": "ผลไม้"
+      },
+      {
+        "id": "ค",
+        "text": "กล้วยหอม"
+      },
+      {
+        "id": "ง",
+        "text": "แอปเปิล"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-l12-th-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“香蕉” (xiāng jiāo) แปลว่าอะไร",
+    "explanation": "香蕉 อ่านว่า xiāng jiāo แปลว่า กล้วยหอม",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผัก"
+      },
+      {
+        "id": "ข",
+        "text": "แตงกวา"
+      },
+      {
+        "id": "ค",
+        "text": "กล้วยหอม"
+      },
+      {
+        "id": "ง",
+        "text": "แอปเปิล"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-l12-th-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“蔬菜” (shū cài) แปลว่าอะไร",
+    "explanation": "蔬菜 อ่านว่า shū cài แปลว่า ผัก",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กิน"
+      },
+      {
+        "id": "ข",
+        "text": "ผัก"
+      },
+      {
+        "id": "ค",
+        "text": "แตงกวา"
+      },
+      {
+        "id": "ง",
+        "text": "แครอท"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-l12-th-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“黄瓜” (huáng guā) แปลว่าอะไร",
+    "explanation": "黄瓜 อ่านว่า huáng guā แปลว่า แตงกวา",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แตงกวา"
+      },
+      {
+        "id": "ข",
+        "text": "กิน"
+      },
+      {
+        "id": "ค",
+        "text": "น้ำ"
+      },
+      {
+        "id": "ง",
+        "text": "ทุกวัน"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l12-th-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l12",
+    "topicId": "chinese.l12.vocab",
+    "type": "mcq",
+    "prompt": "“胡萝卜” (hú luó bo) แปลว่าอะไร",
+    "explanation": "胡萝卜 อ่านว่า hú luó bo แปลว่า แครอท",
+    "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทุกวัน"
+      },
+      {
+        "id": "ข",
+        "text": "ผลไม้"
+      },
+      {
+        "id": "ค",
+        "text": "แอปเปิล"
+      },
+      {
+        "id": "ง",
+        "text": "แครอท"
+      }
+    ],
+    "answer": "ง"
+  }
+]

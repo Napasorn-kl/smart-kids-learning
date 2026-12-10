@@ -1,0 +1,86 @@
+{
+  "id": "english.grammar",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "english",
+  "title": "Pronouns & Articles",
+  "topicIds": [
+    "english.grammar.subject-pronouns",
+    "english.grammar.object-pronouns",
+    "english.grammar.possessive-adj",
+    "english.grammar.articles",
+    "english.grammar.no-article"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Pronouns — คำแทนชื่อ"
+    },
+    {
+      "type": "table",
+      "columns": ["Subject (ประธาน)", "Object (กรรม)", "Possessive adj. (ของ...)", "ความหมาย"],
+      "rows": [
+        ["I", "me", "my", "ฉัน"],
+        ["You", "you", "your", "คุณ / พวกคุณ"],
+        ["He", "him", "his", "เขา (ผู้ชาย)"],
+        ["She", "her", "her", "เธอ (ผู้หญิง)"],
+        ["It", "it", "its", "มัน (สัตว์ / สิ่งของ)"],
+        ["We", "us", "our", "พวกเรา"],
+        ["They", "them", "their", "พวกเขา / พวกมัน"]
+      ]
+    },
+    {
+      "type": "keyPoints",
+      "items": [
+        "Subject pronoun อยู่หน้ากริยา: She likes cats.",
+        "Object pronoun อยู่หลังกริยาหรือหลัง to / with / at: Cats like her.",
+        "Possessive adjective อยู่หน้าคำนาม บอกความเป็นเจ้าของ: her cat",
+        "its (ของมัน) ไม่มี ' — it's = it is",
+        "คนหลายคนที่มีตัวเรา (… and I) ใช้ We / us / our"
+      ]
+    },
+    {
+      "type": "conceptCard",
+      "emoji": "🔍",
+      "title": "วิธีเลือก pronoun",
+      "body": "1) ดูว่าแทนใคร: ผู้ชาย ผู้หญิง สัตว์/สิ่งของ หรือหลายคน  2) ดูว่าอยู่ตรงไหน: หน้ากริยา (He), หลังกริยา (him), หน้าคำนาม (his)"
+    },
+    {
+      "type": "heading",
+      "text": "Articles — a, an, the"
+    },
+    {
+      "type": "table",
+      "columns": ["คำ", "ใช้เมื่อ", "ตัวอย่าง"],
+      "rows": [
+        ["a", "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงพยัญชนะ", "a mouse, a plate"],
+        ["an", "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงสระ (a, e, i, o, u)", "an octopus, an eraser"],
+        [
+          "the",
+          "สิ่งที่เจาะจง: มีหนึ่งเดียวในโลก ทิศ เครื่องดนตรี ลำดับที่ ช่วงเวลา และสิ่งที่พูดถึงเป็นครั้งที่ 2",
+          "the sun, the east, the piano, the first, in the morning"
+        ]
+      ]
+    },
+    {
+      "type": "keyPoints",
+      "items": [
+        "ไม่ใช้ a / an / the กับ: นามนับไม่ได้ (water, sugar, juice, rice)",
+        "นามพหูพจน์ที่พูดถึงทั่วไป (books)",
+        "วัน เดือน ปี ค.ศ. · กีฬา · ฤดูกาล · มื้ออาหาร",
+        "ชื่อถนน เมือง จังหวัด ประเทศ"
+      ]
+    },
+    {
+      "type": "miniQuiz",
+      "questionIds": ["en-subj-001", "en-obj-002", "en-poss-020"]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SRC-EN-SUM",
+      "pages": [1, 2]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

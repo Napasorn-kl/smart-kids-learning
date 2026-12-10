@@ -1,0 +1,47 @@
+{
+  "id": "science",
+  "curriculumId": "p3-2569-t2-midterm",
+  "title": "วิทยาศาสตร์",
+  "shortTitle": "วิทย์",
+  "lang": "th",
+  "icon": "flask-conical",
+  "scope": ["หน่วยที่ 5 อากาศรอบตัวเรา: อากาศและมลพิษของอากาศ", "ลม: การเกิดลม ประโยชน์และโทษของลม"],
+  "chapters": [
+    {
+      "id": "science.air",
+      "title": "อากาศและมลพิษของอากาศ",
+      "topics": [
+        {
+          "id": "science.air.composition",
+          "title": "ส่วนประกอบของอากาศ"
+        },
+        {
+          "id": "science.air.properties",
+          "title": "สมบัติของอากาศ"
+        },
+        {
+          "id": "science.air.importance",
+          "title": "ความสำคัญของอากาศ"
+        },
+        {
+          "id": "science.air.pollution",
+          "title": "มลพิษทางอากาศ"
+        }
+      ]
+    },
+    {
+      "id": "science.wind",
+      "title": "ลม",
+      "topics": [
+        {
+          "id": "science.wind.formation",
+          "title": "การเกิดลม"
+        },
+        {
+          "id": "science.wind.benefits-harms",
+          "title": "ประโยชน์และโทษของลม"
+        }
+      ]
+    }
+  ]
+}

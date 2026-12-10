@@ -1,0 +1,55 @@
+{
+  "id": "health",
+  "curriculumId": "p3-2569-t2-midterm",
+  "title": "สุขศึกษา",
+  "shortTitle": "สุขศึกษา",
+  "lang": "th",
+  "icon": "apple",
+  "scope": [
+    "อาหารหลัก 5 หมู่ สารอาหาร ธงโภชนาการ",
+    "การเลือกรับประทานอาหาร",
+    "ทันตสุขภาพ ฟันน้ำนมและฟันแท้ การแปรงฟัน"
+  ],
+  "chapters": [
+    {
+      "id": "health.nutrition",
+      "title": "อาหารและโภชนาการ",
+      "topics": [
+        {
+          "id": "health.nutrition.food-groups",
+          "title": "อาหารหลัก 5 หมู่"
+        },
+        {
+          "id": "health.nutrition.nutrients",
+          "title": "สารอาหารและประโยชน์"
+        },
+        {
+          "id": "health.nutrition.flag",
+          "title": "ธงโภชนาการ"
+        },
+        {
+          "id": "health.nutrition.choosing",
+          "title": "การเลือกรับประทานอาหาร"
+        }
+      ]
+    },
+    {
+      "id": "health.dental",
+      "title": "ทันตสุขภาพ",
+      "topics": [
+        {
+          "id": "health.dental.importance",
+          "title": "ความสำคัญของฟัน"
+        },
+        {
+          "id": "health.dental.teeth-sets",
+          "title": "ฟันน้ำนมและฟันแท้"
+        },
+        {
+          "id": "health.dental.brushing",
+          "title": "การแปรงฟัน"
+        }
+      ]
+    }
+  ]
+}

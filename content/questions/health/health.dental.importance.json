@@ -1,0 +1,221 @@
+[
+  {
+    "id": "hlth-im-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.importance",
+    "type": "mcq",
+    "prompt": "ฟันมีหน้าที่สำคัญอย่างไร",
+    "explanation": "หน้าที่หลักของฟันคือบดเคี้ยวอาหารให้ละเอียด (การรับรสเป็นหน้าที่ของลิ้น)",
+    "hint": "ลิ้นรับรส ฟันทำอะไร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "รับรสอาหาร"
+      },
+      {
+        "id": "ข",
+        "text": "ใช้ฉีกของแข็ง"
+      },
+      {
+        "id": "ค",
+        "text": "บดเคี้ยวอาหาร"
+      },
+      {
+        "id": "ง",
+        "text": "ป้องกันเหงือก"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-im-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.importance",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นประโยชน์ของฟันที่แข็งแรง",
+    "explanation": "ฟันแข็งแรงช่วยให้เคี้ยวอาหารได้ละเอียด ร่างกายย่อยอาหารได้ดี",
+    "hint": "ฟันกับการกิน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "รับรสอาหารได้ดี"
+      },
+      {
+        "id": "ข",
+        "text": "พูดเสียงดัง"
+      },
+      {
+        "id": "ค",
+        "text": "เคี้ยวอาหารได้ละเอียด"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่ต้องแปรงฟัน"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-im-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.importance",
+    "type": "multi_select",
+    "prompt": "ความสำคัญของฟันมีอะไรบ้าง (เลือกได้หลายข้อ)",
+    "explanation": "ฟันช่วยบดเคี้ยว ทำให้ใบหน้าคงรูป และช่วยการออกเสียง",
+    "hint": "ตาและหูไม่เกี่ยวกับฟัน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 5
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "บดเคี้ยวอาหารให้ละเอียด"
+      },
+      {
+        "id": "o2",
+        "text": "ช่วยให้ใบหน้าคงรูปสวยงาม"
+      },
+      {
+        "id": "o3",
+        "text": "ช่วยให้พูดออกเสียงได้ชัดเจน"
+      },
+      {
+        "id": "o4",
+        "text": "ช่วยให้มองเห็นชัด"
+      },
+      {
+        "id": "o5",
+        "text": "ช่วยให้ได้ยินเสียง"
+      }
+    ],
+    "answer": ["o1", "o2", "o3"]
+  },
+  {
+    "id": "hlth-im-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.importance",
+    "type": "matching",
+    "prompt": "จับคู่ชนิดของฟันกับหน้าที่",
+    "explanation": "ฟันตัดอยู่ด้านหน้าใช้กัด · ฟันเขี้ยวแหลมใช้ฉีก · ฟันกรามน้อยฉีกและบด · ฟันกรามใหญ่บดเคี้ยว",
+    "hint": "ฟันแหลมใช้ฉีก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 5
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "ฟันตัด"
+      },
+      {
+        "id": "l2",
+        "text": "ฟันเขี้ยว"
+      },
+      {
+        "id": "l3",
+        "text": "ฟันกรามน้อย"
+      },
+      {
+        "id": "l4",
+        "text": "ฟันกรามใหญ่"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "กัดหรือตัดอาหาร"
+      },
+      {
+        "id": "r2",
+        "text": "ฉีกอาหาร"
+      },
+      {
+        "id": "r3",
+        "text": "ฉีกและบดอาหาร"
+      },
+      {
+        "id": "r4",
+        "text": "บดเคี้ยวอาหาร"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "hlth-im-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.importance",
+    "type": "mcq",
+    "prompt": "ส่วนใดของฟันที่อยู่ชั้นนอกสุดของตัวฟัน",
+    "explanation": "เคลือบฟันอยู่นอกสุด ถัดเข้าไปคือเนื้อฟัน และโพรงประสาทฟันอยู่ด้านในสุด",
+    "hint": "ชั้นที่เคลือบไว้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 5
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เคลือบฟัน"
+      },
+      {
+        "id": "ข",
+        "text": "เนื้อฟัน"
+      },
+      {
+        "id": "ค",
+        "text": "โพรงประสาทฟัน"
+      },
+      {
+        "id": "ง",
+        "text": "รากฟัน"
+      }
+    ],
+    "answer": "ก"
+  }
+]

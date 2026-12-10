@@ -1,0 +1,137 @@
+/* Fonts — SIL OFL 1.1, self-hosted via @fontsource (bundled into dist, no external CDN) */
+@import '@fontsource/prompt/600.css';
+@import '@fontsource/prompt/700.css';
+@import '@fontsource/sarabun/400.css';
+@import '@fontsource/sarabun/600.css';
+@import '@fontsource/nunito/400.css';
+@import '@fontsource/nunito/700.css';
+@import '@fontsource/nunito/800.css';
+
+@import 'tailwindcss';
+
+/* Chinese: one small subset of Noto Sans SC 500 (SIL OFL 1.1) with only the characters used on this
+   site — scripts/subset-zh-font.py. Weight range = no faux-bold. */
+@font-face {
+  font-family: 'Noto Sans SC';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('../assets/fonts/noto-sans-sc-subset.woff2') format('woff2');
+}
+
+/* Design tokens — docs/DESIGN_SYSTEM.md §2–4 */
+@theme {
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-ink: #243047;
+  --color-muted: #5b6478;
+  --color-line: #e2e8f0;
+  --color-success: #15803d;
+  --color-success-soft: #dcfce7;
+  --color-warn: #b45309;
+  --color-warn-soft: #fef3c7;
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fee2e2;
+  --color-focus: #2563eb;
+  --color-star: #facc15;
+  --color-brand: #4338ca;
+  --color-brand-soft: #e0e7ff;
+
+  --font-display: 'Prompt', 'Sarabun', 'Noto Sans SC', system-ui, sans-serif;
+  --font-sans: 'Sarabun', 'Nunito', 'Noto Sans SC', system-ui, sans-serif;
+  --font-en: 'Nunito', 'Sarabun', system-ui, sans-serif;
+  --font-zh: 'Noto Sans SC', 'Sarabun', system-ui, sans-serif;
+
+  --radius-card: 1.5rem;
+  --radius-control: 1rem;
+  --shadow-card: 0 4px 0 rgb(36 48 71 / 0.08), 0 8px 24px rgb(36 48 71 / 0.06);
+  --shadow-pressable: 0 4px 0 rgb(36 48 71 / 0.14);
+
+  --ease-playful: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Subject colours (strong = text/buttons on white, ≥ 4.5:1) */
+[data-subject='thai'] {
+  --subj: #f59e0b;
+  --subj-strong: #b45309;
+  --subj-soft: #fef3c7;
+}
+[data-subject='english'] {
+  --subj: #8b5cf6;
+  --subj-strong: #6d28d9;
+  --subj-soft: #ede9fe;
+}
+[data-subject='science'] {
+  --subj: #10b981;
+  --subj-strong: #047857;
+  --subj-soft: #d1fae5;
+}
+[data-subject='social'] {
+  --subj: #3b82f6;
+  --subj-strong: #1d4ed8;
+  --subj-soft: #dbeafe;
+}
+[data-subject='history'] {
+  --subj: #d97706;
+  --subj-strong: #92400e;
+  --subj-soft: #ffedd5;
+}
+[data-subject='health'] {
+  --subj: #ec4899;
+  --subj-strong: #be185d;
+  --subj-soft: #fce7f3;
+}
+[data-subject='chinese'] {
+  --subj: #ef4444;
+  --subj-strong: #b91c1c;
+  --subj-soft: #fee2e2;
+}
+
+@layer base {
+  :root {
+    --subj: var(--color-brand);
+    --subj-strong: var(--color-brand);
+    --subj-soft: var(--color-brand-soft);
+    --font-scale: 1;
+    color-scheme: light;
+  }
+  html {
+    font-size: calc(100% * var(--font-scale));
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    min-height: 100dvh;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-ink;
+    line-height: 1.3;
+  }
+  :lang(en) {
+    font-family: var(--font-en);
+  }
+  :lang(zh) {
+    font-family: var(--font-zh);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+    border-radius: 0.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

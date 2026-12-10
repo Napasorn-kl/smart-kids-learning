@@ -1,0 +1,986 @@
+[
+  {
+    "id": "th-nn-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "classification",
+    "prompt": "คำใดเป็นคำนาม คำใดไม่ใช่คำนาม (ชุดที่ 1)",
+    "explanation": "คำนามเป็นคำเรียกชื่อคน สัตว์ สิ่งของ สถานที่ · ขับรถ กระโดด อาบน้ำ หัวเราะ เป็นการกระทำ · เลอะเทอะ บอกลักษณะ",
+    "hint": "ถามตัวเองว่า “เป็นชื่อของอะไรไหม”",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 15,
+      "item": "ขีดเส้นใต้คำนาม"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "noun",
+        "label": "คำนาม"
+      },
+      {
+        "id": "not",
+        "label": "ไม่ใช่คำนาม"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "นักบิน"
+      },
+      {
+        "id": "i2",
+        "text": "ม้าลาย"
+      },
+      {
+        "id": "i3",
+        "text": "จิ้งจก"
+      },
+      {
+        "id": "i4",
+        "text": "หนังสือ"
+      },
+      {
+        "id": "i5",
+        "text": "ยางลบ"
+      },
+      {
+        "id": "i6",
+        "text": "ขับรถ"
+      },
+      {
+        "id": "i7",
+        "text": "กระโดด"
+      },
+      {
+        "id": "i8",
+        "text": "อาบน้ำ"
+      },
+      {
+        "id": "i9",
+        "text": "หัวเราะ"
+      },
+      {
+        "id": "i10",
+        "text": "เลอะเทอะ"
+      }
+    ],
+    "answer": {
+      "i1": "noun",
+      "i2": "noun",
+      "i3": "noun",
+      "i4": "noun",
+      "i5": "noun",
+      "i6": "not",
+      "i7": "not",
+      "i8": "not",
+      "i9": "not",
+      "i10": "not"
+    }
+  },
+  {
+    "id": "th-nn-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "classification",
+    "prompt": "คำใดเป็นคำนาม คำใดไม่ใช่คำนาม (ชุดที่ 2)",
+    "explanation": "โรงเรียน โรงแรม (สถานที่) ตำรวจ แม่ครัว (คน) แมว (สัตว์) เป็นคำนาม · ว่องไว แข็งแรง บอกลักษณะ · ร้องไห้ เดินเล่น กิน เป็นการกระทำ",
+    "hint": "คำนามคือชื่อ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 15,
+      "item": "ขีดเส้นใต้คำนาม"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "noun",
+        "label": "คำนาม"
+      },
+      {
+        "id": "not",
+        "label": "ไม่ใช่คำนาม"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "โรงเรียน"
+      },
+      {
+        "id": "i2",
+        "text": "ตำรวจ"
+      },
+      {
+        "id": "i3",
+        "text": "โรงแรม"
+      },
+      {
+        "id": "i4",
+        "text": "แมว"
+      },
+      {
+        "id": "i5",
+        "text": "แม่ครัว"
+      },
+      {
+        "id": "i6",
+        "text": "ว่องไว"
+      },
+      {
+        "id": "i7",
+        "text": "แข็งแรง"
+      },
+      {
+        "id": "i8",
+        "text": "ร้องไห้"
+      },
+      {
+        "id": "i9",
+        "text": "เดินเล่น"
+      },
+      {
+        "id": "i10",
+        "text": "กิน"
+      }
+    ],
+    "answer": {
+      "i1": "noun",
+      "i2": "noun",
+      "i3": "noun",
+      "i4": "noun",
+      "i5": "noun",
+      "i6": "not",
+      "i7": "not",
+      "i8": "not",
+      "i9": "not",
+      "i10": "not"
+    }
+  },
+  {
+    "id": "th-nn-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "classification",
+    "prompt": "จัดคำนามเป็นสามานยนาม (ชื่อทั่วไป) หรือวิสามานยนาม (ชื่อเฉพาะ)",
+    "explanation": "สามานยนาม = ชื่อทั่วไป · วิสามานยนาม = ชื่อเฉพาะที่ใช้เรียกสิ่งนั้นสิ่งเดียว เช่น ธงไตรรงค์ (ธงชาติไทย) เสาชิงช้า สวนสัตว์ดุสิต",
+    "hint": "ชื่อเฉพาะมีสิ่งเดียว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 15,
+      "item": "สามานยนาม/วิสามานยนาม"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-09",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "common",
+        "label": "สามานยนาม"
+      },
+      {
+        "id": "proper",
+        "label": "วิสามานยนาม"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "นักเรียน"
+      },
+      {
+        "id": "i2",
+        "text": "นกยูง"
+      },
+      {
+        "id": "i3",
+        "text": "รถยนต์"
+      },
+      {
+        "id": "i4",
+        "text": "โรงเรียน"
+      },
+      {
+        "id": "i5",
+        "text": "ธงไตรรงค์"
+      },
+      {
+        "id": "i6",
+        "text": "เสาชิงช้า"
+      },
+      {
+        "id": "i7",
+        "text": "สวนสัตว์ดุสิต"
+      }
+    ],
+    "answer": {
+      "i1": "common",
+      "i2": "common",
+      "i3": "common",
+      "i4": "common",
+      "i5": "proper",
+      "i6": "proper",
+      "i7": "proper"
+    }
+  },
+  {
+    "id": "th-nn-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "classification",
+    "prompt": "จัดคำนามตามหมวดหมู่",
+    "explanation": "ภารโรงและนักบินเป็นคน · ช้างเป็นสัตว์ · รองเท้าเป็นสิ่งของ · วัด โรงเรียน จังหวัด ดอยเป็นสถานที่ · ต้นมะม่วง ดอกกุหลาบเป็นพืช · ยาว อวบอ้วน (ลักษณะ) เดิน ขีดเขียน (การกระทำ) ไม่ใช่คำนาม",
+    "hint": "ถามว่าเป็นคน สัตว์ ของ ที่ หรือพืช",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "จำแนกคำนาม"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-09",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "person",
+        "label": "ชื่อคน"
+      },
+      {
+        "id": "animal",
+        "label": "ชื่อสัตว์"
+      },
+      {
+        "id": "thing",
+        "label": "ชื่อสิ่งของ"
+      },
+      {
+        "id": "place",
+        "label": "ชื่อสถานที่"
+      },
+      {
+        "id": "plant",
+        "label": "ชื่อพืช"
+      },
+      {
+        "id": "not",
+        "label": "ไม่ใช่คำนาม"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "นักบิน"
+      },
+      {
+        "id": "i2",
+        "text": "ภารโรง"
+      },
+      {
+        "id": "i3",
+        "text": "ช้าง"
+      },
+      {
+        "id": "i4",
+        "text": "รองเท้า"
+      },
+      {
+        "id": "i5",
+        "text": "โรงเรียน"
+      },
+      {
+        "id": "i6",
+        "text": "วัด"
+      },
+      {
+        "id": "i7",
+        "text": "จังหวัดพิจิตร"
+      },
+      {
+        "id": "i8",
+        "text": "ดอยสุเทพ"
+      },
+      {
+        "id": "i9",
+        "text": "ต้นมะม่วง"
+      },
+      {
+        "id": "i10",
+        "text": "ดอกกุหลาบ"
+      },
+      {
+        "id": "i11",
+        "text": "ยาว"
+      },
+      {
+        "id": "i12",
+        "text": "เดิน"
+      },
+      {
+        "id": "i13",
+        "text": "อวบอ้วน"
+      },
+      {
+        "id": "i14",
+        "text": "ขีดเขียน"
+      }
+    ],
+    "answer": {
+      "i1": "person",
+      "i2": "person",
+      "i3": "animal",
+      "i4": "thing",
+      "i5": "place",
+      "i6": "place",
+      "i7": "place",
+      "i8": "place",
+      "i9": "plant",
+      "i10": "plant",
+      "i11": "not",
+      "i12": "not",
+      "i13": "not",
+      "i14": "not"
+    }
+  },
+  {
+    "id": "th-nn-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“เด็กผู้ชายกำลังกวาดบ้านตอนเช้า”",
+    "explanation": "“บ้าน” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กวาด"
+      },
+      {
+        "id": "ข",
+        "text": "บ้าน"
+      },
+      {
+        "id": "ค",
+        "text": "ตอนเช้า"
+      },
+      {
+        "id": "ง",
+        "text": "กำลัง"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-nn-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“แมวของฉันนอนบนเก้าอี้”",
+    "explanation": "“เก้าอี้” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บน"
+      },
+      {
+        "id": "ข",
+        "text": "เก้าอี้"
+      },
+      {
+        "id": "ค",
+        "text": "ของ"
+      },
+      {
+        "id": "ง",
+        "text": "นอน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-nn-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“วันนี้ครูมะลิให้การบ้านน้อยมาก”",
+    "explanation": "“ครูมะลิ” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 3"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-10",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ครูมะลิ"
+      },
+      {
+        "id": "ข",
+        "text": "ให้"
+      },
+      {
+        "id": "ค",
+        "text": "น้อย"
+      },
+      {
+        "id": "ง",
+        "text": "มาก"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-nn-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“นกบินขึ้นสู่ท้องฟ้า”",
+    "explanation": "“ท้องฟ้า” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บิน"
+      },
+      {
+        "id": "ข",
+        "text": "ขึ้น"
+      },
+      {
+        "id": "ค",
+        "text": "ท้องฟ้า"
+      },
+      {
+        "id": "ง",
+        "text": "สู่"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-nn-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“แม่ซื้อผลไม้จากตลาดคลองเตย”",
+    "explanation": "“ผลไม้” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผลไม้"
+      },
+      {
+        "id": "ข",
+        "text": "จาก"
+      },
+      {
+        "id": "ค",
+        "text": "แม่ซื้อ"
+      },
+      {
+        "id": "ง",
+        "text": "ซื้อ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-nn-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“นักเรียนอ่านหนังสือในห้องสมุด”",
+    "explanation": "“ห้องสมุด” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ห้องสมุด"
+      },
+      {
+        "id": "ข",
+        "text": "อ่านหนังสือ"
+      },
+      {
+        "id": "ค",
+        "text": "อ่าน"
+      },
+      {
+        "id": "ง",
+        "text": "ใน"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-nn-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“ลมพัดใบไม้ปลิวไปทั่วสวน”",
+    "explanation": "“ใบไม้” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทั่ว"
+      },
+      {
+        "id": "ข",
+        "text": "พัด"
+      },
+      {
+        "id": "ค",
+        "text": "ปลิว"
+      },
+      {
+        "id": "ง",
+        "text": "ใบไม้"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-nn-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“ปากกาของเธอหายบนโต๊ะเรียน”",
+    "explanation": "“ปากกา” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ของ"
+      },
+      {
+        "id": "ข",
+        "text": "หาย"
+      },
+      {
+        "id": "ค",
+        "text": "บน"
+      },
+      {
+        "id": "ง",
+        "text": "ปากกา"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-nn-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นคำนาม\n“ดวงอาทิตย์ส่องแสงตอนเช้า”",
+    "explanation": "“ดวงอาทิตย์” เป็นคำนาม (เรียกชื่อคน สัตว์ สิ่งของ หรือสถานที่)",
+    "hint": "ตัวเลือกอื่นเป็นคำกริยาหรือคำบอกตำแหน่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 16,
+      "item": "หาคำนาม ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ดวงอาทิตย์"
+      },
+      {
+        "id": "ข",
+        "text": "ตอน"
+      },
+      {
+        "id": "ค",
+        "text": "ส่องแสง"
+      },
+      {
+        "id": "ง",
+        "text": "ส่อง"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-nn-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นวิสามานยนาม (ชื่อเฉพาะ)\n“ฉันเดินทางไปเที่ยวจังหวัดเชียงใหม่ในช่วงปิดเทอม”",
+    "explanation": "“จังหวัดเชียงใหม่” เป็นชื่อเฉพาะ จึงเป็นวิสามานยนาม",
+    "hint": "ชื่อเฉพาะมักขึ้นต้นด้วยคำบอกประเภท เช่น จังหวัด ตลาด โรงเรียน แม่น้ำ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 17,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฉันเดินทาง"
+      },
+      {
+        "id": "ข",
+        "text": "ช่วงปิดเทอม"
+      },
+      {
+        "id": "ค",
+        "text": "ไปเที่ยว"
+      },
+      {
+        "id": "ง",
+        "text": "จังหวัดเชียงใหม่"
+      }
+    ],
+    "answer": "ง",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "th-nn-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นวิสามานยนาม (ชื่อเฉพาะ)\n“คุณแม่ซื้อเสื้อจากตลาดน้ำอัมพวา”",
+    "explanation": "“ตลาดน้ำอัมพวา” เป็นชื่อเฉพาะ จึงเป็นวิสามานยนาม",
+    "hint": "ชื่อเฉพาะมักขึ้นต้นด้วยคำบอกประเภท เช่น จังหวัด ตลาด โรงเรียน แม่น้ำ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 17,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-10",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสื้อ"
+      },
+      {
+        "id": "ข",
+        "text": "ซื้อ"
+      },
+      {
+        "id": "ค",
+        "text": "ตลาดน้ำอัมพวา"
+      },
+      {
+        "id": "ง",
+        "text": "คุณแม่"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-nn-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นวิสามานยนาม (ชื่อเฉพาะ)\n“โรงเรียนบ้านสวนจัดกิจกรรมวันวิชาการ”",
+    "explanation": "“โรงเรียนบ้านสวน” เป็นชื่อเฉพาะ จึงเป็นวิสามานยนาม",
+    "hint": "ชื่อเฉพาะมักขึ้นต้นด้วยคำบอกประเภท เช่น จังหวัด ตลาด โรงเรียน แม่น้ำ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 17,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-10",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "วัน"
+      },
+      {
+        "id": "ข",
+        "text": "โรงเรียนบ้านสวน"
+      },
+      {
+        "id": "ค",
+        "text": "กิจกรรม"
+      },
+      {
+        "id": "ง",
+        "text": "จัด"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-nn-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคเป็นวิสามานยนาม (ชื่อเฉพาะ)\n“แม่น้ำเจ้าพระยาไหลผ่านหลายจังหวัด”",
+    "explanation": "“แม่น้ำเจ้าพระยา” เป็นชื่อเฉพาะ จึงเป็นวิสามานยนาม",
+    "hint": "ชื่อเฉพาะมักขึ้นต้นด้วยคำบอกประเภท เช่น จังหวัด ตลาด โรงเรียน แม่น้ำ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 17,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แม่น้ำเจ้าพระยา"
+      },
+      {
+        "id": "ข",
+        "text": "จังหวัด"
+      },
+      {
+        "id": "ค",
+        "text": "ไหล"
+      },
+      {
+        "id": "ง",
+        "text": "หลาย"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-nn-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "“การเรียน” “ความสุข” เป็นคำนามชนิดใด",
+    "explanation": "อาการนาม คือคำนามที่มี “การ” หรือ “ความ” นำหน้าคำกริยาหรือคำวิเศษณ์",
+    "hint": "มี การ / ความ นำหน้า",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สามานยนาม"
+      },
+      {
+        "id": "ข",
+        "text": "วิสามานยนาม"
+      },
+      {
+        "id": "ค",
+        "text": "ลักษณนาม"
+      },
+      {
+        "id": "ง",
+        "text": "อาการนาม"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-nn-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "คำใดเป็นลักษณนาม",
+    "explanation": "ลักษณนามบอกลักษณะ ปริมาณ หรือขนาด เช่น หนังสือ 2 เล่ม",
+    "hint": "ใช้นับ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เล่ม"
+      },
+      {
+        "id": "ข",
+        "text": "หนังสือ"
+      },
+      {
+        "id": "ค",
+        "text": "อ่าน"
+      },
+      {
+        "id": "ง",
+        "text": "สวย"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-nn-020",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.nouns",
+    "type": "mcq",
+    "prompt": "“กองทัพ” “หมู่ลูกเสือ” เป็นคำนามชนิดใด",
+    "explanation": "สมุหนาม คือคำนามที่เรียกคน สัตว์ สิ่งของที่อยู่รวมกันเป็นหมู่",
+    "hint": "รวมกันเป็นหมู่",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สมุหนาม"
+      },
+      {
+        "id": "ข",
+        "text": "อาการนาม"
+      },
+      {
+        "id": "ค",
+        "text": "ลักษณนาม"
+      },
+      {
+        "id": "ง",
+        "text": "วิสามานยนาม"
+      }
+    ],
+    "answer": "ก"
+  }
+]

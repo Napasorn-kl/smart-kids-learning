@@ -1,0 +1,201 @@
+[
+  {
+    "id": "th-r09-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch09",
+    "type": "mcq",
+    "prompt": "กีฬาโอลิมปิกจัดขึ้นครั้งแรกที่ใด",
+    "explanation": "กีฬาโอลิมปิกเริ่มที่เมืองโอลิมเปีย ประเทศกรีซ",
+    "hint": "ประเทศในทวีปยุโรปที่มีประวัติศาสตร์เก่าแก่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 2,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ประเทศกรีซ"
+      },
+      {
+        "id": "ข",
+        "text": "ประเทศจีน"
+      },
+      {
+        "id": "ค",
+        "text": "ประเทศไทย"
+      },
+      {
+        "id": "ง",
+        "text": "ประเทศญี่ปุ่น"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-r09-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch09",
+    "type": "short_answer",
+    "prompt": "ในช่วงแรก เพราะเหตุใดผู้เข้าแข่งขันกีฬาโอลิมปิกจึงมีแต่ผู้ชาย",
+    "explanation": "ธรรมเนียมในสมัยโบราณไม่ให้ผู้หญิงเข้าร่วมแข่งขัน",
+    "hint": "คิดถึงกฎของสมัยโบราณ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 2,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "เพราะในสมัยนั้นไม่อนุญาตให้ผู้หญิงเข้าร่วมการแข่งขัน",
+    "keyConcepts": ["สมัยก่อน", "ไม่อนุญาตให้ผู้หญิงแข่ง"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "th-r09-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch09",
+    "type": "mcq",
+    "prompt": "กีฬาสำหรับคนพิการระดับนานาชาติ เรียกว่าอะไร",
+    "explanation": "พาราลิมปิกเกมส์เป็นการแข่งขันกีฬาของนักกีฬาคนพิการ",
+    "hint": "คำว่า “พารา”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 2,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "โอลิมปิกเกมส์"
+      },
+      {
+        "id": "ข",
+        "text": "พาราลิมปิกเกมส์"
+      },
+      {
+        "id": "ค",
+        "text": "เอเชียนเกมส์"
+      },
+      {
+        "id": "ง",
+        "text": "ซีเกมส์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-r09-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch09",
+    "type": "mcq",
+    "prompt": "การแข่งขันกีฬาโอลิมปิกจัดขึ้นทุกกี่ปี",
+    "explanation": "กีฬาโอลิมปิกจัดขึ้นทุก 4 ปี",
+    "hint": "เท่ากับจำนวนปีระหว่างฟุตบอลโลก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 2,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทุก 1 ปี"
+      },
+      {
+        "id": "ข",
+        "text": "ทุก 2 ปี"
+      },
+      {
+        "id": "ค",
+        "text": "ทุก 4 ปี"
+      },
+      {
+        "id": "ง",
+        "text": "ทุก 10 ปี"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-r09-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch09",
+    "type": "mcq",
+    "prompt": "คำว่า คอมพิวเตอร์ อีเมล อินเทอร์เน็ต ที่ตัวละครในบทที่ 9 ใช้ มาจากภาษาอะไร",
+    "explanation": "คำเกี่ยวกับคอมพิวเตอร์ส่วนใหญ่ยืมมาจากภาษาอังกฤษ",
+    "hint": "computer, e-mail, internet",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 2,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      },
+      {
+        "id": "ค",
+        "text": "ภาษาบาลี"
+      },
+      {
+        "id": "ง",
+        "text": "ภาษาเขมร"
+      }
+    ],
+    "answer": "ข"
+  }
+]

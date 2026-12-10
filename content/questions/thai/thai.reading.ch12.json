@@ -1,0 +1,164 @@
+[
+  {
+    "id": "th-r12-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch12",
+    "type": "mcq",
+    "prompt": "หลักการสำคัญของประชาธิปไตยคือข้อใด",
+    "explanation": "ประชาธิปไตยใช้เสียงข้างมากตัดสิน แต่ต้องรับฟังและเคารพเสียงข้างน้อย",
+    "hint": "ลงคะแนนเสียง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 7,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทำตามคนที่อายุมากที่สุด"
+      },
+      {
+        "id": "ข",
+        "text": "ถือเสียงข้างมาก และเคารพเสียงข้างน้อย"
+      },
+      {
+        "id": "ค",
+        "text": "ให้หัวหน้าตัดสินคนเดียว"
+      },
+      {
+        "id": "ง",
+        "text": "ใครเสียงดังกว่าชนะ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-r12-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch12",
+    "type": "short_answer",
+    "prompt": "การที่ต้นไทรคัดค้านชื่อกลุ่ม แต่สุดท้ายยอมรับชื่อที่เพื่อนส่วนใหญ่เลือก แสดงว่าต้นไทรเป็นคนอย่างไร",
+    "explanation": "ประชาธิปไตยให้ทุกคนแสดงความเห็นได้ แต่ต้องยอมรับมติของกลุ่ม",
+    "hint": "ต้นไทรทำ 2 อย่าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 7,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "เป็นคนมีน้ำใจนักประชาธิปไตย กล้าแสดงความคิดเห็น และยอมรับเสียงส่วนใหญ่",
+    "keyConcepts": ["กล้าแสดงความคิดเห็น", "ยอมรับเสียงส่วนใหญ่"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "th-r12-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch12",
+    "type": "mcq",
+    "prompt": "การเลือกตั้งหัวหน้าห้อง แสดงว่าห้องเรียนนี้สนใจเรื่องใด",
+    "explanation": "การเลือกตั้งเป็นวิถีประชาธิปไตย",
+    "hint": "เลือกตั้ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 7,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กีฬา"
+      },
+      {
+        "id": "ข",
+        "text": "ประชาธิปไตย"
+      },
+      {
+        "id": "ค",
+        "text": "ดนตรี"
+      },
+      {
+        "id": "ง",
+        "text": "การทำอาหาร"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-r12-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch12",
+    "type": "multi_select",
+    "prompt": "การแก้ความขัดแย้งอย่างสันติวิธี ทำได้ด้วยวิธีใดบ้าง (เลือกได้หลายข้อ)",
+    "explanation": "สันติวิธี คือแก้ปัญหาโดยไม่ใช้ความรุนแรง เช่น เจรจา รับฟัง และลงมติ",
+    "hint": "สันติ = สงบ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 7,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "พูดคุยด้วยเหตุผล"
+      },
+      {
+        "id": "o2",
+        "text": "รับฟังความคิดเห็นของกันและกัน"
+      },
+      {
+        "id": "o3",
+        "text": "ลงคะแนนเสียง"
+      },
+      {
+        "id": "o4",
+        "text": "ทะเลาะกันให้ชนะ"
+      },
+      {
+        "id": "o5",
+        "text": "ไม่พูดกันอีกเลย"
+      }
+    ],
+    "answer": ["o1", "o2", "o3"]
+  }
+]

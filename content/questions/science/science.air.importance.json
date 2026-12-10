@@ -1,0 +1,616 @@
+[
+  {
+    "id": "sci-airimp-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "สิ่งมีชีวิตใช้แก๊สชนิดใดในการหายใจ",
+    "explanation": "มนุษย์ สัตว์ และพืช ใช้แก๊สออกซิเจนในการหายใจ เพื่อนำไปสร้างพลังงานให้ร่างกาย",
+    "hint": "แก๊สที่มีอยู่ในอากาศประมาณร้อยละ 21",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 9,
+      "item": "ข้อ 20"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สคาร์บอนมอนอกไซด์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-airimp-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "สัตว์ต้องการส่วนประกอบใดของอากาศในการดำรงชีวิต",
+    "explanation": "สัตว์ต้องหายใจเอาแก๊สออกซิเจนเข้าไปใช้ในร่างกายเหมือนมนุษย์",
+    "hint": "สัตว์หายใจเหมือนคน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 12,
+      "item": "ข้อ 42"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ไอน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-airimp-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "พืชใช้แก๊สชนิดใดในการสร้างอาหาร",
+    "explanation": "พืชใช้แก๊สคาร์บอนไดออกไซด์ น้ำ และแสงแดด ในการสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร",
+    "hint": "เป็นแก๊สที่คนและสัตว์หายใจออกมา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 15"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สคาร์บอนมอนอกไซด์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-airimp-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "เมื่อพืชสร้างอาหาร พืชจะปล่อยแก๊สชนิดใดออกมา",
+    "explanation": "ขณะสังเคราะห์ด้วยแสง พืชปล่อยแก๊สออกซิเจนออกมา ซึ่งคนและสัตว์นำไปใช้หายใจ",
+    "hint": "เป็นแก๊สที่เราต้องใช้หายใจ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 9,
+      "item": "ข้อ 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สคาร์บอนมอนอกไซด์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-airimp-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "แก๊สชนิดใดช่วยให้ไฟติดและเกิดการเผาไหม้",
+    "explanation": "แก๊สออกซิเจนช่วยให้เกิดการเผาไหม้ ถ้าครอบเทียนไว้จนออกซิเจนหมด เปลวไฟจะดับ",
+    "hint": "ไฟต้องการแก๊สเดียวกับที่เราใช้หายใจ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 9,
+      "item": "ข้อ 18"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-06",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แก๊สอาร์กอน"
+      },
+      {
+        "id": "ข",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "ค",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "ง",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-airimp-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "ข้อใดกล่าวถูกต้อง",
+    "explanation": "มนุษย์และสัตว์ใช้ออกซิเจนในการหายใจ ส่วนพืชใช้คาร์บอนไดออกไซด์ในการสังเคราะห์ด้วยแสง และอากาศอยู่รอบตัวเราทุกที่ ไม่ใช่เฉพาะบนท้องฟ้า",
+    "hint": "ตรวจทีละข้อว่าแก๊สถูกชนิดหรือไม่",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "มนุษย์และสัตว์ใช้ออกซิเจนในการหายใจ"
+      },
+      {
+        "id": "ข",
+        "text": "พืชใช้ออกซิเจนในการสังเคราะห์ด้วยแสง"
+      },
+      {
+        "id": "ค",
+        "text": "การปั่นจักรยานเป็นการใช้ประโยชน์จากอากาศโดยตรง"
+      },
+      {
+        "id": "ง",
+        "text": "อากาศอยู่ในท้องฟ้าเท่านั้น"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-airimp-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "นักเรียนกลุ่มหนึ่งติดอยู่ในห้องปิดที่อากาศไม่ถ่ายเทเป็นเวลานาน จึงอ่อนแรง หน้าซีด อาการนี้เกิดจากการขาดสิ่งใด",
+    "explanation": "ห้องที่ปิดสนิทและไม่มีอากาศถ่ายเท ออกซิเจนจะค่อย ๆ ลดลง ทำให้ร่างกายขาดอากาศหายใจ จึงอ่อนแรงและหน้าซีด",
+    "hint": "ห้องปิดสนิทขาดอะไรที่ไหลเข้ามาใหม่",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 9,
+      "item": "ข้อ 23"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ขาดน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "ขาดอาหาร"
+      },
+      {
+        "id": "ค",
+        "text": "ขาดอากาศ"
+      },
+      {
+        "id": "ง",
+        "text": "ขาดยารักษาโรค"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-airimp-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "ไอน้ำในอากาศทำให้เกิดสิ่งใด",
+    "explanation": "ไอน้ำในอากาศเมื่อเย็นลงจะรวมตัวเป็นละอองน้ำ กลายเป็นเมฆ หมอก และตกลงมาเป็นฝน",
+    "hint": "นึกถึงสิ่งที่เห็นบนท้องฟ้าก่อนฝนตก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 13"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-05",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ลมกรรโชก"
+      },
+      {
+        "id": "ข",
+        "text": "เมฆ หมอก และฝน"
+      },
+      {
+        "id": "ค",
+        "text": "ฟ้าแลบ"
+      },
+      {
+        "id": "ง",
+        "text": "ฝุ่นละออง"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-airimp-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "matching",
+    "prompt": "จับคู่ส่วนประกอบของอากาศกับประโยชน์ให้ถูกต้อง",
+    "explanation": "ไนโตรเจนเจือจางออกซิเจน · ออกซิเจนใช้หายใจและช่วยการเผาไหม้ · คาร์บอนไดออกไซด์ใช้สังเคราะห์ด้วยแสง · ไอน้ำกลายเป็นเมฆ หมอก ฝน",
+    "hint": "เริ่มจากคู่ที่มั่นใจที่สุดก่อน เช่น แก๊สที่เราใช้หายใจ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 3,
+      "item": "ตาราง + ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "แก๊สไนโตรเจน"
+      },
+      {
+        "id": "l2",
+        "text": "แก๊สออกซิเจน"
+      },
+      {
+        "id": "l3",
+        "text": "แก๊สคาร์บอนไดออกไซด์"
+      },
+      {
+        "id": "l4",
+        "text": "ไอน้ำ"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "ช่วยเจือจางแก๊สออกซิเจน"
+      },
+      {
+        "id": "r2",
+        "text": "ใช้หายใจและช่วยให้ไฟติด"
+      },
+      {
+        "id": "r3",
+        "text": "พืชใช้สร้างอาหาร"
+      },
+      {
+        "id": "r4",
+        "text": "ทำให้เกิดเมฆ หมอก และฝน"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "sci-airimp-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "fill_blank",
+    "prompt": "คนและสัตว์ใช้ {{1}} ในการหายใจ ส่วนพืชใช้ {{2}} ในการสร้างอาหาร",
+    "explanation": "คนและสัตว์หายใจเอาแก๊สออกซิเจนเข้าไป ส่วนพืชนำแก๊สคาร์บอนไดออกไซด์ไปสังเคราะห์ด้วยแสง",
+    "hint": "ทั้งสองแก๊สนี้สลับกันใช้ระหว่างคนกับพืช",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 5,
+      "item": "เติมคำ ข้อ 4, 5, 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "แก๊สออกซิเจน",
+        "acceptedAnswers": ["ออกซิเจน"],
+        "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+      },
+      {
+        "id": "2",
+        "answer": "แก๊สคาร์บอนไดออกไซด์",
+        "acceptedAnswers": ["คาร์บอนไดออกไซด์"],
+        "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+      }
+    ]
+  },
+  {
+    "id": "sci-airimp-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "fill_blank",
+    "prompt": "พืชก็ต้องหายใจเหมือนกัน พืชใช้ {{1}} ในการหายใจ",
+    "explanation": "พืชหายใจตลอดเวลาโดยใช้แก๊สออกซิเจน แต่ตอนกลางวันพืชสร้างอาหารและปล่อยออกซิเจนออกมามากกว่าที่ใช้",
+    "hint": "การหายใจของสิ่งมีชีวิตทุกชนิดใช้แก๊สเดียวกัน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 5,
+      "item": "เติมคำ ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "แก๊สออกซิเจน",
+        "acceptedAnswers": ["ออกซิเจน"],
+        "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+      }
+    ]
+  },
+  {
+    "id": "sci-airimp-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "fill_blank",
+    "prompt": "{{1}} มีอยู่ในอากาศมาก ช่วยเจือจางแก๊สออกซิเจน ทำให้คนนำไปใช้หายใจได้อย่างปลอดภัย",
+    "explanation": "แก๊สไนโตรเจนมีประมาณร้อยละ 78 ช่วยเจือจางแก๊สออกซิเจนให้พอเหมาะต่อการหายใจ",
+    "hint": "แก๊สที่มีมากที่สุดในอากาศ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 5,
+      "item": "เติมคำ ข้อ 8, 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "แก๊สไนโตรเจน",
+        "acceptedAnswers": ["ไนโตรเจน"],
+        "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+      }
+    ]
+  },
+  {
+    "id": "sci-airimp-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "short_answer",
+    "prompt": "ถ้านักปีนเขาจะขึ้นไปบนยอดเขาที่สูงมาก อากาศบนนั้นจะเป็นอย่างไร และควรพกสิ่งใดไปด้วย เพราะเหตุใด",
+    "explanation": "ยิ่งสูง อากาศยิ่งเบาบาง ออกซิเจนที่หายใจเข้าไปแต่ละครั้งจึงน้อยลง",
+    "hint": "ยิ่งสูงยิ่งหนาว และหายใจยากขึ้นเพราะขาดอะไร",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 4,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "อากาศบนยอดเขาสูงเบาบาง มีแก๊สออกซิเจนน้อย และหนาวเย็น จึงควรพกถังออกซิเจนสำรองเพื่อช่วยหายใจ และเสื้อกันหนาว",
+    "keyConcepts": ["อากาศเบาบาง ออกซิเจนน้อย", "อากาศหนาวเย็น", "พกถังออกซิเจน เพื่อช่วยหายใจ"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "sci-airimp-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "short_answer",
+    "prompt": "ใต้ทะเลมีแก๊สออกซิเจนหรือไม่ เพราะเหตุใด",
+    "explanation": "ออกซิเจนละลายอยู่ในน้ำ ปลาใช้เหงือกดึงออกซิเจนนั้นมาใช้",
+    "hint": "ถ้าไม่มีออกซิเจน ปลาจะอยู่ได้ไหม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 4,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "มี เพราะแก๊สออกซิเจนละลายปนอยู่ในน้ำได้ ปลาและสัตว์ใต้ทะเลจึงนำออกซิเจนไปใช้หายใจได้",
+    "keyConcepts": ["มีออกซิเจน", "ออกซิเจนละลายในน้ำได้", "สัตว์น้ำใช้หายใจ"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "sci-airimp-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "short_answer",
+    "prompt": "ถ้าโลกไม่มีพืชและต้นไม้เลย สิ่งมีชีวิตอื่นจะเป็นอย่างไร เพราะเหตุใด",
+    "explanation": "พืชเป็นทั้งแหล่งอาหาร และผู้เติมออกซิเจนให้อากาศ",
+    "hint": "พืชให้อะไรแก่คนและสัตว์บ้าง",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 3,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "สิ่งมีชีวิตจะขาดอาหาร และแก๊สออกซิเจนในอากาศจะค่อย ๆ ลดลง เพราะพืชเป็นผู้สร้างอาหารและปล่อยออกซิเจนออกมาเมื่อสังเคราะห์ด้วยแสง",
+    "keyConcepts": ["ขาดอาหาร", "ออกซิเจนลดลง เพราะพืชสร้างออกซิเจน"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "sci-airimp-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "short_answer",
+    "prompt": "แก๊สออกซิเจนมีโอกาสหมดไปจากโลกหรือไม่ เพราะเหตุใด",
+    "explanation": "พืชสร้างออกซิเจนเพิ่มทุกวันขณะสร้างอาหาร",
+    "hint": "ใครเป็นผู้เติมออกซิเจนให้โลก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 5,
+      "item": "ตอบคำถาม ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ไม่หมด เพราะพืชสังเคราะห์ด้วยแสงทุกวัน และปล่อยแก๊สออกซิเจนออกมาทดแทนที่สิ่งมีชีวิตใช้ไป (แต่เราต้องช่วยกันรักษาต้นไม้)",
+    "keyConcepts": ["ไม่หมด", "พืชสังเคราะห์ด้วยแสง ปล่อยออกซิเจนทดแทน"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

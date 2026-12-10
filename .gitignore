@@ -28,3 +28,10 @@ Thumbs.db
 !.vscode/extensions.json
 .idea/
 *.log
+
+# Generated content bundles (built from content/ by scripts/build-content.ts)
+src/generated/
+dist-playground/
+dist-pages/
+dist-review
+public/third-party-notices.txt

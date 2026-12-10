@@ -1,0 +1,37 @@
+{
+  "id": "english.vocab",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "english",
+  "title": "Vocabulary Unit 5–6",
+  "topicIds": ["english.vocab.unit05-06"],
+  "blocks": [
+    {
+      "type": "table",
+      "columns": ["Word", "ความหมาย", "Example"],
+      "rows": [
+        ["parents", "พ่อแม่", "My parents take care of me."],
+        ["vegetable", "ผัก", "A carrot is a vegetable."],
+        ["animals", "สัตว์", "Dogs and cats are animals."],
+        ["travel", "เดินทาง", "We travel by train."],
+        ["amazing", "น่าทึ่ง", "The waterfall is amazing!"],
+        ["children", "เด็ก ๆ (หลายคน)", "The children are playing."],
+        ["play", "เล่น", "We play with our friends."],
+        ["paint", "ระบายสี / วาดภาพ", "I paint a flower."],
+        ["ride", "ขี่", "Ben rides his bicycle."],
+        ["country", "ประเทศ", "Thailand is a beautiful country."]
+      ]
+    },
+    {
+      "type": "miniQuiz",
+      "questionIds": ["en-vocab-001"]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SRC-EN-KEY",
+      "pages": [2]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

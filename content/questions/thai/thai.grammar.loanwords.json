@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "th-lw-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "classification",
+    "prompt": "จัดคำยืมให้ถูกกลุ่ม (ชุดที่ 1)",
+    "explanation": "คำยืมภาษาจีนส่วนใหญ่เป็นชื่ออาหารและเครื่องใช้ มักมีไม้ตรีหรือจัตวา · คำยืมภาษาอังกฤษเป็นการทับศัพท์ ใช้ในชีวิตประจำวัน เช่น เรื่องคอมพิวเตอร์และกีฬา",
+    "hint": "ชื่ออาหารจีนมักมี ๊ หรือ ๋",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 11,
+      "item": "จำแนกคำยืม"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-01",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "zh",
+        "label": "ภาษาจีน"
+      },
+      {
+        "id": "en",
+        "label": "ภาษาอังกฤษ"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "ปาท่องโก๋"
+      },
+      {
+        "id": "i2",
+        "text": "แฮนดีไดรฟ์"
+      },
+      {
+        "id": "i3",
+        "text": "ก๋วยเตี๋ยว"
+      },
+      {
+        "id": "i4",
+        "text": "ช็อกโกแลต"
+      },
+      {
+        "id": "i5",
+        "text": "ซาลาเปา"
+      },
+      {
+        "id": "i6",
+        "text": "คุกกี้"
+      },
+      {
+        "id": "i7",
+        "text": "เกี๊ยว"
+      },
+      {
+        "id": "i8",
+        "text": "แคร์รอต"
+      },
+      {
+        "id": "i9",
+        "text": "เต้าหู้"
+      },
+      {
+        "id": "i10",
+        "text": "แท็กซี่มิเตอร์"
+      }
+    ],
+    "answer": {
+      "i1": "zh",
+      "i2": "en",
+      "i3": "zh",
+      "i4": "en",
+      "i5": "zh",
+      "i6": "en",
+      "i7": "zh",
+      "i8": "en",
+      "i9": "zh",
+      "i10": "en"
+    }
+  },
+  {
+    "id": "th-lw-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "classification",
+    "prompt": "จัดคำยืมให้ถูกกลุ่ม (ชุดที่ 2)",
+    "explanation": "คำยืมภาษาจีนส่วนใหญ่เป็นชื่ออาหารและเครื่องใช้ มักมีไม้ตรีหรือจัตวา · คำยืมภาษาอังกฤษเป็นการทับศัพท์ ใช้ในชีวิตประจำวัน เช่น เรื่องคอมพิวเตอร์และกีฬา",
+    "hint": "ชื่ออาหารจีนมักมี ๊ หรือ ๋",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 11,
+      "item": "จำแนกคำยืม"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-01",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "zh",
+        "label": "ภาษาจีน"
+      },
+      {
+        "id": "en",
+        "label": "ภาษาอังกฤษ"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "เฉาก๊วย"
+      },
+      {
+        "id": "i2",
+        "text": "สลัด"
+      },
+      {
+        "id": "i3",
+        "text": "เย็นตาโฟ"
+      },
+      {
+        "id": "i4",
+        "text": "เฟรนช์ฟราย"
+      },
+      {
+        "id": "i5",
+        "text": "แป๊ะซะ"
+      },
+      {
+        "id": "i6",
+        "text": "อีเมล"
+      },
+      {
+        "id": "i7",
+        "text": "ตะหลิว"
+      },
+      {
+        "id": "i8",
+        "text": "อินเทอร์เน็ต"
+      },
+      {
+        "id": "i9",
+        "text": "ซาเล้ง"
+      },
+      {
+        "id": "i10",
+        "text": "ทาวน์เฮาส์"
+      }
+    ],
+    "answer": {
+      "i1": "zh",
+      "i2": "en",
+      "i3": "zh",
+      "i4": "en",
+      "i5": "zh",
+      "i6": "en",
+      "i7": "zh",
+      "i8": "en",
+      "i9": "zh",
+      "i10": "en"
+    }
+  },
+  {
+    "id": "th-lw-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "classification",
+    "prompt": "จัดคำยืมให้ถูกกลุ่ม (ชุดที่ 3)",
+    "explanation": "คำยืมภาษาจีนส่วนใหญ่เป็นชื่ออาหารและเครื่องใช้ มักมีไม้ตรีหรือจัตวา · คำยืมภาษาอังกฤษเป็นการทับศัพท์ ใช้ในชีวิตประจำวัน เช่น เรื่องคอมพิวเตอร์และกีฬา",
+    "hint": "ชื่ออาหารจีนมักมี ๊ หรือ ๋",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 11,
+      "item": "จำแนกคำยืม"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-01",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "zh",
+        "label": "ภาษาจีน"
+      },
+      {
+        "id": "en",
+        "label": "ภาษาอังกฤษ"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "โต๊ะ"
+      },
+      {
+        "id": "i2",
+        "text": "เว็บไซต์"
+      },
+      {
+        "id": "i3",
+        "text": "โอเลี้ยง"
+      },
+      {
+        "id": "i4",
+        "text": "กอล์ฟ"
+      },
+      {
+        "id": "i5",
+        "text": "บ๊วย"
+      },
+      {
+        "id": "i6",
+        "text": "ฟุตบอล"
+      },
+      {
+        "id": "i7",
+        "text": "ซีอิ๊ว"
+      },
+      {
+        "id": "i8",
+        "text": "ไอศกรีม"
+      },
+      {
+        "id": "i9",
+        "text": "พะโล้"
+      },
+      {
+        "id": "i10",
+        "text": "พรินต์"
+      },
+      {
+        "id": "i11",
+        "text": "เกาลัด"
+      },
+      {
+        "id": "i12",
+        "text": "โจ๊ก"
+      }
+    ],
+    "answer": {
+      "i1": "zh",
+      "i2": "en",
+      "i3": "zh",
+      "i4": "en",
+      "i5": "zh",
+      "i6": "en",
+      "i7": "zh",
+      "i8": "en",
+      "i9": "zh",
+      "i10": "en",
+      "i11": "zh",
+      "i12": "zh"
+    }
+  },
+  {
+    "id": "th-lw-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “ทาวน์เฮาส์” มาจากภาษาใด",
+    "explanation": "ทาวน์เฮาส์ มาจากภาษาอังกฤษ",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-lw-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “ซีอิ๊ว” มาจากภาษาใด",
+    "explanation": "ซีอิ๊ว มาจากภาษาจีน",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-lw-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “เฟรนช์ฟราย” มาจากภาษาใด",
+    "explanation": "เฟรนช์ฟราย มาจากภาษาอังกฤษ",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-lw-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “พะโล้” มาจากภาษาใด",
+    "explanation": "พะโล้ มาจากภาษาจีน",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-lw-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “เก้าอี้” มาจากภาษาใด",
+    "explanation": "เก้าอี้ มาจากภาษาจีน",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-lw-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “โต๊ะ” มาจากภาษาใด",
+    "explanation": "โต๊ะ มาจากภาษาจีน",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-lw-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “ช็อกโกแลต” มาจากภาษาใด",
+    "explanation": "ช็อกโกแลต มาจากภาษาอังกฤษ",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-lw-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “อั้งโล่” มาจากภาษาใด",
+    "explanation": "อั้งโล่ มาจากภาษาจีน (อั้งโล่ = เตาดินเผา)",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-04",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-lw-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “แฮนดีไดรฟ์” มาจากภาษาใด",
+    "explanation": "แฮนดีไดรฟ์ มาจากภาษาอังกฤษ",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-lw-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำว่า “พรินต์” มาจากภาษาใด",
+    "explanation": "พรินต์ มาจากภาษาอังกฤษ",
+    "hint": "ชื่ออาหารจีนมักมีไม้ตรี/จัตวา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภาษาจีน"
+      },
+      {
+        "id": "ข",
+        "text": "ภาษาอังกฤษ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-lw-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคนี้เป็นคำที่มาจากภาษาต่างประเทศ\n“คุณแม่สอนป๊อกให้ส่งอีเมลคุยกับพี่สาวที่อยู่ต่างประเทศ”",
+    "explanation": "“อีเมล” มาจากภาษาอังกฤษ",
+    "hint": "หาคำที่ฟังดูเป็นภาษาต่างประเทศ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "หาคำยืมในประโยค ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อีเมล"
+      },
+      {
+        "id": "ข",
+        "text": "คุณแม่"
+      },
+      {
+        "id": "ค",
+        "text": "พี่สาว"
+      },
+      {
+        "id": "ง",
+        "text": "ต่างประเทศ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-lw-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคนี้เป็นคำที่มาจากภาษาต่างประเทศ\n“เสียงรถมอเตอร์ไซค์มาจอดหน้าบ้านของแม่น”",
+    "explanation": "“มอเตอร์ไซค์” มาจากภาษาอังกฤษ",
+    "hint": "หาคำที่ฟังดูเป็นภาษาต่างประเทศ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "หาคำยืมในประโยค ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "มอเตอร์ไซค์"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง"
+      },
+      {
+        "id": "ค",
+        "text": "จอด"
+      },
+      {
+        "id": "ง",
+        "text": "บ้าน"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-lw-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคนี้เป็นคำที่มาจากภาษาต่างประเทศ\n“ป๊อกกับแม่นชอบกินเฉาก๊วยมาก”",
+    "explanation": "“เฉาก๊วย” มาจากภาษาจีน",
+    "hint": "หาคำที่ฟังดูเป็นภาษาต่างประเทศ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "หาคำยืมในประโยค ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ชอบ"
+      },
+      {
+        "id": "ข",
+        "text": "กิน"
+      },
+      {
+        "id": "ค",
+        "text": "เฉาก๊วย"
+      },
+      {
+        "id": "ง",
+        "text": "มาก"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-lw-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคนี้เป็นคำที่มาจากภาษาต่างประเทศ\n“ฉันเรียนการใช้คอมพิวเตอร์ที่โรงเรียน”",
+    "explanation": "“คอมพิวเตอร์” มาจากภาษาอังกฤษ",
+    "hint": "หาคำที่ฟังดูเป็นภาษาต่างประเทศ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "หาคำยืมในประโยค ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เรียน"
+      },
+      {
+        "id": "ข",
+        "text": "คอมพิวเตอร์"
+      },
+      {
+        "id": "ค",
+        "text": "โรงเรียน"
+      },
+      {
+        "id": "ง",
+        "text": "การใช้"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-lw-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคนี้เป็นคำที่มาจากภาษาต่างประเทศ\n“แม่เตรียมแซนด์วิชและน้ำให้เด็ก ๆ ไว้รับประทาน”",
+    "explanation": "“แซนด์วิช” มาจากภาษาอังกฤษ",
+    "hint": "หาคำที่ฟังดูเป็นภาษาต่างประเทศ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "หาคำยืมในประโยค ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เตรียม"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำ"
+      },
+      {
+        "id": "ค",
+        "text": "แซนด์วิช"
+      },
+      {
+        "id": "ง",
+        "text": "รับประทาน"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-lw-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "คำใดในประโยคนี้เป็นคำที่มาจากภาษาต่างประเทศ\n“ป๊อกอยู่ที่ทาวน์เฮาส์ไม่ไกลจากบ้านของแม่น”",
+    "explanation": "“ทาวน์เฮาส์” มาจากภาษาอังกฤษ",
+    "hint": "หาคำที่ฟังดูเป็นภาษาต่างประเทศ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "หาคำยืมในประโยค ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ไม่ไกล"
+      },
+      {
+        "id": "ข",
+        "text": "ทาวน์เฮาส์"
+      },
+      {
+        "id": "ค",
+        "text": "บ้าน"
+      },
+      {
+        "id": "ง",
+        "text": "อยู่"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-lw-020",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "multi_select",
+    "prompt": "“ฉันและคุณพ่อช่วยกันจัดโต๊ะและเก้าอี้ในห้องทำงานของคุณแม่” มีคำที่มาจากภาษาจีนคำใดบ้าง (เลือกได้หลายข้อ)",
+    "explanation": "โต๊ะ และ เก้าอี้ เป็นคำยืมภาษาจีนเกี่ยวกับเครื่องใช้",
+    "hint": "เครื่องเรือน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ ๘"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "โต๊ะ"
+      },
+      {
+        "id": "o2",
+        "text": "เก้าอี้"
+      },
+      {
+        "id": "o3",
+        "text": "ห้องทำงาน"
+      },
+      {
+        "id": "o4",
+        "text": "คุณพ่อ"
+      },
+      {
+        "id": "o5",
+        "text": "ช่วยกัน"
+      }
+    ],
+    "answer": ["o1", "o2"]
+  },
+  {
+    "id": "th-lw-021",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "multi_select",
+    "prompt": "“วันนี้มีเมนูของโปรด ทั้งสลัด เย็นตาโฟ ไอศกรีม และซาลาเปา” คำใดมาจากภาษาจีน (เลือกได้หลายข้อ)",
+    "explanation": "เย็นตาโฟ และ ซาลาเปา มาจากภาษาจีน ส่วน สลัด และ ไอศกรีม มาจากภาษาอังกฤษ",
+    "hint": "อาหารจีน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 12,
+      "item": "ข้อ ๙"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "สลัด"
+      },
+      {
+        "id": "o2",
+        "text": "เย็นตาโฟ"
+      },
+      {
+        "id": "o3",
+        "text": "ไอศกรีม"
+      },
+      {
+        "id": "o4",
+        "text": "ซาลาเปา"
+      }
+    ],
+    "answer": ["o2", "o4"]
+  },
+  {
+    "id": "th-lw-022",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "multi_select",
+    "prompt": "คำใดต่อไปนี้มาจากภาษาอังกฤษ (เลือกได้หลายข้อ)",
+    "explanation": "เค้ก แท็กซี่ แสตมป์ ทิชชู มาจากภาษาอังกฤษ ส่วน ก๋วยเตี๋ยว เต้าหู้ มาจากภาษาจีน",
+    "hint": "ชื่ออาหารจีนมีไม้ตรี/จัตวา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 13,
+      "item": "ภาพคำยืม"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "เค้ก"
+      },
+      {
+        "id": "o2",
+        "text": "แท็กซี่"
+      },
+      {
+        "id": "o3",
+        "text": "แสตมป์"
+      },
+      {
+        "id": "o4",
+        "text": "ทิชชู"
+      },
+      {
+        "id": "o5",
+        "text": "ก๋วยเตี๋ยว"
+      },
+      {
+        "id": "o6",
+        "text": "เต้าหู้"
+      }
+    ],
+    "answer": ["o1", "o2", "o3", "o4"]
+  },
+  {
+    "id": "th-lw-023",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นลักษณะของคำยืมภาษาจีน",
+    "explanation": "คำยืมภาษาจีนส่วนใหญ่เป็นชื่ออาหาร เครื่องใช้ และมักใช้ไม้ตรี ไม้จัตวา เช่น โต๊ะ ก๋วยเตี๋ยว",
+    "hint": "นึกถึง ก๋วยเตี๋ยว เกี๊ยว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 2
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "มักเป็นชื่ออาหารและเครื่องใช้ และใช้ไม้ตรีหรือจัตวา"
+      },
+      {
+        "id": "ข",
+        "text": "มักเป็นคำเกี่ยวกับคอมพิวเตอร์"
+      },
+      {
+        "id": "ค",
+        "text": "มีตัวการันต์ทุกคำ"
+      },
+      {
+        "id": "ง",
+        "text": "ใช้ในพิธีทางศาสนาเท่านั้น"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-lw-024",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.loanwords",
+    "type": "mcq",
+    "prompt": "การนำคำภาษาอังกฤษมาเขียนด้วยตัวอักษรไทยตามเสียงเดิม เช่น clinic → คลินิก เรียกว่าอะไร",
+    "explanation": "การทับศัพท์ คือเขียนคำภาษาต่างประเทศด้วยตัวอักษรไทยตามเสียงอ่าน",
+    "hint": "ทับ = เขียนตามเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 2
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "การทับศัพท์"
+      },
+      {
+        "id": "ข",
+        "text": "การแปล"
+      },
+      {
+        "id": "ค",
+        "text": "การผวนคำ"
+      },
+      {
+        "id": "ง",
+        "text": "การย่อคำ"
+      }
+    ],
+    "answer": "ก"
+  }
+]
