@@ -55,7 +55,7 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
         );
       case 'paragraph':
         return (
-          <p key={i} lang={b.lang} className="text-lg">
+          <p key={i} lang={b.lang} className="text-lg whitespace-pre-line">
             {b.text}
           </p>
         );

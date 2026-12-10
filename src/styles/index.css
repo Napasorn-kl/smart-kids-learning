@@ -28,8 +28,8 @@
   --color-brand: #4338ca;
   --color-brand-soft: #e0e7ff;
 
-  --font-display: 'Prompt', 'Sarabun', system-ui, sans-serif;
-  --font-sans: 'Sarabun', 'Nunito', system-ui, sans-serif;
+  --font-display: 'Prompt', 'Sarabun', 'Noto Sans SC', system-ui, sans-serif;
+  --font-sans: 'Sarabun', 'Nunito', 'Noto Sans SC', system-ui, sans-serif;
   --font-en: 'Nunito', 'Sarabun', system-ui, sans-serif;
   --font-zh: 'Noto Sans SC', 'Sarabun', system-ui, sans-serif;
 
