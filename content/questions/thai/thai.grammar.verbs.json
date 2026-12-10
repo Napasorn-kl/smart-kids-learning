@@ -1,0 +1,354 @@
+[
+  {
+    "id": "th-vb-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.verbs",
+    "type": "classification",
+    "prompt": "แยกคำกริยาเป็นอกรรมกริยา (ไม่ต้องมีกรรม) หรือสกรรมกริยา (ต้องมีกรรม)",
+    "explanation": "อกรรมกริยาไม่ต้องมีกรรมมารับ เช่น นอน วิ่ง · สกรรมกริยาต้องมีกรรม เช่น กิน(ข้าว) จับ(ปลา) ปลูก(ต้นไม้) ขาย(ของ)",
+    "hint": "ลองถามว่า “…อะไร” ถ้าต้องมีคำตอบ = สกรรม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 18,
+      "item": "แยกคำกริยา"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-11",
+    "verification": "verified",
+    "publication": "draft",
+    "categories": [
+      {
+        "id": "intr",
+        "label": "อกรรมกริยา"
+      },
+      {
+        "id": "tr",
+        "label": "สกรรมกริยา"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "นอน"
+      },
+      {
+        "id": "i2",
+        "text": "เดิน"
+      },
+      {
+        "id": "i3",
+        "text": "บิน"
+      },
+      {
+        "id": "i4",
+        "text": "วิ่ง"
+      },
+      {
+        "id": "i5",
+        "text": "เต้น"
+      },
+      {
+        "id": "i6",
+        "text": "กิน"
+      },
+      {
+        "id": "i7",
+        "text": "จับ"
+      },
+      {
+        "id": "i8",
+        "text": "ปลูก"
+      },
+      {
+        "id": "i9",
+        "text": "ขาย"
+      }
+    ],
+    "answer": {
+      "i1": "intr",
+      "i2": "intr",
+      "i3": "intr",
+      "i4": "intr",
+      "i5": "intr",
+      "i6": "tr",
+      "i7": "tr",
+      "i8": "tr",
+      "i9": "tr"
+    }
+  },
+  {
+    "id": "th-vb-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.verbs",
+    "type": "mcq",
+    "prompt": "เติมคำกริยาให้เหมาะสม: พ่อ___หนังสือพิมพ์",
+    "explanation": "ใช้ “อ่าน” — เป็นสกรรมกริยา (มีกรรม คือ หนังสือพิมพ์)",
+    "hint": "อ่านทั้งประโยคแล้วเลือกการกระทำที่เข้ากัน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 18,
+      "item": "ข้อ ๑–๕"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "นอน"
+      },
+      {
+        "id": "ข",
+        "text": "วิ่ง"
+      },
+      {
+        "id": "ค",
+        "text": "ร้องไห้"
+      },
+      {
+        "id": "ง",
+        "text": "อ่าน"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-vb-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.verbs",
+    "type": "mcq",
+    "prompt": "เติมคำกริยาให้เหมาะสม: วิศวกร___สะพานเสร็จแล้ว",
+    "explanation": "ใช้ “สร้าง” — เป็นสกรรมกริยา (มีกรรม คือ สะพาน)",
+    "hint": "อ่านทั้งประโยคแล้วเลือกการกระทำที่เข้ากัน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 18,
+      "item": "ข้อ ๑–๕"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "หัวเราะ"
+      },
+      {
+        "id": "ข",
+        "text": "เดิน"
+      },
+      {
+        "id": "ค",
+        "text": "สร้าง"
+      },
+      {
+        "id": "ง",
+        "text": "นอน"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-vb-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.verbs",
+    "type": "mcq",
+    "prompt": "เติมคำกริยาให้เหมาะสม: แม่ค้า___ผักในตลาด",
+    "explanation": "ใช้ “ขาย” — เป็นสกรรมกริยา (มีกรรม คือ ผัก)",
+    "hint": "อ่านทั้งประโยคแล้วเลือกการกระทำที่เข้ากัน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 18,
+      "item": "ข้อ ๑–๕"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ยิ้ม"
+      },
+      {
+        "id": "ข",
+        "text": "ขาย"
+      },
+      {
+        "id": "ค",
+        "text": "บิน"
+      },
+      {
+        "id": "ง",
+        "text": "นอน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-vb-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.verbs",
+    "type": "mcq",
+    "prompt": "เติมคำกริยาให้เหมาะสม: เขา___อย่างโอดครวญ",
+    "explanation": "ใช้ “ร้องไห้” — เป็นอกรรมกริยา (ไม่มีกรรม)",
+    "hint": "อ่านทั้งประโยคแล้วเลือกการกระทำที่เข้ากัน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 18,
+      "item": "ข้อ ๑–๕"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ร้องไห้"
+      },
+      {
+        "id": "ข",
+        "text": "ซื้อ"
+      },
+      {
+        "id": "ค",
+        "text": "กิน"
+      },
+      {
+        "id": "ง",
+        "text": "สร้าง"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-vb-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.verbs",
+    "type": "mcq",
+    "prompt": "เติมคำกริยาให้เหมาะสม: เด็ก___เลือดออก",
+    "explanation": "ใช้ “หกล้ม” — เป็นอกรรมกริยา (ไม่มีกรรม)",
+    "hint": "อ่านทั้งประโยคแล้วเลือกการกระทำที่เข้ากัน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 18,
+      "item": "ข้อ ๑–๕"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อ่าน"
+      },
+      {
+        "id": "ข",
+        "text": "ขาย"
+      },
+      {
+        "id": "ค",
+        "text": "ปลูก"
+      },
+      {
+        "id": "ง",
+        "text": "หกล้ม"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-vb-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.verbs",
+    "type": "mcq",
+    "prompt": "ประโยคใดใช้สกรรมกริยา",
+    "explanation": "น้องกินขนม — กิน ต้องมีกรรม คือ ขนม ส่วนข้ออื่นไม่มีกรรม",
+    "hint": "หาประโยคที่มีกรรม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "น้องกินขนม"
+      },
+      {
+        "id": "ข",
+        "text": "สายชลยิ้ม"
+      },
+      {
+        "id": "ค",
+        "text": "หน้าต่างปิด"
+      },
+      {
+        "id": "ง",
+        "text": "ภูเขาถล่ม"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-vb-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.verbs",
+    "type": "mcq",
+    "prompt": "ประโยคใดใช้อกรรมกริยา",
+    "explanation": "“ยิ้ม” ไม่ต้องมีกรรมมารับ จึงเป็นอกรรมกริยา",
+    "hint": "ประโยคไหนจบได้โดยไม่มีกรรม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 3
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทหารยิงข้าศึก"
+      },
+      {
+        "id": "ข",
+        "text": "คุณพ่อตัดหญ้า"
+      },
+      {
+        "id": "ค",
+        "text": "สายชลยิ้ม"
+      },
+      {
+        "id": "ง",
+        "text": "ไก่จิกหนอน"
+      }
+    ],
+    "answer": "ค"
+  }
+]

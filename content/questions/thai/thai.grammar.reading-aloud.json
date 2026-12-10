@@ -1,0 +1,317 @@
+[
+  {
+    "id": "th-ra-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.reading-aloud",
+    "type": "mcq",
+    "prompt": "คำว่า “กราฟ” อ่านว่าอย่างไร",
+    "explanation": "กราฟ อ่านว่า กราบ",
+    "hint": "ตัวการันต์ไม่ออกเสียง และ ล สะกดในคำทับศัพท์อ่านเป็นเสียงแม่กน/เกอว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "เขียนคำอ่าน"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กะ-ราบ"
+      },
+      {
+        "id": "ข",
+        "text": "กราฟ-ฟะ"
+      },
+      {
+        "id": "ค",
+        "text": "กา-ราฟ"
+      },
+      {
+        "id": "ง",
+        "text": "กราบ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-ra-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.reading-aloud",
+    "type": "mcq",
+    "prompt": "คำว่า “คอมพิวเตอร์” อ่านว่าอย่างไร",
+    "explanation": "คอมพิวเตอร์ อ่านว่า คอม-พิว-เต้อ",
+    "hint": "ตัวการันต์ไม่ออกเสียง และ ล สะกดในคำทับศัพท์อ่านเป็นเสียงแม่กน/เกอว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "เขียนคำอ่าน"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "คอ-ม-พิว-เต้อ"
+      },
+      {
+        "id": "ข",
+        "text": "คม-พิว-เต้อ"
+      },
+      {
+        "id": "ค",
+        "text": "คอม-พิว-เต้อ"
+      },
+      {
+        "id": "ง",
+        "text": "คอม-พิว-เตอ-ระ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-ra-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.reading-aloud",
+    "type": "mcq",
+    "prompt": "คำว่า “ซูเปอร์มาร์เก็ต” อ่านว่าอย่างไร",
+    "explanation": "ซูเปอร์มาร์เก็ต อ่านว่า ซู-เป้อ-มา-เก็ด",
+    "hint": "ตัวการันต์ไม่ออกเสียง และ ล สะกดในคำทับศัพท์อ่านเป็นเสียงแม่กน/เกอว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "เขียนคำอ่าน"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-08",
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ซู-ป้อ-มา-เก็ด"
+      },
+      {
+        "id": "ข",
+        "text": "ซู-เป้อ-มา-เก็ด"
+      },
+      {
+        "id": "ค",
+        "text": "ซุบ-เปอ-มา-เกด"
+      },
+      {
+        "id": "ง",
+        "text": "ซู-เปอ-มาร์-เก็ต"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-ra-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.reading-aloud",
+    "type": "mcq",
+    "prompt": "คำว่า “อีเมล” อ่านว่าอย่างไร",
+    "explanation": "อีเมล อ่านว่า อี-เมว",
+    "hint": "ตัวการันต์ไม่ออกเสียง และ ล สะกดในคำทับศัพท์อ่านเป็นเสียงแม่กน/เกอว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "เขียนคำอ่าน"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-08",
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อี-เมว"
+      },
+      {
+        "id": "ข",
+        "text": "อี-เมน"
+      },
+      {
+        "id": "ค",
+        "text": "อี-เมล-ละ"
+      },
+      {
+        "id": "ง",
+        "text": "อี-เม"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-ra-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.reading-aloud",
+    "type": "mcq",
+    "prompt": "คำว่า “อินเทอร์เน็ต” อ่านว่าอย่างไร",
+    "explanation": "อินเทอร์เน็ต อ่านว่า อิน-เทอ-เน็ด",
+    "hint": "ตัวการันต์ไม่ออกเสียง และ ล สะกดในคำทับศัพท์อ่านเป็นเสียงแม่กน/เกอว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "เขียนคำอ่าน"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อิน-เทอร์-เน็ต"
+      },
+      {
+        "id": "ข",
+        "text": "อิน-เตอ-เน็ด"
+      },
+      {
+        "id": "ค",
+        "text": "อิ-เทอ-เน็ด"
+      },
+      {
+        "id": "ง",
+        "text": "อิน-เทอ-เน็ด"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-ra-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.reading-aloud",
+    "type": "mcq",
+    "prompt": "คำว่า “เฮลิคอปเตอร์” อ่านว่าอย่างไร",
+    "explanation": "เฮลิคอปเตอร์ อ่านว่า เฮ-ลิ-คอบ-เต้อ",
+    "hint": "ตัวการันต์ไม่ออกเสียง และ ล สะกดในคำทับศัพท์อ่านเป็นเสียงแม่กน/เกอว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "เขียนคำอ่าน"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เฮ-ลิก-คอบ-เตอ"
+      },
+      {
+        "id": "ข",
+        "text": "เฮน-ลิ-คอบ-เต้อ"
+      },
+      {
+        "id": "ค",
+        "text": "เฮ-ลิ-คอบ-เต้อ"
+      },
+      {
+        "id": "ง",
+        "text": "เฮ-ลิ-คอ-ปะ-เตอ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-ra-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.reading-aloud",
+    "type": "mcq",
+    "prompt": "คำว่า “ออทิสติก” อ่านว่าอย่างไร",
+    "explanation": "ออทิสติก อ่านว่า ออ-ทิด-ติก",
+    "hint": "ตัวการันต์ไม่ออกเสียง และ ล สะกดในคำทับศัพท์อ่านเป็นเสียงแม่กน/เกอว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 3,
+      "item": "เขียนคำอ่าน"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อ-ทิด-ติก"
+      },
+      {
+        "id": "ข",
+        "text": "ออ-ทิด-ติก"
+      },
+      {
+        "id": "ค",
+        "text": "ออ-ทิ-สะ-ติก"
+      },
+      {
+        "id": "ง",
+        "text": "ออ-ทิส-ติ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-ra-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.reading-aloud",
+    "type": "mcq",
+    "prompt": "คำว่า “คริสต์ศักราช” อ่านว่าอย่างไร",
+    "explanation": "คริสต์ศักราช อ่านว่า คริด-สัก-กะ-หราด",
+    "hint": "ตัวการันต์ไม่ออกเสียง และ ล สะกดในคำทับศัพท์อ่านเป็นเสียงแม่กน/เกอว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 3,
+      "item": "เขียนคำอ่าน"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-08",
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "คริด-สัก-กะ-หราด"
+      },
+      {
+        "id": "ข",
+        "text": "คริส-ต์-สัก-ราช"
+      },
+      {
+        "id": "ค",
+        "text": "คริด-สัก-ราด"
+      },
+      {
+        "id": "ง",
+        "text": "คริด-สะ-กะ-ราด"
+      }
+    ],
+    "answer": "ก"
+  }
+]
