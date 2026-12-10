@@ -92,7 +92,8 @@ smart-kids-learning/
 3. `prebuild` → `build-content.ts` สร้าง bundle ต่อวิชา **เฉพาะคำถามที่ `verification=verified` และ `publication ∈ {approved, published}`**
    คำถาม draft/needs_review **ไม่ถูกรวมใน production build เลย** (ไม่ใช่แค่ซ่อน)
 4. แต่ละวิชาเป็นไฟล์ JSON แยก โหลดแบบ lazy (`import()`) → bundle เริ่มต้นเล็ก และ Service Worker precache ได้
-5. รองรับหลายหลักสูตร: path `content/curricula/<curriculumId>.json` + ทุก entity มี `curriculumId` → เพิ่มชั้น/เทอมใหม่ได้โดยไม่แก้ engine
+5. ตรวจเนื้อหาก่อนอนุมัติ: `npm run content:review -- <วิชา>` สร้าง `docs/review/<วิชา>.md` (โจทย์ + เฉลย + ที่มา + สถานะ) และ `npm run build:review` สร้าง `dist-review/` ที่รวม draft ไว้พรีวิวในเครื่อง (เรียก `build-content --drafts` แล้วสร้าง `src/generated` แบบ production คืนทันที) — **ห้าม deploy `dist-review`**
+6. รองรับหลายหลักสูตร: path `content/curricula/<curriculumId>.json` + ทุก entity มี `curriculumId` → เพิ่มชั้น/เทอมใหม่ได้โดยไม่แก้ engine
 
 ## 5. Question engine
 

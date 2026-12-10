@@ -5,6 +5,7 @@
 ## [Unreleased]
 
 ### Added
+- Phase 7 (วิทย์นำร่อง): คำถาม 80 ข้อ + บทเรียน "อากาศรอบตัวเรา" และ "ลมรอบตัวเรา" (สถานะ draft รอเจ้าของอนุมัติ), widget แผนภูมิส่วนประกอบอากาศ 100 ช่อง และแผนภาพการเกิดลม, ใบตรวจเนื้อหา `content:review`, พรีวิวเนื้อหา draft `build:review`
 - Phase 6: โหมดฝึก, ข้อสอบจำลอง (จับเวลา, ภาพรวมข้อ, ทำเครื่องหมาย, ยืนยันส่ง, ทำต่อได้), หน้าผลคะแนน + เฉลยรายข้อ, ทบทวนข้อผิด, หน้าสรุปบทเรียน, โหลดเนื้อหาแยกวิชาแบบ lazy
 - Phase 5: question engine — ตัวตรวจคำตอบ 9 ชนิด (mcq, multi_select, true_false, fill_blank, matching/picture_matching, ordering, classification, short_answer, reading), normalize คำตอบ, seeded order (ไม่สุ่มตัวเลือก "ถูกทุกข้อ"), renderer + `QuestionPlayer` (คำใบ้, ตรวจครั้งเดียวแล้วล็อก, feedback + คำอธิบาย)
 - Phase 5: playground ทดสอบ (`--mode playground`) + ข้อมูลตัวอย่าง ไม่รวมใน production
@@ -15,6 +16,9 @@
 - Phase 3: เอกสารโปรเจกต์ — `CLAUDE.md`, `PROJECT_REQUIREMENTS.md`, `docs/ARCHITECTURE.md`, `docs/CONTENT_SCHEMA.md`, `docs/DESIGN_SYSTEM.md`, `docs/SECURITY.md`, `docs/TEST_PLAN.md`, `docs/DEPLOYMENT.md`
 - Phase 1–2: `docs/CONTENT_INVENTORY.md`, `docs/CURRICULUM_MAP.md`, `docs/CONTENT_REVIEW.md`, `TASKS.md`
 - เริ่ม repository: `README.md`, `.gitignore` (กันไฟล์ PDF และ secrets)
+
+### Changed
+- คำถามแสดงการขึ้นบรรทัดใหม่ในโจทย์ (เช่น รายการสถานการณ์ A–E)
 
 ### Decided
 - เจ้าของยืนยันข้อเสนอทั้งหมดใน `docs/CONTENT_REVIEW.md` (2026-12-10)

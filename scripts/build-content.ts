@@ -10,6 +10,13 @@ import { loadContent } from './lib/load-content';
 import { checkRules } from './lib/rules';
 
 const OUT = join(ROOT, 'src/generated');
+/**
+ * `--drafts` (npm run build:review only): also emit draft / needs_review content so the owner
+ * can preview it locally. Rejected content is never emitted. Never used for production builds.
+ */
+const drafts = process.argv.includes('--drafts');
+const ship = (x: { verification: string; publication: string }) =>
+  drafts ? x.verification !== 'rejected' : isPublishable(x);
 const content = loadContent();
 const errors = [...content.errors, ...checkRules(content)];
 if (errors.length) {
@@ -28,13 +35,9 @@ const strip = <T extends { __file?: string }>(x: T) => {
 
 const counts: Record<string, { questions: number; lessons: number; flashcards: number }> = {};
 for (const s of content.subjects) {
-  const questions = content.questions
-    .filter((q) => q.subjectId === s.id && isPublishable(q))
-    .map(strip);
-  const lessons = content.lessons.filter((l) => l.subjectId === s.id && isPublishable(l));
-  const flashcards = content.flashcards
-    .filter((f) => f.subjectId === s.id && isPublishable(f))
-    .map(strip);
+  const questions = content.questions.filter((q) => q.subjectId === s.id && ship(q)).map(strip);
+  const lessons = content.lessons.filter((l) => l.subjectId === s.id && ship(l));
+  const flashcards = content.flashcards.filter((f) => f.subjectId === s.id && ship(f)).map(strip);
   counts[`${s.curriculumId}/${s.id}`] = {
     questions: questions.length,
     lessons: lessons.length,
@@ -69,6 +72,7 @@ writeFileSync(
     `\n};\n`,
 );
 const total = Object.values(counts).reduce((a, c) => a + c.questions, 0);
+if (drafts) console.warn('⚠ --drafts: รวมเนื้อหาที่ยังไม่อนุมัติ (ใช้ตรวจเท่านั้น ห้าม deploy)');
 console.log(
   `✓ build-content: ${content.subjects.length} วิชา, คำถามที่เผยแพร่ ${total} ข้อ → src/generated/`,
 );

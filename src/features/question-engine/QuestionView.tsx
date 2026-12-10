@@ -120,7 +120,9 @@ export function QuestionView(props: QuestionViewProps) {
       {q.type === 'fill_blank' ? (
         <span>เติมคำในช่องว่าง</span>
       ) : (
-        <span lang={q.promptLang}>{q.prompt}</span>
+        <span lang={q.promptLang} className="whitespace-pre-line">
+          {q.prompt}
+        </span>
       )}
     </Heading>
   );

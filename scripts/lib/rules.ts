@@ -1,4 +1,5 @@
 import { isPublishable, type Question } from '../../src/schemas/content';
+import { LESSON_WIDGET_IDS } from '../../src/features/lessons/widgets/ids';
 import type { ContentError, LoadedContent } from './load-content';
 
 const norm = (s: string) => s.normalize('NFC').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -150,9 +151,15 @@ export function checkRules(c: LoadedContent): ContentError[] {
   for (const l of c.lessons) {
     const f = add(`lesson ${l.id}`);
     for (const t of l.topicIds) if (!topics.has(t)) f(`topicId "${t}" ไม่มีอยู่`);
-    for (const b of l.blocks)
+    for (const b of l.blocks) {
+      if (
+        b.type === 'interactive' &&
+        !(LESSON_WIDGET_IDS as readonly string[]).includes(b.component)
+      )
+        f(`interactive component "${b.component}" ไม่มีอยู่`);
       if (b.type === 'miniQuiz')
         for (const qid of b.questionIds) if (!ids.has(qid)) f(`miniQuiz อ้างถึงคำถาม "${qid}" ที่ไม่มี`);
+    }
   }
   return errors;
 }

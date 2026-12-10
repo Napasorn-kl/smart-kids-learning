@@ -1,0 +1,676 @@
+[
+  {
+    "id": "sci-airpol-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "สิ่งใดทำให้อากาศเสีย",
+    "explanation": "เขม่าควันรถ ควันจากโรงงาน และกลิ่นจากกองขยะเน่า ล้วนทำให้อากาศเสีย จึงถูกทุกข้อ",
+    "hint": "ตรวจทีละข้อว่าทำให้อากาศสกปรกหรือไม่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 10,
+      "item": "ข้อ 28"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เขม่าควันรถ"
+      },
+      {
+        "id": "ข",
+        "text": "ควันดำจากโรงงาน"
+      },
+      {
+        "id": "ค",
+        "text": "กองขยะเน่าเหม็น"
+      },
+      {
+        "id": "ง",
+        "text": "ถูกทุกข้อ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-airpol-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "บริเวณใดน่าจะมีอากาศบริสุทธิ์ที่สุด",
+    "explanation": "ป่าที่มีต้นไม้มากและอยู่ไกลจากรถและโรงงาน มีอากาศบริสุทธิ์ เพราะต้นไม้ช่วยฟอกอากาศ ส่วนภูเขาไฟปล่อยควันและเถ้า",
+    "hint": "มองหาที่ที่ไกลจากควันและมีต้นไม้มาก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 10,
+      "item": "ข้อ 29"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ริมคลองที่มีน้ำเน่า"
+      },
+      {
+        "id": "ข",
+        "text": "ทุ่งนาริมถนนใหญ่"
+      },
+      {
+        "id": "ค",
+        "text": "บริเวณภูเขาไฟที่กำลังปะทุ"
+      },
+      {
+        "id": "ง",
+        "text": "น้ำตกกลางป่าที่มีต้นไม้มาก"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-airpol-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "มลพิษทางอากาศจากโรงงานอุตสาหกรรมเกิดจากอะไร",
+    "explanation": "โรงงานปล่อยมลพิษจากการเผาเชื้อเพลิง และจากกระบวนการผลิตสินค้า เช่น ฝุ่นและควัน",
+    "hint": "โรงงานมีทั้งเตาเผา และเครื่องจักรผลิตสินค้า",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 10,
+      "item": "ข้อ 32"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "การเผาไหม้ของเชื้อเพลิง"
+      },
+      {
+        "id": "ข",
+        "text": "กระบวนการผลิต"
+      },
+      {
+        "id": "ค",
+        "text": "การขนส่ง"
+      },
+      {
+        "id": "ง",
+        "text": "ถูกทั้ง ก และ ข"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-airpol-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "ข้อใดกล่าวถึงมลพิษทางอากาศไม่ถูกต้อง",
+    "explanation": "มลพิษทางอากาศ คืออากาศที่มีสารเจือปนมากกว่าปกติจนเป็นอันตราย อากาศที่มีคาร์บอนไดออกไซด์น้อยตามธรรมชาติไม่ใช่มลพิษ",
+    "hint": "คำถามถามหาข้อที่ “ไม่ถูกต้อง”",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 11,
+      "item": "ข้อ 33"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อากาศที่ไม่บริสุทธิ์"
+      },
+      {
+        "id": "ข",
+        "text": "อากาศที่เป็นอันตรายต่อร่างกาย"
+      },
+      {
+        "id": "ค",
+        "text": "อากาศที่มีสารพิษเจือปนอยู่ในปริมาณมาก"
+      },
+      {
+        "id": "ง",
+        "text": "อากาศที่มีแก๊สคาร์บอนไดออกไซด์เจือปนอยู่น้อยตามปกติ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-airpol-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "กิจกรรมใดก่อให้เกิดมลพิษทางอากาศมากที่สุด",
+    "explanation": "การเผาตอซังข้าวทำให้เกิดควันและฝุ่นละอองจำนวนมากลอยไปในอากาศ",
+    "hint": "กิจกรรมใดมีควันไฟ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 11,
+      "item": "ข้อ 34"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "การฝังกลบขยะ"
+      },
+      {
+        "id": "ข",
+        "text": "การใช้ถุงผ้าใส่ของ"
+      },
+      {
+        "id": "ค",
+        "text": "การเผาตอซังข้าวในทุ่งนา"
+      },
+      {
+        "id": "ง",
+        "text": "การปั่นจักรยานไปโรงเรียน"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-airpol-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "ใครปฏิบัติตนช่วยลดมลพิษทางอากาศได้เหมาะสมที่สุด",
+    "explanation": "การปลูกต้นไม้ช่วยดูดซับแก๊สคาร์บอนไดออกไซด์และฝุ่น ทำให้อากาศสะอาดขึ้น ส่วนการเผาขยะและเตาถ่านทำให้เกิดควัน",
+    "hint": "เลือกการกระทำที่ทำให้อากาศสะอาดขึ้น ไม่ใช่สร้างควัน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 11,
+      "item": "ข้อ 35"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ต้นกล้าแยกขยะแล้วนำไปเผา"
+      },
+      {
+        "id": "ข",
+        "text": "ใบเตยใช้เตาถ่านทำอาหารทุกวัน"
+      },
+      {
+        "id": "ค",
+        "text": "ภูผาร่วมโครงการปลูกต้นไม้ทดแทน"
+      },
+      {
+        "id": "ง",
+        "text": "ข้าวหอมซ้อมดับเพลิงเป็นประจำ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-airpol-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "ฝุ่นละอองในอากาศส่งผลต่อสิ่งแวดล้อมอย่างไรมากที่สุด",
+    "explanation": "ฝุ่นที่เกาะใบไม้จะบังแสงแดด ทำให้พืชสร้างอาหารได้น้อย ต้นไม้จึงไม่เจริญเติบโต ซึ่งเป็นผลต่อสิ่งแวดล้อมทางธรรมชาติ",
+    "hint": "คำถามเน้น “สิ่งแวดล้อม” ทางธรรมชาติ ไม่ใช่สุขภาพคน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 11,
+      "item": "ข้อ 36"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทำให้มองเห็นได้ไม่ชัด"
+      },
+      {
+        "id": "ข",
+        "text": "ทำให้ต้นไม้ไม่เจริญเติบโต"
+      },
+      {
+        "id": "ค",
+        "text": "ทำให้อาคารสกปรก"
+      },
+      {
+        "id": "ง",
+        "text": "ทำให้คนเป็นโรคระบบทางเดินหายใจ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-airpol-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "อ่านเหตุการณ์ แล้วเลือกข้อที่เป็นผลกระทบจากมลพิษทางอากาศทั้งหมด\nA เป็นลมหมดสติเพราะเที่ยวทะเลในวันที่ร้อนจัด\nB เป็นหวัดเพราะแพ้อากาศชื้นในป่า\nC การเผาฟางข้าวทำให้เกิดหมอกควันและฝุ่นละออง\nD บ้านใกล้เตาเผาขยะ ได้กลิ่นแล้วแสบตา แสบจมูก เวียนหัว\nE ต้องยกเลิกการเที่ยวเพราะมีหมอกควันจากไฟป่า",
+    "explanation": "C D และ E เกี่ยวกับควันและฝุ่นที่ทำให้อากาศเสีย ส่วน A เกิดจากอากาศร้อน และ B เกิดจากอากาศชื้น ซึ่งไม่ใช่มลพิษ",
+    "hint": "หาเหตุการณ์ที่มี “ควัน” หรือ “ฝุ่น”",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 11,
+      "item": "ข้อ 37"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "A B และ C"
+      },
+      {
+        "id": "ข",
+        "text": "B C และ D"
+      },
+      {
+        "id": "ค",
+        "text": "C D และ E"
+      },
+      {
+        "id": "ง",
+        "text": "A D และ E"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-airpol-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นวิธีลดมลพิษทางอากาศที่เหมาะสมที่สุด",
+    "explanation": "การนำแกลบไปทำปุ๋ยหมักแทนการเผา ทำให้ไม่มีควันเกิดขึ้น และยังได้ปุ๋ยไปใช้ประโยชน์",
+    "hint": "หาวิธีที่ “ไม่ต้องเผา” และไม่สร้างควัน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 12,
+      "item": "ข้อ 38"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "นำเศษอาหารไปทิ้งรวมกันไกลชุมชน"
+      },
+      {
+        "id": "ข",
+        "text": "ใช้รถจักรยานยนต์แทนรถยนต์"
+      },
+      {
+        "id": "ค",
+        "text": "นำแกลบผสมมูลสัตว์ทำปุ๋ยหมักแทนการเผา"
+      },
+      {
+        "id": "ง",
+        "text": "ใช้ภาชนะโฟมซ้ำหลายครั้งแล้วนำไปเผา"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-airpol-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "บริเวณใดมีโอกาสเกิดมลพิษทางอากาศมากที่สุด",
+    "explanation": "ริมถนนมีรถยนต์จำนวนมากปล่อยไอเสียและฝุ่นตลอดเวลา จึงมีมลพิษทางอากาศมาก",
+    "hint": "ที่ไหนมีไอเสียจากรถมากที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 12,
+      "item": "ข้อ 39"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "โรงเรียน"
+      },
+      {
+        "id": "ข",
+        "text": "สวนสาธารณะ"
+      },
+      {
+        "id": "ค",
+        "text": "ชายทะเล"
+      },
+      {
+        "id": "ง",
+        "text": "ริมถนนที่รถติด"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-airpol-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "เพราะเหตุใดเราจึงควรช่วยกันลดมลพิษทางอากาศ",
+    "explanation": "สิ่งมีชีวิตทุกชนิดต้องใช้อากาศหายใจ ถ้าอากาศเสียจะส่งผลต่อสุขภาพ จึงต้องช่วยกันรักษาอากาศให้สะอาด",
+    "hint": "นึกถึงเหตุผลที่ใกล้ตัวเราที่สุด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 12,
+      "item": "ข้อ 40"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เพราะอากาศสำคัญต่อการดำรงชีวิตของสิ่งมีชีวิต"
+      },
+      {
+        "id": "ข",
+        "text": "เพราะอากาศป้องกันวัตถุนอกโลกได้"
+      },
+      {
+        "id": "ค",
+        "text": "เพราะมลพิษทำให้เกิดแผ่นดินไหว"
+      },
+      {
+        "id": "ง",
+        "text": "เพราะมลพิษทำให้สิ่งมีชีวิตสูญพันธุ์ทันที"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-airpol-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "mcq",
+    "prompt": "ใครช่วยลดมลพิษทางอากาศได้เหมาะสมที่สุด",
+    "explanation": "การปลูกต้นไม้เป็นประจำช่วยเพิ่มต้นไม้ที่ฟอกอากาศ ส่วนการทิ้งขยะลงถังเป็นนิสัยดี แต่ช่วยเรื่องอากาศได้น้อยกว่า",
+    "hint": "ต้นไม้ช่วยอากาศได้อย่างไร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 12,
+      "item": "ข้อ 41"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ดาวเหนือทิ้งขยะลงถัง"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำใสเข้าร่วมโครงการปลูกต้นไม้เป็นประจำ"
+      },
+      {
+        "id": "ค",
+        "text": "ข้าวปุ้นซ้อมดับเพลิงเป็นประจำ"
+      },
+      {
+        "id": "ง",
+        "text": "ทองดีใช้เตาถ่านหุงข้าว"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-airpol-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "multi_select",
+    "prompt": "บริเวณใดมักมีอากาศไม่บริสุทธิ์ (เลือกได้หลายข้อ)",
+    "explanation": "ใกล้โรงงานมีควันจากปล่อง และถนนที่รถติดมีไอเสียมาก ส่วนชายป่าและสวนสาธารณะมีต้นไม้มาก อากาศจึงบริสุทธิ์กว่า",
+    "hint": "หาที่ที่มีควันหรือไอเสีย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 4,
+      "item": "ข้อ 4–5"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-07",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "o1",
+        "text": "บริเวณใกล้โรงงานอุตสาหกรรม"
+      },
+      {
+        "id": "o2",
+        "text": "บริเวณที่การจราจรติดขัด"
+      },
+      {
+        "id": "o3",
+        "text": "ชายป่า"
+      },
+      {
+        "id": "o4",
+        "text": "สวนสาธารณะที่มีต้นไม้มาก"
+      }
+    ],
+    "answer": ["o1", "o2"]
+  },
+  {
+    "id": "sci-airpol-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "classification",
+    "prompt": "จัดกลุ่ม: ข้อใดเป็น “สาเหตุ” และข้อใดเป็น “ผลกระทบ” ของมลพิษทางอากาศ",
+    "explanation": "สาเหตุคือสิ่งที่ปล่อยควันหรือฝุ่นออกมา ส่วนผลกระทบคือสิ่งที่เกิดขึ้นตามมากับคนและสิ่งแวดล้อม",
+    "hint": "ถามตัวเองว่า “สิ่งนี้ทำให้อากาศเสีย” หรือ “เกิดขึ้นเพราะอากาศเสีย”",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 6,
+      "item": "ข้อ 7–8"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-08",
+    "verification": "verified",
+    "publication": "draft",
+    "categories": [
+      {
+        "id": "cause",
+        "label": "สาเหตุ"
+      },
+      {
+        "id": "effect",
+        "label": "ผลกระทบ"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "ควันไฟจากการเผา"
+      },
+      {
+        "id": "i2",
+        "text": "ควันจากโรงงานอุตสาหกรรม"
+      },
+      {
+        "id": "i3",
+        "text": "ไอเสียจากเครื่องยนต์"
+      },
+      {
+        "id": "i4",
+        "text": "ภูเขาไฟระเบิด"
+      },
+      {
+        "id": "i5",
+        "text": "โรคภูมิแพ้"
+      },
+      {
+        "id": "i6",
+        "text": "โรคระบบทางเดินหายใจ"
+      },
+      {
+        "id": "i7",
+        "text": "หมอกควันบังสายตา ทำให้เกิดอุบัติเหตุ"
+      },
+      {
+        "id": "i8",
+        "text": "เสียค่ารักษาพยาบาล"
+      }
+    ],
+    "answer": {
+      "i1": "cause",
+      "i2": "cause",
+      "i3": "cause",
+      "i4": "cause",
+      "i5": "effect",
+      "i6": "effect",
+      "i7": "effect",
+      "i8": "effect"
+    }
+  },
+  {
+    "id": "sci-airpol-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "matching",
+    "prompt": "จับคู่คำกับความหมายให้ถูกต้อง",
+    "explanation": "ควันดำมาจากรถดีเซล · PM 2.5 คือฝุ่นจิ๋วที่มองด้วยตาเปล่าไม่เห็น · มลพิษทางอากาศคืออากาศที่มีสิ่งเจือปนมากจนเป็นอันตราย",
+    "hint": "ตัวเลข 2.5 บอกขนาดของฝุ่น",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 6,
+      "item": "ข้อ 1–5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "left": [
+      {
+        "id": "l1",
+        "text": "ควันดำ"
+      },
+      {
+        "id": "l2",
+        "text": "ฝุ่น PM 2.5"
+      },
+      {
+        "id": "l3",
+        "text": "มลพิษทางอากาศ"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "ผงเขม่าเล็ก ๆ จากการเผาไหม้ของเครื่องยนต์ดีเซล"
+      },
+      {
+        "id": "r2",
+        "text": "ฝุ่นที่เล็กกว่า 2.5 ไมครอน เล็กกว่าเส้นผมหลายสิบเท่า"
+      },
+      {
+        "id": "r3",
+        "text": "อากาศที่มีแก๊สพิษหรือฝุ่นปนอยู่มากจนเป็นอันตราย"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"]
+    ]
+  },
+  {
+    "id": "sci-airpol-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.pollution",
+    "type": "short_answer",
+    "prompt": "นักเรียนช่วยลดมลพิษทางอากาศในชีวิตประจำวันได้อย่างไรบ้าง บอกมา 3 วิธี",
+    "explanation": "วิธีที่ดีคือลดสิ่งที่ทำให้เกิดควันและไอเสีย และเพิ่มต้นไม้",
+    "hint": "นึกถึงควันจากการเผา และไอเสียจากรถ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 6,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "1) ไม่เผาขยะหรือใบไม้ 2) เดิน ปั่นจักรยาน หรือใช้รถโดยสารแทนรถส่วนตัว 3) ประหยัดพลังงาน ปิดไฟและเครื่องใช้ไฟฟ้าเมื่อไม่ใช้ 4) ช่วยกันปลูกต้นไม้",
+    "keyConcepts": ["ลดการเผา", "ลดการใช้รถส่วนตัว", "ประหยัดพลังงาน / ปลูกต้นไม้"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

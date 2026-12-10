@@ -7,7 +7,7 @@
 - ความคืบหน้าบันทึกในเบราว์เซอร์ของอุปกรณ์นั้นเท่านั้น (สำรอง/นำเข้าเป็นไฟล์ได้)
 - ติดตั้งเป็นแอป (PWA) และใช้งาน offline ได้
 
-> สถานะ: Phase 6 — โหมดฝึก/ข้อสอบจำลอง/ผลคะแนน/ทบทวน พร้อม (ยังไม่มีคำถามจริง) · ดู `TASKS.md`
+> สถานะ: Phase 7 — เนื้อหาวิทย์ (นำร่อง) 80 ข้อ รอเจ้าของอนุมัติ · ดู `TASKS.md`
 
 ## เอกสาร
 
@@ -34,6 +34,8 @@
 npm ci
 npm run dev
 npm run lint && npm run typecheck && npm run validate:content && npm run test && npm run build && npm run test:e2e
+npm run content:review -- science   # ใบตรวจเนื้อหา → docs/review/science.md
+npm run build:review                # พรีวิวรวม draft → dist-review/ (ห้าม deploy)
 ```
 
 ไฟล์ PDF ต้นฉบับเป็นเอกสารส่วนตัว และจะไม่ถูก commit เข้า repository นี้

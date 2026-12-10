@@ -20,7 +20,9 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "npm run build:playground && playwright test",
-    "build:playground": "npm run content:build && vite build --mode playground --outDir dist-playground"
+    "build:playground": "npm run content:build && vite build --mode playground --outDir dist-playground",
+    "build:review": "tsx scripts/build-content.ts --drafts && vite build --outDir dist-review && npm run content:build",
+    "content:review": "tsx scripts/review-sheet.ts"
   },
   "dependencies": {
     "@fontsource/noto-sans-sc": "5.3.2",

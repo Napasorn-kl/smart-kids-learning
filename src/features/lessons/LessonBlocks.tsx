@@ -1,9 +1,11 @@
 import { Sparkles } from 'lucide-react';
+import type { ComponentType } from 'react';
 import { Card } from '@/components/ui/Card';
 import type { SubjectBundle } from '@/features/content/bundle';
 import { QuestionPlayer } from '@/features/question-engine';
 import { useSession } from '@/features/session/context';
 import type { Lesson } from '@/schemas/content';
+import { lessonWidgets } from './widgets';
 
 type Block = Lesson['blocks'][number];
 
@@ -122,9 +124,10 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
             loading="lazy"
           />
         );
-      case 'interactive':
-        // Interactive widgets are built with the real content (Phase 7); nothing is shown until then.
-        return null;
+      case 'interactive': {
+        const Widget = (lessonWidgets as Record<string, ComponentType | undefined>)[b.component];
+        return Widget ? <Widget key={i} /> : null;
+      }
       case 'miniQuiz':
         return <MiniQuiz key={i} ids={b.questionIds} bundle={bundle} lessonId={lesson.id} />;
     }
