@@ -39,8 +39,15 @@ Profile ใช้ "ชื่อเล่นในแอป" (ไม่บัง�
 ### 4.3 Import progress JSON
 - จำกัดขนาด 5 MB, `JSON.parse` ใน try/catch
 - ตรวจด้วย Zod `.strict()` (ไม่รับ key เกิน), จำกัดความยาว string/จำนวน record, ตรวจ `format` และ `version`
-- ปฏิเสธ `__proto__`/`constructor`/`prototype` (ป้องกัน prototype pollution) — ใช้ Zod output เท่านั้น ไม่ merge object ดิบ
+- ปฏิเสธ `__proto__`/`constructor`/`prototype` (ป้องกัน prototype pollution) — key `__proto__` ตรวจตอน `JSON.parse` (Zod จะตัดทิ้งเงียบๆ จึงปฏิเสธทั้งไฟล์แทน), key ของ record ต้องเป็น id และไม่ใช่ชื่อใน `Object.prototype` — ใช้ Zod output เท่านั้น ไม่ merge object ดิบ
+- ชื่อเล่นผ่าน `safeText(20)` (ไม่มี HTML/URL), avatar ต้องอยู่ในรายการตายตัว, คำถามใน `wrong` ผ่าน `questionSchema` เดียวกับเนื้อหา
 - แสดงตัวอย่างสิ่งที่จะนำเข้า + ยืนยันก่อนเขียน; สำรองข้อมูลเดิมไว้ใน memory เพื่อ rollback ถ้าเขียนล้มเหลว
+- โค้ด: `src/storage/backup-parse.ts`, test: `tests/unit/storage.test.tsx`
+
+### 4.3.1 ข้อมูลในเครื่อง (IndexedDB)
+- เก็บเฉพาะ: ชื่อเล่น (ไม่บังคับใช้ชื่อจริง — หน้าตั้งค่าบอกไว้), avatar จากรายการ, คะแนน/ข้อผิด/บทเรียนที่อ่านจบ/ดาว/ขนาดตัวอักษร
+- ไม่ส่งออกนอกเครื่อง; ไฟล์สำรองถูกดาวน์โหลดลงเครื่องผู้ใช้เท่านั้น (ชื่อไฟล์ไม่มีชื่อเล่น)
+- Service worker cache เฉพาะไฟล์ของเว็บเอง (same-origin) ไม่ cache ข้อมูลผู้ใช้
 
 ### 4.4 URL & sharing
 URL ไม่มีคะแนน คำตอบ profile หรือข้อมูลส่วนตัว; ข้อความแชร์เป็นข้อความทั่วไป ("มาทบทวนวิชาวิทย์กัน") + URL

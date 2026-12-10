@@ -75,6 +75,8 @@ test('no horizontal scrolling', async ({ page }) => {
 
 test('Thai, English and Chinese fonts are loaded', async ({ page }) => {
   await page.goto('/subjects/chinese');
+  // Page content renders after saved progress is read from IndexedDB.
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   await page.evaluate(() => document.fonts.ready);
   const loaded = await page.evaluate(() =>
     ['Sarabun', 'Prompt', 'Nunito', 'Noto Sans SC'].map((f) => [

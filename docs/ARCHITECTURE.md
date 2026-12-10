@@ -125,35 +125,38 @@ Playground `/dev/questions` (ข้อมูลตัวอย่าง `src/dev
 
 ## 6. โหมดการใช้งานและ state
 
-> สถานะปัจจุบัน (Phase 6): state อยู่ใน `features/session` (React context + reducer, ในหน่วยความจำ) — `wrong`, `exams` (รวมข้อสอบค้าง), `attempts`; Phase 8 จะ persist reducer เดียวกันลง IndexedDB
+> สถานะปัจจุบัน (Phase 8): state อยู่ใน `features/session` (React context + reducer) — `wrong`, `exams` (รวมข้อสอบค้าง), `attempts` (+ `byTopic`), `lessons`, `stars`, `prefs` — และถูกบันทึกลง IndexedDB ต่อ profile (§7)
 > โค้ด: `features/content` (โหลด bundle, เลือกข้อ), `features/practice`, `features/exam` (create/submit pure), `features/results` (summarize pure + ResultsView), `features/lessons`
 
 | โหมด | พฤติกรรม | การเก็บ |
 |---|---|---|
-| Learn | อ่านสรุป บัตรคำ mini-quiz | `lessonProgress` |
-| Practice | ทีละข้อ, hint, ตรวจทันที, เฉลย+คำอธิบาย | `attempts` (kind=practice), `wrongAnswers` |
-| Exam | สุ่ม, จับเวลา (ไม่บังคับ), ข้าม/ทำเครื่องหมาย, ไม่เฉลยจนกว่าจะส่ง, resume | `attempts` (kind=exam, status=in_progress → submitted) บันทึกทุกครั้งที่ตอบ |
-| Review | ข้อที่ผิด กรองวิชา/หัวข้อ ทำซ้ำ | `wrongAnswers` |
+| Learn | อ่านสรุป บัตรคำ mini-quiz, ปุ่ม "เรียนจบแล้ว" | `lessons` (+1 ดาว ครั้งเดียว) |
+| Practice | ทีละข้อ, hint, ตรวจทันที, เฉลย+คำอธิบาย | `attempts` (kind=practice, byTopic), `wrong` |
+| Exam | สุ่ม, จับเวลา (ไม่บังคับ), ข้าม/ทำเครื่องหมาย, ไม่เฉลยจนกว่าจะส่ง, resume | `exams[subjectId]` ระหว่างทำ → `attempts` (kind=exam) เมื่อส่ง |
+| Review | ข้อที่ผิด กรองวิชา/หัวข้อ ทำซ้ำ | `wrong` |
 
-State management: React state + context เฉพาะ profile/prefs, ข้อมูลถาวรผ่าน storage layer (ไม่ใช้ Redux)
-Exam state เขียนลง IndexedDB แบบ debounce (≤ 500 ms) และทุกครั้งที่เปลี่ยนข้อ → ปิดแท็บ/แบตหมดแล้วกลับมาทำต่อได้
+State management: React context + reducer (`SessionProvider`), profile API ผ่าน `useProfiles()` (ไม่ใช้ Redux)
+ทุกการเปลี่ยนแปลงเขียนลง IndexedDB แบบ debounce 300 ms (`SAVE_DELAY_MS`) และ flush ทันทีเมื่อ `pagehide` / `visibilitychange → hidden` → ปิดแท็บ/สลับแอปแล้วกลับมาทำข้อสอบต่อได้
+หน้าเว็บ render หลังอ่าน snapshot ของ profile ที่ใช้อยู่เสร็จ (ไม่มีการเขียนทับข้อมูลเดิมด้วย state ว่าง)
 
 ## 7. Storage (IndexedDB) — DB `skl`, version 1
 
-| Store | key | index | เนื้อหา |
-|---|---|---|---|
-| `profiles` | `id` (uuid) | – | `{ id, nickname(ไม่บังคับ, ≤20 ตัว), avatar, createdAt }` — ไม่มีชื่อจริง |
-| `prefs` | `profileId` | – | เสียง, reduced motion, ขนาดตัวอักษร, timer เริ่มต้น |
-| `lessonProgress` | `[profileId, lessonId]` | profileId | completedAt |
-| `attempts` | `id` | profileId, [profileId, subjectId], status | kind, curriculumId, subjectId, questionIds, seed, answers, startedAt, submittedAt, timeLimit, result |
-| `wrongAnswers` | `[profileId, questionId]` | profileId, subjectId, topicId | count, lastWrongAt, resolvedAt |
-| `rewards` | `[profileId, rewardId]` | profileId | stars / badges (แยกจากคะแนนสอบ) |
-| `meta` | `key` | – | schemaVersion, lastBackupAt |
+โค้ด: `src/storage/db.ts` (stores + migration), `src/storage/backup.ts` (export/normalize), `src/storage/backup-parse.ts` (Zod — โหลดเฉพาะตอนนำเข้าไฟล์)
 
-- Migration: `openDB(name, version, { upgrade })` เพิ่ม version ทีละขั้น พร้อม unit test
-- Export: JSON `{ format: "skl-progress", version, exportedAt, profiles: [...] }`
-- Import: ตรวจด้วย Zod (ขนาดไฟล์ ≤ 5 MB, ความยาว string จำกัด, ไม่มี key แปลก) → แสดงสรุป → ยืนยันก่อนเขียน
-- กรณี IndexedDB ใช้ไม่ได้ (เช่น private mode บางเบราว์เซอร์) → fallback เป็น memory + แจ้งเตือนว่าไม่บันทึก
+| Store | key | เนื้อหา |
+|---|---|---|
+| `profiles` | `id` (uuid, keyPath) | `{ id, nickname (≤ 20 ตัว, ไม่ใช่ชื่อจริง), avatar (8 แบบตายตัว), createdAt }` |
+| `snapshots` | profileId (out-of-line) | `SessionState` ทั้งก้อนของ profile นั้น: `wrong`, `exams`, `attempts` (≤ 200 ล่าสุด), `lessons`, `stars`, `prefs` |
+| `meta` | key | `activeProfile` |
+
+- **เปลี่ยนจากแบบเดิม (หลาย store แยกตามชนิดข้อมูล) เป็น snapshot ต่อ profile**: ข้อมูลต่อคนเล็ก (ไม่กี่ร้อย KB), reducer เดียวเป็นแหล่งความจริง, เขียน/อ่านครั้งเดียว, ลบ profile = ลบ 2 record ใน transaction เดียว; badges คำนวณจากข้อมูลที่มี ไม่เก็บแยก
+- snapshot เก่าที่ขาด field ถูกเติมค่าเริ่มต้นด้วย `normalizeSnapshot` ตอนโหลด
+- Migration: `upgrade(db, oldVersion)` เป็น `switch` ทีละ version — เพิ่ม `case` เมื่อขึ้น `DB_VERSION` ใหม่ พร้อม unit test (`tests/unit/storage.test.tsx` ใช้ fake-indexeddb)
+- Profile: สร้าง "ฉัน 🦉" อัตโนมัติเมื่อเปิดครั้งแรก; เพิ่ม/แก้/สลับ/ลบ (ลบคนสุดท้ายไม่ได้ — ใช้ "ล้างความก้าวหน้า" แทน) ทุกครั้งที่สลับ/ล้าง/นำเข้า จะ flush ข้อมูลค้าง แล้วหยุดเขียนจาก session เดิม ก่อนโหลดใหม่
+- Export: JSON `{ format: "skl-progress", version: 1, exportedAt, profiles: [{ profile, data }] }` — **ไม่รวมข้อสอบที่ยังทำค้าง** (`exams` อยู่ในเครื่องเดิมเท่านั้น); ดาวน์โหลดเป็นไฟล์ในเครื่อง ไม่ส่งออกนอกเครื่อง
+- Import: ตรวจด้วย Zod (SECURITY §4.3) → แสดงสรุปรายคน → ยืนยัน → เขียน (profile id เดียวกันถูกแทนที่, ข้อสอบค้างในเครื่องคงไว้) → ถ้าเขียนล้มเหลว rollback ค่าเดิมที่อ่านไว้ก่อน
+- IndexedDB ใช้ไม่ได้ (เช่น private mode บางเบราว์เซอร์) → `memoryStorage()` + คำเตือนในหน้าตั้งค่าว่าข้อมูลจะหายเมื่อปิดหน้าเว็บ
+- ขนาดตัวอักษร (ปกติ/ใหญ่/ใหญ่มาก = ×1, ×1.125, ×1.25) ตั้งผ่าน CSS var `--font-scale` บน `<html>`
 
 ## 8. Routing
 
@@ -176,10 +179,15 @@ Cloudflare Pages: `_redirects` → `/* /index.html 200`
 
 ## 9. PWA
 
-- `vite-plugin-pwa` + Workbox `generateSW`: precache app shell, fonts, ไอคอน, content bundles ทุกวิชา (~ < 3 MB)
-- `registerType: 'prompt'`: เมื่อมีเวอร์ชันใหม่ แสดงแถบ "มีเวอร์ชันใหม่" — **ไม่แสดง/ไม่ reload ระหว่างอยู่ในหน้า Exam**
-- Offline fallback page `/offline`
-- Manifest: ชื่อ, ไอคอน 192/512/maskable, `display: standalone`, theme color
+- `vite-plugin-pwa` 2 + Workbox `generateSW` (ปิดใน build `playground`)
+- Precache (~1.7 MB, 42 ไฟล์): app shell, JS/CSS, content bundle ทั้ง 7 วิชา, ไอคอน, ฟอนต์ไทย/ละติน (Prompt, Sarabun, Nunito: thai, latin, latin-ext)
+- ฟอนต์จีน (Noto Sans SC แบ่งเป็นหลายไฟล์ตาม unicode-range, รวมหลาย MB) **ไม่ precache** → runtime `CacheFirst` (`fonts-zh`, ≤ 120 ไฟล์): ไฟล์ที่เคยใช้แล้วใช้ออฟไลน์ได้
+- `navigateFallback: /index.html` → ทุก route เปิดได้ออฟไลน์ (ยกเว้น `/dev/*`)
+- Registration: `src/features/pwa/sw.ts` (workbox-window, โหลดแบบ lazy, เฉพาะ production) — `skipWaiting: false`, `clientsClaim: false`: เวอร์ชันใหม่ **รอ** จนผู้ใช้กด "อัปเดต" ในแถบแจ้งเตือน แล้วจึง reload
+- แถบ "มีเว็บเวอร์ชันใหม่" **ไม่แสดงในหน้า `/exam/*`** และไม่มีการ reload อัตโนมัติใดๆ (unit test `app-status.test.tsx`)
+- แถบ "ตอนนี้ไม่มีอินเทอร์เน็ต ยังเรียนต่อได้ตามปกติ" เมื่อ offline + หน้า `/offline` อธิบายสิ่งที่ใช้ได้
+- Manifest: `lang: th`, `display: standalone`, ไอคอน 192/512 + maskable 512 (สร้างจาก `favicon.svg`), apple-touch-icon 180
+- `_headers`: `/sw.js` และ `/manifest.webmanifest` เป็น `no-cache`; CSP เดิมรองรับแล้ว (`worker-src 'self'`, `manifest-src 'self'`, ไม่มี inline script)
 
 ## 10. Text-to-speech
 

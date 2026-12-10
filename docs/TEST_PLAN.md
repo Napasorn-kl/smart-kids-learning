@@ -45,6 +45,8 @@ Renderer ทุกชนิดคำถาม (คีย์บอร์ด + แ
 | `profiles.spec` | สร้าง/สลับ/ลบ profile (มี confirm) |
 | `offline.spec` | ติดตั้ง SW → offline → เปิดบทเรียน/ฝึก/ให้คะแนนได้ |
 | `pwa-update.spec` | มีเวอร์ชันใหม่ระหว่างสอบ → ไม่ reload |
+
+> Phase 8: กรณี exam-recovery / progress / profiles / offline รวมอยู่ใน `tests/e2e/progress.spec.ts`; pwa-update ทดสอบด้วย unit test `tests/unit/app-status.test.tsx` (จำลองสถานะมีเวอร์ชันใหม่) — การอัปเดตจริงข้าม 2 build ยังไม่มี E2E · storage/migration/backup/provider อยู่ใน `tests/unit/storage.test.tsx` (fake-indexeddb)
 | `a11y.spec` | axe ทุกหน้าหลัก: 0 violations ระดับ serious/critical; keyboard-only flow |
 | `responsive.spec` | iPhone 15, Pixel 8, iPad (แนวตั้ง/นอน), desktop — ไม่มี horizontal scroll, touch target ≥ 48 px |
 | `security.spec` | ไม่มี CSP violation, ไม่มี request ไปโดเมนอื่น |
