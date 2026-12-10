@@ -1,0 +1,373 @@
+[
+  {
+    "id": "hlth-fl-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "short_answer",
+    "prompt": "ธงโภชนาการ คืออะไร",
+    "explanation": "ธงโภชนาการเป็นภาพธงหัวกลับ บอกว่าควรกินอาหารแต่ละประเภทมากน้อยแค่ไหนใน 1 วัน",
+    "hint": "ธงบอกปริมาณอาหาร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 11,
+      "item": "ข้อ 1.1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "ภาพจำลองสัดส่วนอาหารที่ควรกินใน 1 วัน",
+    "keyConcepts": ["ภาพจำลอง", "สัดส่วนอาหารใน 1 วัน"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "hlth-fl-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "mcq",
+    "prompt": "ตามธงโภชนาการ ควรกินอาหารประเภทใดมากที่สุด",
+    "explanation": "ชั้นที่ 1 (ชั้นบนสุดที่กว้างที่สุด) คือข้าว แป้ง ให้กินมากที่สุด",
+    "hint": "ชั้นที่กว้างที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 3,
+      "item": "ข้อ 2.2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ข้าว แป้ง"
+      },
+      {
+        "id": "ข",
+        "text": "ผัก"
+      },
+      {
+        "id": "ค",
+        "text": "เนื้อสัตว์ นม"
+      },
+      {
+        "id": "ง",
+        "text": "น้ำมัน น้ำตาล เกลือ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-fl-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "mcq",
+    "prompt": "ตามธงโภชนาการ ควรกินอาหารประเภทใดน้อยที่สุด",
+    "explanation": "ชั้นล่างสุด (ปลายธง) คือ น้ำมัน น้ำตาล เกลือ กินน้อยเท่าที่จำเป็น",
+    "hint": "ปลายธงเล็กที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 3,
+      "item": "ข้อ 2.3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ข้าว แป้ง"
+      },
+      {
+        "id": "ข",
+        "text": "ผัก ผลไม้"
+      },
+      {
+        "id": "ค",
+        "text": "เนื้อสัตว์ นม ถั่ว"
+      },
+      {
+        "id": "ง",
+        "text": "น้ำมัน น้ำตาล เกลือ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hlth-fl-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "ordering",
+    "prompt": "เรียงชั้นของธงโภชนาการ จากชั้นที่ควรกินมากที่สุดไปน้อยที่สุด",
+    "explanation": "ชั้น 1 ข้าว-แป้ง (มากที่สุด) → ชั้น 2 ผัก-ผลไม้ (รองลงมา) → ชั้น 3 เนื้อสัตว์ นม ถั่ว (พอเหมาะ) → ชั้น 4 น้ำมัน น้ำตาล เกลือ (น้อยเท่าที่จำเป็น)",
+    "hint": "ธงกว้างด้านบน แคบด้านล่าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 11,
+      "item": "ข้อ 1.2–1.5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "items": [
+      {
+        "id": "s1",
+        "text": "ข้าว แป้ง"
+      },
+      {
+        "id": "s2",
+        "text": "ผัก ผลไม้"
+      },
+      {
+        "id": "s3",
+        "text": "เนื้อสัตว์ นม ถั่ว"
+      },
+      {
+        "id": "s4",
+        "text": "น้ำมัน น้ำตาล เกลือ"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4"]
+  },
+  {
+    "id": "hlth-fl-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "mcq",
+    "prompt": "อาหารที่ควรกินตามธงโภชนาการ ได้แก่อาหารหมู่ใดบ้าง",
+    "explanation": "ธงโภชนาการรวมอาหารครบทั้ง 5 หมู่ แต่บอกสัดส่วนที่ต่างกัน",
+    "hint": "ธงมีหลายชั้น",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 3,
+      "item": "ข้อ 2.1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "หมู่ที่ 1 และ 2 เท่านั้น"
+      },
+      {
+        "id": "ข",
+        "text": "ผักและผลไม้เท่านั้น"
+      },
+      {
+        "id": "ค",
+        "text": "ครบทั้ง 5 หมู่"
+      },
+      {
+        "id": "ง",
+        "text": "หมู่ที่ 5 เท่านั้น"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-fl-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "mcq",
+    "prompt": "ข้อใดถูกต้องตามหลักธงโภชนาการ",
+    "explanation": "ข้าว แป้ง อยู่ชั้นที่ 1 เป็นอาหารหลัก ส่วนผักผลไม้ควรกินมากกว่าเนื้อสัตว์",
+    "hint": "ชั้นบนสุดของธง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 6,
+      "item": "MCQ ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กินน้ำตาล เกลือ ทุกมื้อ"
+      },
+      {
+        "id": "ข",
+        "text": "กินผัก ผลไม้ น้อยกว่าเนื้อสัตว์"
+      },
+      {
+        "id": "ค",
+        "text": "กินข้าว แป้ง เป็นอาหารหลัก"
+      },
+      {
+        "id": "ง",
+        "text": "กินเนื้อสัตว์เป็นอาหารหลัก"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-fl-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "mcq",
+    "prompt": "อาหารใดควรกินในปริมาณน้อยตามธงโภชนาการ",
+    "explanation": "น้ำตาลและเกลืออยู่ปลายธง ควรกินน้อยเท่าที่จำเป็น",
+    "hint": "ปลายธง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 6,
+      "item": "MCQ ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พืช ผัก ผลไม้"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำตาล เกลือ"
+      },
+      {
+        "id": "ค",
+        "text": "เนื้อสัตว์ นม"
+      },
+      {
+        "id": "ง",
+        "text": "ข้าว ขนมปัง"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hlth-fl-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "matching",
+    "prompt": "จับคู่อาหารกับหน่วยตวงแบบครัวเรือนไทย",
+    "explanation": "ข้าว แป้ง ผัก ตวงเป็นทัพพี · เนื้อสัตว์ตวงเป็นช้อนกินข้าว · ผลไม้นับเป็นส่วน · นมนับเป็นแก้ว",
+    "hint": "ผลไม้นับเป็นผลหรือชิ้น",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 3
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "left": [
+      {
+        "id": "l1",
+        "text": "ข้าว แป้ง ผัก"
+      },
+      {
+        "id": "l2",
+        "text": "เนื้อสัตว์"
+      },
+      {
+        "id": "l3",
+        "text": "ผลไม้"
+      },
+      {
+        "id": "l4",
+        "text": "นม"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "ทัพพี"
+      },
+      {
+        "id": "r2",
+        "text": "ช้อนกินข้าว"
+      },
+      {
+        "id": "r3",
+        "text": "ส่วน"
+      },
+      {
+        "id": "r4",
+        "text": "แก้ว"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "hlth-fl-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.flag",
+    "type": "mcq",
+    "prompt": "เด็กอายุ 6–12 ปี ควรกินข้าว-แป้ง วันละประมาณเท่าใด",
+    "explanation": "เด็กวัย 6–12 ปี ควรกินข้าว-แป้งประมาณ 8 ทัพพีต่อวัน (แบ่งเป็น 3 มื้อ)",
+    "hint": "แบ่ง 3 มื้อ มื้อละประมาณ 2–3 ทัพพี",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 3
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "2 ทัพพี"
+      },
+      {
+        "id": "ข",
+        "text": "4 ทัพพี"
+      },
+      {
+        "id": "ค",
+        "text": "8 ทัพพี"
+      },
+      {
+        "id": "ง",
+        "text": "15 ทัพพี"
+      }
+    ],
+    "answer": "ค"
+  }
+]

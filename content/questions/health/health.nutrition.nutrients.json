@@ -1,0 +1,497 @@
+[
+  {
+    "id": "hlth-nu-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "fill_blank",
+    "prompt": "{{1}} ช่วยให้ร่างกายเจริญเติบโต และซ่อมแซมส่วนที่สึกหรอ",
+    "explanation": "โปรตีน (จากหมู่ 1) ช่วยสร้างและซ่อมแซมร่างกาย",
+    "hint": "สารอาหารจากเนื้อสัตว์ นม ไข่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-HE-03",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "โปรตีน",
+        "wordBank": ["โปรตีน", "คาร์โบไฮเดรต", "ไขมัน", "เส้นใยอาหาร"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-nu-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "fill_blank",
+    "prompt": "หมู่ที่ 2 คืออาหารประเภทข้าว แป้ง ให้สารอาหารประเภท {{1}}",
+    "explanation": "ข้าว แป้ง ให้คาร์โบไฮเดรต ซึ่งให้พลังงานแก่ร่างกาย",
+    "hint": "ให้พลังงาน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "คาร์โบไฮเดรต",
+        "wordBank": ["โปรตีน", "คาร์โบไฮเดรต", "วิตามิน", "ไขมัน"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-nu-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "fill_blank",
+    "prompt": "ผักใบเขียวและผักชนิดต่าง ๆ ให้สารอาหารประเภท {{1}} และเกลือแร่",
+    "explanation": "ผัก (หมู่ 3) ให้วิตามินและเกลือแร่",
+    "hint": "ผักกับผลไม้ให้สารอาหารเหมือนกัน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "วิตามิน",
+        "wordBank": ["วิตามิน", "โปรตีน", "ไขมัน"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-nu-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "fill_blank",
+    "prompt": "เพราะผักมี {{1}} มาก จึงทำให้ลำไส้ทำงานได้อย่างปกติ",
+    "explanation": "เส้นใยอาหาร (ใยอาหาร) ช่วยให้ขับถ่ายดี ลดอาการท้องผูก",
+    "hint": "ช่วยการขับถ่าย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-HE-03",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "เส้นใยอาหาร",
+        "wordBank": ["เส้นใยอาหาร", "วิตามินเอสูง", "ไขมัน", "น้ำตาล"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-nu-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "fill_blank",
+    "prompt": "ผลไม้ที่สุกแล้วมีสีเหลือง เช่น มะละกอสุก มะม่วงสุก จะให้ {{1}}",
+    "explanation": "ผลไม้สีเหลืองส้มมีวิตามินเอสูง ช่วยบำรุงสายตาและผิวพรรณ",
+    "hint": "ผลไม้สีเหลืองส้ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-HE-03",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "วิตามินเอสูง",
+        "wordBank": ["เส้นใยอาหาร", "วิตามินเอสูง", "โปรตีน", "คาร์โบไฮเดรต"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-nu-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "fill_blank",
+    "prompt": "สารอาหารของ {{1}} นั้นมีความคล้ายคลึงกับผัก",
+    "explanation": "ผักและผลไม้ให้วิตามินและเกลือแร่เหมือนกัน",
+    "hint": "หมู่ 3 กับหมู่ 4",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "ผลไม้",
+        "wordBank": ["ผลไม้", "เนื้อสัตว์", "ข้าว"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-nu-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "fill_blank",
+    "prompt": "อาหารประเภทน้ำมันและไขมันจาก {{1}} ให้สารอาหารประเภทไขมัน",
+    "explanation": "หมู่ 5 คือไขมันจากพืชและสัตว์ เช่น น้ำมันพืช น้ำมันหมู เนย",
+    "hint": "ไขมันมาจากสองแหล่ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "พืชและสัตว์",
+        "wordBank": ["พืชและสัตว์", "ผลไม้", "ข้าวเหนียว"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-nu-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "fill_blank",
+    "prompt": "ในทุกวันเราจึงต้องกินอาหารให้ {{1}}",
+    "explanation": "กินอาหารหลากหลายเพื่อให้ได้สารอาหารครบถ้วน",
+    "hint": "ไม่กินแบบเดิมทุกวัน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "หลากหลาย",
+        "wordBank": ["หลากหลาย", "ซ้ำ ๆ", "น้อยที่สุด"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-nu-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "matching",
+    "prompt": "จับคู่หมู่อาหารกับสารอาหารหลักที่ได้",
+    "explanation": "หมู่ 1 โปรตีน · หมู่ 2 คาร์โบไฮเดรต · หมู่ 3–4 วิตามินและเกลือแร่ · หมู่ 5 ไขมัน",
+    "hint": "ข้าวให้พลังงาน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 2
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "left": [
+      {
+        "id": "l1",
+        "text": "หมู่ที่ 1 เนื้อสัตว์ นม ไข่ ถั่ว"
+      },
+      {
+        "id": "l2",
+        "text": "หมู่ที่ 2 ข้าว แป้ง"
+      },
+      {
+        "id": "l3",
+        "text": "หมู่ที่ 3 ผัก / หมู่ที่ 4 ผลไม้"
+      },
+      {
+        "id": "l4",
+        "text": "หมู่ที่ 5 น้ำมัน"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "โปรตีน"
+      },
+      {
+        "id": "r2",
+        "text": "คาร์โบไฮเดรต"
+      },
+      {
+        "id": "r3",
+        "text": "วิตามินและเกลือแร่"
+      },
+      {
+        "id": "r4",
+        "text": "ไขมัน"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "hlth-nu-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "mcq",
+    "prompt": "สารอาหารใดให้พลังงานและความอบอุ่น และช่วยดูดซึมวิตามิน A D E K",
+    "explanation": "ไขมัน (หมู่ 5) ให้พลังงานและความอบอุ่น และช่วยดูดซึมวิตามิน A D E K",
+    "hint": "หมู่ที่ 5",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 2
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "โปรตีน"
+      },
+      {
+        "id": "ข",
+        "text": "ไขมัน"
+      },
+      {
+        "id": "ค",
+        "text": "เกลือแร่"
+      },
+      {
+        "id": "ง",
+        "text": "เส้นใยอาหาร"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hlth-nu-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "mcq",
+    "prompt": "ถ้าท้องผูก ควรกินอาหารใด",
+    "explanation": "ผักและผลไม้มีเส้นใยอาหารมาก ช่วยให้ขับถ่ายสะดวก",
+    "hint": "อะไรมีใยอาหารมาก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 5,
+      "item": "MCQ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ต้มยำไก่"
+      },
+      {
+        "id": "ข",
+        "text": "ถั่วลิสงต้ม"
+      },
+      {
+        "id": "ค",
+        "text": "ขนมปังทาเนย"
+      },
+      {
+        "id": "ง",
+        "text": "ผัดผักรวมและผลไม้รวม"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hlth-nu-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "mcq",
+    "prompt": "อาหารใดเหมาะกับคนที่ต้องใช้แรงงานมาก",
+    "explanation": "ข้าวให้พลังงาน เนื้อสัตว์ให้โปรตีนซ่อมแซมกล้ามเนื้อ เหมาะกับคนทำงานหนัก",
+    "hint": "ต้องการพลังงานและซ่อมแซม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 5,
+      "item": "MCQ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ข้าว และเนื้อสัตว์"
+      },
+      {
+        "id": "ข",
+        "text": "ผักและผลไม้"
+      },
+      {
+        "id": "ค",
+        "text": "น้ำมันพืช เนย"
+      },
+      {
+        "id": "ง",
+        "text": "นมไขมันต่ำ ผักต้ม"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-nu-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "mcq",
+    "prompt": "เมื่ออากาศหนาว ควรกินอาหารหมู่ใดเพิ่มขึ้นเพื่อให้ร่างกายอบอุ่น",
+    "explanation": "หมู่ 5 (ไขมัน) ให้พลังงานและความอบอุ่นแก่ร่างกาย",
+    "hint": "ไขมันให้ความอบอุ่น",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 5,
+      "item": "MCQ ข้อ 4"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "หมู่ที่ 1"
+      },
+      {
+        "id": "ข",
+        "text": "หมู่ที่ 3"
+      },
+      {
+        "id": "ค",
+        "text": "หมู่ที่ 4"
+      },
+      {
+        "id": "ง",
+        "text": "หมู่ที่ 5"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hlth-nu-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "mcq",
+    "prompt": "ใครต้องการอาหารที่ให้พลังงานมากที่สุด",
+    "explanation": "นักกีฬาใช้พลังงานมากในการฝึกซ้อม จึงต้องได้รับพลังงานมากที่สุด",
+    "hint": "ใครออกแรงมากที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 6,
+      "item": "MCQ ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "นักกีฬา"
+      },
+      {
+        "id": "ข",
+        "text": "ผู้สูงอายุ"
+      },
+      {
+        "id": "ค",
+        "text": "ผู้หญิงวัยทำงาน"
+      },
+      {
+        "id": "ง",
+        "text": "เด็กอายุ 6–13 ปี"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-nu-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.nutrients",
+    "type": "true_false",
+    "prompt": "น้ำเป็นส่วนประกอบสำคัญของร่างกาย เราจึงควรดื่มน้ำให้เพียงพอทุกวัน",
+    "explanation": "น้ำช่วยให้อวัยวะต่าง ๆ ทำงานได้ตามปกติ การขาดน้ำรุนแรงเป็นอันตราย",
+    "hint": "ร่างกายขาดน้ำได้ไหม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 2
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "answer": true
+  }
+]

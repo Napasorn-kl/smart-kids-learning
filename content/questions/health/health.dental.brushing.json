@@ -1,0 +1,432 @@
+[
+  {
+    "id": "hlth-br-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "การปฏิบัติใดทำให้ฟันมีสุขภาพดี",
+    "explanation": "ควรแปรงฟันอย่างน้อยวันละ 2 ครั้ง ตอนเช้าและก่อนนอน",
+    "hint": "วันละ 2 ครั้ง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บ้วนปากทุกวันอย่างเดียว"
+      },
+      {
+        "id": "ข",
+        "text": "ใช้ฟันกัดของแข็งเสมอ"
+      },
+      {
+        "id": "ค",
+        "text": "ใช้ทิชชูเช็ดฟัน"
+      },
+      {
+        "id": "ง",
+        "text": "แปรงฟันหลังตื่นนอนและก่อนเข้านอน"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hlth-br-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "การแปรงฟันอย่างถูกวิธีมีประโยชน์อย่างไร",
+    "explanation": "แปรงฟันถูกวิธีช่วยกำจัดเศษอาหารและคราบ ฟันจึงสะอาดแข็งแรง",
+    "hint": "สะอาด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฟันเรียงเป็นระเบียบ"
+      },
+      {
+        "id": "ข",
+        "text": "ฟันคมมาก"
+      },
+      {
+        "id": "ค",
+        "text": "ฟันสะอาดแข็งแรง"
+      },
+      {
+        "id": "ง",
+        "text": "ทำให้ยิ้มสวยทันที"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-br-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นวิธีดูแลรักษาฟันที่ดีที่สุด",
+    "explanation": "การแปรงฟันหลังกินอาหารช่วยไม่ให้เศษอาหารค้าง ซึ่งเป็นสาเหตุของฟันผุ",
+    "hint": "ทำหลังกินอาหาร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ใช้ยาสีฟันราคาแพง"
+      },
+      {
+        "id": "ข",
+        "text": "แปรงฟันทุกครั้งหลังกินอาหาร"
+      },
+      {
+        "id": "ค",
+        "text": "กินผักผลไม้เป็นประจำ"
+      },
+      {
+        "id": "ง",
+        "text": "ใช้น้ำยาบ้วนปาก"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hlth-br-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "ควรแปรงฟันอย่างไร",
+    "explanation": "ต้องแปรงทุกซี่ ทั้งด้านนอก ด้านใน และด้านบดเคี้ยว",
+    "hint": "ทุกซี่ ทุกด้าน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แปรงทุกซี่ทั้งด้านในและด้านนอก"
+      },
+      {
+        "id": "ข",
+        "text": "แปรงเฉพาะด้านนอก"
+      },
+      {
+        "id": "ค",
+        "text": "แปรงเฉพาะด้านใน"
+      },
+      {
+        "id": "ง",
+        "text": "แปรงเฉพาะฟันหน้า"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-br-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "ฟันกรามควรแปรงอย่างไร",
+    "explanation": "ด้านบดเคี้ยวของฟันกราม วางแปรงบนหน้าฟันแล้วถูไปมาประมาณ 4–5 ครั้ง",
+    "hint": "ด้านที่ใช้เคี้ยว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ปัดขนแปรงขึ้น"
+      },
+      {
+        "id": "ข",
+        "text": "ปัดขนแปรงลง"
+      },
+      {
+        "id": "ค",
+        "text": "วางขนแปรงบนด้านบดเคี้ยวแล้วถูไปมา"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่ต้องแปรงฟันกราม"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-br-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "ข้อใดปฏิบัติถูกต้องตามหลักการแปรงฟัน",
+    "explanation": "การแปรงลิ้นช่วยกำจัดคราบและเชื้อโรค ลดกลิ่นปาก",
+    "hint": "ลิ้นก็มีคราบ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แปรงลิ้นหลังแปรงฟันทุกครั้ง"
+      },
+      {
+        "id": "ข",
+        "text": "อมเกลือทุกครั้ง"
+      },
+      {
+        "id": "ค",
+        "text": "แปรงเหงือกแรง ๆ"
+      },
+      {
+        "id": "ง",
+        "text": "แปรงเพียงวันละครั้ง"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-br-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นการเก็บแปรงสีฟันที่ถูกวิธี",
+    "explanation": "เก็บแปรงโดยหงายขนแปรงขึ้น เพื่อให้แห้งเร็วและไม่อับชื้น",
+    "hint": "ให้ขนแปรงแห้ง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ตั้งให้ขนแปรงหงายขึ้น"
+      },
+      {
+        "id": "ข",
+        "text": "คว่ำขนแปรงลง"
+      },
+      {
+        "id": "ค",
+        "text": "ปิดในกล่องให้มิดชิด"
+      },
+      {
+        "id": "ง",
+        "text": "ตากแดดทุกครั้ง"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-br-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "ordering",
+    "prompt": "เรียงลำดับขั้นตอนการแปรงฟันอย่างถูกวิธี",
+    "explanation": "ฟันบน: วางแปรงที่รอยต่อเหงือกขยับสั้น ๆ แล้วปัดลง · ฟันล่าง: ปัดขึ้น · ด้านบดเคี้ยว: ถูไปมา · สุดท้ายแปรงลิ้น",
+    "hint": "แปรงลิ้นเป็นขั้นสุดท้าย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 6
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "items": [
+      {
+        "id": "s1",
+        "text": "แปรงฟันบน"
+      },
+      {
+        "id": "s2",
+        "text": "แปรงฟันล่าง"
+      },
+      {
+        "id": "s3",
+        "text": "แปรงด้านบดเคี้ยว"
+      },
+      {
+        "id": "s4",
+        "text": "แปรงลิ้น"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4"]
+  },
+  {
+    "id": "hlth-br-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "เวลาแปรงฟันบน ควรปัดแปรงไปทางใด",
+    "explanation": "ฟันบนปัดลง ฟันล่างปัดขึ้น (ปัดออกจากเหงือก)",
+    "hint": "ปัดออกจากเหงือก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 6
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ปัดลง"
+      },
+      {
+        "id": "ข",
+        "text": "ปัดขึ้น"
+      },
+      {
+        "id": "ค",
+        "text": "ถูไปมาแรง ๆ"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่ต้องปัด"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-br-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "ควรแปรงฟันอย่างน้อยวันละกี่ครั้ง ครั้งละนานเท่าใด",
+    "explanation": "แปรงฟันอย่างน้อยวันละ 2 ครั้ง (เช้าและก่อนนอน) นานประมาณ 2 นาที",
+    "hint": "เช้าและก่อนนอน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 6
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "1 ครั้ง ครั้งละ 30 วินาที"
+      },
+      {
+        "id": "ข",
+        "text": "2 ครั้ง ครั้งละ 2 นาที"
+      },
+      {
+        "id": "ค",
+        "text": "5 ครั้ง ครั้งละ 10 นาที"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่ต้องแปรงทุกวัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hlth-br-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "multi_select",
+    "prompt": "อุปกรณ์ทำความสะอาดฟันที่ถูกต้องมีอะไรบ้าง (เลือกได้หลายข้อ)",
+    "explanation": "ใช้แปรงขนนุ่ม ยาสีฟันผสมฟลูออไรด์ และไหมขัดฟันทำความสะอาดซอกฟัน",
+    "hint": "ขนแปรงแข็งทำให้เหงือกบาดเจ็บ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 6
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "o1",
+        "text": "แปรงสีฟันขนนุ่ม"
+      },
+      {
+        "id": "o2",
+        "text": "ยาสีฟันผสมฟลูออไรด์"
+      },
+      {
+        "id": "o3",
+        "text": "ไหมขัดฟัน"
+      },
+      {
+        "id": "o4",
+        "text": "ไม้จิ้มฟันแหลมคม"
+      },
+      {
+        "id": "o5",
+        "text": "แปรงขนแข็งมาก"
+      }
+    ],
+    "answer": ["o1", "o2", "o3"]
+  }
+]

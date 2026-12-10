@@ -1,0 +1,352 @@
+[
+  {
+    "id": "hlth-ch-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.choosing",
+    "type": "classification",
+    "prompt": "พฤติกรรมใดเป็นไปตามโภชนบัญญัติ 9 ประการ",
+    "explanation": "โภชนบัญญัติให้กินผัก ผลไม้ อาหารสะอาดปรุงสุก และหลีกเลี่ยงหวานจัด เค็มจัด ไขมันมาก",
+    "hint": "น้ำหวานและขนมขบเคี้ยวมีน้ำตาลมาก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 3,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "categories": [
+      {
+        "id": "yes",
+        "label": "ถูกต้องตามโภชนบัญญัติ"
+      },
+      {
+        "id": "no",
+        "label": "ไม่ถูกต้อง"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "กินผักทุกมื้อ"
+      },
+      {
+        "id": "i2",
+        "text": "กินข้าวสลับกับก๋วยเตี๋ยว"
+      },
+      {
+        "id": "i3",
+        "text": "กินผลไม้เป็นประจำตามฤดูกาล"
+      },
+      {
+        "id": "i4",
+        "text": "หลีกเลี่ยงอาหารที่มีไขมันมาก"
+      },
+      {
+        "id": "i5",
+        "text": "เลือกกินอาหารที่ปรุงสุกใหม่"
+      },
+      {
+        "id": "i6",
+        "text": "ดื่มน้ำหวานตอนมื้อเย็น"
+      },
+      {
+        "id": "i7",
+        "text": "ดื่มนมรสหวานกับขนมขบเคี้ยว"
+      }
+    ],
+    "answer": {
+      "i1": "yes",
+      "i2": "yes",
+      "i3": "yes",
+      "i4": "yes",
+      "i5": "yes",
+      "i6": "no",
+      "i7": "no"
+    }
+  },
+  {
+    "id": "hlth-ch-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.choosing",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่หลักการกินอาหารตามโภชนบัญญัติ 9 ประการ",
+    "explanation": "โภชนบัญญัติให้กินครบ 5 หมู่ หลากหลาย ไม่ใช่เลือกกินเฉพาะบางอย่าง",
+    "hint": "มองหาคำว่า “เท่านั้น”",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 6,
+      "item": "MCQ ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กินผัก ผลไม้เป็นประจำ"
+      },
+      {
+        "id": "ข",
+        "text": "กินเฉพาะอาหารที่ร่างกายขาดเท่านั้น"
+      },
+      {
+        "id": "ค",
+        "text": "กินปลา เนื้อสัตว์ไม่ติดมัน"
+      },
+      {
+        "id": "ง",
+        "text": "กินอาหารหลากหลายไม่ซ้ำกัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hlth-ch-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.choosing",
+    "type": "mcq",
+    "prompt": "การกินอาหารในสัดส่วนที่ไม่เหมาะสมจะส่งผลอย่างไร",
+    "explanation": "กินมากหรือผิดสัดส่วน ทำให้น้ำหนักเกินและเสี่ยงต่อโรค",
+    "hint": "ผลที่ไม่ดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 6,
+      "item": "MCQ ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "รูปร่างสมส่วน"
+      },
+      {
+        "id": "ข",
+        "text": "หน้าตาสวยงาม"
+      },
+      {
+        "id": "ค",
+        "text": "น้ำหนักตัวมากกว่าปกติ"
+      },
+      {
+        "id": "ง",
+        "text": "ระบบในร่างกายทำงานได้ดี"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-ch-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.choosing",
+    "type": "multi_select",
+    "prompt": "หลักการเลือกกินอาหารตามธงโภชนาการ มีข้อใดบ้าง (เลือกได้หลายข้อ)",
+    "explanation": "หลัก 5 ข้อ: หลากหลาย · ผักครึ่งหนึ่ง · ปริมาณเหมาะสม · ไม่หวาน มัน เค็มจัด · ดื่มนมหรือน้ำสะอาด",
+    "hint": "มีข้อถูก 5 ข้อ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 11,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "o1",
+        "text": "กินอาหารหลากหลายชนิด"
+      },
+      {
+        "id": "o2",
+        "text": "ผักครึ่งหนึ่ง อย่างอื่นครึ่งหนึ่ง"
+      },
+      {
+        "id": "o3",
+        "text": "กินในปริมาณที่เหมาะสม"
+      },
+      {
+        "id": "o4",
+        "text": "ไม่กินหวานจัด มันจัด เค็มจัด"
+      },
+      {
+        "id": "o5",
+        "text": "ดื่มนมหรือน้ำสะอาด งดน้ำอัดลม"
+      },
+      {
+        "id": "o6",
+        "text": "ดื่มน้ำอัดลมแทนน้ำเปล่า"
+      },
+      {
+        "id": "o7",
+        "text": "กินขนมแทนข้าว"
+      }
+    ],
+    "answer": ["o1", "o2", "o3", "o4", "o5"]
+  },
+  {
+    "id": "hlth-ch-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.choosing",
+    "type": "mcq",
+    "prompt": "“ผักครึ่งหนึ่ง อย่างอื่นครึ่งหนึ่ง” หมายถึงอะไร",
+    "explanation": "จัดจานให้ผักครึ่งหนึ่ง ส่วนข้าว เนื้อสัตว์ อยู่อีกครึ่งหนึ่ง",
+    "hint": "นึกภาพจานอาหาร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 3
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กินผักครึ่งจาน อาหารอื่นอีกครึ่งจาน"
+      },
+      {
+        "id": "ข",
+        "text": "กินผักวันเว้นวัน"
+      },
+      {
+        "id": "ค",
+        "text": "กินผักแค่ครึ่งมื้อ"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่ต้องกินข้าว"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-ch-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.choosing",
+    "type": "mcq",
+    "prompt": "เครื่องดื่มใดเหมาะกับเด็กที่สุด",
+    "explanation": "ควรดื่มนมหรือน้ำสะอาด งดน้ำอัดลมและเครื่องดื่มที่มีน้ำตาลมาก",
+    "hint": "ไม่หวาน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-NOTE",
+      "page": 3,
+      "item": "ข้อ 1(5)"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "น้ำอัดลม"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำหวาน"
+      },
+      {
+        "id": "ค",
+        "text": "นมจืดหรือน้ำสะอาด"
+      },
+      {
+        "id": "ง",
+        "text": "ชาเย็น"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-ch-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.choosing",
+    "type": "mcq",
+    "prompt": "อาหารเช้าชุดใดเหมาะสมที่สุดสำหรับเด็กวัยเรียน",
+    "explanation": "ข้าวต้มไก่ (หมู่ 1–2) นมจืด (หมู่ 1) กล้วย (หมู่ 4) ให้สารอาหารหลากหลาย",
+    "hint": "หาชุดที่มีหลายหมู่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 3
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ข้าวต้มไก่ นมจืด และกล้วย"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำอัดลมกับขนมกรุบกรอบ"
+      },
+      {
+        "id": "ค",
+        "text": "ลูกอมและน้ำหวาน"
+      },
+      {
+        "id": "ง",
+        "text": "มันฝรั่งทอดอย่างเดียว"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-ch-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.choosing",
+    "type": "short_answer",
+    "prompt": "บอกหลักการเลือกกินอาหารตามธงโภชนาการมา 3 ข้อ",
+    "explanation": "ตอบข้อใดก็ได้ 3 ข้อจาก 5 หลัก",
+    "hint": "นึกถึงจานอาหารและเครื่องดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-NOTE",
+      "page": 3,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "กินอาหารหลากหลายชนิด · ผักครึ่งหนึ่ง อย่างอื่นครึ่งหนึ่ง · กินในปริมาณที่เหมาะสม (หรือ ไม่กินหวานจัด มันจัด เค็มจัด · ดื่มนมหรือน้ำสะอาด)",
+    "keyConcepts": ["หลากหลาย", "ผักครึ่งหนึ่ง", "ปริมาณเหมาะสม", "ไม่หวาน มัน เค็มจัด / ดื่มน้ำสะอาด"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]
