@@ -1,0 +1,322 @@
+[
+  {
+    "id": "zh-tone-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.pinyin.tones",
+    "type": "mcq",
+    "prompt": "“吃” อ่านว่า chī เป็นเสียงวรรณยุกต์ที่เท่าใด",
+    "explanation": "chī: เครื่องหมาย ˉ เสียงสูงระดับ จึงเป็นเสียง 1",
+    "hint": "ดูเครื่องหมายบนสระ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "พินอิน"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสียง 1 (ˉ)"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง 2 (ˊ)"
+      },
+      {
+        "id": "ค",
+        "text": "เสียง 3 (ˇ)"
+      },
+      {
+        "id": "ง",
+        "text": "เสียง 4 (ˋ)"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-tone-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.pinyin.tones",
+    "type": "mcq",
+    "prompt": "“水” อ่านว่า shuǐ เป็นเสียงวรรณยุกต์ที่เท่าใด",
+    "explanation": "shuǐ: เครื่องหมาย ˇ เสียงลงแล้วขึ้น จึงเป็นเสียง 3",
+    "hint": "ดูเครื่องหมายบนสระ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "พินอิน"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสียง 1 (ˉ)"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง 2 (ˊ)"
+      },
+      {
+        "id": "ค",
+        "text": "เสียง 3 (ˇ)"
+      },
+      {
+        "id": "ง",
+        "text": "เสียง 4 (ˋ)"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-tone-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.pinyin.tones",
+    "type": "mcq",
+    "prompt": "“和” อ่านว่า hé เป็นเสียงวรรณยุกต์ที่เท่าใด",
+    "explanation": "hé: เครื่องหมาย ˊ เสียงขึ้น จึงเป็นเสียง 2",
+    "hint": "ดูเครื่องหมายบนสระ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "พินอิน"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสียง 1 (ˉ)"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง 2 (ˊ)"
+      },
+      {
+        "id": "ค",
+        "text": "เสียง 3 (ˇ)"
+      },
+      {
+        "id": "ง",
+        "text": "เสียง 4 (ˋ)"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-tone-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.pinyin.tones",
+    "type": "mcq",
+    "prompt": "“热” อ่านว่า rè เป็นเสียงวรรณยุกต์ที่เท่าใด",
+    "explanation": "rè: เครื่องหมาย ˋ เสียงตก จึงเป็นเสียง 4",
+    "hint": "ดูเครื่องหมายบนสระ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "พินอิน"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสียง 1 (ˉ)"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง 2 (ˊ)"
+      },
+      {
+        "id": "ค",
+        "text": "เสียง 3 (ˇ)"
+      },
+      {
+        "id": "ง",
+        "text": "เสียง 4 (ˋ)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-tone-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.pinyin.tones",
+    "type": "mcq",
+    "prompt": "“喝” อ่านว่า hē เป็นเสียงวรรณยุกต์ที่เท่าใด",
+    "explanation": "hē: เครื่องหมาย ˉ เสียงสูงระดับ จึงเป็นเสียง 1",
+    "hint": "ดูเครื่องหมายบนสระ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "พินอิน"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสียง 1 (ˉ)"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง 2 (ˊ)"
+      },
+      {
+        "id": "ค",
+        "text": "เสียง 3 (ˇ)"
+      },
+      {
+        "id": "ง",
+        "text": "เสียง 4 (ˋ)"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-tone-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.pinyin.tones",
+    "type": "mcq",
+    "prompt": "“可” อ่านว่า kě เป็นเสียงวรรณยุกต์ที่เท่าใด",
+    "explanation": "kě: เครื่องหมาย ˇ เสียงลงแล้วขึ้น จึงเป็นเสียง 3",
+    "hint": "ดูเครื่องหมายบนสระ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "พินอิน"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสียง 1 (ˉ)"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง 2 (ˊ)"
+      },
+      {
+        "id": "ค",
+        "text": "เสียง 3 (ˇ)"
+      },
+      {
+        "id": "ง",
+        "text": "เสียง 4 (ˋ)"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-tone-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.pinyin.tones",
+    "type": "mcq",
+    "prompt": "“快” อ่านว่า kuài เป็นเสียงวรรณยุกต์ที่เท่าใด",
+    "explanation": "kuài: เครื่องหมาย ˋ เสียงตก จึงเป็นเสียง 4",
+    "hint": "ดูเครื่องหมายบนสระ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "พินอิน"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสียง 1 (ˉ)"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง 2 (ˊ)"
+      },
+      {
+        "id": "ค",
+        "text": "เสียง 3 (ˇ)"
+      },
+      {
+        "id": "ง",
+        "text": "เสียง 4 (ˋ)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-tone-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.pinyin.tones",
+    "type": "mcq",
+    "prompt": "“糖” อ่านว่า táng เป็นเสียงวรรณยุกต์ที่เท่าใด",
+    "explanation": "táng: เครื่องหมาย ˊ เสียงขึ้น จึงเป็นเสียง 2",
+    "hint": "ดูเครื่องหมายบนสระ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "พินอิน"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสียง 1 (ˉ)"
+      },
+      {
+        "id": "ข",
+        "text": "เสียง 2 (ˊ)"
+      },
+      {
+        "id": "ค",
+        "text": "เสียง 3 (ˇ)"
+      },
+      {
+        "id": "ง",
+        "text": "เสียง 4 (ˋ)"
+      }
+    ],
+    "answer": "ข"
+  }
+]

@@ -1,0 +1,561 @@
+[
+  {
+    "id": "zh-strk-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “水” มีทั้งหมดกี่ขีด",
+    "explanation": "“水” เขียน 4 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "3 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "4 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "5 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "6 ขีด"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-strk-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “瓜” มีทั้งหมดกี่ขีด",
+    "explanation": "“瓜” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "3 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "4 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "5 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "6 ขีด"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-strk-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “吃” มีทั้งหมดกี่ขีด",
+    "explanation": "“吃” เขียน 6 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "3 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "4 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "5 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "6 ขีด"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-strk-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “果” มีทั้งหมดกี่ขีด",
+    "explanation": "“果” เขียน 8 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "8 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "9 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "10 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "11 ขีด"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-strk-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “胡” มีทั้งหมดกี่ขีด",
+    "explanation": "“胡” เขียน 9 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "8 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "9 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "10 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "11 ขีด"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-strk-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “香” มีทั้งหมดกี่ขีด",
+    "explanation": "“香” เขียน 9 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "7 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "8 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "9 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "10 ขีด"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-strk-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “可” มีทั้งหมดกี่ขีด",
+    "explanation": "“可” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "2 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "3 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "4 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "5 ขีด"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-strk-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “乐” มีทั้งหมดกี่ขีด",
+    "explanation": "“乐” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "5 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "6 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "7 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "8 ขีด"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-strk-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “汁” มีทั้งหมดกี่ขีด",
+    "explanation": "“汁” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "4 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "5 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "6 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "7 ขีด"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-strk-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “包” มีทั้งหมดกี่ขีด",
+    "explanation": "“包” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "3 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "4 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "5 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "6 ขีด"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-strk-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “快” มีทั้งหมดกี่ขีด",
+    "explanation": "“快” เขียน 7 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "4 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "5 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "6 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "7 ขีด"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-strk-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "mcq",
+    "prompt": "ตัวอักษร “天” มีทั้งหมดกี่ขีด",
+    "explanation": "“天” เขียน 4 ขีด ตามลำดับขีดในใบงาน",
+    "hint": "นับขีดตามลำดับการเขียนทีละขีด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 10,
+      "item": "ลำดับขีด"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "4 ขีด"
+      },
+      {
+        "id": "ข",
+        "text": "5 ขีด"
+      },
+      {
+        "id": "ค",
+        "text": "6 ขีด"
+      },
+      {
+        "id": "ง",
+        "text": "7 ขีด"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-strk-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "ordering",
+    "prompt": "เรียงลำดับขีดของตัวอักษร “水” (น้ำ) ให้ถูกต้อง",
+    "explanation": "水 เขียน 4 ขีด: ขีดตั้งตวัดขอตรงกลางก่อน → ขีดนอนหักเฉียงด้านซ้าย → ขีดเฉียงซ้าย → ขีดเฉียงขวา",
+    "hint": "เริ่มจากขีดตรงกลางก่อน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ข้อ 20"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-03",
+    "verification": "verified",
+    "publication": "draft",
+    "items": [
+      {
+        "id": "s1",
+        "text": "亅 ขีดตั้งตวัดขอ (竖钩)"
+      },
+      {
+        "id": "s2",
+        "text": "㇇ ขีดนอนหักเฉียง (横撇)"
+      },
+      {
+        "id": "s3",
+        "text": "ノ ขีดเฉียงซ้าย (撇)"
+      },
+      {
+        "id": "s4",
+        "text": "㇏ ขีดเฉียงขวา (捺)"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4"]
+  },
+  {
+    "id": "zh-strk-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.strokes",
+    "type": "ordering",
+    "prompt": "เรียงลำดับขีดของตัวอักษร “天” (วัน / ฟ้า) ให้ถูกต้อง",
+    "explanation": "天 เขียน 4 ขีด: ขีดนอนบน → ขีดนอนล่าง → ขีดเฉียงซ้าย → ขีดเฉียงขวา",
+    "hint": "บนก่อนล่าง ซ้ายก่อนขวา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 10,
+      "item": "ข้อ 36"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "items": [
+      {
+        "id": "s1",
+        "text": "一 ขีดนอนบน"
+      },
+      {
+        "id": "s2",
+        "text": "一 ขีดนอนล่าง (ยาวกว่า)"
+      },
+      {
+        "id": "s3",
+        "text": "ノ ขีดเฉียงซ้าย"
+      },
+      {
+        "id": "s4",
+        "text": "㇏ ขีดเฉียงขวา"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4"]
+  }
+]
