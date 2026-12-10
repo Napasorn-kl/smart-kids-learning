@@ -33,6 +33,8 @@ jobs:
       - run: npm run build
       - name: Check build output for sensitive data
         run: npm run check:sensitive
+      - name: Sample questions must not ship
+        run: "! grep -rq 'fx-mcq-001' dist"
       - run: npm audit --omit=dev --audit-level=high
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium

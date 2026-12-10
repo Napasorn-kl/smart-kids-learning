@@ -27,6 +27,16 @@ export const routes: RouteObject[] = [
       { path: 'review/:subjectId', element: <ReviewPage /> },
       { path: 'progress', element: <ProgressPage /> },
       { path: 'settings', element: <SettingsPage /> },
+      // Engine playground: only in `--mode playground` builds (E2E); removed from production.
+      ...(import.meta.env.MODE === 'playground'
+        ? [
+            {
+              path: 'dev/questions',
+              lazy: () =>
+                import('@/dev/PlaygroundPage').then((m) => ({ Component: m.PlaygroundPage })),
+            },
+          ]
+        : []),
       { path: '*', element: <NotFoundPage /> },
     ],
   },

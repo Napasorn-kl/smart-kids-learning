@@ -100,9 +100,16 @@ smart-kids-learning/
 
 | ชั้น | หน้าที่ | ไฟล์ |
 |---|---|---|
-| Model | type ของคำถามแต่ละชนิด (discriminated union บน `type`) | `src/types/question.ts`, `src/schemas/question.ts` |
-| Grading (pure) | `grade(question, response) → { status: correct \| incorrect \| partial \| manual, score, maxScore }` | `features/question-engine/grading/*.ts` |
-| Renderer | React component ต่อชนิด รับ `question`, `response`, `onChange`, `mode` (`practice` \| `exam` \| `review`) | `features/question-engine/renderers/*.tsx` |
+| Model | type ของคำถามแต่ละชนิด (discriminated union บน `type`) + response/result | `src/schemas/content.ts`, `features/question-engine/types.ts` |
+| Grading (pure) | `grade(question, response) → { status: correct \| incorrect \| partial \| manual \| unanswered, score, maxScore, parts?, sub? }`, `isAnswered`, `normalizeAnswer`, `correctAnswerText` | `features/question-engine/grading/*.ts` |
+| Order | `displayOrder(q, seed)` (สุ่มตัวเลือก/คอลัมน์ขวา/ชิ้นงานแบบ seeded; ไม่สุ่มเมื่อมี "ถูกทุกข้อ", "ข้อ ก และ ข" หรือ tag `keep-order`; ordering ไม่เริ่มที่ลำดับถูก), `initialResponse` | `features/question-engine/order.ts` |
+| Renderer | `QuestionView` (stateless: `question`, `response`, `onChange`, `seed`, `locked`, `result`) — ไม่ส่ง `result` ระหว่างสอบ = ไม่เฉลย | `features/question-engine/QuestionView.tsx`, `renderers/*.tsx` |
+| Player | `QuestionPlayer` โหมดฝึก: ตอบ → คำใบ้ → ตรวจ (ล็อก, เรียก `onChecked` ครั้งเดียว) → feedback + คำอธิบาย | `features/question-engine/QuestionPlayer.tsx` |
+
+การโต้ตอบ (ไม่ต้องลาก ใช้ได้ทั้งสัมผัส เมาส์ คีย์บอร์ด และ screen reader):
+matching = แตะซ้ายแล้วแตะขวา · ordering = ปุ่ม ↑/↓ · classification = ปุ่มเลือกหมวดต่อชิ้น · fill_blank = ช่องพิมพ์ หรือ dropdown เมื่อมี `wordBank`
+
+Playground `/dev/questions` (ข้อมูลตัวอย่าง `src/dev/fixtures.ts`) มีเฉพาะ `vite build --mode playground` → `dist-playground/` สำหรับ E2E เท่านั้น; CI ตรวจว่าไม่มีใน `dist/`
 
 ชนิดที่รองรับ: `mcq`, `multi_select`, `true_false`, `fill_blank`, `matching`, `picture_matching`, `ordering`, `classification` (drag & drop + แตะเลือก), `reading` (passage + คำถามย่อย), `short_answer` (manual/rubric), `flashcard` (ไม่คิดคะแนน)
 

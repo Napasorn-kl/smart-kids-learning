@@ -13,7 +13,7 @@
 | `npm run check:sensitive` | script | PDF / ข้อมูลส่วนตัว / secrets |
 | `npm run test` | Vitest + RTL + fake-indexeddb | unit + component |
 | `npm run build` | Vite | production build + content filter |
-| `npm run test:e2e` | Playwright (Chromium, WebKit mobile) + axe | ทดสอบบน `vite preview` |
+| `npm run test:e2e` | Playwright (Chromium จำลองโทรศัพท์/แท็บเล็ต/เดสก์ท็อป; WebKit ใน UAT) + axe | build `dist-playground` แล้วทดสอบบน `vite preview` (production :4173, playground :4174) |
 
 ## 2. Unit tests (Vitest)
 

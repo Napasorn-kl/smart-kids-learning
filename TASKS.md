@@ -1,6 +1,6 @@
 # TASKS — Smart Kids Learning
 
-> อัปเดตทุกครั้งที่จบงาน · ปรับปรุงล่าสุด 2026-12-10 (จบ Phase 4)
+> อัปเดตทุกครั้งที่จบงาน · ปรับปรุงล่าสุด 2026-12-10 (จบ Phase 5)
 > Branch ทำงาน: `claude/awesome-sagan-674dj4` · `main` = Production · `develop` = UAT
 
 ## สถานะเฟส
@@ -10,8 +10,8 @@
 | 1 | ตรวจความพร้อมต้นฉบับและวิเคราะห์เอกสาร | ✅ เสร็จ |
 | 2 | Curriculum map + content inventory + content review | ✅ เสร็จ — เจ้าของยืนยันข้อเสนอทั้งหมดแล้ว |
 | 3 | เอกสารสถาปัตยกรรม / ออกแบบ UI / เอกสารโปรเจกต์ | ✅ เสร็จ |
-| 4 | สร้างแอป React + Vite + CI พื้นฐาน | ✅ เสร็จ — ⏸ รออนุมัติก่อนเริ่ม Phase 5 |
-| 5 | Question engine | ⬜ |
+| 4 | สร้างแอป React + Vite + CI พื้นฐาน | ✅ เสร็จ |
+| 5 | Question engine | ✅ เสร็จ — ⏸ รออนุมัติก่อนเริ่ม Phase 6 |
 | 6 | โหมดเรียน / ฝึก / ข้อสอบจำลอง / ผลคะแนน | ⬜ |
 | 7 | ใส่และตรวจเนื้อหา 7 วิชา | ⬜ |
 | 8 | Progress (IndexedDB) + PWA | ⬜ |
@@ -37,14 +37,20 @@
 - [x] Phase 4: unit test 28 ข้อ, E2E 111 ข้อ (โทรศัพท์/แท็บเล็ต/เดสก์ท็อป: deep link, axe, CSP, touch target, ฟอนต์)
 - [x] Phase 4: `.github/workflows/ci.yml`, `.claude/skills/add-content/SKILL.md`
 
-## รอเจ้าของ
-- [ ] อนุมัติ Phase 4 และเริ่ม Phase 5 (question engine)
+- [x] Phase 5: ตัวตรวจคำตอบ (pure) ครบ 9 ชนิด + normalize ภาษาไทย/อังกฤษ/จีน + seeded order
+- [x] Phase 5: renderer ทุกชนิด (สัมผัส/คีย์บอร์ด/screen reader), `QuestionPlayer` (คำใบ้ ตรวจ ล็อก feedback คำอธิบาย)
+- [x] Phase 5: playground `/dev/questions` เฉพาะ build ทดสอบ + ข้อมูลตัวอย่าง 11 ข้อ (ไม่ขึ้น production)
+- [x] Phase 5: unit 81 ข้อ, E2E เพิ่ม 19 ข้อ (ตอบครบทุกชนิด, axe, keyboard, ปุ่ม ≥44px)
 
-## ถัดไป (Phase 5 — Question engine)
-- [ ] Renderer + ตัวตรวจคำตอบทุกประเภท (mcq, multi_select, true_false, fill_blank, matching, ordering, classification, short_answer, reading)
-- [ ] รองรับคีย์บอร์ด/สัมผัส, feedback + คำอธิบาย + hint, ไม่สุ่มลำดับตัวเลือกที่มี "ถูกทุกข้อ"
-- [ ] ข้อมูลตัวอย่าง (fixture) สำหรับทดสอบเท่านั้น — ไม่เข้า production
-- [ ] Unit test ตัวตรวจคำตอบ + E2E ตอบคำถามแต่ละประเภท
+## รอเจ้าของ
+- [ ] อนุมัติ Phase 5 และเริ่ม Phase 6 (โหมดเรียน / ฝึก / ข้อสอบจำลอง / ผลคะแนน)
+
+## ถัดไป (Phase 6 — โหมดใช้งาน)
+- [ ] โหลด bundle เนื้อหาต่อวิชา (lazy) + เลือกคำถามตามหัวข้อ
+- [ ] โหมดฝึก: ทีละข้อ, แถบความคืบหน้า, สรุปผลท้ายชุด
+- [ ] ข้อสอบจำลอง: สุ่ม, ข้าม/ทำเครื่องหมาย, จับเวลา (ไม่บังคับ), ไม่เฉลยจนส่ง, ยืนยันก่อนส่ง
+- [ ] หน้าผลคะแนน + เฉลยรายข้อ, หน้าบทเรียน (block renderer)
+- [ ] เก็บ state ชั่วคราวในหน่วยความจำ (IndexedDB ทำใน Phase 8)
 
 ## งานค้าง/ข้อสังเกต
 - Noto Sans SC มี ~100 ไฟล์ subset (dist ~7 MB) → ทำ subset เฉพาะตัวอักษรที่ใช้ใน Phase 7/8

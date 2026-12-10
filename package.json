@@ -19,7 +19,8 @@
     "check:sensitive": "tsx scripts/check-sensitive.ts",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "npm run build:playground && playwright test",
+    "build:playground": "npm run content:build && vite build --mode playground --outDir dist-playground"
   },
   "dependencies": {
     "@fontsource/noto-sans-sc": "5.3.2",

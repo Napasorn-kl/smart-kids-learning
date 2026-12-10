@@ -5,6 +5,8 @@
 ## [Unreleased]
 
 ### Added
+- Phase 5: question engine — ตัวตรวจคำตอบ 9 ชนิด (mcq, multi_select, true_false, fill_blank, matching/picture_matching, ordering, classification, short_answer, reading), normalize คำตอบ, seeded order (ไม่สุ่มตัวเลือก "ถูกทุกข้อ"), renderer + `QuestionPlayer` (คำใบ้, ตรวจครั้งเดียวแล้วล็อก, feedback + คำอธิบาย)
+- Phase 5: playground ทดสอบ (`--mode playground`) + ข้อมูลตัวอย่าง ไม่รวมใน production
 - Phase 4: แอป React 19 + Vite 8 + TypeScript 6 + Tailwind 4 พร้อมหน้าเปล่าทุก route, layout มือถือ/แท็บเล็ต/เดสก์ท็อป, design tokens, ฟอนต์ไทย/อังกฤษ/จีนแบบ self-host
 - Phase 4: Zod schema เนื้อหา, `validate:content`, `build-content` (ส่งเฉพาะข้อ verified+approved), `check:sensitive`
 - Phase 4: security headers/CSP สำหรับ Cloudflare Pages, SPA fallback

@@ -31,3 +31,4 @@ Thumbs.db
 
 # Generated content bundles (built from content/ by scripts/build-content.ts)
 src/generated/
+dist-playground/
