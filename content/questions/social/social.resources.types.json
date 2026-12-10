@@ -62,39 +62,75 @@
     "items": [
       {
         "id": "i1",
-        "text": "อากาศ (ลม)"
+        "text": "อากาศ (ลม)",
+        "media": {
+          "src": "/illustrations/icons/wind.svg",
+          "alt": "ภาพลมพัด"
+        }
       },
       {
         "id": "i2",
-        "text": "แสงแดด"
+        "text": "แสงแดด",
+        "media": {
+          "src": "/illustrations/icons/sun.svg",
+          "alt": "ภาพดวงอาทิตย์"
+        }
       },
       {
         "id": "i3",
-        "text": "น้ำ (ในวัฏจักร)"
+        "text": "น้ำ (ในวัฏจักร)",
+        "media": {
+          "src": "/illustrations/icons/water-cycle.svg",
+          "alt": "ภาพเมฆ ฝน และน้ำ"
+        }
       },
       {
         "id": "i4",
-        "text": "น้ำมัน"
+        "text": "น้ำมัน",
+        "media": {
+          "src": "/illustrations/icons/oil-barrel.svg",
+          "alt": "ภาพถังน้ำมัน"
+        }
       },
       {
         "id": "i5",
-        "text": "แร่ธาตุ"
+        "text": "แร่ธาตุ",
+        "media": {
+          "src": "/illustrations/icons/minerals.svg",
+          "alt": "ภาพก้อนแร่"
+        }
       },
       {
         "id": "i6",
-        "text": "ถ่านหิน"
+        "text": "ถ่านหิน",
+        "media": {
+          "src": "/illustrations/icons/coal.svg",
+          "alt": "ภาพก้อนถ่านหิน"
+        }
       },
       {
         "id": "i7",
-        "text": "ดิน"
+        "text": "ดิน",
+        "media": {
+          "src": "/illustrations/icons/soil.svg",
+          "alt": "ภาพดินกับต้นอ่อน"
+        }
       },
       {
         "id": "i8",
-        "text": "ป่าไม้"
+        "text": "ป่าไม้",
+        "media": {
+          "src": "/illustrations/icons/forest.svg",
+          "alt": "ภาพต้นไม้ในป่า"
+        }
       },
       {
         "id": "i9",
-        "text": "สัตว์ป่า"
+        "text": "สัตว์ป่า",
+        "media": {
+          "src": "/illustrations/icons/wild-animal.svg",
+          "alt": "ภาพเสือ"
+        }
       }
     ],
     "answer": {

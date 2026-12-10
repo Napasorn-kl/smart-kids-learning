@@ -43,43 +43,83 @@
     "items": [
       {
         "id": "i1",
-        "text": "เนื้อไก่"
+        "text": "เนื้อไก่",
+        "media": {
+          "src": "/illustrations/icons/chicken.svg",
+          "alt": "ภาพน่องไก่"
+        }
       },
       {
         "id": "i2",
-        "text": "เต้าหู้"
+        "text": "เต้าหู้",
+        "media": {
+          "src": "/illustrations/icons/tofu.svg",
+          "alt": "ภาพเต้าหู้"
+        }
       },
       {
         "id": "i3",
-        "text": "ข้าวเหนียว"
+        "text": "ข้าวเหนียว",
+        "media": {
+          "src": "/illustrations/icons/sticky-rice.svg",
+          "alt": "ภาพกระติบข้าวเหนียว"
+        }
       },
       {
         "id": "i4",
-        "text": "ขนมปัง"
+        "text": "ขนมปัง",
+        "media": {
+          "src": "/illustrations/icons/bread.svg",
+          "alt": "ภาพขนมปังแผ่น"
+        }
       },
       {
         "id": "i5",
-        "text": "ผักบุ้ง"
+        "text": "ผักบุ้ง",
+        "media": {
+          "src": "/illustrations/icons/morning-glory.svg",
+          "alt": "ภาพผักใบเขียว"
+        }
       },
       {
         "id": "i6",
-        "text": "แตงกวา"
+        "text": "แตงกวา",
+        "media": {
+          "src": "/illustrations/icons/cucumber.svg",
+          "alt": "ภาพแตงกวา"
+        }
       },
       {
         "id": "i7",
-        "text": "มะม่วง"
+        "text": "มะม่วง",
+        "media": {
+          "src": "/illustrations/icons/mango.svg",
+          "alt": "ภาพมะม่วง"
+        }
       },
       {
         "id": "i8",
-        "text": "ส้ม"
+        "text": "ส้ม",
+        "media": {
+          "src": "/illustrations/icons/orange.svg",
+          "alt": "ภาพส้ม"
+        }
       },
       {
         "id": "i9",
-        "text": "น้ำมันงา"
+        "text": "น้ำมันงา",
+        "media": {
+          "src": "/illustrations/icons/sesame-oil.svg",
+          "alt": "ภาพขวดน้ำมันงา"
+        }
       },
       {
         "id": "i10",
-        "text": "น้ำมันพืช"
+        "text": "น้ำมันพืช",
+        "media": {
+          "src": "/illustrations/icons/veg-oil.svg",
+          "alt": "ภาพขวดน้ำมันพืช"
+        }
       }
     ],
     "answer": {
@@ -139,39 +179,75 @@
     "items": [
       {
         "id": "i1",
-        "text": "เนื้อวัว"
+        "text": "เนื้อวัว",
+        "media": {
+          "src": "/illustrations/icons/beef.svg",
+          "alt": "ภาพเนื้อวัว"
+        }
       },
       {
         "id": "i2",
-        "text": "นม"
+        "text": "นม",
+        "media": {
+          "src": "/illustrations/icons/milk.svg",
+          "alt": "ภาพกล่องนม"
+        }
       },
       {
         "id": "i3",
-        "text": "เผือก"
+        "text": "เผือก",
+        "media": {
+          "src": "/illustrations/icons/taro.svg",
+          "alt": "ภาพหัวเผือก"
+        }
       },
       {
         "id": "i4",
-        "text": "ข้าวเจ้า"
+        "text": "ข้าวเจ้า",
+        "media": {
+          "src": "/illustrations/icons/rice.svg",
+          "alt": "ภาพชามข้าวสวย"
+        }
       },
       {
         "id": "i5",
-        "text": "คะน้า"
+        "text": "คะน้า",
+        "media": {
+          "src": "/illustrations/icons/kale.svg",
+          "alt": "ภาพผักคะน้า"
+        }
       },
       {
         "id": "i6",
-        "text": "มะเขือเทศ"
+        "text": "มะเขือเทศ",
+        "media": {
+          "src": "/illustrations/icons/tomato.svg",
+          "alt": "ภาพมะเขือเทศ"
+        }
       },
       {
         "id": "i7",
-        "text": "แตงโม"
+        "text": "แตงโม",
+        "media": {
+          "src": "/illustrations/icons/watermelon.svg",
+          "alt": "ภาพแตงโม"
+        }
       },
       {
         "id": "i8",
-        "text": "กล้วย"
+        "text": "กล้วย",
+        "media": {
+          "src": "/illustrations/icons/banana.svg",
+          "alt": "ภาพกล้วย"
+        }
       },
       {
         "id": "i9",
-        "text": "น้ำมันปลา"
+        "text": "น้ำมันปลา",
+        "media": {
+          "src": "/illustrations/icons/fish-oil.svg",
+          "alt": "ภาพขวดน้ำมันปลา"
+        }
       }
     ],
     "answer": {

@@ -26,7 +26,7 @@ test.describe('production build', () => {
     };
     for (const [subject, n] of Object.entries(counts)) {
       await page.goto(`/practice/${subject}/all`);
-      await expect(page.getByText(/มีแบบฝึกทั้งหมด/)).toContainText(String(n));
+      await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText(String(n));
     }
     await page.goto('/review/thai');
     await expect(page.getByText('ยังไม่มีข้อที่ตอบผิดเลย เก่งจัง!')).toBeVisible();
@@ -37,7 +37,7 @@ test.describe('production build', () => {
 
   test('approved science content is published: practice, exam and lesson', async ({ page }) => {
     await page.goto('/practice/science/all');
-    await expect(page.getByText(/มีแบบฝึกทั้งหมด/)).toContainText('80');
+    await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('80');
     await page.goto('/exam/science');
     await expect(page.getByText('ข้อสอบจำลองจะสุ่มข้อจากทุกหัวข้อของวิชานี้')).toBeVisible();
     await page.goto('/learn/science/science.air');
@@ -50,12 +50,29 @@ test.describe('production build', () => {
 });
 
 test.describe('playground build (sample questions)', () => {
+  test('kid flow: subject page → "ทบทวนวันนี้" starts at once; setup shows big presets', async ({
+    page,
+  }) => {
+    await page.goto(`${PLAY}/subjects/science`);
+    await expect(page.getByRole('link', { name: /ขั้นที่ 1.*อ่านสรุป/ })).toBeVisible();
+    expect(await axe(page)).toEqual([]);
+    await page.getByRole('link', { name: /ทบทวนวันนี้/ }).click();
+    await expect(page.getByText('ข้อ 1/7')).toBeVisible();
+    await page.goto(`${PLAY}/practice/science/all`);
+    for (const name of [/ทบทวนวันนี้/, /อุ่นเครื่อง/, /ฝึกปกติ/])
+      await expect(page.getByRole('button', { name })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'เริ่มฝึก' })).toBeHidden();
+    await page.getByText(/เลือกเอง/).click();
+    await expect(page.getByRole('button', { name: 'เริ่มฝึก' })).toBeVisible();
+    expect(await axe(page)).toEqual([]);
+  });
+
   test('practice: answer all (one wrong, one skipped) → results → review → fix the wrong one', async ({
     page,
   }) => {
     await page.goto(`${PLAY}/practice/science/all`);
-    await expect(page.getByText(/มีแบบฝึกทั้งหมด/)).toBeVisible();
-    await page.getByRole('button', { name: 'เริ่มฝึก' }).click();
+    await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toBeVisible();
+    await page.getByRole('button', { name: /ฝึกปกติ/ }).click();
 
     let wrongDone = false;
     let skipped = false;
@@ -181,7 +198,7 @@ test.describe('playground build (sample questions)', () => {
       page.screenshot({ path: `test-results/screenshots/${info.project.name}-mode-${n}.png` });
     await page.goto(`${PLAY}/practice/science/all`);
     await shot('practice-setup');
-    await page.getByRole('button', { name: 'เริ่มฝึก' }).click();
+    await page.getByRole('button', { name: /ฝึกปกติ/ }).click();
     await currentId(page);
     await shot('practice-question');
     await page.goto(`${PLAY}/exam/science`);

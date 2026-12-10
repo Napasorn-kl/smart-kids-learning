@@ -23,27 +23,47 @@
       {
         "id": "l1",
         "text": "parents",
-        "lang": "en"
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/parents.svg",
+          "alt": "ภาพพ่อแม่กับลูก"
+        }
       },
       {
         "id": "l2",
         "text": "vegetable",
-        "lang": "en"
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/vegetables.svg",
+          "alt": "ภาพผัก (แครอท บรอกโคลี)"
+        }
       },
       {
         "id": "l3",
         "text": "animals",
-        "lang": "en"
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/animals.svg",
+          "alt": "ภาพแมวและสุนัข"
+        }
       },
       {
         "id": "l4",
         "text": "travel",
-        "lang": "en"
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/travel.svg",
+          "alt": "ภาพกระเป๋าเดินทางกับเครื่องบิน"
+        }
       },
       {
         "id": "l5",
         "text": "amazing",
-        "lang": "en"
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/amazing.svg",
+          "alt": "ภาพดาวยิ้มตกใจ"
+        }
       }
     ],
     "right": [

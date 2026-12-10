@@ -73,7 +73,7 @@ test('service worker is scoped to the sub-path and works offline', async ({ page
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
   await context.setOffline(true);
   await page.goto(`${BASE}practice/thai/all`);
-  await expect(page.getByText(/มีแบบฝึกทั้งหมด/)).toContainText('143');
+  await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('143');
   await page.goto(`${BASE}subjects/history`);
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   await context.setOffline(false);

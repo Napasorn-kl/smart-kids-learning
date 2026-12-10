@@ -83,8 +83,10 @@ describe('QuestionPlayer', () => {
 
   it('fill_blank word bank shows the right answer when wrong', async () => {
     const { user, onChecked, check } = setup(fx('fx-fill-002'));
-    await user.selectOptions(screen.getByRole('combobox', { name: 'ช่องว่างที่ 1' }), 'a');
-    await user.selectOptions(screen.getByRole('combobox', { name: 'ช่องว่างที่ 2' }), 'a');
+    const bank = (n: number) => within(screen.getByRole('radiogroup', { name: `ช่องว่างที่ ${n}` }));
+    await user.click(bank(1).getByRole('radio', { name: 'a' }));
+    await user.click(bank(2).getByRole('radio', { name: 'a' }));
+    expect(bank(1).getByRole('radio', { name: 'a' })).toBeChecked();
     await check();
     expect(onChecked.mock.calls[0]![0].result.parts).toEqual({ 1: false, 2: true });
     expect(screen.getByText('(an)')).toBeInTheDocument();

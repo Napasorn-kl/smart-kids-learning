@@ -31,31 +31,59 @@
     "items": [
       {
         "id": "i1",
-        "text": "เรือใบแล่นในทะเล"
+        "text": "เรือใบแล่นในทะเล",
+        "media": {
+          "src": "/illustrations/icons/sailboat.svg",
+          "alt": "ภาพเรือใบ"
+        }
       },
       {
         "id": "i2",
-        "text": "ตากผ้าให้แห้ง"
+        "text": "ตากผ้าให้แห้ง",
+        "media": {
+          "src": "/illustrations/icons/clothesline.svg",
+          "alt": "ภาพราวตากผ้า"
+        }
       },
       {
         "id": "i3",
-        "text": "กังหันลมผลิตไฟฟ้า"
+        "text": "กังหันลมผลิตไฟฟ้า",
+        "media": {
+          "src": "/illustrations/icons/wind-turbine.svg",
+          "alt": "ภาพกังหันลมผลิตไฟฟ้า"
+        }
       },
       {
         "id": "i4",
-        "text": "กังหันลมวิดน้ำ"
+        "text": "กังหันลมวิดน้ำ",
+        "media": {
+          "src": "/illustrations/icons/windmill-pump.svg",
+          "alt": "ภาพกังหันลมวิดน้ำ"
+        }
       },
       {
         "id": "i5",
-        "text": "เด็กเล่นกังหันกระดาษ"
+        "text": "เด็กเล่นกังหันกระดาษ",
+        "media": {
+          "src": "/illustrations/icons/pinwheel.svg",
+          "alt": "ภาพกังหันกระดาษ"
+        }
       },
       {
         "id": "i6",
-        "text": "ควันลอยออกจากปล่องโรงงาน"
+        "text": "ควันลอยออกจากปล่องโรงงาน",
+        "media": {
+          "src": "/illustrations/icons/factory-smoke.svg",
+          "alt": "ภาพโรงงานมีควันออกจากปล่อง"
+        }
       },
       {
         "id": "i7",
-        "text": "รถยนต์แล่นบนถนน"
+        "text": "รถยนต์แล่นบนถนน",
+        "media": {
+          "src": "/illustrations/icons/car.svg",
+          "alt": "ภาพรถยนต์"
+        }
       }
     ],
     "answer": {

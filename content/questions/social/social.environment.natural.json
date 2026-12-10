@@ -31,43 +31,83 @@
     "items": [
       {
         "id": "i1",
-        "text": "ท้องฟ้า"
+        "text": "ท้องฟ้า",
+        "media": {
+          "src": "/illustrations/icons/sky.svg",
+          "alt": "ภาพท้องฟ้ามีเมฆและดวงอาทิตย์"
+        }
       },
       {
         "id": "i2",
-        "text": "แม่น้ำ"
+        "text": "แม่น้ำ",
+        "media": {
+          "src": "/illustrations/icons/river.svg",
+          "alt": "ภาพแม่น้ำไหลผ่านภูเขา"
+        }
       },
       {
         "id": "i3",
-        "text": "ป่าไม้"
+        "text": "ป่าไม้",
+        "media": {
+          "src": "/illustrations/icons/forest.svg",
+          "alt": "ภาพต้นไม้ในป่า"
+        }
       },
       {
         "id": "i4",
-        "text": "สัตว์ป่า"
+        "text": "สัตว์ป่า",
+        "media": {
+          "src": "/illustrations/icons/wild-animal.svg",
+          "alt": "ภาพเสือ"
+        }
       },
       {
         "id": "i5",
-        "text": "อากาศ"
+        "text": "อากาศ",
+        "media": {
+          "src": "/illustrations/icons/wind.svg",
+          "alt": "ภาพลมพัด"
+        }
       },
       {
         "id": "i6",
-        "text": "ถนน"
+        "text": "ถนน",
+        "media": {
+          "src": "/illustrations/icons/road.svg",
+          "alt": "ภาพถนน"
+        }
       },
       {
         "id": "i7",
-        "text": "เขื่อน"
+        "text": "เขื่อน",
+        "media": {
+          "src": "/illustrations/icons/dam.svg",
+          "alt": "ภาพเขื่อนกั้นน้ำ"
+        }
       },
       {
         "id": "i8",
-        "text": "ตลาด"
+        "text": "ตลาด",
+        "media": {
+          "src": "/illustrations/icons/market.svg",
+          "alt": "ภาพร้านค้าในตลาด"
+        }
       },
       {
         "id": "i9",
-        "text": "รถยนต์"
+        "text": "รถยนต์",
+        "media": {
+          "src": "/illustrations/icons/car.svg",
+          "alt": "ภาพรถยนต์"
+        }
       },
       {
         "id": "i10",
-        "text": "สะพาน"
+        "text": "สะพาน",
+        "media": {
+          "src": "/illustrations/icons/bridge.svg",
+          "alt": "ภาพสะพานข้ามน้ำ"
+        }
       }
     ],
     "answer": {

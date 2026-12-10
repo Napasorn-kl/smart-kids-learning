@@ -5,6 +5,7 @@ import {
   curriculumOrder,
   filterQuestions,
   selectQuestions,
+  smartSelect,
 } from '@/features/content/select';
 import { createExam, examProgress, submitExam } from '@/features/exam/exam';
 import { formatClock } from '@/features/exam/format';
@@ -36,6 +37,26 @@ describe('select', () => {
     expect(a).toHaveLength(3);
     expect(new Set(a.map((q) => q.id)).size).toBe(3);
     expect(selectQuestions(science, sci, { topicId: 'all', count: 3, seed: 's' })).toEqual(a);
+  });
+  it('smartSelect: wrong-before first (up to half), then easy → hard, no duplicates', () => {
+    const levels = ['challenging', 'medium', 'easy'] as const;
+    const pool = sci.map((q, i) => ({ ...q, difficulty: levels[i % 3]! }));
+    const wrongIds = new Set(pool.slice(0, 5).map((q) => q.id));
+    const set = smartSelect(science, pool, { wrongIds, count: 4, seed: 'x' });
+    expect(set).toHaveLength(4);
+    expect(new Set(set.map((q) => q.id)).size).toBe(4);
+    expect(set.filter((q) => wrongIds.has(q.id))).toHaveLength(2);
+    const rank = { easy: 0, medium: 1, challenging: 2 };
+    const ranks = set.map((q) => rank[q.difficulty]);
+    expect([...ranks].sort()).toEqual(ranks);
+    expect(smartSelect(science, pool, { wrongIds, count: 4, seed: 'x' })).toEqual(set);
+    // Few new questions left → wrong ones fill the rest.
+    const all = smartSelect(science, pool, { wrongIds, count: pool.length, seed: 'y' });
+    expect(all).toHaveLength(pool.length);
+    // No mistakes yet → a normal easy → hard set.
+    expect(smartSelect(science, pool, { wrongIds: new Set(), count: 3, seed: 'z' })).toHaveLength(
+      3,
+    );
   });
   it('countChoices offers steps below total plus "all"', () => {
     expect(countChoices(7)).toEqual([7]);

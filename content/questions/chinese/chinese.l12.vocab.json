@@ -463,19 +463,35 @@
     "left": [
       {
         "id": "l1",
-        "text": "แตงกวา"
+        "text": "แตงกวา",
+        "media": {
+          "src": "/illustrations/icons/cucumber.svg",
+          "alt": "ภาพแตงกวา"
+        }
       },
       {
         "id": "l2",
-        "text": "ทุกวัน"
+        "text": "ทุกวัน",
+        "media": {
+          "src": "/illustrations/icons/everyday.svg",
+          "alt": "ภาพปฏิทิน"
+        }
       },
       {
         "id": "l3",
-        "text": "ผัก"
+        "text": "ผัก",
+        "media": {
+          "src": "/illustrations/icons/vegetables.svg",
+          "alt": "ภาพผัก (แครอท บรอกโคลี)"
+        }
       },
       {
         "id": "l4",
-        "text": "ผลไม้"
+        "text": "ผลไม้",
+        "media": {
+          "src": "/illustrations/icons/fruits.svg",
+          "alt": "ภาพผลไม้หลายชนิด"
+        }
       }
     ],
     "right": [
@@ -530,19 +546,35 @@
     "left": [
       {
         "id": "l1",
-        "text": "กล้วยหอม"
+        "text": "กล้วยหอม",
+        "media": {
+          "src": "/illustrations/icons/banana.svg",
+          "alt": "ภาพกล้วย"
+        }
       },
       {
         "id": "l2",
-        "text": "แครอท"
+        "text": "แครอท",
+        "media": {
+          "src": "/illustrations/icons/carrot.svg",
+          "alt": "ภาพแครอท"
+        }
       },
       {
         "id": "l3",
-        "text": "แอปเปิล"
+        "text": "แอปเปิล",
+        "media": {
+          "src": "/illustrations/icons/apple.svg",
+          "alt": "ภาพแอปเปิล"
+        }
       },
       {
         "id": "l4",
-        "text": "กิน"
+        "text": "กิน",
+        "media": {
+          "src": "/illustrations/icons/eat.svg",
+          "alt": "ภาพชามข้าวกับช้อน"
+        }
       }
     ],
     "right": [
@@ -597,19 +629,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ผลไม้"
+        "text": "ผลไม้",
+        "media": {
+          "src": "/illustrations/icons/fruits.svg",
+          "alt": "ภาพผลไม้หลายชนิด"
+        }
       },
       {
         "id": "ข",
-        "text": "แอปเปิล"
+        "text": "แอปเปิล",
+        "media": {
+          "src": "/illustrations/icons/apple.svg",
+          "alt": "ภาพแอปเปิล"
+        }
       },
       {
         "id": "ค",
-        "text": "กล้วยหอม"
+        "text": "กล้วยหอม",
+        "media": {
+          "src": "/illustrations/icons/banana.svg",
+          "alt": "ภาพกล้วย"
+        }
       },
       {
         "id": "ง",
-        "text": "กิน"
+        "text": "กิน",
+        "media": {
+          "src": "/illustrations/icons/eat.svg",
+          "alt": "ภาพชามข้าวกับช้อน"
+        }
       }
     ],
     "answer": "ง"
@@ -637,19 +685,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ผัก"
+        "text": "ผัก",
+        "media": {
+          "src": "/illustrations/icons/vegetables.svg",
+          "alt": "ภาพผัก (แครอท บรอกโคลี)"
+        }
       },
       {
         "id": "ข",
-        "text": "แตงกวา"
+        "text": "แตงกวา",
+        "media": {
+          "src": "/illustrations/icons/cucumber.svg",
+          "alt": "ภาพแตงกวา"
+        }
       },
       {
         "id": "ค",
-        "text": "น้ำ"
+        "text": "น้ำ",
+        "media": {
+          "src": "/illustrations/icons/water.svg",
+          "alt": "ภาพหยดน้ำ"
+        }
       },
       {
         "id": "ง",
-        "text": "กล้วยหอม"
+        "text": "กล้วยหอม",
+        "media": {
+          "src": "/illustrations/icons/banana.svg",
+          "alt": "ภาพกล้วย"
+        }
       }
     ],
     "answer": "ค"
@@ -677,19 +741,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "กิน"
+        "text": "กิน",
+        "media": {
+          "src": "/illustrations/icons/eat.svg",
+          "alt": "ภาพชามข้าวกับช้อน"
+        }
       },
       {
         "id": "ข",
-        "text": "ทุกวัน"
+        "text": "ทุกวัน",
+        "media": {
+          "src": "/illustrations/icons/everyday.svg",
+          "alt": "ภาพปฏิทิน"
+        }
       },
       {
         "id": "ค",
-        "text": "แตงกวา"
+        "text": "แตงกวา",
+        "media": {
+          "src": "/illustrations/icons/cucumber.svg",
+          "alt": "ภาพแตงกวา"
+        }
       },
       {
         "id": "ง",
-        "text": "แครอท"
+        "text": "แครอท",
+        "media": {
+          "src": "/illustrations/icons/carrot.svg",
+          "alt": "ภาพแครอท"
+        }
       }
     ],
     "answer": "ข"
@@ -717,19 +797,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ผลไม้"
+        "text": "ผลไม้",
+        "media": {
+          "src": "/illustrations/icons/fruits.svg",
+          "alt": "ภาพผลไม้หลายชนิด"
+        }
       },
       {
         "id": "ข",
-        "text": "กิน"
+        "text": "กิน",
+        "media": {
+          "src": "/illustrations/icons/eat.svg",
+          "alt": "ภาพชามข้าวกับช้อน"
+        }
       },
       {
         "id": "ค",
-        "text": "น้ำ"
+        "text": "น้ำ",
+        "media": {
+          "src": "/illustrations/icons/water.svg",
+          "alt": "ภาพหยดน้ำ"
+        }
       },
       {
         "id": "ง",
-        "text": "ทุกวัน"
+        "text": "ทุกวัน",
+        "media": {
+          "src": "/illustrations/icons/everyday.svg",
+          "alt": "ภาพปฏิทิน"
+        }
       }
     ],
     "answer": "ก"
@@ -757,19 +853,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ทุกวัน"
+        "text": "ทุกวัน",
+        "media": {
+          "src": "/illustrations/icons/everyday.svg",
+          "alt": "ภาพปฏิทิน"
+        }
       },
       {
         "id": "ข",
-        "text": "ผลไม้"
+        "text": "ผลไม้",
+        "media": {
+          "src": "/illustrations/icons/fruits.svg",
+          "alt": "ภาพผลไม้หลายชนิด"
+        }
       },
       {
         "id": "ค",
-        "text": "กล้วยหอม"
+        "text": "กล้วยหอม",
+        "media": {
+          "src": "/illustrations/icons/banana.svg",
+          "alt": "ภาพกล้วย"
+        }
       },
       {
         "id": "ง",
-        "text": "แอปเปิล"
+        "text": "แอปเปิล",
+        "media": {
+          "src": "/illustrations/icons/apple.svg",
+          "alt": "ภาพแอปเปิล"
+        }
       }
     ],
     "answer": "ง"
@@ -797,19 +909,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ผัก"
+        "text": "ผัก",
+        "media": {
+          "src": "/illustrations/icons/vegetables.svg",
+          "alt": "ภาพผัก (แครอท บรอกโคลี)"
+        }
       },
       {
         "id": "ข",
-        "text": "แตงกวา"
+        "text": "แตงกวา",
+        "media": {
+          "src": "/illustrations/icons/cucumber.svg",
+          "alt": "ภาพแตงกวา"
+        }
       },
       {
         "id": "ค",
-        "text": "กล้วยหอม"
+        "text": "กล้วยหอม",
+        "media": {
+          "src": "/illustrations/icons/banana.svg",
+          "alt": "ภาพกล้วย"
+        }
       },
       {
         "id": "ง",
-        "text": "แอปเปิล"
+        "text": "แอปเปิล",
+        "media": {
+          "src": "/illustrations/icons/apple.svg",
+          "alt": "ภาพแอปเปิล"
+        }
       }
     ],
     "answer": "ค"
@@ -837,19 +965,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "กิน"
+        "text": "กิน",
+        "media": {
+          "src": "/illustrations/icons/eat.svg",
+          "alt": "ภาพชามข้าวกับช้อน"
+        }
       },
       {
         "id": "ข",
-        "text": "ผัก"
+        "text": "ผัก",
+        "media": {
+          "src": "/illustrations/icons/vegetables.svg",
+          "alt": "ภาพผัก (แครอท บรอกโคลี)"
+        }
       },
       {
         "id": "ค",
-        "text": "แตงกวา"
+        "text": "แตงกวา",
+        "media": {
+          "src": "/illustrations/icons/cucumber.svg",
+          "alt": "ภาพแตงกวา"
+        }
       },
       {
         "id": "ง",
-        "text": "แครอท"
+        "text": "แครอท",
+        "media": {
+          "src": "/illustrations/icons/carrot.svg",
+          "alt": "ภาพแครอท"
+        }
       }
     ],
     "answer": "ข"
@@ -877,19 +1021,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "แตงกวา"
+        "text": "แตงกวา",
+        "media": {
+          "src": "/illustrations/icons/cucumber.svg",
+          "alt": "ภาพแตงกวา"
+        }
       },
       {
         "id": "ข",
-        "text": "กิน"
+        "text": "กิน",
+        "media": {
+          "src": "/illustrations/icons/eat.svg",
+          "alt": "ภาพชามข้าวกับช้อน"
+        }
       },
       {
         "id": "ค",
-        "text": "น้ำ"
+        "text": "น้ำ",
+        "media": {
+          "src": "/illustrations/icons/water.svg",
+          "alt": "ภาพหยดน้ำ"
+        }
       },
       {
         "id": "ง",
-        "text": "ทุกวัน"
+        "text": "ทุกวัน",
+        "media": {
+          "src": "/illustrations/icons/everyday.svg",
+          "alt": "ภาพปฏิทิน"
+        }
       }
     ],
     "answer": "ก"
@@ -917,19 +1077,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ทุกวัน"
+        "text": "ทุกวัน",
+        "media": {
+          "src": "/illustrations/icons/everyday.svg",
+          "alt": "ภาพปฏิทิน"
+        }
       },
       {
         "id": "ข",
-        "text": "ผลไม้"
+        "text": "ผลไม้",
+        "media": {
+          "src": "/illustrations/icons/fruits.svg",
+          "alt": "ภาพผลไม้หลายชนิด"
+        }
       },
       {
         "id": "ค",
-        "text": "แอปเปิล"
+        "text": "แอปเปิล",
+        "media": {
+          "src": "/illustrations/icons/apple.svg",
+          "alt": "ภาพแอปเปิล"
+        }
       },
       {
         "id": "ง",
-        "text": "แครอท"
+        "text": "แครอท",
+        "media": {
+          "src": "/illustrations/icons/carrot.svg",
+          "alt": "ภาพแครอท"
+        }
       }
     ],
     "answer": "ง"

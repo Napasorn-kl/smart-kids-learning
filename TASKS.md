@@ -1,6 +1,6 @@
 # TASKS — Smart Kids Learning
 
-> อัปเดตทุกครั้งที่จบงาน · ปรับปรุงล่าสุด 2026-12-10 (Phase 11)
+> อัปเดตทุกครั้งที่จบงาน · ปรับปรุงล่าสุด 2026-12-10 (Phase 11 — UX สำหรับเด็ก)
 > Branch ทำงาน: `claude/awesome-sagan-674dj4` · `main` = Production · `develop` = UAT
 
 ## สถานะเฟส
@@ -16,8 +16,8 @@
 | 7 | ใส่และตรวจเนื้อหา 7 วิชา | ✅ ครบ 7 วิชา อนุมัติแล้ว (689 ข้อ) |
 | 8 | Progress (IndexedDB) + PWA | ✅ เสร็จ |
 | 9 | ตรวจคุณภาพ / ความปลอดภัย / เนื้อหา | ✅ เสร็จ |
-| 10 | GitHub CI + Pull Request | ✅ เปิด PR → `develop` แล้ว · รอเจ้าของ review และ merge |
-| 11 | UAT บน GitHub Pages (เดิม Cloudflare Pages) | 🔄 เช็กลิสต์ `docs/UAT.md` + deploy GitHub Pages พร้อม · รอเจ้าของ merge PR #1, เปิด Pages และทดสอบบนเครื่องจริง |
+| 10 | GitHub CI + Pull Request | ✅ PR #1, #2 merge เข้า `develop` แล้ว |
+| 11 | UAT บน GitHub Pages (เดิม Cloudflare Pages) | 🔄 GitHub Pages ใช้งานได้ · ปรับ UX สำหรับเด็ก + ภาพในคำตอบแล้ว · รอเจ้าของทดสอบบนเครื่องจริงตาม `docs/UAT.md` |
 | 12 | Production release | ⬜ |
 
 ## เสร็จแล้ว
@@ -88,11 +88,15 @@
 - [x] Phase 10: เปิด PR `claude/awesome-sagan-674dj4` → `develop`
 - [x] Phase 11: เช็กลิสต์ UAT บนเครื่องจริง (`docs/UAT.md`)
 - [x] Phase 11: เปลี่ยน hosting เป็น GitHub Pages ตามที่เจ้าของเลือก — base path `/smart-kids-learning/`, CSP `<meta>`, `404.html`, workflow `pages.yml`, E2E จำลอง GitHub Pages
-- [ ] Phase 11 (เจ้าของ): ตั้ง branch protection (DEPLOYMENT §2.1) · merge PR #1 เข้า `develop` · เปิด GitHub Pages (DEPLOYMENT §3)
+- [x] Phase 11 (เจ้าของ): merge PR #1 และ PR #2 เข้า `develop` · เปิด GitHub Pages แล้ว (https://napasorn-kl.github.io/smart-kids-learning/)
+- [ ] (ไม่บังคับ) ตั้ง branch protection (DEPLOYMENT §2.1)
 - [ ] หลัง UAT ผ่าน: เปลี่ยน `pages.yml` ให้ deploy จาก `main` + PR `develop` → `main`
 - [x] Phase 11: ภาพประกอบบทเรียน 18 ภาพ (SVG วาดใหม่) ใน 14 บทเรียน ครบ 7 วิชา — รอเจ้าของดูใน UAT (CONTENT_REVIEW §H)
 - [ ] Phase 11 (เจ้าของ): ทดสอบตาม `docs/UAT.md` บน iPad/iPhone แล้วส่งผลกลับ → Claude แก้ข้อ FAIL
-- [ ] ค้าง: ข้อบทอ่านภาษาไทยที่ต้องใช้เนื้อเรื่อง (R-TH-07) · ภาพประกอบในคำถาม (ยังไม่มี — ทำเมื่อเจ้าของต้องการ)
+- [x] Phase 11 (เจ้าของขอ): ปรับ UX/UI ให้เด็กใช้ง่าย — หน้าแรกการ์ดวิชาใหญ่ + ดาว, หน้าวิชาเป็นเส้นทาง 3 ขั้น (อ่านสรุป → ฝึก → ข้อสอบจำลอง) + ปุ่ม "ทบทวนวันนี้", หน้าเลือกแบบฝึกเป็นการ์ดใหญ่ (ทบทวนวันนี้ / อุ่นเครื่อง / ฝึกปกติ / ท้าทาย / เลือกเอง), ตัวเลือก ก ข ค ง, เติมคำแบบแตะคำ, ผลคะแนนมีดาว 1–3 ดวงและปุ่มทำต่ออยู่ด้านบน, ส่วนของผู้ปกครอง (ขอบเขตที่สอบ/แชร์) พับเก็บ
+- [x] Phase 11: "ทบทวนวันนี้" — ข้อที่เคยผิดมาก่อน (ไม่เกินครึ่งชุด) + ข้อใหม่ เรียงง่าย → ยาก (`smartSelect`, ไม่เปลี่ยนรูปแบบข้อมูลที่บันทึก)
+- [x] Phase 11: ภาพประกอบในคำตอบ 64 ภาพ (ไอคอน SVG วาดใหม่) ใน 30 ข้อ: จีน 23 · สุขศึกษา 2 · วิทย์ 2 · สังคม 2 · อังกฤษ 1 — รอเจ้าของดูใน UAT (CONTENT_REVIEW R-IMG-08..12)
+- [ ] ค้าง: ข้อบทอ่านภาษาไทยที่ต้องใช้เนื้อเรื่อง (R-TH-07)
 - [ ] ⚠️ ต้องแนบไฟล์ PDF ต้นฉบับอีกครั้งถ้าเป็น session ใหม่
 
 ## งานค้าง/ข้อสังเกต

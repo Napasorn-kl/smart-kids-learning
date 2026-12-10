@@ -355,11 +355,19 @@
     "left": [
       {
         "id": "l1",
-        "text": "ศรลม"
+        "text": "ศรลม",
+        "media": {
+          "src": "/illustrations/icons/wind-vane.svg",
+          "alt": "ภาพศรลม (ลูกศรบนเสา)"
+        }
       },
       {
         "id": "l2",
-        "text": "แอนิมอมิเตอร์"
+        "text": "แอนิมอมิเตอร์",
+        "media": {
+          "src": "/illustrations/icons/anemometer.svg",
+          "alt": "ภาพแอนิมอมิเตอร์ (ถ้วยหมุน 3 ใบบนเสา)"
+        }
       }
     ],
     "right": [
