@@ -1,0 +1,305 @@
+[
+  {
+    "id": "soc-res-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.types",
+    "type": "fill_blank",
+    "prompt": "ทรัพยากรธรรมชาติ คือ สิ่งแวดล้อมทาง {{1}} ที่มนุษย์นำมาใช้ประโยชน์ เพื่อตอบสนองความต้องการพื้นฐานในการดำรงชีวิต เช่น ดิน น้ำ ป่าไม้",
+    "explanation": "ทรัพยากรธรรมชาติคือสิ่งที่เกิดขึ้นเองตามธรรมชาติและมนุษย์นำมาใช้",
+    "hint": "ดิน น้ำ ป่าไม้ เกิดขึ้นเองหรือคนสร้าง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 11,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "ธรรมชาติ",
+        "wordBank": ["ธรรมชาติ", "สังคม", "เทคโนโลยี"]
+      }
+    ]
+  },
+  {
+    "id": "soc-res-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.types",
+    "type": "classification",
+    "prompt": "จัดกลุ่มทรัพยากรธรรมชาติตามประเภท",
+    "explanation": "ใช้แล้วไม่หมด: อากาศ แสงแดด น้ำ · ใช้แล้วหมดไป: น้ำมัน แร่ธาตุ ถ่านหิน · สร้างทดแทนได้: ดิน ป่าไม้ สัตว์ป่า",
+    "hint": "สิ่งที่ขุดจากใต้ดินมักใช้แล้วหมดไป",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 11,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "categories": [
+      {
+        "id": "renew",
+        "label": "ใช้แล้วไม่หมดไป"
+      },
+      {
+        "id": "finite",
+        "label": "ใช้แล้วหมดไป"
+      },
+      {
+        "id": "replace",
+        "label": "ใช้แล้วสร้างทดแทนได้"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "อากาศ (ลม)"
+      },
+      {
+        "id": "i2",
+        "text": "แสงแดด"
+      },
+      {
+        "id": "i3",
+        "text": "น้ำ (ในวัฏจักร)"
+      },
+      {
+        "id": "i4",
+        "text": "น้ำมัน"
+      },
+      {
+        "id": "i5",
+        "text": "แร่ธาตุ"
+      },
+      {
+        "id": "i6",
+        "text": "ถ่านหิน"
+      },
+      {
+        "id": "i7",
+        "text": "ดิน"
+      },
+      {
+        "id": "i8",
+        "text": "ป่าไม้"
+      },
+      {
+        "id": "i9",
+        "text": "สัตว์ป่า"
+      }
+    ],
+    "answer": {
+      "i1": "renew",
+      "i2": "renew",
+      "i3": "renew",
+      "i4": "finite",
+      "i5": "finite",
+      "i6": "finite",
+      "i7": "replace",
+      "i8": "replace",
+      "i9": "replace"
+    }
+  },
+  {
+    "id": "soc-res-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.types",
+    "type": "mcq",
+    "prompt": "ทรัพยากรในข้อใดที่ต้องใช้อย่างประหยัดและคุ้มค่าที่สุด",
+    "explanation": "น้ำมันเชื้อเพลิงเป็นทรัพยากรที่ใช้แล้วหมดไป สร้างทดแทนไม่ได้ทัน จึงต้องใช้อย่างประหยัด",
+    "hint": "ทรัพยากรใดใช้แล้วหมดไป",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 11,
+      "item": "MCQ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อากาศ"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำทะเล"
+      },
+      {
+        "id": "ค",
+        "text": "น้ำมันเชื้อเพลิง"
+      },
+      {
+        "id": "ง",
+        "text": "แสงแดด"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-res-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.types",
+    "type": "mcq",
+    "prompt": "ประเทศไทยอุดมไปด้วยทรัพยากรธรรมชาติประเภทใด",
+    "explanation": "ประเทศไทยมีป่าไม้และแหล่งน้ำมาก ทำให้ทำการเกษตรได้ดี",
+    "hint": "ประเทศไทยปลูกข้าวได้มากเพราะมีอะไร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 11,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ป่าไม้และแหล่งน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำแข็งและหิมะ"
+      },
+      {
+        "id": "ค",
+        "text": "ทะเลทราย"
+      },
+      {
+        "id": "ง",
+        "text": "ภูเขาไฟ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "soc-res-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.types",
+    "type": "mcq",
+    "prompt": "เกษตรกรใช้ทรัพยากรธรรมชาติในข้อใดเพื่อเพาะปลูกพืช",
+    "explanation": "ดินและน้ำเป็นทรัพยากรธรรมชาติที่จำเป็นต่อการปลูกพืช ส่วนปุ๋ยเคมี ยา และสารเคมีไม่ใช่ทรัพยากรธรรมชาติ",
+    "hint": "ต้องเป็นทรัพยากรธรรมชาติทั้งสองคำ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 12,
+      "item": "MCQ ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แร่ธาตุและยาปราบศัตรูพืช"
+      },
+      {
+        "id": "ข",
+        "text": "อากาศและปุ๋ยเคมี"
+      },
+      {
+        "id": "ค",
+        "text": "ดินและสารเคมี"
+      },
+      {
+        "id": "ง",
+        "text": "ดินและน้ำ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-res-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.types",
+    "type": "short_answer",
+    "prompt": "การที่ประเทศมีทรัพยากรธรรมชาติมาก ส่งผลดีอย่างไร",
+    "explanation": "ทรัพยากรนำไปผลิตสินค้า ขายแล้วได้รายได้",
+    "hint": "นึกถึงข้าวไทยที่ขายไปต่างประเทศ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 11,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "นำมาผลิตสินค้าส่งออกไปขายต่างประเทศ สร้างรายได้ให้กับประเทศ และคนในประเทศมีอาหารและวัตถุดิบเพียงพอ",
+    "keyConcepts": ["ผลิตสินค้าส่งออก", "สร้างรายได้ให้ประเทศ"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "soc-res-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.types",
+    "type": "multi_select",
+    "prompt": "ประโยชน์ของสิ่งแวดล้อมและทรัพยากรธรรมชาติ (เลือกได้หลายข้อ)",
+    "explanation": "ทรัพยากรธรรมชาติให้ปัจจัย 4 ช่วยให้ชีวิตสะดวก และเป็นที่พักผ่อน/เรียนรู้",
+    "hint": "มี 3 ข้อที่ถูก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-SUM",
+      "page": 4,
+      "item": "ประโยชน์"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "o1",
+        "text": "ตอบสนองความต้องการพื้นฐาน (ปัจจัย 4)"
+      },
+      {
+        "id": "o2",
+        "text": "อำนวยความสะดวกในการดำเนินชีวิต"
+      },
+      {
+        "id": "o3",
+        "text": "เป็นแหล่งพักผ่อนและแหล่งเรียนรู้"
+      },
+      {
+        "id": "o4",
+        "text": "ทำให้เกิดมลพิษมากขึ้น"
+      }
+    ],
+    "answer": ["o1", "o2", "o3"]
+  }
+]

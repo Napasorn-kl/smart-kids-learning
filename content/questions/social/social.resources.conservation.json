@@ -1,0 +1,198 @@
+[
+  {
+    "id": "soc-cons-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.conservation",
+    "type": "mcq",
+    "prompt": "นักเรียนมีส่วนร่วมรักษาป่าไม้ได้อย่างไร",
+    "explanation": "นักเรียนช่วยได้โดยใช้วัสดุอื่นแทนไม้ และใช้กระดาษอย่างประหยัด ส่วนการจับกุมผู้กระทำผิดเป็นหน้าที่ของเจ้าหน้าที่ และอาจเป็นอันตราย",
+    "hint": "เลือกสิ่งที่เด็กทำได้อย่างปลอดภัย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 11,
+      "item": "MCQ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อาสาไปเฝ้าป่าตอนกลางคืน"
+      },
+      {
+        "id": "ข",
+        "text": "ใช้วัสดุอื่นแทนไม้เมื่อทำได้"
+      },
+      {
+        "id": "ค",
+        "text": "ไปจับกุมผู้ลักลอบตัดไม้"
+      },
+      {
+        "id": "ง",
+        "text": "เข้าไปขัดขวางผู้ลักลอบตัดไม้"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "soc-cons-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.conservation",
+    "type": "mcq",
+    "prompt": "เมื่อไปเที่ยวป่า ไม่ควรทำสิ่งใด",
+    "explanation": "ไม่ควรตัดหรือเก็บพืชหายากออกจากป่า เพราะทำให้ทรัพยากรลดลง",
+    "hint": "คำถามหาสิ่งที่ “ไม่ควรทำ”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 11,
+      "item": "MCQ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ศึกษาลักษณะของต้นไม้"
+      },
+      {
+        "id": "ข",
+        "text": "ชมความงามของธรรมชาติ"
+      },
+      {
+        "id": "ค",
+        "text": "สังเกตชีวิตของสัตว์"
+      },
+      {
+        "id": "ง",
+        "text": "ตัดไม้หายากกลับมาเป็นที่ระลึก"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-cons-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.conservation",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นวิธีดูแลรักษาแหล่งน้ำในชุมชน",
+    "explanation": "การบำบัดน้ำเสียก่อนปล่อยลงแหล่งน้ำช่วยให้แหล่งน้ำสะอาด",
+    "hint": "ข้อใดทำให้น้ำสะอาดขึ้น",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 11,
+      "item": "MCQ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ไปนั่งพักผ่อนริมแหล่งน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "จับสัตว์น้ำไปขายให้หมด"
+      },
+      {
+        "id": "ค",
+        "text": "ปล่อยสัตว์เลี้ยงลงไปในแหล่งน้ำ"
+      },
+      {
+        "id": "ง",
+        "text": "บำบัดน้ำเสียก่อนปล่อยลงแหล่งน้ำ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-cons-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.conservation",
+    "type": "mcq",
+    "prompt": "ใครใช้ประโยชน์จากทรัพยากรธรรมชาติได้เหมาะสมที่สุด",
+    "explanation": "ไม้เป็นวัสดุสร้างบ้านที่เหมาะสมและปลูกทดแทนได้ ส่วนการล่าสัตว์ป่าทำให้สัตว์ลดลง และหินหรือเส้นใยป่านไม่เหมาะกับสิ่งที่จะสร้าง",
+    "hint": "ทรัพยากรใดเหมาะกับการใช้งานนั้นจริง",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 12,
+      "item": "MCQ ข้อ 5"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SO-01",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ต้นกล้านำไม้มาสร้างที่อยู่อาศัย"
+      },
+      {
+        "id": "ข",
+        "text": "ใบเตยนำก้อนหินมาสร้างรถยนต์"
+      },
+      {
+        "id": "ค",
+        "text": "ภูผานำหนังสัตว์ป่ามาทำเสื้อผ้า"
+      },
+      {
+        "id": "ง",
+        "text": "ข้าวหอมนำเส้นใยต้นป่านมาทอเป็นหลังคาบ้าน"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "soc-cons-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.resources",
+    "topicId": "social.resources.conservation",
+    "type": "mcq",
+    "prompt": "น้ำมีความสำคัญต่อชุมชนอย่างไร",
+    "explanation": "แหล่งน้ำมีปลาและสัตว์น้ำที่เป็นอาหาร และใช้ในการเกษตรและอุปโภคบริโภค",
+    "hint": "น้ำให้อะไรแก่เรา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 12,
+      "item": "MCQ ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เป็นแหล่งสะสมมลพิษ"
+      },
+      {
+        "id": "ข",
+        "text": "เป็นแหล่งกำเนิดมลพิษ"
+      },
+      {
+        "id": "ค",
+        "text": "เป็นแหล่งอาหารของมนุษย์"
+      },
+      {
+        "id": "ง",
+        "text": "เป็นที่แสวงหาผลประโยชน์ส่วนตัว"
+      }
+    ],
+    "answer": "ค"
+  }
+]

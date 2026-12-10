@@ -1,0 +1,239 @@
+[
+  {
+    "id": "soc-7r-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.7r",
+    "type": "matching",
+    "prompt": "จับคู่หลัก 7R กับการกระทำ",
+    "explanation": "Reduce ใช้น้อย · Reuse ใช้ซ้ำ · Recycle แปรรูป · Repair ซ่อม · Refuse ปฏิเสธของที่ทำลายสิ่งแวดล้อม · Return คืนสู่ธรรมชาติ",
+    "hint": "ดูคำแปลภาษาไทยในวงเล็บ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 6,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SO-03",
+    "verification": "verified",
+    "publication": "draft",
+    "left": [
+      {
+        "id": "l1",
+        "text": "Reduce (ใช้น้อย)"
+      },
+      {
+        "id": "l2",
+        "text": "Reuse (ใช้ซ้ำ)"
+      },
+      {
+        "id": "l3",
+        "text": "Recycle (แปรรูปใช้ใหม่)"
+      },
+      {
+        "id": "l4",
+        "text": "Repair (ซ่อมแซม)"
+      },
+      {
+        "id": "l5",
+        "text": "Refuse (ปฏิเสธ)"
+      },
+      {
+        "id": "l6",
+        "text": "Return (ส่งคืน)"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "เลือกใช้ทรัพยากรเท่าที่จำเป็น"
+      },
+      {
+        "id": "r2",
+        "text": "นำของที่ใช้แล้วกลับมาใช้ซ้ำ"
+      },
+      {
+        "id": "r3",
+        "text": "นำไปผ่านกระบวนการแปรรูปเพื่อใช้ได้อีก"
+      },
+      {
+        "id": "r4",
+        "text": "นำของที่ชำรุดมาซ่อมให้ใช้ได้อีก"
+      },
+      {
+        "id": "r5",
+        "text": "ไม่ใช้สิ่งของที่ทำลายสิ่งแวดล้อม"
+      },
+      {
+        "id": "r6",
+        "text": "คืนทรัพยากรให้ธรรมชาติ เช่น ปลูกต้นไม้"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"],
+      ["l5", "r5"],
+      ["l6", "r6"]
+    ]
+  },
+  {
+    "id": "soc-7r-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.7r",
+    "type": "mcq",
+    "prompt": "การกระทำของใครช่วยรักษาสิ่งแวดล้อมในชุมชน",
+    "explanation": "การนำน้ำที่ใช้แล้วมารดต้นไม้เป็นการใช้น้ำซ้ำ (Reuse) ช่วยประหยัดน้ำ",
+    "hint": "หาคนที่ประหยัดทรัพยากร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 8,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ดาวเหนือทิ้งขยะลงคลอง"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำใสเปิดน้ำทิ้งไว้ขณะแปรงฟัน"
+      },
+      {
+        "id": "ค",
+        "text": "ภูผานำน้ำจากการซักผ้ามารดต้นไม้"
+      },
+      {
+        "id": "ง",
+        "text": "ข้าวปุ้นเปิดแอร์ทั้งวัน"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-7r-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.7r",
+    "type": "mcq",
+    "prompt": "การอนุรักษ์สิ่งแวดล้อมข้อใดเหมาะกับวัยของนักเรียนมากที่สุด",
+    "explanation": "นักเรียนร่วมกิจกรรมปลูกป่ากับครูและเพื่อนได้ ส่วนข้ออื่นเป็นเรื่องของผู้ใหญ่",
+    "hint": "เด็กทำอะไรได้ด้วยตัวเอง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 8,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "คอยจับผิดพฤติกรรมของคนในชุมชน"
+      },
+      {
+        "id": "ข",
+        "text": "ร่วมกิจกรรมค่ายอาสาปลูกป่าชายเลน"
+      },
+      {
+        "id": "ค",
+        "text": "รณรงค์เพิ่มบทลงโทษผู้ก่อมลพิษ"
+      },
+      {
+        "id": "ง",
+        "text": "บริจาคเงินจำนวนมากให้กิจกรรมสิ่งแวดล้อม"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "soc-7r-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.7r",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นการดูแลแหล่งน้ำในชุมชนที่ถูกต้อง",
+    "explanation": "การไม่ทิ้งขยะลงแหล่งน้ำช่วยให้น้ำสะอาด ส่วนข้ออื่นทำให้น้ำเสียหรือสัตว์น้ำลดลง",
+    "hint": "ข้อใดทำให้น้ำสะอาด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 8,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ปล่อยน้ำเสียจากโรงงานลงแหล่งน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "จับปลาในช่วงฤดูวางไข่"
+      },
+      {
+        "id": "ค",
+        "text": "ไม่ทิ้งขยะลงในแหล่งน้ำ"
+      },
+      {
+        "id": "ง",
+        "text": "ทิ้งน้ำเสียจากบ้านลงแหล่งน้ำ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-7r-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.7r",
+    "type": "mcq",
+    "prompt": "นักเรียนควรดูแลสิ่งแวดล้อมในชุมชนอย่างไร",
+    "explanation": "การช่วยกันทำความสะอาดชุมชนเป็นสิ่งที่นักเรียนทำได้และช่วยให้ชุมชนน่าอยู่",
+    "hint": "ข้อใดทำให้ชุมชนสะอาด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 10,
+      "item": "ข้อ 18"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทิ้งขยะลงท่อระบายน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "ช่วยกันทำความสะอาดชุมชน"
+      },
+      {
+        "id": "ค",
+        "text": "นำของส่วนรวมไปเก็บที่บ้าน"
+      },
+      {
+        "id": "ง",
+        "text": "นำขยะไปทิ้งในชุมชนอื่น"
+      }
+    ],
+    "answer": "ข"
+  }
+]

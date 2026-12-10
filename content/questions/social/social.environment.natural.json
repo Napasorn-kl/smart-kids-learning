@@ -1,0 +1,357 @@
+[
+  {
+    "id": "soc-envn-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.natural",
+    "type": "classification",
+    "prompt": "จัดกลุ่ม: สิ่งใดเป็นสิ่งแวดล้อมทางธรรมชาติ และสิ่งใดเป็นสิ่งแวดล้อมทางสังคม (มนุษย์สร้าง)",
+    "explanation": "สิ่งแวดล้อมทางธรรมชาติเกิดขึ้นเอง ส่วนสิ่งแวดล้อมทางสังคมคือสิ่งที่มนุษย์สร้างขึ้น",
+    "hint": "ถามตัวเองว่า “คนสร้างสิ่งนี้หรือเปล่า”",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 6,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "categories": [
+      {
+        "id": "nat",
+        "label": "ธรรมชาติ"
+      },
+      {
+        "id": "soc",
+        "label": "ทางสังคม (มนุษย์สร้าง)"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "ท้องฟ้า"
+      },
+      {
+        "id": "i2",
+        "text": "แม่น้ำ"
+      },
+      {
+        "id": "i3",
+        "text": "ป่าไม้"
+      },
+      {
+        "id": "i4",
+        "text": "สัตว์ป่า"
+      },
+      {
+        "id": "i5",
+        "text": "อากาศ"
+      },
+      {
+        "id": "i6",
+        "text": "ถนน"
+      },
+      {
+        "id": "i7",
+        "text": "เขื่อน"
+      },
+      {
+        "id": "i8",
+        "text": "ตลาด"
+      },
+      {
+        "id": "i9",
+        "text": "รถยนต์"
+      },
+      {
+        "id": "i10",
+        "text": "สะพาน"
+      }
+    ],
+    "answer": {
+      "i1": "nat",
+      "i2": "nat",
+      "i3": "nat",
+      "i4": "nat",
+      "i5": "nat",
+      "i6": "soc",
+      "i7": "soc",
+      "i8": "soc",
+      "i9": "soc",
+      "i10": "soc"
+    }
+  },
+  {
+    "id": "soc-envn-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.natural",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นสิ่งแวดล้อมทางธรรมชาติทั้งหมด",
+    "explanation": "อากาศและป่าไม้เกิดขึ้นเองตามธรรมชาติ ส่วนบ้าน ถนน สะพาน รถยนต์ มนุษย์สร้างขึ้น",
+    "hint": "ทั้งสองคำต้องเกิดขึ้นเอง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 7,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บ้าน ถนน"
+      },
+      {
+        "id": "ข",
+        "text": "แม่น้ำ สะพาน"
+      },
+      {
+        "id": "ค",
+        "text": "รถยนต์ แสงอาทิตย์"
+      },
+      {
+        "id": "ง",
+        "text": "อากาศ ป่าไม้"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-envn-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.natural",
+    "type": "short_answer",
+    "prompt": "นักเรียนพึ่งพาสิ่งแวดล้อมทางธรรมชาติในชุมชนอย่างไร บอกมา 2 ตัวอย่าง",
+    "explanation": "เราใช้ประโยชน์จากธรรมชาติทุกวัน เช่น น้ำ ป่าไม้ ดิน",
+    "hint": "นึกถึงน้ำที่ใช้ และอาหารที่กิน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 6,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "ใช้น้ำจากแม่น้ำในการอุปโภคบริโภค และใช้ป่าไม้เป็นแหล่งอาหารและวัสดุสร้างบ้าน",
+    "keyConcepts": ["น้ำจากแม่น้ำ", "ป่าไม้เป็นแหล่งอาหาร/สร้างบ้าน"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "soc-envn-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.natural",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่ลักษณะทางกายภาพของชุมชน",
+    "explanation": "ลักษณะทางกายภาพคือสิ่งที่เป็นธรรมชาติของพื้นที่ เช่น ภูมิประเทศ ภูมิอากาศ ทรัพยากร ส่วนอาชีพเป็นเรื่องของคน (สังคม)",
+    "hint": "สิ่งใดเป็นเรื่องที่คนทำ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 9,
+      "item": "ข้อ 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อาชีพของคนในชุมชน"
+      },
+      {
+        "id": "ข",
+        "text": "ทรัพยากรธรรมชาติ"
+      },
+      {
+        "id": "ค",
+        "text": "ลักษณะภูมิประเทศ"
+      },
+      {
+        "id": "ง",
+        "text": "ลักษณะภูมิอากาศ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "soc-envn-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.natural",
+    "type": "mcq",
+    "prompt": "ชุมชนที่ตั้งอยู่บริเวณที่ราบลุ่ม ควรประกอบอาชีพใดเหมาะสมที่สุด",
+    "explanation": "ที่ราบลุ่มมีน้ำอุดมสมบูรณ์และดินดี เหมาะกับการทำนา",
+    "hint": "ข้าวต้องการน้ำมาก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 9,
+      "item": "ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทำไร่"
+      },
+      {
+        "id": "ข",
+        "text": "ทำนา"
+      },
+      {
+        "id": "ค",
+        "text": "ทำประมงทะเล"
+      },
+      {
+        "id": "ง",
+        "text": "ค้าขาย"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "soc-envn-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.natural",
+    "type": "mcq",
+    "prompt": "ถ้าชุมชนเลี้ยงโคเป็นอาชีพหลัก ชุมชนน่าจะมีภูมิประเทศแบบใด",
+    "explanation": "ที่ดอนเป็นพื้นที่สูงกว่าที่ราบลุ่ม น้ำไม่ท่วม มีทุ่งหญ้าเหมาะกับการเลี้ยงโค",
+    "hint": "ที่ที่มีทุ่งหญ้าและน้ำไม่ท่วม",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 9,
+      "item": "ข้อ 13"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ที่ราบลุ่มริมแม่น้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "ที่ราบชายฝั่งทะเล"
+      },
+      {
+        "id": "ค",
+        "text": "ที่ดอน"
+      },
+      {
+        "id": "ง",
+        "text": "ภูเขาสูง"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-envn-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.natural",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่ลักษณะของชุมชนชายฝั่งทะเล",
+    "explanation": "การปลูกพืชแบบขั้นบันไดทำบนภูเขาที่ลาดชัน ไม่ใช่ชายทะเล",
+    "hint": "ขั้นบันไดทำบนพื้นที่แบบใด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 9,
+      "item": "ข้อ 14"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ปลูกพืชแบบขั้นบันได"
+      },
+      {
+        "id": "ข",
+        "text": "มีอาชีพบริการนักท่องเที่ยว"
+      },
+      {
+        "id": "ค",
+        "text": "มีอาชีพประมง"
+      },
+      {
+        "id": "ง",
+        "text": "มีทรัพยากรทางทะเล"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "soc-envn-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.natural",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นการดำเนินชีวิตของคนที่อาศัยบนภูเขาสูง",
+    "explanation": "บนภูเขาสูงอากาศเย็น จึงปลูกพืชเมืองหนาว เช่น สตรอว์เบอร์รี และใส่เสื้อผ้าหนา",
+    "hint": "ยิ่งสูงยิ่งหนาว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 9,
+      "item": "ข้อ 15"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แต่งกายด้วยเสื้อผ้าเนื้อบาง"
+      },
+      {
+        "id": "ข",
+        "text": "ปลูกพืชเมืองหนาว"
+      },
+      {
+        "id": "ค",
+        "text": "สร้างบ้านเป็นเรือนแพ"
+      },
+      {
+        "id": "ง",
+        "text": "ทำพิธีขอฝนตามฤดูกาล"
+      }
+    ],
+    "answer": "ข"
+  }
+]
