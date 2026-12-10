@@ -25,6 +25,11 @@
       ]
     },
     {
+      "type": "image",
+      "src": "/illustrations/chinese/fruits-vegetables.svg",
+      "alt": "ผลไม้ 水果: 苹果 แอปเปิล, 香蕉 กล้วยหอม · ผัก 蔬菜: 黄瓜 แตงกวา, 胡萝卜 แครอท"
+    },
+    {
       "type": "heading",
       "text": "บทสนทนา"
     },

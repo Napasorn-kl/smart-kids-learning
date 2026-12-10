@@ -15,6 +15,7 @@ const pages = [
   '/learn/chinese/chinese.l12',
   '/learn/english/english.vocab',
   '/learn/social/social.environment',
+  '/learn/health/health.nutrition',
   '/nope',
 ];
 
@@ -144,4 +145,28 @@ test('third-party licence notices are served (not swallowed by the SPA)', async 
   const r = await request.get('/third-party-notices.txt');
   expect(r.ok()).toBe(true);
   expect(await r.text()).toContain('SIL Open Font License');
+});
+
+test('lesson illustrations load and fit the screen', async ({ page }) => {
+  for (const path of [
+    '/learn/health/health.nutrition',
+    '/learn/science/science.wind',
+    '/learn/history/history.kings',
+  ]) {
+    await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    const imgs = page.locator('main figure img');
+    expect(await imgs.count()).toBeGreaterThan(0);
+    for (const img of await imgs.all()) {
+      await img.scrollIntoViewIfNeeded();
+      await expect
+        .poll(() => img.evaluate((i: HTMLImageElement) => i.naturalWidth))
+        .toBeGreaterThan(0);
+      expect(await img.getAttribute('alt')).toBeTruthy();
+    }
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+  }
 });

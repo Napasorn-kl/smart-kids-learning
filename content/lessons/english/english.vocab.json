@@ -22,6 +22,11 @@
       ]
     },
     {
+      "type": "image",
+      "src": "/illustrations/english/vocabulary.svg",
+      "alt": "บัตรคำศัพท์พร้อมภาพ: parents, vegetable, animals, travel, amazing, children, play, paint, ride, country"
+    },
+    {
       "type": "miniQuiz",
       "questionIds": ["en-vocab-001"]
     }
