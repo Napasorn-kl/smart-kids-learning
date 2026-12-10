@@ -84,7 +84,7 @@
 - [x] Phase 9: อักษรจีนในหัวข้อภาษาไทยมี `lang="zh"`, axe เพิ่มเป็น 14 หน้า, ทดสอบจอ 320 px และ iPad แนวตั้ง, Lighthouse mobile ผ่านเกณฑ์
 - [x] เจ้าของอนุมัติจบ Phase 9 และ R-QA-01..03 (2026-12-10)
 - [x] R-QA-01: เขียนตัวลวงใหม่ 20 ข้อ (เฉลยเดิม) · R-QA-02: แยกคำใบ้คำอ่าน 8 ข้อ · audit ข้อสังเกตเหลือ 0
-- [x] Phase 10: PR template, เอกสาร workflow PR/CI (DEPLOYMENT §2.1) — branch protection ใช้ไม่ได้บน private repo แบบ Free
+- [x] Phase 10: PR template, เอกสาร workflow PR/CI (DEPLOYMENT §2.1) — repo เป็น public แล้ว; branch protection เจ้าของตั้งเองตามขั้นตอนใน DEPLOYMENT §2.1 (Claude ไม่มีสิทธิ์เขียนการตั้งค่า repo)
 - [x] Phase 10: เปิด PR `claude/awesome-sagan-674dj4` → `develop`
 - [ ] เจ้าของ review + merge PR เข้า `develop` → Phase 11 (ตั้ง Cloudflare Pages + UAT บน iPad/iPhone จริง)
 - [ ] ค้าง: ข้อบทอ่านภาษาไทยที่ต้องใช้เนื้อเรื่อง (R-TH-07) · ภาพประกอบ SVG เพิ่มเติม

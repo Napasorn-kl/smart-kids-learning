@@ -6,6 +6,7 @@
 
 ### Added
 - Phase 10: PR template (checklist เนื้อหา ความปลอดภัย ผลทดสอบ) และเอกสาร workflow PR/CI
+- Phase 10: ขั้นตอนตั้ง branch protection ของ `main`/`develop` (repo เป็น public แล้ว) ใน DEPLOYMENT §2.1
 - Phase 9: `npm run content:audit` ตรวจคุณภาพเนื้อหาที่เผยแพร่ → `docs/QA_REPORT.md` (รันใน CI)
 - Phase 9: `/third-party-notices.txt` (สัญญาอนุญาตซอฟต์แวร์และฟอนต์) ลิงก์จากหน้าตั้งค่า, `robots.txt`
 - Phase 8: บันทึกความก้าวหน้าในเครื่อง (IndexedDB) — ข้อผิด ข้อสอบค้าง ประวัติคะแนน บทเรียนที่อ่านจบ ดาว และขนาดตัวอักษร อยู่ครบหลังรีเฟรช/ปิดแท็บ
