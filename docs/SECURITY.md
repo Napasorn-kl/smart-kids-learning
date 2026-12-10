@@ -52,6 +52,13 @@ Profile ใช้ "ชื่อเล่นในแอป" (ไม่บัง�
 ### 4.4 URL & sharing
 URL ไม่มีคะแนน คำตอบ profile หรือข้อมูลส่วนตัว; ข้อความแชร์เป็นข้อความทั่วไป ("มาทบทวนวิชาวิทย์กัน") + URL
 
+## 4.5 ลิขสิทธิ์ซอฟต์แวร์และฟอนต์
+- Dependency ที่ ship ไปยังเบราว์เซอร์ (ตรวจ Phase 9): MIT / ISC / OFL-1.1 ทั้งหมด — ไม่มี GPL/ลิขสิทธิ์ที่ห้ามแจกจ่าย
+- `check:sensitive` ไม่ตรวจอีเมลใน `dist/third-party-notices.txt` (เป็นบรรทัดลิขสิทธิ์สาธารณะของผู้เขียนแพ็กเกจที่สัญญาอนุญาตกำหนดให้คงไว้) แต่ยังตรวจ secrets และชื่อจากต้นฉบับ
+- `scripts/third-party-notices.ts` รันก่อน build ทุกครั้ง → `/third-party-notices.txt` (ข้อความสัญญาอนุญาตครบทุกแพ็กเกจ + ฟอนต์ OFL + Workbox ใน service worker) ลิงก์จากหน้าตั้งค่า
+- ฟอนต์จีน subset เป็นงานดัดแปลงตาม OFL-1.1 (คงชื่อ Noto Sans SC — Reserved Font Name ของต้นฉบับคือ "Source" ไม่ใช่ "Noto")
+- เนื้อหาบทเรียน/คำถามเขียนใหม่ทั้งหมด (P-01) ไม่คัดลอกเนื้อเรื่องหนังสือเรียน (R-TH-06)
+
 ## 5. Supply chain
 - `package-lock.json` commit เสมอ, CI ใช้ `npm ci`
 - `npm audit --audit-level=high` ใน CI (fail ถ้ามี high/critical ใน dependencies ที่ ship)

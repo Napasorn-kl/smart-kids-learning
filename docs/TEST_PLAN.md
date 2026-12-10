@@ -10,6 +10,7 @@
 | `npm run lint` | ESLint 9 + Prettier check | style, hooks, jsx-a11y, ห้าม dangerouslySetInnerHTML |
 | `npm run typecheck` | `tsc -b --noEmit` | type ทั้งโปรเจกต์ |
 | `npm run validate:content` | tsx + Zod | schema + กฎเนื้อหา (CONTENT_SCHEMA §6) |
+| `npm run content:audit` | tsx | ตรวจคุณภาพเนื้อหาที่เผยแพร่ (ข้อซ้ำ ตัวเลือกซ้ำ ไม่มีคำอธิบาย = fail; ความยาวคำตอบ/หัวข้อที่มีข้อน้อย = ข้อสังเกต) → `docs/QA_REPORT.md` |
 | `npm run check:sensitive` | script | PDF / ข้อมูลส่วนตัว / secrets |
 | `npm run test` | Vitest + RTL + fake-indexeddb | unit + component |
 | `npm run build` | Vite | production build + content filter |
@@ -63,3 +64,14 @@ Screenshot สำหรับ review บนมือถือ: เก็บใ�
 - CI เขียวทุก job บน PR
 - ไม่มี axe violation serious/critical
 - Lighthouse (manual, mobile): Performance ≥ 85, Accessibility ≥ 95, Best Practices ≥ 95, PWA installable
+
+## 7. ผลตรวจ Phase 9 (2026-12-10, เครื่อง cloud, Chromium)
+
+| รายการ | ผล |
+|---|---|
+| Lighthouse mobile `/` | Performance 93 · Accessibility 100 · Best Practices 100 · SEO 100 |
+| Lighthouse mobile `/learn/chinese/chinese.l12`, `/practice/thai/all`, `/progress` | Performance 93–95 · Accessibility 100 · Best Practices 100 · (SEO 91 ก่อนเพิ่ม robots.txt) |
+| axe (serious/critical) | 0 บน 14 หน้า × 3 อุปกรณ์ + หน้าที่มีข้อมูล (progress, settings) |
+| ไม่มี horizontal scroll | 320×640, 768×1024, Pixel 7, 1024×768, 1366×900 |
+| WebKit / iPad / iPhone จริง | **NOT RUN** — ไม่มีใน container ต้องทดสอบใน UAT |
+| Screen reader จริง (VoiceOver/TalkBack) | **NOT RUN** — ทดสอบใน UAT |

@@ -63,7 +63,7 @@ smart-kids-learning/
 │  ├─ lessons/<subjectId>/<lessonId>.json    # สรุปบทเรียน (block-based)
 │  ├─ questions/<subjectId>/<topicId>.json   # คลังคำถาม
 │  └─ flashcards/<subjectId>.json
-├─ public/  icons/ illustrations/ _headers _redirects   (ฟอนต์ bundle ผ่าน @fontsource → dist/assets, ไม่ inline เป็น data: เพราะ CSP)
+├─ public/  icons/ illustrations/ _headers _redirects   (ฟอนต์ไทย/ละติน bundle ผ่าน @fontsource → dist/assets, ไม่ inline เป็น data: เพราะ CSP · ฟอนต์จีน = `src/assets/fonts/noto-sans-sc-subset.woff2` สร้างด้วย `scripts/subset-zh-font.py`)
 ├─ scripts/
 │  ├─ validate-content.ts      # Zod + กฎเชิงตรรกะ (ID ซ้ำ, เฉลยอยู่ในตัวเลือก ฯลฯ)
 │  ├─ build-content.ts         # กรองเฉพาะ publication=approved|published → src/generated/
@@ -180,8 +180,9 @@ Cloudflare Pages: `_redirects` → `/* /index.html 200`
 ## 9. PWA
 
 - `vite-plugin-pwa` 2 + Workbox `generateSW` (ปิดใน build `playground`)
-- Precache (~1.7 MB, 42 ไฟล์): app shell, JS/CSS, content bundle ทั้ง 7 วิชา, ไอคอน, ฟอนต์ไทย/ละติน (Prompt, Sarabun, Nunito: thai, latin, latin-ext)
-- ฟอนต์จีน (Noto Sans SC แบ่งเป็นหลายไฟล์ตาม unicode-range, รวมหลาย MB) **ไม่ precache** → runtime `CacheFirst` (`fonts-zh`, ≤ 120 ไฟล์): ไฟล์ที่เคยใช้แล้วใช้ออฟไลน์ได้
+- Precache (~1.6 MB, 43 ไฟล์): app shell, JS/CSS, content bundle ทั้ง 7 วิชา, ไอคอน, ฟอนต์ไทย/ละติน (Prompt, Sarabun, Nunito: thai, latin, latin-ext) และฟอนต์จีน subset
+- ฟอนต์จีน (Phase 9): Noto Sans SC 500 ตัดเหลือเฉพาะอักษรที่ใช้ในเนื้อหา + ละติน/พินอิน → ไฟล์เดียว ~28 KB (เดิม ~100 ไฟล์ 5.7 MB) — unit test `zh-font` ตรวจว่าอักษรจีนทุกตัวในเนื้อหามีในฟอนต์ ถ้าเพิ่มเนื้อหาจีนต้องรัน `python3 scripts/subset-zh-font.py` ใหม่ (ต้องการ fonttools, เฉพาะเครื่องผู้ดูแล)
+- `navigateFallbackDenylist` ไม่รวมไฟล์ (`*.txt` ฯลฯ) เพื่อให้ `/third-party-notices.txt`, `/robots.txt` เปิดได้จริง
 - `navigateFallback: /index.html` → ทุก route เปิดได้ออฟไลน์ (ยกเว้น `/dev/*`)
 - Registration: `src/features/pwa/sw.ts` (workbox-window, โหลดแบบ lazy, เฉพาะ production) — `skipWaiting: false`, `clientsClaim: false`: เวอร์ชันใหม่ **รอ** จนผู้ใช้กด "อัปเดต" ในแถบแจ้งเตือน แล้วจึง reload
 - แถบ "มีเว็บเวอร์ชันใหม่" **ไม่แสดงในหน้า `/exam/*`** และไม่มีการ reload อัตโนมัติใดๆ (unit test `app-status.test.tsx`)
