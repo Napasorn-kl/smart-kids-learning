@@ -5,6 +5,7 @@
 ## [Unreleased]
 
 ### Added
+- ภาพประกอบบทเรียน 18 ภาพ (SVG วาดใหม่) ครบ 7 วิชา เช่น อาหาร 5 หมู่ ธงโภชนาการ ชนิดของฟัน ผลไม้/ผักภาษาจีน คำแทนชื่อ สมบัติของอากาศ ประโยชน์ของลม หลัก 7R เส้นเวลา 4 อาณาจักร · บนมือถือภาพแสดงขนาดอ่านง่ายและปัดซ้าย-ขวาได้
 - Phase 11: เช็กลิสต์ UAT บน iPad/iPhone จริง (`docs/UAT.md`)
 - Phase 11: deploy ด้วย GitHub Pages (`.github/workflows/pages.yml`) — รองรับ sub-path `/smart-kids-learning/`, CSP ผ่าน `<meta>`, deep link ผ่าน `404.html`, E2E จำลอง GitHub Pages
 

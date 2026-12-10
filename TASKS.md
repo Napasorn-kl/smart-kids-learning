@@ -90,8 +90,9 @@
 - [x] Phase 11: เปลี่ยน hosting เป็น GitHub Pages ตามที่เจ้าของเลือก — base path `/smart-kids-learning/`, CSP `<meta>`, `404.html`, workflow `pages.yml`, E2E จำลอง GitHub Pages
 - [ ] Phase 11 (เจ้าของ): ตั้ง branch protection (DEPLOYMENT §2.1) · merge PR #1 เข้า `develop` · เปิด GitHub Pages (DEPLOYMENT §3)
 - [ ] หลัง UAT ผ่าน: เปลี่ยน `pages.yml` ให้ deploy จาก `main` + PR `develop` → `main`
+- [x] Phase 11: ภาพประกอบบทเรียน 18 ภาพ (SVG วาดใหม่) ใน 14 บทเรียน ครบ 7 วิชา — รอเจ้าของดูใน UAT (CONTENT_REVIEW §H)
 - [ ] Phase 11 (เจ้าของ): ทดสอบตาม `docs/UAT.md` บน iPad/iPhone แล้วส่งผลกลับ → Claude แก้ข้อ FAIL
-- [ ] ค้าง: ข้อบทอ่านภาษาไทยที่ต้องใช้เนื้อเรื่อง (R-TH-07) · ภาพประกอบ SVG เพิ่มเติม
+- [ ] ค้าง: ข้อบทอ่านภาษาไทยที่ต้องใช้เนื้อเรื่อง (R-TH-07) · ภาพประกอบในคำถาม (ยังไม่มี — ทำเมื่อเจ้าของต้องการ)
 - [ ] ⚠️ ต้องแนบไฟล์ PDF ต้นฉบับอีกครั้งถ้าเป็น session ใหม่
 
 ## งานค้าง/ข้อสังเกต
