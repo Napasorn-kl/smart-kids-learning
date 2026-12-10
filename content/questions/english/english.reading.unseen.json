@@ -19,7 +19,7 @@
     "origin": "adapted",
     "reviewRef": "R-EN-09",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "passage": {
       "title": "The Funny Pony",
       "text": "Last Sunday, Mia, her little brother Sam and their parents visited a farm. The children saw a small brown pony with a long tail. It was their favorite animal! Mia asked, “Can I ride the pony?” Her parents said yes. After the ride, Mia and Sam wanted to paint a picture of the pony. They laughed when the pony moved its tail and seemed to say, “Hello!” It was a wonderful day at the farm.",
@@ -40,7 +40,7 @@
         "difficulty": "easy",
         "origin": "adapted",
         "verification": "verified",
-        "publication": "draft",
+        "publication": "approved",
         "blanks": [
           {
             "id": "1",
@@ -72,7 +72,7 @@
         "difficulty": "easy",
         "origin": "adapted",
         "verification": "verified",
-        "publication": "draft",
+        "publication": "approved",
         "blanks": [
           {
             "id": "1",
@@ -104,7 +104,7 @@
         "difficulty": "easy",
         "origin": "adapted",
         "verification": "verified",
-        "publication": "draft",
+        "publication": "approved",
         "blanks": [
           {
             "id": "1",
@@ -136,7 +136,7 @@
         "difficulty": "easy",
         "origin": "adapted",
         "verification": "verified",
-        "publication": "draft",
+        "publication": "approved",
         "blanks": [
           {
             "id": "1",
@@ -168,7 +168,7 @@
         "difficulty": "easy",
         "origin": "adapted",
         "verification": "verified",
-        "publication": "draft",
+        "publication": "approved",
         "blanks": [
           {
             "id": "1",
@@ -200,7 +200,7 @@
         "difficulty": "easy",
         "origin": "adapted",
         "verification": "verified",
-        "publication": "draft",
+        "publication": "approved",
         "blanks": [
           {
             "id": "1",
@@ -232,7 +232,7 @@
         "difficulty": "easy",
         "origin": "adapted",
         "verification": "verified",
-        "publication": "draft",
+        "publication": "approved",
         "blanks": [
           {
             "id": "1",
@@ -264,7 +264,7 @@
         "difficulty": "easy",
         "origin": "adapted",
         "verification": "verified",
-        "publication": "draft",
+        "publication": "approved",
         "blanks": [
           {
             "id": "1",
@@ -303,7 +303,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -382,7 +382,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",

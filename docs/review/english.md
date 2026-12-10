@@ -3,7 +3,7 @@
 > สร้างอัตโนมัติด้วย `npm run content:review -- english` — อย่าแก้ไฟล์นี้โดยตรง แก้ที่ `content/` แล้วสร้างใหม่
 > วิธีอนุมัติ: ตอบใน session เช่น "อนุมัติวิทย์ทั้งหมด" หรือ "sci-airpol-007: แก้ ..." แล้ว Claude จะเปลี่ยนสถานะเป็น `approved`
 
-รวม 177 ข้อ · ตรวจกับเฉลยแล้ว 152 · รอตัดสิน 25 · อนุมัติแล้ว 0
+รวม 177 ข้อ · ตรวจกับเฉลยแล้ว 177 · รอตัดสิน 0 · อนุมัติแล้ว 177
 
 ## Vocabulary › Vocabulary Unit 5–6 (6 ข้อ)
 
@@ -19,7 +19,7 @@
 
 - อธิบาย: parents = พ่อแม่ · vegetable = ผัก · animals = สัตว์ · travel = เดินทาง · amazing = น่าทึ่ง
 - คำใบ้: เริ่มจากคำที่รู้ความหมายแน่ ๆ ก่อน เช่น vegetable
-- ที่มา: SRC-EN-KEY หน้า 2 Match 1–5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 2 Match 1–5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-vocab-002 · เติมคำ · easy
 
@@ -29,7 +29,7 @@
 
 - อธิบาย: children = เด็ก ๆ (พหูพจน์ของ child) ใช้กับ are
 - คำใบ้: อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย
-- ที่มา: SRC-EN-KEY หน้า 2 Word bank 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 2 Word bank 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-vocab-003 · เติมคำ · easy
 
@@ -39,7 +39,7 @@
 
 - อธิบาย: play with friends = เล่นกับเพื่อน
 - คำใบ้: อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย
-- ที่มา: SRC-EN-KEY หน้า 2 Word bank 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 2 Word bank 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-vocab-004 · เติมคำ · easy
 
@@ -49,7 +49,7 @@
 
 - อธิบาย: paint a picture = วาด/ระบายสีรูปภาพ
 - คำใบ้: อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย
-- ที่มา: SRC-EN-KEY หน้า 2 Word bank 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 2 Word bank 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-vocab-005 · เติมคำ · easy
 
@@ -59,7 +59,7 @@
 
 - อธิบาย: ride a bicycle = ขี่จักรยาน
 - คำใบ้: อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย
-- ที่มา: SRC-EN-KEY หน้า 2 Word bank 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 2 Word bank 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-vocab-006 · เติมคำ · easy
 
@@ -69,7 +69,7 @@
 
 - อธิบาย: country = ประเทศ ประเทศไทยเป็นประเทศที่สวยงาม
 - คำใบ้: อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย
-- ที่มา: SRC-EN-KEY หน้า 2 Word bank 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 2 Word bank 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ## Grammar › Subject Pronouns (35 ข้อ)
 
@@ -85,7 +85,7 @@
 
 - อธิบาย: “The computer” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-002 · ปรนัย · easy
 
@@ -99,7 +99,7 @@
 
 - อธิบาย: “Grandpa” คือผู้ชาย 1 คน จึงใช้ He
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-003 · ปรนัย · easy
 
@@ -113,7 +113,7 @@
 
 - อธิบาย: “The butterflies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-004 · ปรนัย · easy
 
@@ -127,7 +127,7 @@
 
 - อธิบาย: “My classmates and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-005 · ปรนัย · easy
 
@@ -141,7 +141,7 @@
 
 - อธิบาย: “Lily” คือผู้หญิง 1 คน จึงใช้ She
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-006 · ปรนัย · medium
 
@@ -155,7 +155,7 @@
 
 - อธิบาย: “The popcorn” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-007 · ปรนัย · medium
 
@@ -169,7 +169,7 @@
 
 - อธิบาย: “Mr. Ramirez” คือผู้ชาย 1 คน จึงใช้ He
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-008 · ปรนัย · medium
 
@@ -183,7 +183,7 @@
 
 - อธิบาย: “The puppies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-009 · ปรนัย · medium
 
@@ -197,7 +197,7 @@
 
 - อธิบาย: “Dad and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-010 · ปรนัย · medium
 
@@ -211,7 +211,7 @@
 
 - อธิบาย: “Ben and Sam” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
 - คำใบ้: ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-011 · ปรนัย · easy
 
@@ -225,7 +225,7 @@
 
 - อธิบาย: คำว่า “Anna” คือผู้หญิง 1 คน จึงใช้ She
 - คำใบ้: ดูว่าช่องว่างแทนใครในประโยคแรก
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-012 · ปรนัย · easy
 
@@ -239,7 +239,7 @@
 
 - อธิบาย: คำว่า “Uncle Tom” คือผู้ชาย 1 คน จึงใช้ He
 - คำใบ้: ดูว่าช่องว่างแทนใครในประโยคแรก
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-013 · ปรนัย · easy
 
@@ -253,7 +253,7 @@
 
 - อธิบาย: คำว่า “My mother and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
 - คำใบ้: ดูว่าช่องว่างแทนใครในประโยคแรก
-- ที่มา: SRC-EN-KEY หน้า 4 Choose 13 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 4 Choose 13 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-014 · ปรนัย · easy
 
@@ -267,7 +267,7 @@
 
 - อธิบาย: คำว่า “The dog” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
 - คำใบ้: ดูว่าช่องว่างแทนใครในประโยคแรก
-- ที่มา: SRC-EN-KEY หน้า 5 Choose 14 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Choose 14 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-015 · ปรนัย · easy
 
@@ -281,7 +281,7 @@
 
 - อธิบาย: คำว่า “Ben and Jack” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
 - คำใบ้: ดูว่าช่องว่างแทนใครในประโยคแรก
-- ที่มา: SRC-EN-KEY หน้า 5 Choose 15 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Choose 15 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-016 · ปรนัย · easy
 
@@ -295,7 +295,7 @@
 
 - อธิบาย: คำว่า “My father” คือผู้ชาย 1 คน จึงใช้ He
 - คำใบ้: ดูว่าช่องว่างแทนใครในประโยคแรก
-- ที่มา: SRC-EN-KEY หน้า 5 Choose 16 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Choose 16 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-017 · ปรนัย · easy
 
@@ -309,7 +309,7 @@
 
 - อธิบาย: คำว่า “Mary and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
 - คำใบ้: ดูว่าช่องว่างแทนใครในประโยคแรก
-- ที่มา: SRC-EN-KEY หน้า 5 Choose 17 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Choose 17 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-018 · ปรนัย · easy
 
@@ -323,7 +323,7 @@
 
 - อธิบาย: คำว่า “The flowers” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
 - คำใบ้: ดูว่าช่องว่างแทนใครในประโยคแรก
-- ที่มา: SRC-EN-KEY หน้า 5 Choose 18 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Choose 18 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-019 · เติมคำ · easy
 
@@ -333,7 +333,7 @@
 
 - อธิบาย: My brother and I มีตัวเราอยู่ด้วย จึงใช้ We
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-020 · เติมคำ · easy
 
@@ -343,7 +343,7 @@
 
 - อธิบาย: Miss Anna เป็นผู้หญิง 1 คน ใช้ She
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-021 · เติมคำ · easy
 
@@ -353,7 +353,7 @@
 
 - อธิบาย: Henry เป็นผู้ชาย 1 คน ใช้ He
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-022 · เติมคำ · easy
 
@@ -363,7 +363,7 @@
 
 - อธิบาย: birds มีหลายตัว ใช้ They
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-023 · เติมคำ · easy
 
@@ -373,7 +373,7 @@
 
 - อธิบาย: ผู้พูดเล่าเรื่องตัวเอง และกริยาคือ am จึงใช้ I
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-024 · เติมคำ · easy
 
@@ -383,7 +383,7 @@
 
 - อธิบาย: car เป็นสิ่งของ 1 อย่าง ใช้ It
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-025 · เติมคำ · easy
 
@@ -393,7 +393,7 @@
 
 - อธิบาย: เรากำลังพูดกับ Ben โดยตรง จึงใช้ you
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-026 · เติมคำ · easy
 
@@ -403,7 +403,7 @@
 
 - อธิบาย: Pam and Nene มี 2 คน และไม่มีตัวเรา ใช้ They
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-027 · เติมคำ · easy
 
@@ -413,7 +413,7 @@
 
 - อธิบาย: You and I มีตัวเราอยู่ด้วย ใช้ We
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-028 · เติมคำ · easy
 
@@ -423,7 +423,7 @@
 
 - อธิบาย: pizza เป็นสิ่งของ ใช้ It
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-029 · เติมคำ · medium
 
@@ -433,7 +433,7 @@
 
 - อธิบาย: กริยา am ใช้กับ I เท่านั้น
 - คำใบ้: ดูกริยา am
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-08
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-08
 
 ### en-subj-030 · เติมคำ · medium
 
@@ -443,7 +443,7 @@
 
 - อธิบาย: mother (แม่) เป็นผู้หญิง ใช้ She
 - คำใบ้: ดูคำว่า mother
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-08
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-08
 
 ### en-subj-031 · เติมคำ · medium
 
@@ -453,7 +453,7 @@
 
 - อธิบาย: brother (พี่ชาย/น้องชาย) เป็นผู้ชาย ใช้ He
 - คำใบ้: ดูคำว่า brother
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 13 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-08
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 13 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-08
 
 ### en-subj-032 · เติมคำ · medium
 
@@ -463,7 +463,7 @@
 
 - อธิบาย: cap (หมวก) เป็นสิ่งของ ใช้ It
 - คำใบ้: ดูคำว่า cap
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 14 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-08
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 14 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-08
 
 ### en-subj-033 · เติมคำ · medium
 
@@ -473,7 +473,7 @@
 
 - อธิบาย: your hands (มือของคุณ) บอกว่ากำลังพูดกับ you
 - คำใบ้: ดูคำว่า your hands
-- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 15 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-08
+- ที่มา: SRC-EN-KEY หน้า 5 Fill subject 15 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-08
 
 ### en-subj-034 · เติมคำ · easy
 
@@ -483,7 +483,7 @@
 
 - อธิบาย: Jane and I มีตัวเราอยู่ด้วย ใช้ We
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 6 Fill subject 16 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill subject 16 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-subj-035 · เติมคำ · easy
 
@@ -493,7 +493,7 @@
 
 - อธิบาย: Ann and Pat มี 2 คน ใช้ They
 - คำใบ้: ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน
-- ที่มา: SRC-EN-KEY หน้า 6 Fill subject 17 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill subject 17 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ## Grammar › Object Pronouns (43 ข้อ)
 
@@ -511,7 +511,7 @@
 
 - อธิบาย: I → me · You → you · He → him · She → her · It → it · We → us · They → them
 - คำใบ้: object pronoun ใช้หลังกริยา เช่น “I like ___.”
-- ที่มา: SRC-EN-KEY หน้า 3 Diagram (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Diagram (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-002 · ปรนัย · easy
 
@@ -523,7 +523,7 @@
 
 - อธิบาย: Anna เป็นผู้หญิง และอยู่หลัง to จึงใช้ her
 - คำใบ้: คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun
-- ที่มา: SRC-EN-KEY หน้า 3 Choose 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Choose 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-003 · ปรนัย · easy
 
@@ -535,7 +535,7 @@
 
 - อธิบาย: children หลายคน อยู่หลังกริยา watches ใช้ them (ไม่ใช่ they)
 - คำใบ้: คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun
-- ที่มา: SRC-EN-KEY หน้า 3 Choose 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Choose 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-004 · ปรนัย · easy
 
@@ -547,7 +547,7 @@
 
 - อธิบาย: my sister and me มีตัวเรา อยู่หลังกริยา ใช้ us
 - คำใบ้: คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun
-- ที่มา: SRC-EN-KEY หน้า 3 Choose 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Choose 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-005 · ปรนัย · easy
 
@@ -559,7 +559,7 @@
 
 - อธิบาย: puppy เป็นสัตว์ 1 ตัว ใช้ it
 - คำใบ้: คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun
-- ที่มา: SRC-EN-KEY หน้า 3 Choose 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Choose 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-006 · ปรนัย · medium
 
@@ -571,7 +571,7 @@
 
 - อธิบาย: your friend คือเพื่อนของเรา 1 คน (ในข้อนี้เป็นผู้ชาย) จึงใช้ him
 - คำใบ้: คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun
-- ที่มา: SRC-EN-KEY หน้า 3 Choose 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Choose 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-007 · เติมคำ · easy
 
@@ -582,7 +582,7 @@
 
 - อธิบาย: her son (ลูกชาย) เป็นผู้ชาย ใช้ him
 - คำใบ้: คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน
-- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-008 · เติมคำ · easy
 
@@ -593,7 +593,7 @@
 
 - อธิบาย: Sarah เป็นผู้หญิง ใช้ her
 - คำใบ้: คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน
-- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-02
+- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-02
 
 ### en-obj-009 · เติมคำ · easy
 
@@ -604,7 +604,7 @@
 
 - อธิบาย: my brother and me มีตัวเรา ใช้ us
 - คำใบ้: คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน
-- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-010 · เติมคำ · easy
 
@@ -615,7 +615,7 @@
 
 - อธิบาย: grandparents มีหลายคน ใช้ them (ไม่ต้องมี our)
 - คำใบ้: คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน
-- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-01
+- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-01
 
 ### en-obj-011 · เติมคำ · easy
 
@@ -626,7 +626,7 @@
 
 - อธิบาย: puppy เป็นสัตว์ ใช้ it
 - คำใบ้: คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน
-- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 3 Rewrite 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-012 · เติมคำ · easy
 
@@ -636,7 +636,7 @@
 
 - อธิบาย: ผู้พูดขอปากกาให้ตัวเอง ใช้ me
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-013 · เติมคำ · easy
 
@@ -646,7 +646,7 @@
 
 - อธิบาย: ประโยคต่อมาบอก She จึงใช้ her
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-014 · เติมคำ · easy
 
@@ -656,7 +656,7 @@
 
 - อธิบาย: John เป็นผู้ชาย ใช้ him
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-015 · เติมคำ · easy
 
@@ -666,7 +666,7 @@
 
 - อธิบาย: ทีมฟุตบอล 1 ทีมถือเป็นสิ่ง 1 อย่าง ใช้ it
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-016 · เติมคำ · easy
 
@@ -676,7 +676,7 @@
 
 - อธิบาย: pizza เป็นสิ่งของ ใช้ it
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-017 · เติมคำ · easy
 
@@ -686,7 +686,7 @@
 
 - อธิบาย: พูดกับ Tom โดยตรง ใช้ you
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-018 · เติมคำ · easy
 
@@ -696,7 +696,7 @@
 
 - อธิบาย: We อยากไป → เชิญ us
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-019 · เติมคำ · easy
 
@@ -706,7 +706,7 @@
 
 - อธิบาย: Jenny and me มีตัวเรา ใช้ us
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-020 · เติมคำ · easy
 
@@ -716,7 +716,7 @@
 
 - อธิบาย: pasta เป็นอาหาร ใช้ it
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-021 · เติมคำ · easy
 
@@ -726,7 +726,7 @@
 
 - อธิบาย: students หลายคน ใช้ them
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-022 · เติมคำ · easy
 
@@ -736,7 +736,7 @@
 
 - อธิบาย: sister เป็นผู้หญิง ใช้ her
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-023 · เติมคำ · easy
 
@@ -746,7 +746,7 @@
 
 - อธิบาย: Mr. Ben เป็นผู้ชาย ใช้ him
 - คำใบ้: ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun
-- ที่มา: SRC-EN-KEY หน้า 6 Fill object 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Fill object 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-024 · เติมคำ · medium
 
@@ -759,7 +759,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-025 · เติมคำ · medium
 
@@ -772,7 +772,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-026 · เติมคำ · medium
 
@@ -785,7 +785,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-027 · เติมคำ · medium
 
@@ -798,7 +798,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-028 · เติมคำ · challenging
 
@@ -811,7 +811,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “It” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 6 Rewrite both 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-029 · เติมคำ · medium
 
@@ -824,7 +824,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-030 · เติมคำ · medium
 
@@ -837,7 +837,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-031 · เติมคำ · challenging
 
@@ -850,7 +850,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “you” — “... and you” รวมคนที่เราพูดด้วย จึงใช้ you
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-032 · เติมคำ · medium
 
@@ -863,7 +863,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-033 · เติมคำ · medium
 
@@ -876,7 +876,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-034 · เติมคำ · medium
 
@@ -889,7 +889,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-035 · เติมคำ · medium
 
@@ -902,7 +902,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-036 · เติมคำ · challenging
 
@@ -915,7 +915,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “It” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “you” — “... and you” รวมคนที่เราพูดด้วย จึงใช้ you
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 13 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-07
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 13 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-07
 
 ### en-obj-037 · เติมคำ · challenging
 
@@ -928,7 +928,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 14 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 14 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-038 · เติมคำ · medium
 
@@ -941,7 +941,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 15 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 15 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-039 · เติมคำ · medium
 
@@ -954,7 +954,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 16 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 16 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-040 · เติมคำ · medium
 
@@ -967,7 +967,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 17 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 17 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-041 · เติมคำ · medium
 
@@ -980,7 +980,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 18 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 18 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-042 · เติมคำ · medium
 
@@ -993,7 +993,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 19 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 7 Rewrite both 19 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-obj-043 · เติมคำ · challenging
 
@@ -1006,7 +1006,7 @@
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
 - คำใบ้: ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ
-- ที่มา: SRC-EN-KEY หน้า 8 Rewrite both 20 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 8 Rewrite both 20 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ## Grammar › Possessive Adjectives (62 ข้อ)
 
@@ -1018,7 +1018,7 @@
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-002 · เติมคำ · easy
 
@@ -1028,7 +1028,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-003 · เติมคำ · easy
 
@@ -1038,7 +1038,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-004 · เติมคำ · easy
 
@@ -1048,7 +1048,7 @@
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-005 · เติมคำ · easy
 
@@ -1058,7 +1058,7 @@
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-006 · เติมคำ · easy
 
@@ -1068,7 +1068,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-007 · เติมคำ · easy
 
@@ -1078,7 +1078,7 @@
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-008 · เติมคำ · easy
 
@@ -1088,7 +1088,7 @@
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-009 · เติมคำ · easy
 
@@ -1098,7 +1098,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 9 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-010 · เติมคำ · easy
 
@@ -1108,7 +1108,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 10 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-011 · เติมคำ · easy
 
@@ -1118,7 +1118,7 @@
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 11 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-012 · เติมคำ · easy
 
@@ -1128,7 +1128,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 12 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-013 · เติมคำ · easy
 
@@ -1138,7 +1138,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 13 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 13 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-014 · เติมคำ · easy
 
@@ -1148,7 +1148,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 14 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 14 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-015 · เติมคำ · easy
 
@@ -1158,7 +1158,7 @@
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 15 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 15 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-016 · เติมคำ · easy
 
@@ -1168,7 +1168,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 16 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 16 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-017 · เติมคำ · easy
 
@@ -1178,7 +1178,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 17 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 17 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-018 · เติมคำ · easy
 
@@ -1188,7 +1188,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 18 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 18 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-019 · เติมคำ · medium
 
@@ -1198,7 +1198,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 19 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 19 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-020 · เติมคำ · medium
 
@@ -1208,7 +1208,7 @@
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 20 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 20 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-021 · เติมคำ · medium
 
@@ -1218,7 +1218,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 21 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 21 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-022 · เติมคำ · medium
 
@@ -1228,7 +1228,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 22 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 22 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-023 · เติมคำ · medium
 
@@ -1238,7 +1238,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 9 Possessive 23 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 9 Possessive 23 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-024 · เติมคำ · medium
 
@@ -1248,7 +1248,7 @@
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 24 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-04
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 24 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-04
 
 ### en-poss-025 · เติมคำ · medium
 
@@ -1258,7 +1258,7 @@
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 25 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 25 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-026 · เติมคำ · medium
 
@@ -1268,7 +1268,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 26 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 26 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-027 · เติมคำ · medium
 
@@ -1278,7 +1278,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 27 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-03
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 27 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-03
 
 ### en-poss-028 · เติมคำ · medium
 
@@ -1288,7 +1288,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 28 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 28 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-029 · เติมคำ · medium
 
@@ -1298,7 +1298,7 @@
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 29 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 29 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-030 · เติมคำ · medium
 
@@ -1308,7 +1308,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 30 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 30 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-031 · เติมคำ · medium
 
@@ -1318,7 +1318,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 31 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 31 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-032 · เติมคำ · medium
 
@@ -1328,7 +1328,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 32 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 32 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-033 · เติมคำ · medium
 
@@ -1338,7 +1338,7 @@
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 33 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 33 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-034 · เติมคำ · medium
 
@@ -1348,7 +1348,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 34 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 34 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-035 · เติมคำ · medium
 
@@ -1358,7 +1358,7 @@
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 35 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 35 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-036 · เติมคำ · easy
 
@@ -1368,7 +1368,7 @@
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 36 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 36 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-037 · เติมคำ · easy
 
@@ -1378,7 +1378,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 37 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 37 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-038 · เติมคำ · easy
 
@@ -1388,7 +1388,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 38 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 38 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-039 · เติมคำ · easy
 
@@ -1398,7 +1398,7 @@
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 39 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 39 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-040 · เติมคำ · easy
 
@@ -1408,7 +1408,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 40 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 40 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-041 · เติมคำ · easy
 
@@ -1418,7 +1418,7 @@
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 41 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 41 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-042 · เติมคำ · easy
 
@@ -1428,7 +1428,7 @@
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 42 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 42 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-043 · เติมคำ · easy
 
@@ -1438,7 +1438,7 @@
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 43 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 43 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-044 · เติมคำ · easy
 
@@ -1448,7 +1448,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 44 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 44 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-045 · เติมคำ · easy
 
@@ -1458,7 +1458,7 @@
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 45 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 45 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-046 · เติมคำ · easy
 
@@ -1468,7 +1468,7 @@
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 46 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 46 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-047 · เติมคำ · easy
 
@@ -1478,7 +1478,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 47 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 47 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-048 · เติมคำ · medium
 
@@ -1488,7 +1488,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 48 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 48 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-049 · เติมคำ · medium
 
@@ -1498,7 +1498,7 @@
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 49 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 49 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-050 · เติมคำ · medium
 
@@ -1508,7 +1508,7 @@
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 10 Possessive 50 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 10 Possessive 50 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-051 · เติมคำ · medium
 
@@ -1518,7 +1518,7 @@
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 11 Possessive 51 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Possessive 51 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-052 · เติมคำ · medium
 
@@ -1528,7 +1528,7 @@
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 11 Possessive 52 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Possessive 52 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-053 · เติมคำ · medium
 
@@ -1538,7 +1538,7 @@
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 11 Possessive 53 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Possessive 53 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-054 · เติมคำ · medium
 
@@ -1548,7 +1548,7 @@
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 11 Possessive 54 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-05
+- ที่มา: SRC-EN-KEY หน้า 11 Possessive 54 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-05
 
 ### en-poss-055 · เติมคำ · medium
 
@@ -1558,7 +1558,7 @@
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
 - คำใบ้: ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน
-- ที่มา: SRC-EN-KEY หน้า 11 Possessive 55 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Possessive 55 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-056 · เติมคำ · medium
 
@@ -1568,7 +1568,7 @@
 
 - อธิบาย: ผู้พูดเป็นเจ้าของสุนัขเอง ใช้ My
 - คำใบ้: ดูว่าใครพูด และใครเป็นเจ้าของ
-- ที่มา: SRC-EN-KEY หน้า 11 Picture 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Picture 1 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-057 · เติมคำ · medium
 
@@ -1578,7 +1578,7 @@
 
 - อธิบาย: บ้านเป็นของสุนัข (it) ใช้ Its
 - คำใบ้: ดูว่าใครพูด และใครเป็นเจ้าของ
-- ที่มา: SRC-EN-KEY หน้า 11 Picture 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Picture 2 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-058 · เติมคำ · medium
 
@@ -1588,7 +1588,7 @@
 
 - อธิบาย: เด็กผู้ชายเป็นเจ้าของจักรยาน ใช้ his
 - คำใบ้: ดูว่าใครพูด และใครเป็นเจ้าของ
-- ที่มา: SRC-EN-KEY หน้า 11 Picture 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Picture 3 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-059 · เติมคำ · medium
 
@@ -1598,7 +1598,7 @@
 
 - อธิบาย: เด็กผู้หญิงเป็นเจ้าของจักรยาน ใช้ her
 - คำใบ้: ดูว่าใครพูด และใครเป็นเจ้าของ
-- ที่มา: SRC-EN-KEY หน้า 11 Picture 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Picture 4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-060 · เติมคำ · medium
 
@@ -1608,7 +1608,7 @@
 
 - อธิบาย: มี 2 คน (they) ใช้ their
 - คำใบ้: ดูว่าใครพูด และใครเป็นเจ้าของ
-- ที่มา: SRC-EN-KEY หน้า 11 Picture 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Picture 5 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-061 · เติมคำ · medium
 
@@ -1618,7 +1618,7 @@
 
 - อธิบาย: สุนัขเป็นของเพื่อนที่เรากำลังพูดด้วย ใช้ Your
 - คำใบ้: ดูว่าใครพูด และใครเป็นเจ้าของ
-- ที่มา: SRC-EN-KEY หน้า 11 Picture 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Picture 6 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-poss-062 · เติมคำ · medium
 
@@ -1628,7 +1628,7 @@
 
 - อธิบาย: ผู้พูดคือ We จึงใช้ our
 - คำใบ้: ดูว่าใครพูด และใครเป็นเจ้าของ
-- ที่มา: SRC-EN-KEY หน้า 11 Picture 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 11 Picture 7 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ## Grammar › Articles: a, an, the (15 ข้อ)
 
@@ -1640,7 +1640,7 @@
 
 - อธิบาย: mouse ขึ้นต้นด้วยเสียงพยัญชนะ ใช้ a
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-002 · เติมคำ · easy
 
@@ -1650,7 +1650,7 @@
 
 - อธิบาย: octopus ขึ้นต้นด้วยเสียงสระ (o) ใช้ an
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-003 · เติมคำ · easy
 
@@ -1660,7 +1660,7 @@
 
 - อธิบาย: eraser ขึ้นต้นด้วยเสียงสระ (e) ใช้ an
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-004 · เติมคำ · easy
 
@@ -1670,7 +1670,7 @@
 
 - อธิบาย: plate ขึ้นต้นด้วยเสียงพยัญชนะ ใช้ a
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-005 · เติมคำ · easy
 
@@ -1680,7 +1680,7 @@
 
 - อธิบาย: apple ขึ้นต้นด้วยเสียงสระ (a) ใช้ an
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-006 · เติมคำ · easy
 
@@ -1690,7 +1690,7 @@
 
 - อธิบาย: umbrella ขึ้นต้นด้วยเสียงสระ (u) ใช้ an
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-007 · เติมคำ · medium
 
@@ -1700,7 +1700,7 @@
 
 - อธิบาย: ดวงอาทิตย์มีดวงเดียวในโลก ใช้ the
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-008 · เติมคำ · medium
 
@@ -1710,7 +1710,7 @@
 
 - อธิบาย: ดวงจันทร์มีดวงเดียว ใช้ the
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-009 · เติมคำ · medium
 
@@ -1720,7 +1720,7 @@
 
 - อธิบาย: ทิศต่าง ๆ ใช้ the เช่น the east
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-010 · เติมคำ · medium
 
@@ -1730,7 +1730,7 @@
 
 - อธิบาย: เครื่องดนตรีใช้ the เช่น the piano
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-011 · เติมคำ · medium
 
@@ -1740,7 +1740,7 @@
 
 - อธิบาย: ลำดับที่ใช้ the เช่น the first
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-012 · เติมคำ · medium
 
@@ -1750,7 +1750,7 @@
 
 - อธิบาย: ช่วงเวลาใช้ the เช่น in the morning
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-013 · เติมคำ · medium
 
@@ -1760,7 +1760,7 @@
 
 - อธิบาย: กล่าวถึงกระต่ายตัวเดิมเป็นครั้งที่ 2 ใช้ the
 - คำใบ้: a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-014 · ปรนัย · easy
 
@@ -1772,7 +1772,7 @@
 
 - อธิบาย: egg ขึ้นต้นด้วยเสียงสระ (e) ใช้ an
 - คำใบ้: a, e, i, o, u เป็นสระ
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-art-015 · ปรนัย · easy
 
@@ -1784,7 +1784,7 @@
 
 - อธิบาย: cat ขึ้นต้นด้วยเสียงพยัญชนะ ใช้ a
 - คำใบ้: c ไม่ใช่สระ
-- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 Articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ## Grammar › No Articles (10 ข้อ)
 
@@ -1798,7 +1798,7 @@
 
 - อธิบาย: water เป็นนามนับไม่ได้ ไม่ใช้ a/an
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-002 · ปรนัย · medium
 
@@ -1810,7 +1810,7 @@
 
 - อธิบาย: books เป็นพหูพจน์ที่กล่าวถึงทั่วไป ไม่ใช้ a/an
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-003 · ปรนัย · medium
 
@@ -1822,7 +1822,7 @@
 
 - อธิบาย: ชื่อกีฬาไม่ใช้ article
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-004 · ปรนัย · medium
 
@@ -1834,7 +1834,7 @@
 
 - อธิบาย: ชื่อเดือนไม่ใช้ article
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-005 · ปรนัย · medium
 
@@ -1846,7 +1846,7 @@
 
 - อธิบาย: ชื่อประเทศ (ทั่วไป) ไม่ใช้ article
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-006 · ปรนัย · medium
 
@@ -1858,7 +1858,7 @@
 
 - อธิบาย: ชื่อมื้ออาหารไม่ใช้ article
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-007 · ปรนัย · medium
 
@@ -1870,7 +1870,7 @@
 
 - อธิบาย: juice เป็นนามนับไม่ได้ ไม่ใช้ a/an
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-008 · ปรนัย · medium
 
@@ -1882,7 +1882,7 @@
 
 - อธิบาย: rice เป็นนามนับไม่ได้ (พูดถึงทั่วไป) ไม่ใช้ article
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-009 · ปรนัย · medium
 
@@ -1894,7 +1894,7 @@
 
 - อธิบาย: apple นับได้ 1 ผล ขึ้นต้นด้วยสระ จึงต้องมี An
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ### en-noart-010 · ปรนัย · medium
 
@@ -1906,7 +1906,7 @@
 
 - อธิบาย: ชื่อฤดูกาลไม่ใช้ a/an
 - คำใบ้: นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article
-- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: 🟡 รอเจ้าของตัดสิน / draft · ดู R-EN-11
+- ที่มา: SRC-EN-SUM หน้า 1 No articles (generated) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-11
 
 ## Reading › Unseen Passage (3 ข้อ)
 
@@ -1933,7 +1933,7 @@
 
 - อธิบาย: คำตอบทุกข้ออยู่ในเรื่อง อ่านแล้วเทียบประโยคทีละข้อ
 - คำใบ้: อ่านเรื่องให้จบก่อน แล้วค่อยเติมคำ
-- ที่มา: SRC-EN-KEY หน้า 12 The Funny Pony (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-09
+- ที่มา: SRC-EN-KEY หน้า 12 The Funny Pony (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-09
 
 ### en-unseen-002 · เติมคำ · medium
 
@@ -1947,7 +1947,7 @@
 
 - อธิบาย: village = หมู่บ้าน · forest = ป่า · First = อย่างแรก · canoe = เรือแคนู (ใช้พาย)
 - คำใบ้: ดูคำรอบ ๆ: “lived in a small ...”, “took a small ... and paddled”
-- ที่มา: SRC-EN-KEY หน้า 15 Cloze 1–4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 15 Cloze 1–4 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-unseen-003 · เติมคำ · medium
 
@@ -1961,7 +1961,7 @@
 
 - อธิบาย: donkey = ลา · Second = อย่างที่สอง · waterfall = น้ำตก · river = แม่น้ำ
 - คำใบ้: เสียงน้ำกระเซ็นมาจากอะไร? เรือแคนูพายไปตามอะไร?
-- ที่มา: SRC-EN-KEY หน้า 15 Cloze 5–8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 15 Cloze 5–8 (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ## Reading › Reading Comprehension (3 ข้อ)
 
@@ -1992,7 +1992,7 @@
 
 - อธิบาย: คำตอบทุกข้ออยู่ในเรื่อง
 - คำใบ้: อ่านคำถาม แล้วหาคำสำคัญในเรื่อง
-- ที่มา: SRC-EN-KEY หน้า 13 My Family (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 13 My Family (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-comp-002 · อ่านจับใจความ · medium
 
@@ -2021,7 +2021,7 @@
 
 - อธิบาย: คำถาม Who/What/Where/When/Why ตอบได้จากเรื่อง
 - คำใบ้: จำคำถาม: Who ใคร · What อะไร · Where ที่ไหน · When เมื่อไร · Why ทำไม
-- ที่มา: SRC-EN-KEY หน้า 14 The Lost Puppy (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: SRC-EN-KEY หน้า 14 The Lost Puppy (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### en-comp-003 · อ่านจับใจความ · challenging
 
@@ -2045,4 +2045,4 @@
 
 - อธิบาย: คำตอบอยู่ในย่อหน้าแรก
 - คำใบ้: อ่านย่อหน้าแรกให้ละเอียด
-- ที่มา: SRC-EN-KEY หน้า 16 King of the Beasts (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft · ดู R-EN-06
+- ที่มา: SRC-EN-KEY หน้า 16 King of the Beasts (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-06

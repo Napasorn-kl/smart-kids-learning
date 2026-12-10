@@ -17,7 +17,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -56,7 +56,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -95,7 +95,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -134,7 +134,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -174,7 +174,7 @@
     "origin": "adapted",
     "reviewRef": "R-SC-06",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -213,7 +213,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -252,7 +252,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -291,8 +291,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-SC-05",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -331,7 +331,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "left": [
       {
         "id": "l1",
@@ -393,7 +393,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -427,7 +427,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -455,7 +455,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -483,7 +483,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "อากาศบนยอดเขาสูงเบาบาง มีแก๊สออกซิเจนน้อย และหนาวเย็น จึงควรพกถังออกซิเจนสำรองเพื่อช่วยหายใจ และเสื้อกันหนาว",
     "keyConcepts": ["อากาศเบาบาง ออกซิเจนน้อย", "อากาศหนาวเย็น", "พกถังออกซิเจน เพื่อช่วยหายใจ"],
     "rubric": [
@@ -520,7 +520,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "มี เพราะแก๊สออกซิเจนละลายปนอยู่ในน้ำได้ ปลาและสัตว์ใต้ทะเลจึงนำออกซิเจนไปใช้หายใจได้",
     "keyConcepts": ["มีออกซิเจน", "ออกซิเจนละลายในน้ำได้", "สัตว์น้ำใช้หายใจ"],
     "rubric": [
@@ -557,7 +557,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "สิ่งมีชีวิตจะขาดอาหาร และแก๊สออกซิเจนในอากาศจะค่อย ๆ ลดลง เพราะพืชเป็นผู้สร้างอาหารและปล่อยออกซิเจนออกมาเมื่อสังเคราะห์ด้วยแสง",
     "keyConcepts": ["ขาดอาหาร", "ออกซิเจนลดลง เพราะพืชสร้างออกซิเจน"],
     "rubric": [
@@ -594,7 +594,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "ไม่หมด เพราะพืชสังเคราะห์ด้วยแสงทุกวัน และปล่อยแก๊สออกซิเจนออกมาทดแทนที่สิ่งมีชีวิตใช้ไป (แต่เราต้องช่วยกันรักษาต้นไม้)",
     "keyConcepts": ["ไม่หมด", "พืชสังเคราะห์ด้วยแสง ปล่อยออกซิเจนทดแทน"],
     "rubric": [

@@ -17,7 +17,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "categories": [
       {
         "id": "use",
@@ -86,8 +86,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-SC-10",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -126,7 +126,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -165,7 +165,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -204,7 +204,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -243,7 +243,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -282,7 +282,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -321,7 +321,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -360,7 +360,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -399,8 +399,8 @@
     },
     "origin": "adapted",
     "reviewRef": "R-SC-09",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -439,7 +439,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "เพราะลมพัดมาปะทะใบพัดของกังหัน แรงลมผลักใบพัดให้หมุน",
     "keyConcepts": ["ลมปะทะใบพัด", "แรงลมผลักให้หมุน"],
     "rubric": [
@@ -476,7 +476,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "1) อากาศร้อนอบอ้าว ไม่ถ่ายเท 2) กังหันลมผลิตไฟฟ้าไม่ได้ เรือใบแล่นไม่ได้ 3) พืชที่อาศัยลมกระจายเกสรและเมล็ดขยายพันธุ์ได้ยาก 4) ผ้าที่ตากแห้งช้า",
     "keyConcepts": [
       "อากาศร้อนอบอ้าว ไม่ถ่ายเท",
@@ -517,7 +517,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "ใช้ผลิตไฟฟ้าจากกังหันลม · ช่วยให้อากาศเย็นสบาย · ใช้แล่นเรือใบ · ช่วยให้ผ้าแห้งเร็ว · ช่วยผสมเกสรและกระจายเมล็ดพืช",
     "keyConcepts": ["ผลิตไฟฟ้า", "แล่นเรือใบ / ตากผ้า", "กระจายเกสรและเมล็ดพืช / ทำให้อากาศเย็นสบาย"],
     "rubric": [

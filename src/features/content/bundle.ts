@@ -17,15 +17,12 @@ const cache = new Map<string, Promise<SubjectBundle>>();
 async function load(subjectId: SubjectId): Promise<SubjectBundle> {
   const loader = subjectBundles[`${defaultCurriculum.id}--${subjectId}`];
   const bundle = loader ? ((await loader()) as SubjectBundle) : emptyBundle();
-  // Engine playground build only (E2E): add SAMPLE content. Constant-folded away in production.
+  // Engine playground build only (E2E): SAMPLE content replaces the real content so the
+  // tests stay deterministic as real content grows. Constant-folded away in production.
   if (import.meta.env.MODE === 'playground') {
     const { fixtureBundle } = await import('@/dev/fixtures');
     const fx = fixtureBundle(subjectId);
-    return {
-      questions: [...bundle.questions, ...fx.questions],
-      lessons: [...bundle.lessons, ...fx.lessons],
-      flashcards: bundle.flashcards,
-    };
+    return { questions: fx.questions, lessons: fx.lessons, flashcards: [] };
   }
   return bundle;
 }

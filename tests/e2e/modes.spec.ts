@@ -11,16 +11,29 @@ const axe = async (page: Page) => {
     .map((v) => v.id);
 };
 
-test.describe('production build (no published questions yet)', () => {
-  test('practice/exam/review/learn show honest empty states', async ({ page }) => {
-    await page.goto('/practice/science/all');
+test.describe('production build', () => {
+  test('a subject without published content shows honest empty states', async ({ page }) => {
+    await page.goto('/practice/thai/all');
     await expect(page.getByText('ยังไม่มีแบบฝึกในหัวข้อนี้')).toBeVisible();
-    await page.goto('/exam/science');
+    await page.goto('/exam/thai');
     await expect(page.getByText('ข้อสอบจำลองกำลังเตรียมอยู่')).toBeVisible();
-    await page.goto('/review/science');
+    await page.goto('/review/thai');
     await expect(page.getByText('ยังไม่มีข้อที่ตอบผิดเลย เก่งจัง!')).toBeVisible();
-    await page.goto('/learn/science/science.air');
+    await page.goto('/learn/thai/thai.reading');
     await expect(page.getByText('สรุปบทเรียนกำลังเตรียมอยู่')).toBeVisible();
+  });
+
+  test('approved science content is published: practice, exam and lesson', async ({ page }) => {
+    await page.goto('/practice/science/all');
+    await expect(page.getByText(/มีแบบฝึกทั้งหมด/)).toContainText('80');
+    await page.goto('/exam/science');
+    await expect(page.getByText('ข้อสอบจำลองจะสุ่มข้อจากทุกหัวข้อของวิชานี้')).toBeVisible();
+    await page.goto('/learn/science/science.air');
+    const chart = page.getByRole('img', { name: /ไนโตรเจน 78 ส่วน/ });
+    await expect(chart).toBeVisible();
+    await page.getByRole('button', { name: /แก๊สไนโตรเจน/ }).click();
+    await expect(page.getByText(/ช่วยเจือจางแก๊สออกซิเจน/).first()).toBeVisible();
+    expect(await axe(page)).toEqual([]);
   });
 });
 

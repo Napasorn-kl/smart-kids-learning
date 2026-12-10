@@ -19,8 +19,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -60,8 +60,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -101,8 +101,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -142,8 +142,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -183,8 +183,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -224,8 +224,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -265,8 +265,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -306,8 +306,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -347,8 +347,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
@@ -388,8 +388,8 @@
     "origin": "generated",
     "reviewRef": "R-EN-11",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "a",
