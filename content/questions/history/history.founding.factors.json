@@ -1,0 +1,236 @@
+[
+  {
+    "id": "hist-fac-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.founding",
+    "topicId": "history.founding.factors",
+    "type": "short_answer",
+    "prompt": "การสถาปนาอาณาจักร หมายถึงอะไร อธิบายด้วยคำพูดของนักเรียน",
+    "explanation": "สถาปนา = ก่อตั้ง อาณาจักรต้องมีผู้ปกครองและผู้คน",
+    "hint": "สถาปนา แปลว่า ก่อตั้ง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "การก่อตั้งอาณาจักรขึ้นมา โดยมีผู้นำปกครองบ้านเมือง",
+    "keyConcepts": ["ก่อตั้งอาณาจักร", "มีผู้นำปกครอง"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "hist-fac-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.founding",
+    "topicId": "history.founding.factors",
+    "type": "mcq",
+    "prompt": "เพราะเหตุใดคนในสมัยก่อนจึงนิยมตั้งถิ่นฐานบริเวณที่ราบลุ่มแม่น้ำ",
+    "explanation": "ที่ราบลุ่มแม่น้ำมีน้ำใช้ ดินอุดมสมบูรณ์ปลูกพืชได้ดี และใช้แม่น้ำเป็นเส้นทางเดินทางค้าขาย",
+    "hint": "นึกถึงประโยชน์ของแม่น้ำ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 18"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เพราะอากาศดี สดชื่น"
+      },
+      {
+        "id": "ข",
+        "text": "เพราะซ่อนอาวุธได้ดี"
+      },
+      {
+        "id": "ค",
+        "text": "เพราะเป็นแหล่งอาหารและการคมนาคม"
+      },
+      {
+        "id": "ง",
+        "text": "เพราะดินแข็งแรงเหมาะสร้างเมือง"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-fac-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.founding",
+    "topicId": "history.founding.factors",
+    "type": "multi_select",
+    "prompt": "ปัจจัยใดช่วยให้บริเวณหนึ่งเหมาะแก่การสร้างอาณาจักร (เลือกได้หลายข้อ)",
+    "explanation": "ปัจจัยสำคัญ: แหล่งน้ำ ดินดี คมนาคมสะดวก ทรัพยากรมาก และความปลอดภัย",
+    "hint": "มี 4 ข้อที่ถูก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 2–10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "o1",
+        "text": "มีแหล่งน้ำ"
+      },
+      {
+        "id": "o2",
+        "text": "ดินอุดมสมบูรณ์"
+      },
+      {
+        "id": "o3",
+        "text": "เดินทางและคมนาคมสะดวก"
+      },
+      {
+        "id": "o4",
+        "text": "มีความปลอดภัย"
+      },
+      {
+        "id": "o5",
+        "text": "ไม่มีน้ำและอาหาร"
+      },
+      {
+        "id": "o6",
+        "text": "เดินทางลำบาก"
+      }
+    ],
+    "answer": ["o1", "o2", "o3", "o4"]
+  },
+  {
+    "id": "hist-fac-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.founding",
+    "topicId": "history.founding.factors",
+    "type": "short_answer",
+    "prompt": "แม่น้ำมีความสำคัญต่อการก่อตั้งอาณาจักรอย่างไร",
+    "explanation": "แม่น้ำให้ทั้งน้ำและทางเดินทาง",
+    "hint": "คนใช้น้ำทำอะไรบ้าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 2–3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "แม่น้ำให้น้ำในการเพาะปลูก การอุปโภคบริโภค และเป็นเส้นทางคมนาคม",
+    "keyConcepts": ["น้ำใช้เพาะปลูก", "น้ำดื่มน้ำใช้", "เส้นทางคมนาคม"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "hist-fac-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.founding",
+    "topicId": "history.founding.factors",
+    "type": "short_answer",
+    "prompt": "ถ้านักเรียนเป็นผู้นำในสมัยโบราณ จะเลือกสร้างอาณาจักรที่ใด เพราะเหตุใด",
+    "explanation": "ไม่มีคำตอบเดียว แต่ต้องบอกเหตุผลจากปัจจัยการตั้งถิ่นฐาน",
+    "hint": "ใช้ปัจจัย น้ำ ดิน คมนาคม มาตอบ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "บริเวณใกล้แม่น้ำ ที่มีดินอุดมสมบูรณ์ เพราะมีน้ำและอาหารเพียงพอ และเดินทางสะดวก",
+    "keyConcepts": ["ใกล้แม่น้ำ", "ดินอุดมสมบูรณ์", "ให้เหตุผลเรื่องน้ำ/อาหาร/คมนาคม"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "hist-fac-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.founding",
+    "topicId": "history.founding.factors",
+    "type": "short_answer",
+    "prompt": "เพราะเหตุใดผู้คนจึงรวมตัวกันเป็นชุมชน และพัฒนาเป็นบ้านเมืองหรืออาณาจักร",
+    "explanation": "อยู่รวมกันช่วยกันทำงานและป้องกันอันตรายได้ดีกว่าอยู่คนเดียว",
+    "hint": "อยู่คนเดียวกับอยู่รวมกัน อย่างไหนปลอดภัยกว่า",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "modelAnswer": "เพราะผู้คนต้องช่วยเหลือกัน ทั้งการทำมาหากินและการป้องกันภัย",
+    "keyConcepts": ["ช่วยเหลือกัน", "ป้องกันภัย / ทำมาหากิน"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

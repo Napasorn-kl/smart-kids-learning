@@ -1,0 +1,142 @@
+[
+  {
+    "id": "hist-time-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.events",
+    "topicId": "history.events.timeline",
+    "type": "ordering",
+    "prompt": "เรียงลำดับอาณาจักรของไทย จากเก่าที่สุดไปใหม่ที่สุด",
+    "explanation": "สุโขทัย (พ.ศ. 1792) → อยุธยา (พ.ศ. 1893) → ธนบุรี (พ.ศ. 2310) → รัตนโกสินทร์ (พ.ศ. 2325)",
+    "hint": "อาณาจักรแรกคือสุโขทัย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 7,
+      "item": "สรุปข้อมูล"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "items": [
+      {
+        "id": "s1",
+        "text": "สุโขทัย"
+      },
+      {
+        "id": "s2",
+        "text": "อยุธยา"
+      },
+      {
+        "id": "s3",
+        "text": "ธนบุรี"
+      },
+      {
+        "id": "s4",
+        "text": "รัตนโกสินทร์"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4"]
+  },
+  {
+    "id": "hist-time-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.events",
+    "topicId": "history.events.timeline",
+    "type": "matching",
+    "prompt": "จับคู่อาณาจักรกับพระมหากษัตริย์ผู้สถาปนา",
+    "explanation": "สุโขทัย–พ่อขุนศรีอินทราทิตย์ · อยุธยา–พระเจ้าอู่ทอง · ธนบุรี–พระเจ้าตากสิน · รัตนโกสินทร์–รัชกาลที่ 1",
+    "hint": "เริ่มจากคู่ที่จำได้แน่ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 7,
+      "item": "สรุปข้อมูล 1–4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "left": [
+      {
+        "id": "l1",
+        "text": "สุโขทัย"
+      },
+      {
+        "id": "l2",
+        "text": "อยุธยา"
+      },
+      {
+        "id": "l3",
+        "text": "ธนบุรี"
+      },
+      {
+        "id": "l4",
+        "text": "รัตนโกสินทร์"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "พ่อขุนศรีอินทราทิตย์"
+      },
+      {
+        "id": "r2",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง)"
+      },
+      {
+        "id": "r3",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช"
+      },
+      {
+        "id": "r4",
+        "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช (รัชกาลที่ 1)"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "hist-time-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.events",
+    "topicId": "history.events.timeline",
+    "type": "mcq",
+    "prompt": "ข้อใดจับคู่ได้ถูกต้อง",
+    "explanation": "รัชกาลที่ 1 สถาปนากรุงรัตนโกสินทร์ ส่วนข้ออื่นสลับอาณาจักรกัน",
+    "hint": "ตรวจทีละคู่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 17"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พระเจ้าอู่ทอง – กรุงธนบุรี"
+      },
+      {
+        "id": "ข",
+        "text": "พ่อขุนศรีอินทราทิตย์ – กรุงศรีอยุธยา"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช – กรุงสุโขทัย"
+      },
+      {
+        "id": "ง",
+        "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช – กรุงรัตนโกสินทร์"
+      }
+    ],
+    "answer": "ง"
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "id": "hist-who-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "“ราชวงศ์จักรี สร้างวัดพระศรีรัตนศาสดาราม” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 6"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-who-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "“เคยรับราชการสมัยอยุธยาในตำแหน่งหลวงยกกระบัตร” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 10"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-who-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "“ย้ายเมืองหลวงจากกรุงธนบุรีมาเป็นกรุงรัตนโกสินทร์” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 12"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-who-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "“ทำสงคราม 9 ทัพกับพม่า” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 14"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-who-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "“มีพระบรมราชานุสาวรีย์อยู่เชิงสะพานพุทธ” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 16"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-who-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "“ในรัชสมัยเกิดวีรสตรี ท้าวเทพกระษัตรีและท้าวศรีสุนทร” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 18"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-who-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "“เคยเป็นสมเด็จเจ้าพระยามหากษัตริย์ศึก แม่ทัพใหญ่สมัยกรุงธนบุรี” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 19"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-who-020",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "“ปราบดาภิเษกเป็นพระมหากษัตริย์ วันที่ 6 เมษายน พ.ศ. 2325” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 20"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-pick-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "เลือกพระนามที่ถูกต้อง: ปฐมกษัตริย์แห่งกรุงรัตนโกสินทร์",
+    "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+    "hint": "นึกถึงอาณาจักรในข้อความ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 6,
+      "item": "ขีดเส้นใต้ ข้อ 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช"
+      },
+      {
+        "id": "ข",
+        "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-rtk-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "วันจักรีเกี่ยวข้องกับพระมหากษัตริย์พระองค์ใด",
+    "explanation": "วันจักรี (6 เมษายน) ระลึกถึงรัชกาลที่ 1 ผู้สถาปนาราชวงศ์จักรีและกรุงรัตนโกสินทร์",
+    "hint": "ราชวงศ์จักรีเริ่มที่รัชกาลใด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 7,
+      "item": "MCQ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สมเด็จพระรามาธิบดีที่ 1"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระนเรศวรมหาราช"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช"
+      },
+      {
+        "id": "ง",
+        "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-rtk-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่พระราชกรณียกิจของรัชกาลที่ 1",
+    "explanation": "การจัดตั้ง 12 กระทรวงเป็นการปฏิรูปในสมัยรัชกาลที่ 5 ไม่ใช่รัชกาลที่ 1",
+    "hint": "ข้อใดเกิดในสมัยหลัง",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สร้างกรุงรัตนโกสินทร์"
+      },
+      {
+        "id": "ข",
+        "text": "สังคายนาพระไตรปิฎก"
+      },
+      {
+        "id": "ค",
+        "text": "ทรงพระราชนิพนธ์วรรณกรรม"
+      },
+      {
+        "id": "ง",
+        "text": "จัดตั้งกระทรวง 12 กระทรวง"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-rtk-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "รัชกาลที่ 1 ทรงย้ายเมืองหลวงจากธนบุรีมาฝั่งตะวันออกของแม่น้ำเจ้าพระยา เพราะเหตุใด",
+    "explanation": "ฝั่งตะวันออกมีแม่น้ำเป็นคูเมืองป้องกันข้าศึกได้ดีกว่า จึงเป็นเหตุผลทางยุทธศาสตร์",
+    "hint": "ยุทธศาสตร์ = การป้องกันบ้านเมืองจากข้าศึก",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เกิดโรคระบาด"
+      },
+      {
+        "id": "ข",
+        "text": "ไม่อยากอยู่เมืองเดิม"
+      },
+      {
+        "id": "ค",
+        "text": "เหตุผลทางยุทธศาสตร์ (ป้องกันข้าศึกได้ดีกว่า)"
+      },
+      {
+        "id": "ง",
+        "text": "ต้องการเมืองที่สวยงาม"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-rtk-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "พระมหากษัตริย์พระองค์ใดทรงย้ายเมืองหลวงจากกรุงธนบุรีมาเป็นกรุงเทพมหานคร",
+    "explanation": "รัชกาลที่ 1 ทรงย้ายราชธานีมาฝั่งตะวันออกของแม่น้ำเจ้าพระยา สถาปนากรุงรัตนโกสินทร์ พ.ศ. 2325",
+    "hint": "ปฐมกษัตริย์ราชวงศ์จักรี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 19"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พระเจ้าอู่ทอง"
+      },
+      {
+        "id": "ข",
+        "text": "พ่อขุนศรีอินทราทิตย์"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช"
+      },
+      {
+        "id": "ง",
+        "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-rtk-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.rattanakosin",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นพระราชกรณียกิจของพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช",
+    "explanation": "รัชกาลที่ 1 สร้างวัดพระศรีรัตนศาสดารามเพื่อประดิษฐานพระแก้วมรกต",
+    "hint": "วัดพระแก้ว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 20"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กอบกู้เอกราชจากพม่า"
+      },
+      {
+        "id": "ข",
+        "text": "ทำสงครามกับชาติตะวันตก"
+      },
+      {
+        "id": "ค",
+        "text": "สร้างวัดพระศรีรัตนศาสดาราม (วัดพระแก้ว)"
+      },
+      {
+        "id": "ง",
+        "text": "ผนวกอยุธยาเข้ากับกรุงเทพฯ"
+      }
+    ],
+    "answer": "ค"
+  }
+]

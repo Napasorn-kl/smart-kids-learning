@@ -1,0 +1,340 @@
+[
+  {
+    "id": "hist-who-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "“อยู่ในราชวงศ์อู่ทอง” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 3"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-who-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "“นำการปกครองแบบจตุสดมภ์มาใช้” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 9"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-who-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "“เลือกที่ตั้งเมืองริมแม่น้ำเจ้าพระยา ลพบุรี และป่าสัก” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 13"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-pick-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "เลือกพระนามที่ถูกต้อง: ปฐมกษัตริย์แห่งกรุงศรีอยุธยา",
+    "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+    "hint": "นึกถึงอาณาจักรในข้อความ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 6,
+      "item": "ขีดเส้นใต้ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-pick-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "เลือกพระนามที่ถูกต้อง: ทรงสถาปนาอาณาจักรอยุธยา",
+    "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+    "hint": "นึกถึงอาณาจักรในข้อความ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 6,
+      "item": "ขีดเส้นใต้ ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สมเด็จพระรามาธิบดีที่ 1"
+      },
+      {
+        "id": "ข",
+        "text": "พ่อขุนศรีอินทราทิตย์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-ayt-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "พระเจ้าอู่ทองเป็นต้นราชวงศ์ใด",
+    "explanation": "พระเจ้าอู่ทอง (สมเด็จพระรามาธิบดีที่ 1) เป็นปฐมกษัตริย์ของราชวงศ์อู่ทอง",
+    "hint": "ชื่อราชวงศ์ตรงกับพระนาม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 7,
+      "item": "MCQ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พระร่วง"
+      },
+      {
+        "id": "ข",
+        "text": "อู่ทอง"
+      },
+      {
+        "id": "ค",
+        "text": "สุพรรณภูมิ"
+      },
+      {
+        "id": "ง",
+        "text": "สุโขทัย"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-ayt-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "ใครคือปฐมกษัตริย์แห่งราชวงศ์อู่ทอง",
+    "explanation": "สมเด็จพระรามาธิบดีที่ 1 หรือพระเจ้าอู่ทอง เป็นปฐมกษัตริย์ราชวงศ์อู่ทองและผู้สถาปนาอยุธยา",
+    "hint": "พระเจ้าอู่ทองมีพระนามอีกอย่างว่าอะไร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สมเด็จพระรามาธิบดีที่ 1"
+      },
+      {
+        "id": "ข",
+        "text": "พ่อขุนรามคำแหงมหาราช"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระนเรศวรมหาราช"
+      },
+      {
+        "id": "ง",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-ayt-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "ที่ตั้งของกรุงศรีอยุธยามีลักษณะอย่างไร",
+    "explanation": "อยุธยาตั้งอยู่ที่แม่น้ำเจ้าพระยา ลพบุรี และป่าสักไหลมาบรรจบกัน จึงอุดมสมบูรณ์และมีแม่น้ำล้อมรอบเหมือนเกาะ",
+    "hint": "มีแม่น้ำ 3 สาย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 15"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ข้าศึกโจมตีได้ง่าย"
+      },
+      {
+        "id": "ข",
+        "text": "แห้งแล้ง"
+      },
+      {
+        "id": "ค",
+        "text": "อุดมสมบูรณ์"
+      },
+      {
+        "id": "ง",
+        "text": "อยู่ติดชายฝั่งทะเล"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-ayt-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.ayutthaya",
+    "type": "mcq",
+    "prompt": "พระเจ้าอู่ทองทรงประกอบพระราชกรณียกิจสำคัญอย่างไร",
+    "explanation": "พระเจ้าอู่ทองสถาปนาอยุธยา ส่วนการกอบกู้เอกราชเป็นของพระเจ้าตากสิน การขับไล่ขอมเป็นของพ่อขุนสุโขทัย และวัดพระแก้วสร้างสมัยรัชกาลที่ 1",
+    "hint": "อาณาจักรที่ 2 ของไทย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 9,
+      "item": "MCQ ข้อ 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สถาปนาอาณาจักรอยุธยา"
+      },
+      {
+        "id": "ข",
+        "text": "กอบกู้เอกราชจากพม่า"
+      },
+      {
+        "id": "ค",
+        "text": "ขับไล่ขอมสบาดโขลญลำพง"
+      },
+      {
+        "id": "ง",
+        "text": "สร้างวัดพระศรีรัตนศาสดาราม"
+      }
+    ],
+    "answer": "ก"
+  }
+]

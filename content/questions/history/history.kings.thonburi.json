@@ -1,0 +1,360 @@
+[
+  {
+    "id": "hist-who-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "“สถาปนากรุงธนบุรี” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 4"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-who-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "“กอบกู้เอกราชที่ค่ายโพธิ์สามต้น” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 5"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-who-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "“บิดาเป็นชาวจีนชื่อไหฮอง มารดาชื่อนางนกเอี้ยง” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 7"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-who-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "“ราชธานีอยู่ 15 ปี มีพระมหากษัตริย์พระองค์เดียว” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 11"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-who-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "“มีพระบรมราชานุสาวรีย์อยู่ที่วงเวียนใหญ่” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 15"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-tnb-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "พระมหากษัตริย์พระองค์ใดทรงสถาปนากรุงธนบุรีเป็นเมืองหลวง",
+    "explanation": "สมเด็จพระเจ้าตากสินมหาราชกอบกู้เอกราชแล้วสถาปนากรุงธนบุรี",
+    "hint": "ท่านมีพระบรมราชานุสาวรีย์ที่วงเวียนใหญ่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 7,
+      "item": "MCQ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สมเด็จพระรามาธิบดีที่ 1"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช"
+      },
+      {
+        "id": "ค",
+        "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช"
+      },
+      {
+        "id": "ง",
+        "text": "สมเด็จพระนเรศวรมหาราช"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-tnb-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "“สมเด็จพระบรมราชาที่ 4” เป็นผู้สถาปนาอาณาจักรใด",
+    "explanation": "“สมเด็จพระบรมราชาที่ 4” เป็นพระนามหนึ่งของสมเด็จพระเจ้าตากสินมหาราช ผู้สถาปนากรุงธนบุรี",
+    "hint": "พระนามนี้เป็นของพระเจ้าตากสิน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 7,
+      "item": "MCQ ข้อ 4"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-HI-04",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สุโขทัย"
+      },
+      {
+        "id": "ข",
+        "text": "อยุธยา"
+      },
+      {
+        "id": "ค",
+        "text": "ธนบุรี"
+      },
+      {
+        "id": "ง",
+        "text": "รัตนโกสินทร์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-tnb-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "อาณาจักรใดมีพระมหากษัตริย์ปกครองเพียงพระองค์เดียว",
+    "explanation": "กรุงธนบุรีเป็นราชธานีประมาณ 15 ปี มีสมเด็จพระเจ้าตากสินมหาราชเพียงพระองค์เดียว",
+    "hint": "อาณาจักรที่อายุสั้นที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ธนบุรี"
+      },
+      {
+        "id": "ข",
+        "text": "สุโขทัย"
+      },
+      {
+        "id": "ค",
+        "text": "อยุธยา"
+      },
+      {
+        "id": "ง",
+        "text": "รัตนโกสินทร์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-tnb-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.thonburi",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นพระราชกรณียกิจของสมเด็จพระเจ้าตากสินมหาราช",
+    "explanation": "พระเจ้าตากสินกอบกู้เอกราชหลังเสียกรุงศรีอยุธยาครั้งที่ 2 ส่วนสงคราม 9 ทัพเกิดในสมัยรัชกาลที่ 1",
+    "hint": "หลังเสียกรุงศรีอยุธยา ใครกู้ชาติ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 13"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "รวมสุโขทัยเข้ากับอาณาจักร"
+      },
+      {
+        "id": "ข",
+        "text": "ยกทัพไปปราบขอม"
+      },
+      {
+        "id": "ค",
+        "text": "ทำสงคราม 9 ทัพกับพม่า"
+      },
+      {
+        "id": "ง",
+        "text": "กอบกู้เอกราชจากพม่า"
+      }
+    ],
+    "answer": "ง"
+  }
+]
