@@ -2,18 +2,21 @@ import { Star } from 'lucide-react';
 import { Link } from 'react-router';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { SubjectIcon } from '@/components/ui/SubjectIcon';
+import { subjectStats } from '@/features/progress/stats';
+import { useSession } from '@/features/session/context';
 import { subjectCounts, thaiDigits, topicCount } from '@/lib/catalog';
 import type { Subject } from '@/schemas/content';
 
-interface Props {
-  subject: Subject;
-  /** Real progress from local storage; undefined = no data yet. */
-  progress?: { completed: number; total: number; stars: number };
-}
-
-export function SubjectCard({ subject, progress }: Props) {
+/** Progress = topics practised + lessons finished, out of all topics + lessons (from local storage). */
+export function SubjectCard({ subject }: { subject: Subject }) {
   const counts = subjectCounts(subject.id);
   const topics = topicCount(subject);
+  const st = subjectStats(useSession().state, subject.id);
+  const progress = {
+    completed: st.topics.length + st.lessonsDone,
+    total: topics + counts.lessons,
+    stars: st.stars,
+  };
   return (
     <Link
       to={`/subjects/${subject.id}`}

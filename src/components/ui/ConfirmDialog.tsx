@@ -9,6 +9,8 @@ interface Props {
   cancelLabel: string;
   onConfirm: () => void;
   onCancel: () => void;
+  /** Destructive action (delete, reset) → red confirm button. */
+  danger?: boolean;
 }
 
 /**
@@ -23,6 +25,7 @@ export function ConfirmDialog({
   cancelLabel,
   onConfirm,
   onCancel,
+  danger,
 }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
@@ -50,7 +53,9 @@ export function ConfirmDialog({
         <Button variant="secondary" onClick={onCancel}>
           {cancelLabel}
         </Button>
-        <Button onClick={onConfirm}>{confirmLabel}</Button>
+        <Button variant={danger ? 'danger' : 'primary'} onClick={onConfirm}>
+          {confirmLabel}
+        </Button>
       </div>
     </dialog>
   );

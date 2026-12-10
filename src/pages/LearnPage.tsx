@@ -1,9 +1,10 @@
-import { Target } from 'lucide-react';
+import { CheckCircle2, Target } from 'lucide-react';
 import { useParams } from 'react-router';
 import { PageHeader } from '@/components/layout/PageHeader';
-import { ButtonLink } from '@/components/ui/Button';
+import { Button, ButtonLink } from '@/components/ui/Button';
 import { BundleGate } from '@/features/content/BundleGate';
 import { LessonBlocks } from '@/features/lessons/LessonBlocks';
+import { useSession } from '@/features/session/context';
 import { getSubject } from '@/lib/catalog';
 import { ComingSoon } from '@/pages/ComingSoon';
 import { NotFoundPage } from '@/pages/NotFoundPage';
@@ -41,6 +42,7 @@ export function LearnPage() {
                   {lessons.map((l) => (
                     <LessonBlocks key={l.id} lesson={l} bundle={bundle} />
                   ))}
+                  <FinishLessons ids={lessons.map((l) => l.id)} />
                   {chapter && (
                     <ButtonLink
                       to={`/practice/${subject.id}/all`}
@@ -58,5 +60,32 @@ export function LearnPage() {
         }}
       </BundleGate>
     </div>
+  );
+}
+
+/** "เรียนจบแล้ว" — marks the lessons on this page as finished (+1 star each, once). */
+function FinishLessons({ ids }: { ids: string[] }) {
+  const { state, dispatch } = useSession();
+  const done = ids.every((id) => state.lessons[id]);
+  if (done)
+    return (
+      <p role="status" className="flex items-center gap-2 font-semibold text-success">
+        <CheckCircle2 className="size-6" aria-hidden="true" />
+        อ่านบทเรียนนี้จบแล้ว เก่งมาก!
+      </p>
+    );
+  return (
+    <Button
+      variant="secondary"
+      size="lg"
+      className="w-fit"
+      icon={<CheckCircle2 aria-hidden="true" />}
+      onClick={() => {
+        const at = Date.now();
+        for (const lessonId of ids) dispatch({ type: 'lesson/complete', lessonId, at });
+      }}
+    >
+      เรียนจบแล้ว
+    </Button>
   );
 }
