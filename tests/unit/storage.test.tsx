@@ -300,4 +300,20 @@ describe('SessionProvider', () => {
     await expect(act(() => api.profiles!.importBackup(broken))).rejects.toThrow('disk full');
     expect(await storage.getSnapshot(api.profiles!.active.id)).toEqual(before);
   });
+
+  it('after a failed profile operation the session keeps saving', async () => {
+    const storage = memoryStorage();
+    const api = harness(storage);
+    await screen.findByText('ฉัน:0');
+    const realSetMeta = storage.setMeta;
+    storage.setMeta = async () => {
+      throw new Error('quota');
+    };
+    await expect(act(() => api.profiles!.create('ต้นกล้า', 'fox'))).rejects.toThrow('quota');
+    storage.setMeta = realSetMeta;
+    act(() => api.session!.dispatch({ type: 'lesson/complete', lessonId: 'thai.vocab', at: 1 }));
+    await waitFor(async () =>
+      expect((await storage.getSnapshot(api.profiles!.active.id))?.stars).toBe(1),
+    );
+  });
 });

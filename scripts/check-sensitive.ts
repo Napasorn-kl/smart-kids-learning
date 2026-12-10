@@ -86,7 +86,10 @@ const scanTargets = [...new Set([...gitFiles, ...distFiles])].filter(
 for (const f of scanTargets) {
   const text = readFileSync(join(ROOT, f), 'utf8');
   for (const [name, re] of SECRET_PATTERNS) if (re.test(text)) problems.push(`${name} ใน ${f}`);
-  const isContent = contentFiles.includes(f) || f.startsWith('dist/') || f.startsWith('src/');
+  // Licence notices keep the package authors' public copyright lines (emails) verbatim, as licences require.
+  const isNotices = f === 'dist/third-party-notices.txt';
+  const isContent =
+    !isNotices && (contentFiles.includes(f) || f.startsWith('dist/') || f.startsWith('src/'));
   if (isContent) {
     for (const [name, re] of CONTACT_PATTERNS) if (re.test(text)) problems.push(`${name} ใน ${f}`);
   }

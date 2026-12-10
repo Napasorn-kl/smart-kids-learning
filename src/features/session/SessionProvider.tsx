@@ -160,43 +160,58 @@ function ActiveSession({
 
   const api = useMemo<ProfilesApi>(() => {
     const active = boot.profiles.find((p) => p.id === activeId)!;
-    return {
+    /** Freeze, run, and on failure let this (still mounted) session save again. */
+    const run = async (f: () => Promise<void>) => {
+      await freeze();
+      try {
+        await f();
+      } catch (e) {
+        frozen.current = false;
+        throw e;
+      }
+    };
+    const ops: ProfilesApi = {
       profiles: boot.profiles,
       active,
       persistent: storage.persistent,
       notice: boot.notice,
       async create(nickname, avatar) {
-        await freeze();
-        const p = newProfile(nickname, avatar);
-        await storage.putProfile(p);
-        await storage.setMeta(ACTIVE_KEY, p.id);
-        await reload(`เพิ่ม ${p.nickname} แล้ว`);
+        await run(async () => {
+          const p = newProfile(nickname, avatar);
+          await storage.putProfile(p);
+          await storage.setMeta(ACTIVE_KEY, p.id);
+          await reload(`เพิ่ม ${p.nickname} แล้ว`);
+        });
       },
       async update(p) {
-        await freeze();
-        await storage.putProfile({ ...p, nickname: p.nickname.trim().slice(0, 20) });
-        await reload('บันทึกแล้ว');
+        await run(async () => {
+          await storage.putProfile({ ...p, nickname: p.nickname.trim().slice(0, 20) });
+          await reload('บันทึกแล้ว');
+        });
       },
       async switchTo(id) {
         if (id === activeId) return;
-        await freeze();
-        await storage.setMeta(ACTIVE_KEY, id);
-        await reload(`เปลี่ยนเป็น ${boot.profiles.find((p) => p.id === id)?.nickname ?? ''} แล้ว`);
+        await run(async () => {
+          await storage.setMeta(ACTIVE_KEY, id);
+          await reload(`เปลี่ยนเป็น ${boot.profiles.find((p) => p.id === id)?.nickname ?? ''} แล้ว`);
+        });
       },
       async remove(id) {
         if (boot.profiles.length <= 1) return;
-        await freeze();
-        await storage.deleteProfile(id);
-        if (id === activeId) {
-          const next = boot.profiles.find((p) => p.id !== id)!;
-          await storage.setMeta(ACTIVE_KEY, next.id);
-        }
-        await reload(`ลบ ${boot.profiles.find((p) => p.id === id)?.nickname ?? ''} แล้ว`);
+        await run(async () => {
+          await storage.deleteProfile(id);
+          if (id === activeId) {
+            const next = boot.profiles.find((p) => p.id !== id)!;
+            await storage.setMeta(ACTIVE_KEY, next.id);
+          }
+          await reload(`ลบ ${boot.profiles.find((p) => p.id === id)?.nickname ?? ''} แล้ว`);
+        });
       },
       async reset() {
-        await freeze();
-        await storage.putSnapshot(activeId, initialSession);
-        await reload('ล้างความก้าวหน้าแล้ว');
+        await run(async () => {
+          await storage.putSnapshot(activeId, initialSession);
+          await reload('ล้างความก้าวหน้าแล้ว');
+        });
       },
       async exportBackup() {
         await flush();
@@ -209,35 +224,37 @@ function ActiveSession({
         return toBackup(entries);
       },
       async importBackup(b: Backup) {
-        await freeze();
-        const before = new Map<string, { profile?: Profile; snap?: SessionState }>();
-        const existing = new Map(boot.profiles.map((p) => [p.id, p]));
-        for (const { profile } of b.profiles)
-          before.set(profile.id, {
-            profile: existing.get(profile.id),
-            snap: await storage.getSnapshot(profile.id),
-          });
-        try {
-          for (const { profile, data } of b.profiles) {
-            await storage.putProfile(profile);
-            // An unfinished exam on this device is kept (exams are never exported).
-            const exams = before.get(profile.id)?.snap?.exams ?? {};
-            await storage.putSnapshot(profile.id, { ...fromBackupData(data), exams });
+        await run(async () => {
+          const before = new Map<string, { profile?: Profile; snap?: SessionState }>();
+          const existing = new Map(boot.profiles.map((p) => [p.id, p]));
+          for (const { profile } of b.profiles)
+            before.set(profile.id, {
+              profile: existing.get(profile.id),
+              snap: await storage.getSnapshot(profile.id),
+            });
+          try {
+            for (const { profile, data } of b.profiles) {
+              await storage.putProfile(profile);
+              // An unfinished exam on this device is kept (exams are never exported).
+              const exams = before.get(profile.id)?.snap?.exams ?? {};
+              await storage.putSnapshot(profile.id, { ...fromBackupData(data), exams });
+            }
+          } catch (e) {
+            for (const [id, old] of before) {
+              if (old.profile) {
+                await storage.putProfile(old.profile);
+                if (old.snap) await storage.putSnapshot(id, old.snap);
+              } else await storage.deleteProfile(id);
+            }
+            frozen.current = false;
+            throw e;
           }
-        } catch (e) {
-          for (const [id, old] of before) {
-            if (old.profile) {
-              await storage.putProfile(old.profile);
-              if (old.snap) await storage.putSnapshot(id, old.snap);
-            } else await storage.deleteProfile(id);
-          }
-          frozen.current = false;
-          throw e;
-        }
-        await storage.setMeta(ACTIVE_KEY, b.profiles[0]!.profile.id);
-        await reload('นำเข้าข้อมูลเรียบร้อยแล้ว');
+          await storage.setMeta(ACTIVE_KEY, b.profiles[0]!.profile.id);
+          await reload('นำเข้าข้อมูลเรียบร้อยแล้ว');
+        });
       },
     };
+    return ops;
   }, [boot.profiles, boot.notice, activeId, storage, flush, freeze, reload]);
 
   const value = useMemo(() => ({ state, dispatch }), [state, dispatch]);

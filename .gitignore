@@ -33,3 +33,4 @@ Thumbs.db
 src/generated/
 dist-playground/
 dist-review
+public/third-party-notices.txt

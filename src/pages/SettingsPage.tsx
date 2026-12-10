@@ -39,6 +39,11 @@ export function SettingsPage() {
         <h2 className="mb-3 text-lg font-semibold">แชร์เว็บไซต์นี้</h2>
         <ShareButton path="/" title="Smart Kids Learning" text="เว็บทบทวนบทเรียน ป.3 ฟรี ไม่ต้องสมัคร" />
       </Card>
+      <p className="text-center text-sm text-muted">
+        <a href="/third-party-notices.txt" className="underline underline-offset-4">
+          สัญญาอนุญาตของซอฟต์แวร์และฟอนต์ที่ใช้
+        </a>
+      </p>
     </div>
   );
 }

@@ -54,25 +54,16 @@ export default defineConfig(({ mode }) => ({
         ],
       },
       workbox: {
-        // App shell, every subject's content bundle, icons, and the Thai/Latin fonts.
+        // App shell, every subject's content bundle, icons, Thai/Latin fonts and the Chinese subset font.
         globPatterns: [
           '**/*.{js,css,html,svg,png,webmanifest}',
           'assets/{prompt,sarabun,nunito}-{thai,latin,latin-ext}-*.woff2',
-        ],
-        // Chinese glyph files are many and large: cached the first time they are needed instead.
-        runtimeCaching: [
-          {
-            urlPattern: /\/assets\/noto-sans-sc-.*\.woff2$/,
-            handler: 'CacheFirst',
-            options: {
-              cacheName: 'fonts-zh',
-              expiration: { maxEntries: 120 },
-            },
-          },
+          'assets/noto-sans-sc-subset-*.woff2',
         ],
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/dev\//],
+        // Files (e.g. /third-party-notices.txt) are not app routes.
+        navigateFallbackDenylist: [/^\/dev\//, /\.[a-z0-9]+$/i],
         cleanupOutdatedCaches: true,
         clientsClaim: false,
         skipWaiting: false,
