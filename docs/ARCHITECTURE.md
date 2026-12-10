@@ -14,7 +14,7 @@
  │ src/** (React) ─────────────────────────────► vite build ◄───┘                     │
  └──────────────────────────────────────────────────┬───────────────────────────────┘
                                                     ▼ dist/ (HTML/JS/CSS/JSON/fonts/SW)
-                                         Cloudflare Pages (HTTPS, headers, SPA fallback)
+                                         GitHub Pages /smart-kids-learning/ (HTTPS, CSP <meta>, 404.html)
                                                     ▼
  ┌──────────────────────────── เบราว์เซอร์ของผู้ใช้ ──────────────────────────────────┐
  │ React UI ──► Question Engine (pure TS) ──► Scoring                                 │
@@ -48,7 +48,7 @@
 | E2E | Playwright + @axe-core/playwright | 1.6x | |
 | Lint/format | **ESLint 9.x** + typescript-eslint + react-hooks + jsx-a11y, Prettier 3 | | ไม่ใช้ ESLint 10 เพราะ jsx-a11y ยังไม่รองรับ |
 | CI | GitHub Actions | | |
-| Hosting | Cloudflare Pages (Free) | | |
+| Hosting | GitHub Pages (ฟรี, public repo) ผ่าน GitHub Actions | | เปลี่ยนจาก Cloudflare Pages ตามที่เจ้าของเลือก (Phase 11) — ดู DEPLOYMENT.md |
 
 เวอร์ชันจริงจะถูก pin ใน `package-lock.json` (commit เสมอ)
 
@@ -175,7 +175,8 @@ State management: React context + reducer (`SessionProvider`), profile API ผ�
 ```
 
 URL ไม่มีคะแนน คำตอบ หรือข้อมูล profile — attempt id เป็น uuid ภายในเครื่อง (เปิดจากเครื่องอื่นจะขึ้น "ไม่พบผลสอบบนอุปกรณ์นี้")
-Cloudflare Pages: `_redirects` → `/* /index.html 200`
+Base path: build สำหรับ GitHub Pages ใช้ `BASE_PATH=/smart-kids-learning/` → Vite `base`, router `basename`, manifest `start_url`/`scope`, SW scope และ `withBase()` (`src/lib/base-url.ts`) สำหรับรูปเนื้อหา/ไฟล์ใน `public/` — local/E2E ปกติใช้ `/`
+SPA fallback: GitHub Pages → `404.html` (สำเนาของ `index.html`, สร้างตอน build แบบ sub-path); host ที่รองรับ `_redirects` → `/* /index.html 200`
 
 ## 9. PWA
 
@@ -183,12 +184,12 @@ Cloudflare Pages: `_redirects` → `/* /index.html 200`
 - Precache (~1.6 MB, 43 ไฟล์): app shell, JS/CSS, content bundle ทั้ง 7 วิชา, ไอคอน, ฟอนต์ไทย/ละติน (Prompt, Sarabun, Nunito: thai, latin, latin-ext) และฟอนต์จีน subset
 - ฟอนต์จีน (Phase 9): Noto Sans SC 500 ตัดเหลือเฉพาะอักษรที่ใช้ในเนื้อหา + ละติน/พินอิน → ไฟล์เดียว ~28 KB (เดิม ~100 ไฟล์ 5.7 MB) — unit test `zh-font` ตรวจว่าอักษรจีนทุกตัวในเนื้อหามีในฟอนต์ ถ้าเพิ่มเนื้อหาจีนต้องรัน `python3 scripts/subset-zh-font.py` ใหม่ (ต้องการ fonttools, เฉพาะเครื่องผู้ดูแล)
 - `navigateFallbackDenylist` ไม่รวมไฟล์ (`*.txt` ฯลฯ) เพื่อให้ `/third-party-notices.txt`, `/robots.txt` เปิดได้จริง
-- `navigateFallback: /index.html` → ทุก route เปิดได้ออฟไลน์ (ยกเว้น `/dev/*`)
+- `navigateFallback: <base>index.html` → ทุก route เปิดได้ออฟไลน์ (ยกเว้น `<base>dev/*`)
 - Registration: `src/features/pwa/sw.ts` (workbox-window, โหลดแบบ lazy, เฉพาะ production) — `skipWaiting: false`, `clientsClaim: false`: เวอร์ชันใหม่ **รอ** จนผู้ใช้กด "อัปเดต" ในแถบแจ้งเตือน แล้วจึง reload
 - แถบ "มีเว็บเวอร์ชันใหม่" **ไม่แสดงในหน้า `/exam/*`** และไม่มีการ reload อัตโนมัติใดๆ (unit test `app-status.test.tsx`)
 - แถบ "ตอนนี้ไม่มีอินเทอร์เน็ต ยังเรียนต่อได้ตามปกติ" เมื่อ offline + หน้า `/offline` อธิบายสิ่งที่ใช้ได้
 - Manifest: `lang: th`, `display: standalone`, ไอคอน 192/512 + maskable 512 (สร้างจาก `favicon.svg`), apple-touch-icon 180
-- `_headers`: `/sw.js` และ `/manifest.webmanifest` เป็น `no-cache`; CSP เดิมรองรับแล้ว (`worker-src 'self'`, `manifest-src 'self'`, ไม่มี inline script)
+- `_headers` (เฉพาะ host ที่รองรับ): `/sw.js` และ `/manifest.webmanifest` เป็น `no-cache` · GitHub Pages cache ทุกไฟล์ 10 นาที (เบราว์เซอร์ตรวจ `sw.js` ใหม่โดยไม่ใช้ HTTP cache อยู่แล้ว); CSP รองรับแล้ว (`worker-src 'self'`, `manifest-src 'self'`, ไม่มี inline script)
 
 ## 10. Text-to-speech
 

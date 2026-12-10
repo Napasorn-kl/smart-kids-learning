@@ -6,6 +6,8 @@
 
 ### Added
 - Phase 11: เช็กลิสต์ UAT บน iPad/iPhone จริง (`docs/UAT.md`)
+- Phase 11: deploy ด้วย GitHub Pages (`.github/workflows/pages.yml`) — รองรับ sub-path `/smart-kids-learning/`, CSP ผ่าน `<meta>`, deep link ผ่าน `404.html`, E2E จำลอง GitHub Pages
+
 - Phase 10: PR template (checklist เนื้อหา ความปลอดภัย ผลทดสอบ) และเอกสาร workflow PR/CI
 - Phase 10: ขั้นตอนตั้ง branch protection ของ `main`/`develop` (repo เป็น public แล้ว) ใน DEPLOYMENT §2.1
 - Phase 9: `npm run content:audit` ตรวจคุณภาพเนื้อหาที่เผยแพร่ → `docs/QA_REPORT.md` (รันใน CI)
@@ -34,6 +36,7 @@
 - เริ่ม repository: `README.md`, `.gitignore` (กันไฟล์ PDF และ secrets)
 
 ### Changed
+- Hosting เปลี่ยนจาก Cloudflare Pages เป็น GitHub Pages (ไม่ต้องสมัครบริการเพิ่ม)
 - R-QA-01: ตัวลวง 20 ข้อยาวใกล้เคียงคำตอบ (เฉลยเดิม) · R-QA-02: คำใบ้คำอ่านแยกตามคำ
 - ฟอนต์จีนเป็นไฟล์ subset เดียว ~28 KB (เดิม ~5.7 MB) ใช้ออฟไลน์ได้ทันที
 - อักษรจีนในหัวข้อ/ตาราง/รายการบทเรียนระบุ `lang="zh"` (screen reader อ่านถูกภาษา)

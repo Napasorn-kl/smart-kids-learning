@@ -1,22 +1,25 @@
-# DEPLOYMENT — Cloudflare Pages
+# DEPLOYMENT — GitHub Pages
 
-> Hosting: Cloudflare Pages (Free plan) · ไม่ใช้บริการเสียเงิน
-> Claude Code ไม่มีสิทธิ์เข้าบัญชี Cloudflare — เจ้าของตั้งค่าเองตามขั้นตอนด้านล่าง (ทำผ่านเบราว์เซอร์มือถือได้)
+> Hosting: **GitHub Pages** (ฟรี สำหรับ public repo) · ไม่ต้องสมัครบริการอื่น · ไม่ใช้บริการเสียเงิน
+> เจ้าของเลือก GitHub Pages แทน Cloudflare Pages เมื่อ 2026-12-10 (ไม่ต้องสร้างบัญชีใหม่)
+> Claude Code ไม่มีสิทธิ์เขียนการตั้งค่า repo — เจ้าของกดเปิด Pages เอง 1 ครั้ง (§3)
 
 ## 1. Branch & environment
 
 | Branch | Environment | URL |
 |---|---|---|
-| `main` | Production | `https://smart-kids-learning.pages.dev` (ถ้าชื่อว่าง) |
-| `develop` | Preview / UAT | `https://develop.smart-kids-learning.pages.dev` |
-| PR / `claude/*` / `feature/*` | ไม่ deploy อัตโนมัติ (ตั้ง "Preview branches: develop เท่านั้น") | – |
+| `develop` | **ช่วง UAT**: deploy อัตโนมัติเมื่อ merge | `https://napasorn-kl.github.io/smart-kids-learning/` |
+| `main` | หลัง UAT ผ่าน: เปลี่ยน workflow ให้ deploy จาก `main` แทน (เว็บจริง) | URL เดิม |
+| PR / `claude/*` / `feature/*` | ไม่ deploy (มีแค่ CI) | – |
+
+GitHub Pages มีได้ **เว็บเดียวต่อ repo** จึงไม่มีลิงก์แยกระหว่างเว็บทดสอบกับเว็บจริง — ช่วง UAT ใช้ `develop`; เมื่อเจ้าของอนุมัติ UAT แล้ว Claude เปิด PR แก้ `.github/workflows/pages.yml` ให้ deploy จาก `main` และ PR `develop` → `main`
 
 ## 2. Workflow
 
 ```
 feature/claude branch → CI (GitHub Actions) → PR → develop
-  → Cloudflare preview (UAT) → เจ้าของทดสอบ + อนุมัติ
-  → PR develop → main → Cloudflare production → smoke test
+  → GitHub Pages (UAT, workflow "Deploy GitHub Pages") → เจ้าของทดสอบ + อนุมัติ
+  → PR develop → main (+ เปลี่ยน branch ที่ deploy เป็น main) → smoke test
 ```
 ห้าม merge `main` โดยไม่มีการอนุมัติจากเจ้าของ · ไม่ force push
 
@@ -33,43 +36,40 @@ feature/claude branch → CI (GitHub Actions) → PR → develop
 - ลำดับ merge: PR `claude/*` → `develop` (UAT) → เจ้าของทดสอบ → PR `develop` → `main` (production)
 - แนะนำตั้งค่าใน GitHub → Settings → General → Pull Requests: เปิด "Automatically delete head branches" (ไม่บังคับ)
 
-## 3. ตั้งค่า Cloudflare Pages ครั้งแรก (มือถือ)
+## 3. เปิด GitHub Pages ครั้งแรก (มือถือได้ · ทำครั้งเดียว)
 
-ทำหลังจาก Phase 4 (มีแอปที่ build ได้) ถูก merge เข้า `develop`
+ทำหลัง merge PR ที่มี `.github/workflows/pages.yml` เข้า `develop`
 
-1. เปิด `https://dash.cloudflare.com` → สมัคร/เข้าสู่ระบบ (Free)
-2. เมนู **Workers & Pages** → **Create** → แท็บ **Pages** → **Connect to Git**
-3. เลือก **GitHub** → อนุญาต Cloudflare GitHub App เฉพาะ repo `Napasorn-kl/smart-kids-learning` (Only select repositories)
-4. ตั้งค่า build:
-   - Project name: `smart-kids-learning` (ถ้าชื่อถูกใช้แล้ว ระบบจะแจ้ง → เลือกชื่ออื่น เช่น `smart-kids-learning-p3`)
-   - Production branch: `main`
-   - Framework preset: **Vite** (หรือ None)
-   - Build command: `npm run build`
-   - Build output directory: `dist`
-   - Environment variables: `NODE_VERSION` = `22`
-5. **Save and Deploy** (deploy ครั้งแรกจาก `main` จะเป็นหน้า README/placeholder จนกว่าจะ merge แอป)
-6. ไปที่ project → **Settings → Builds & deployments → Branch control**:
-   - Production branch: `main`
-   - Preview branches: **Custom branches** → Include: `develop`
-7. (ไม่บังคับ) **Settings → Access policy**: ป้องกัน preview ด้วย Cloudflare Access (Free สำหรับ ≤ 50 users) ถ้าไม่อยากให้ UAT เปิดสาธารณะ
+1. GitHub → repo → **Settings** → **Pages** (บนมือถือ: เปิดเบราว์เซอร์แบบ "เว็บไซต์เดสก์ท็อป")
+2. **Build and deployment → Source** เลือก **GitHub Actions** (ไม่ต้องกด Save — เลือกแล้วมีผลทันที)
+3. **Settings → Environments → `github-pages`** → ส่วน **Deployment branches and tags** → **Add deployment branch or tag rule** → พิมพ์ `develop` → **Add rule**
+   (ค่าเริ่มต้นให้ deploy ได้เฉพาะ `main` — ถ้าข้ามข้อนี้ workflow จะขึ้น "Branch develop is not allowed to deploy to github-pages")
+   ถ้ายังไม่เห็น `github-pages` ในรายการ ให้ทำข้อ 4 ก่อน แล้วกลับมาทำข้อ 3 แล้วรันข้อ 4 อีกครั้ง
+4. แท็บ **Actions** → **Deploy GitHub Pages** → **Run workflow** → เลือก branch `develop` → **Run workflow**
+5. รอประมาณ 2–3 นาทีจนขึ้น ✅ → เปิด `https://napasorn-kl.github.io/smart-kids-learning/`
+   หลังจากนี้ merge เข้า `develop` เมื่อไร เว็บจะอัปเดตเองอัตโนมัติ
 
 ## 4. ไฟล์ที่ repo จัดเตรียม
 
 | ไฟล์ | หน้าที่ |
 |---|---|
-| `public/_redirects` | `/* /index.html 200` (SPA deep link + refresh) |
-| `public/_headers` | CSP + security headers (ดู SECURITY.md) + cache: `/assets/*` → `public, max-age=31536000, immutable`; `/index.html`, `/sw.js`, `/manifest.webmanifest` → `no-cache` |
+| `.github/workflows/pages.yml` | build ด้วย `BASE_PATH=/smart-kids-learning/` → check:sensitive → ตรวจไม่มีข้อตัวอย่าง/PDF → deploy |
+| `vite.config.ts` | `base` จาก `BASE_PATH`; ใส่ CSP เป็น `<meta>` ใน `index.html` (GitHub Pages ตั้ง HTTP header เองไม่ได้); คัดลอก `index.html` → `404.html` เมื่อ build แบบ sub-path (deep link + refresh) |
+| `scripts/serve-pages.ts` | จำลอง GitHub Pages ใน E2E (sub-path, ไม่มี header, 404.html) — `tests/e2e/pages.spec.ts` |
+| `public/_headers`, `public/_redirects` | ใช้กับ host ที่รองรับ (เช่น Cloudflare Pages) — GitHub Pages ไม่อ่านไฟล์เหล่านี้ (ไม่มีผลเสีย) |
 | `.nvmrc` | `22` |
+
+ข้อจำกัดของ GitHub Pages (ยอมรับแล้ว): ตั้ง HTTP header เองไม่ได้ → CSP มาจาก `<meta>` (ไม่มี `frame-ancestors`/`X-Frame-Options`), HSTS และ `nosniff` มาจาก GitHub เอง; ทุกไฟล์ cache 10 นาที (service worker ตรวจเวอร์ชันใหม่ได้ตามปกติ); deep link ตอบ HTTP 404 แต่แสดงแอปได้ตามปกติ
 
 ## 5. Smoke test หลัง deploy (5 นาที)
 > UAT เต็มรูปแบบบนเครื่องจริง: ดู [UAT.md](UAT.md)
 
-1. เปิด `/` บน iPhone/iPad และ Android → การ์ด 7 วิชาแสดง
-2. เปิด `/subjects/science` ตรง ๆ แล้ว refresh → ไม่ 404
+1. เปิด `https://napasorn-kl.github.io/smart-kids-learning/` บน iPhone/iPad และ Android → การ์ด 7 วิชาแสดง
+2. เปิด `…/smart-kids-learning/subjects/science` ตรง ๆ แล้ว refresh → แสดงหน้าวิชา (ไม่ขึ้นหน้า 404 ของ GitHub)
 3. ทำแบบฝึก 3 ข้อ → คะแนนถูก
 4. เริ่มข้อสอบ → reload → ทำต่อได้
 5. เปิดโหมดเครื่องบิน → เปิดบทเรียนที่เคยเปิดได้
-6. DevTools/`securityheaders.com` → headers ครบ
+6. ดูซอร์สหน้าเว็บ → มี `<meta http-equiv="Content-Security-Policy">`
 7. ตรวจว่าไม่มีไฟล์ `.pdf` ใน build: `https://<url>/` ไม่มีลิงก์/ไฟล์ต้นฉบับ
 
 ## 6. ติดตั้งบน iPhone / iPad (PWA)
@@ -81,8 +81,8 @@ feature/claude branch → CI (GitHub Actions) → PR → develop
 Android (Chrome): เมนู ⋮ → **ติดตั้งแอป** / **เพิ่มลงในหน้าจอหลัก**
 
 ## 7. Rollback
-Cloudflare Pages → **Deployments** → เลือก deployment ก่อนหน้า → **Rollback to this deployment** (ทันที ไม่ต้อง build ใหม่)
-แล้ว revert commit บน `main` ผ่าน PR
+revert commit ที่มีปัญหาผ่าน PR → merge แล้ว workflow deploy เวอร์ชันก่อนหน้าให้เอง
+(ด่วน: แท็บ **Actions** → **Deploy GitHub Pages** → **Run workflow** เลือก commit/branch ที่ยังดี)
 
 ## 8. ค่าใช้จ่าย
-Free plan: 500 builds/เดือน, bandwidth ไม่จำกัดสำหรับ static — เพียงพอ ไม่มีบริการเสียเงิน
+GitHub Pages ฟรีสำหรับ public repo (เว็บ ≤ 1 GB, bandwidth แนะนำ ≤ 100 GB/เดือน; เว็บนี้ ~2 MB) · GitHub Actions ฟรีสำหรับ public repo — ไม่มีบริการเสียเงิน

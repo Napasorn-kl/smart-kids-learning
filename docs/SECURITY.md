@@ -17,7 +17,13 @@ Profile ใช้ "ชื่อเล่นในแอป" (ไม่บัง�
 
 ## 4. Web security
 
-### 4.1 HTTP headers (`public/_headers` บน Cloudflare Pages)
+### 4.1 HTTP headers และ CSP
+**Hosting ปัจจุบัน: GitHub Pages** — ตั้ง HTTP header เองไม่ได้ จึงใส่ CSP เป็น `<meta http-equiv="Content-Security-Policy">` ใน `index.html` ตอน build (`vite.config.ts` → `cspMeta()`, ค่าเดียวกับ `_headers` ยกเว้น `frame-ancestors` ที่ใช้ใน meta ไม่ได้) และ `<meta name="referrer" content="no-referrer">`
+- ที่ GitHub ให้เอง: HTTPS + HSTS, `X-Content-Type-Options: nosniff`
+- ที่ไม่มีบน GitHub Pages (ยอมรับความเสี่ยง): `frame-ancestors`/`X-Frame-Options` (กันการฝังใน iframe), `Permissions-Policy`, COOP/CORP — แอปไม่มีบัญชี รหัสผ่าน หรือการกระทำที่อ่อนไหว ความเสี่ยง clickjacking จึงต่ำ; ข้อมูลอยู่ใน IndexedDB ของ origin `napasorn-kl.github.io` (repo อื่นของเจ้าของบน github.io ใช้ origin เดียวกัน — ห้ามเผยแพร่เว็บอื่นที่ไม่น่าเชื่อถือบน `napasorn-kl.github.io`)
+- E2E `tests/e2e/pages.spec.ts` จำลอง GitHub Pages (ไม่มี header) และตรวจว่าไม่มี CSP violation
+
+`public/_headers` (ใช้เมื่อย้ายไป host ที่รองรับ เช่น Cloudflare Pages; preview/E2E ปกติใช้ header ชุดนี้):
 ```
 /*
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
@@ -63,7 +69,7 @@ URL ไม่มีคะแนน คำตอบ profile หรือข้อ
 - `package-lock.json` commit เสมอ, CI ใช้ `npm ci`
 - `npm audit --audit-level=high` ใน CI (fail ถ้ามี high/critical ใน dependencies ที่ ship)
 - Dependabot (security updates) — เปิดเมื่อเจ้าของอนุมัติ
-- ไม่มี secrets ใน repo; Cloudflare เชื่อมผ่าน GitHub integration (ไม่ต้องมี API token ใน Actions)
+- ไม่มี secrets ใน repo; deploy GitHub Pages ใช้ OIDC token ของ Actions (`pages: write`, `id-token: write` เฉพาะ job deploy) ไม่ต้องมี API token
 - GitHub Actions: `permissions: contents: read`, pin action ด้วย major tag ที่เชื่อถือได้ (`actions/checkout@v5` ฯลฯ)
 
 ## 6. Threat model (สรุป)

@@ -40,7 +40,7 @@ Tablet-first, responsive, touch ≥ 48 px, การ์ดมุมโค้ง,
 ฟอนต์: Prompt/Sarabun · Nunito · Noto Sans SC (OFL, self-host)
 
 ## 6. เทคโนโลยี
-React · Vite · TypeScript · Tailwind · shadcn/ui (Radix) · Motion · Lucide · React Router · Recharts · Zod · IndexedDB · JSON content · PWA · Vitest · RTL · Playwright · ESLint · Prettier · GitHub Actions · Cloudflare Pages — ดู `docs/ARCHITECTURE.md`
+React · Vite · TypeScript · Tailwind · shadcn/ui (Radix) · Motion · Lucide · React Router · Recharts · Zod · IndexedDB · JSON content · PWA · Vitest · RTL · Playwright · ESLint · Prettier · GitHub Actions · GitHub Pages (เดิม Cloudflare Pages — เจ้าของเปลี่ยนใน Phase 11) — ดู `docs/ARCHITECTURE.md`
 MVP ไม่มี: backend, database server, login, registration, admin CMS, paid AI API, third-party analytics
 
 ## 7. Progress ในเครื่อง
@@ -58,7 +58,7 @@ Manifest, icons, service worker, offline page, ติดตั้งได้, �
 ดู `docs/SECURITY.md` — HTTPS, CSP, headers, safe rendering, import ปลอดภัย, ไม่มี secrets/tracking/โฆษณา/ส่งข้อมูลออก, ไม่เก็บข้อมูลระบุตัวตน, ไม่เผยแพร่ PDF, ตรวจสิทธิ์การเผยแพร่เนื้อหา
 
 ## 11. Hosting & workflow
-Cloudflare Pages Free · `main` = production · `develop` = UAT preview — ดู `docs/DEPLOYMENT.md`
+GitHub Pages (ฟรี) · ช่วง UAT deploy จาก `develop` → หลังอนุมัติ deploy จาก `main` (เปลี่ยนจาก Cloudflare Pages ตามที่เจ้าของเลือก) — ดู `docs/DEPLOYMENT.md`
 GitHub เป็น source of truth · branch: `main`/`develop`/`feature/*`/`fix/*` · Conventional Commits · ไม่ force push · PR ให้เจ้าของ review · merge main ต้องได้รับอนุมัติ
 
 ## 12. Definition of Done (production)

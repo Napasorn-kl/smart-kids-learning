@@ -20,7 +20,7 @@
 | [`docs/DESIGN_SYSTEM.md`](docs/DESIGN_SYSTEM.md) | สี ฟอนต์ component หน้าจอ |
 | [`docs/SECURITY.md`](docs/SECURITY.md) | ความปลอดภัยและความเป็นส่วนตัวของเด็ก |
 | [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md) | แผนการทดสอบ |
-| [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Cloudflare Pages และการติดตั้งบน iPhone/iPad |
+| [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | GitHub Pages และการติดตั้งบน iPhone/iPad |
 | [`docs/CURRICULUM_MAP.md`](docs/CURRICULUM_MAP.md) | แผนที่หลักสูตร |
 | [`docs/CONTENT_INVENTORY.md`](docs/CONTENT_INVENTORY.md) | ทะเบียนต้นฉบับ |
 | [`docs/CONTENT_REVIEW.md`](docs/CONTENT_REVIEW.md) | ประเด็นเนื้อหาและคำตัดสิน |

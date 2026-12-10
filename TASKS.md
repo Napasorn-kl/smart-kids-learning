@@ -17,7 +17,7 @@
 | 8 | Progress (IndexedDB) + PWA | ✅ เสร็จ |
 | 9 | ตรวจคุณภาพ / ความปลอดภัย / เนื้อหา | ✅ เสร็จ |
 | 10 | GitHub CI + Pull Request | ✅ เปิด PR → `develop` แล้ว · รอเจ้าของ review และ merge |
-| 11 | UAT preview (Cloudflare Pages) | 🔄 เช็กลิสต์ `docs/UAT.md` พร้อม · รอเจ้าของ merge PR #1, ตั้ง Cloudflare Pages และทดสอบบนเครื่องจริง |
+| 11 | UAT บน GitHub Pages (เดิม Cloudflare Pages) | 🔄 เช็กลิสต์ `docs/UAT.md` + deploy GitHub Pages พร้อม · รอเจ้าของ merge PR #1, เปิด Pages และทดสอบบนเครื่องจริง |
 | 12 | Production release | ⬜ |
 
 ## เสร็จแล้ว
@@ -87,7 +87,9 @@
 - [x] Phase 10: PR template, เอกสาร workflow PR/CI (DEPLOYMENT §2.1) — repo เป็น public แล้ว; branch protection เจ้าของตั้งเองตามขั้นตอนใน DEPLOYMENT §2.1 (Claude ไม่มีสิทธิ์เขียนการตั้งค่า repo)
 - [x] Phase 10: เปิด PR `claude/awesome-sagan-674dj4` → `develop`
 - [x] Phase 11: เช็กลิสต์ UAT บนเครื่องจริง (`docs/UAT.md`)
-- [ ] Phase 11 (เจ้าของ): ตั้ง branch protection (DEPLOYMENT §2.1) · merge PR #1 เข้า `develop` · ตั้ง Cloudflare Pages (DEPLOYMENT §3)
+- [x] Phase 11: เปลี่ยน hosting เป็น GitHub Pages ตามที่เจ้าของเลือก — base path `/smart-kids-learning/`, CSP `<meta>`, `404.html`, workflow `pages.yml`, E2E จำลอง GitHub Pages
+- [ ] Phase 11 (เจ้าของ): ตั้ง branch protection (DEPLOYMENT §2.1) · merge PR #1 เข้า `develop` · เปิด GitHub Pages (DEPLOYMENT §3)
+- [ ] หลัง UAT ผ่าน: เปลี่ยน `pages.yml` ให้ deploy จาก `main` + PR `develop` → `main`
 - [ ] Phase 11 (เจ้าของ): ทดสอบตาม `docs/UAT.md` บน iPad/iPhone แล้วส่งผลกลับ → Claude แก้ข้อ FAIL
 - [ ] ค้าง: ข้อบทอ่านภาษาไทยที่ต้องใช้เนื้อเรื่อง (R-TH-07) · ภาพประกอบ SVG เพิ่มเติม
 - [ ] ⚠️ ต้องแนบไฟล์ PDF ต้นฉบับอีกครั้งถ้าเป็น session ใหม่
