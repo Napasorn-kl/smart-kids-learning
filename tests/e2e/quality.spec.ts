@@ -87,8 +87,10 @@ test('Thai, English and Chinese fonts are loaded', async ({ page }) => {
 
 test('keyboard: skip link moves focus to main content', async ({ page }) => {
   await page.goto('/');
-  await page.keyboard.press('Tab');
   const skip = page.getByRole('link', { name: 'ข้ามไปยังเนื้อหา' });
+  // The SPA renders after load; pressing Tab before then focuses nothing.
+  await expect(page.getByRole('main')).toBeVisible();
+  await page.keyboard.press('Tab');
   await expect(skip).toBeFocused();
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/#main$/);
