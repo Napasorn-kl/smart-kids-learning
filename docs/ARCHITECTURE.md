@@ -1,0 +1,186 @@
+# ARCHITECTURE — Smart Kids Learning
+
+> สถานะ: Phase 3 (ร่างเพื่ออนุมัติ) · 2026-12-10
+
+## 1. ภาพรวม
+
+เว็บแอปแบบ **static SPA + PWA** ไม่มี backend ไม่มี login
+เนื้อหา (JSON) ถูกตรวจและรวมเข้าไปตอน build ส่วนความคืบหน้าของเด็กเก็บใน IndexedDB บนเครื่องเท่านั้น
+
+```
+ ┌──────────────────────────── GitHub (source of truth) ────────────────────────────┐
+ │ content/**.json ──► scripts/validate-content.ts (Zod) ──► scripts/build-content.ts │
+ │                                                              │ (เฉพาะ approved)   │
+ │ src/** (React) ─────────────────────────────► vite build ◄───┘                     │
+ └──────────────────────────────────────────────────┬───────────────────────────────┘
+                                                    ▼ dist/ (HTML/JS/CSS/JSON/fonts/SW)
+                                         Cloudflare Pages (HTTPS, headers, SPA fallback)
+                                                    ▼
+ ┌──────────────────────────── เบราว์เซอร์ของผู้ใช้ ──────────────────────────────────┐
+ │ React UI ──► Question Engine (pure TS) ──► Scoring                                 │
+ │    │                                                                               │
+ │    └──► Storage layer (idb) ──► IndexedDB  [profiles, attempts, progress, prefs]   │
+ │ Service Worker (Workbox): precache app shell + content → ใช้งาน offline ได้         │
+ │ Web Speech API (on-device TTS) สำหรับจีน/อังกฤษ — ไม่ส่งข้อมูลออก                     │
+ └────────────────────────────────────────────────────────────────────────────────────┘
+```
+
+ไม่มีการส่งข้อมูลของเด็กออกจากเครื่อง ไม่มี analytics ไม่มีการเรียก API ภายนอกตอน runtime
+
+## 2. Technology stack (ตรวจเวอร์ชันจาก npm เมื่อ 2026-12-10)
+
+| ด้าน | เลือกใช้ | เวอร์ชันเป้าหมาย | เหตุผล / หมายเหตุ |
+|---|---|---|---|
+| Runtime | Node.js LTS | **22.x** (`.nvmrc` = 22) | ตรงกับ cloud session (22.23) ทุกแพ็กเกจรองรับ วางแผนย้ายไป 24 LTS ก่อน 22 หมดอายุ (เม.ย. 2027) |
+| UI | React | 19.x | |
+| Build | Vite + @vitejs/plugin-react | 8.x / 6.x | |
+| ภาษา | TypeScript | **6.0.x** | ไม่ใช้ 7.x เพราะ typescript-eslint ยังรองรับแค่ <6.1 |
+| Styling | Tailwind CSS (+ @tailwindcss/vite) | 4.x | design tokens ผ่าน CSS variables |
+| Components | Radix UI primitives + shadcn/ui pattern (copy-in) | ล่าสุด | accessible, ไม่ผูกกับ library หนัก |
+| Animation | Motion | 15.x | ปิดเมื่อ `prefers-reduced-motion` |
+| Icons | lucide-react | 1.x | ISC license |
+| Routing | React Router | 8.x | ใช้ library mode (`createBrowserRouter`) |
+| Charts | Recharts | 3.x | กราฟความคืบหน้า + แผนภูมิอากาศ |
+| Validation | Zod | 4.x | schema ของเนื้อหา + การ import progress |
+| Storage | idb | 8.x | wrapper บาง ๆ บน IndexedDB |
+| PWA | vite-plugin-pwa (Workbox) | 2.x | `registerType: 'prompt'` |
+| Unit test | Vitest + React Testing Library + fake-indexeddb | 5.x / 16.x / 6.x | |
+| E2E | Playwright + @axe-core/playwright | 1.6x | |
+| Lint/format | **ESLint 9.x** + typescript-eslint + react-hooks + jsx-a11y, Prettier 3 | | ไม่ใช้ ESLint 10 เพราะ jsx-a11y ยังไม่รองรับ |
+| CI | GitHub Actions | | |
+| Hosting | Cloudflare Pages (Free) | | |
+
+เวอร์ชันจริงจะถูก pin ใน `package-lock.json` (commit เสมอ)
+
+## 3. โครงสร้างโฟลเดอร์
+
+```
+smart-kids-learning/
+├─ .github/workflows/ci.yml          # lint → typecheck → validate:content → test → build → e2e
+├─ content/
+│  ├─ curricula/p3-2569-t2-midterm.json      # metadata หลักสูตร + รายชื่อวิชา
+│  ├─ subjects/<subjectId>.json              # วิชา บท หัวข้อ (ตาม CURRICULUM_MAP)
+│  ├─ lessons/<subjectId>/<lessonId>.json    # สรุปบทเรียน (block-based)
+│  ├─ questions/<subjectId>/<topicId>.json   # คลังคำถาม
+│  └─ flashcards/<subjectId>.json
+├─ public/  icons/ illustrations/ fonts/ _headers _redirects
+├─ scripts/
+│  ├─ validate-content.ts      # Zod + กฎเชิงตรรกะ (ID ซ้ำ, เฉลยอยู่ในตัวเลือก ฯลฯ)
+│  ├─ build-content.ts         # กรองเฉพาะ publication=approved|published → src/generated/
+│  └─ check-sensitive.ts       # กัน PDF / ข้อมูลส่วนตัว / secrets
+├─ src/
+│  ├─ app/            # App, providers, error boundary
+│  ├─ routes/         # router definition
+│  ├─ pages/          # Home, Subjects, Subject, Learn, Practice, Exam, Results, Review, Progress, Settings
+│  ├─ features/
+│  │  ├─ question-engine/   # renderers + grading (pure)
+│  │  ├─ practice/  exam/  review/  lessons/  flashcards/  progress/  gamification/  profiles/
+│  │  └─ interactives/      # air-chart, wind-animation, nutrition-flag, timeline, tooth-match …
+│  ├─ components/ui/  # Button, Card, Dialog, ProgressBar … (Radix + Tailwind)
+│  ├─ hooks/  lib/  schemas/  storage/  types/  styles/
+│  └─ generated/      # (gitignored) content ที่ผ่าน build-content
+├─ tests/  unit/  e2e/  fixtures/
+├─ docs/   *.md
+├─ CLAUDE.md  README.md  PROJECT_REQUIREMENTS.md  TASKS.md  CHANGELOG.md
+└─ package.json  package-lock.json  .nvmrc  .gitignore
+```
+
+## 4. Content pipeline
+
+1. ผู้เขียนเนื้อหา (Claude + เจ้าของ) แก้ไฟล์ใน `content/`
+2. `npm run validate:content` → ตรวจทุกไฟล์ (รวม draft) ล้มเหลวถ้าผิด schema หรือผิดกฎ
+3. `prebuild` → `build-content.ts` สร้าง bundle ต่อวิชา **เฉพาะคำถามที่ `verification=verified` และ `publication ∈ {approved, published}`**
+   คำถาม draft/needs_review **ไม่ถูกรวมใน production build เลย** (ไม่ใช่แค่ซ่อน)
+4. แต่ละวิชาเป็นไฟล์ JSON แยก โหลดแบบ lazy (`import()`) → bundle เริ่มต้นเล็ก และ Service Worker precache ได้
+5. รองรับหลายหลักสูตร: path `content/curricula/<curriculumId>.json` + ทุก entity มี `curriculumId` → เพิ่มชั้น/เทอมใหม่ได้โดยไม่แก้ engine
+
+## 5. Question engine
+
+แยกเป็น 3 ชั้น เพื่อให้ทดสอบได้โดยไม่ต้องมี UI
+
+| ชั้น | หน้าที่ | ไฟล์ |
+|---|---|---|
+| Model | type ของคำถามแต่ละชนิด (discriminated union บน `type`) | `src/types/question.ts`, `src/schemas/question.ts` |
+| Grading (pure) | `grade(question, response) → { status: correct \| incorrect \| partial \| manual, score, maxScore }` | `features/question-engine/grading/*.ts` |
+| Renderer | React component ต่อชนิด รับ `question`, `response`, `onChange`, `mode` (`practice` \| `exam` \| `review`) | `features/question-engine/renderers/*.tsx` |
+
+ชนิดที่รองรับ: `mcq`, `multi_select`, `true_false`, `fill_blank`, `matching`, `picture_matching`, `ordering`, `classification` (drag & drop + แตะเลือก), `reading` (passage + คำถามย่อย), `short_answer` (manual/rubric), `flashcard` (ไม่คิดคะแนน)
+
+กฎการให้คะแนน (ค่าเริ่มต้น):
+- ข้อปรนัย 1 คะแนน/ข้อ ตรวจอัตโนมัติ
+- `fill_blank` เทียบหลัง normalize (trim, ช่องว่างซ้อน, Unicode NFC, ตัวพิมพ์เล็ก-ใหญ่ภาษาอังกฤษ, เครื่องหมายวรรคตอนท้าย) กับ `answer` + `acceptedAnswers`
+- `matching`/`ordering`/`classification`: ถูกทั้งหมดได้ 1 คะแนน (ไม่ให้คะแนนบางส่วนเป็นค่าเริ่มต้น เพื่อความเรียบง่ายสำหรับเด็ก) แต่แสดงจำนวนคู่ที่ถูก
+- `short_answer`: `manual` — ไม่รวมในคะแนนอัตโนมัติ แสดง model answer + rubric ให้ตรวจเอง
+- **ป้องกันคะแนนซ้ำ**: attempt เก็บ `answers[questionId]` ครั้งเดียว ข้อที่ "ตรวจคำตอบ" แล้วถูกล็อก (practice) / คะแนนคำนวณครั้งเดียวตอน submit (exam)
+
+การสุ่ม: seeded PRNG (`mulberry32`) — seed เก็บใน attempt เพื่อให้ resume แล้วลำดับเดิม และทดสอบซ้ำได้
+
+## 6. โหมดการใช้งานและ state
+
+| โหมด | พฤติกรรม | การเก็บ |
+|---|---|---|
+| Learn | อ่านสรุป บัตรคำ mini-quiz | `lessonProgress` |
+| Practice | ทีละข้อ, hint, ตรวจทันที, เฉลย+คำอธิบาย | `attempts` (kind=practice), `wrongAnswers` |
+| Exam | สุ่ม, จับเวลา (ไม่บังคับ), ข้าม/ทำเครื่องหมาย, ไม่เฉลยจนกว่าจะส่ง, resume | `attempts` (kind=exam, status=in_progress → submitted) บันทึกทุกครั้งที่ตอบ |
+| Review | ข้อที่ผิด กรองวิชา/หัวข้อ ทำซ้ำ | `wrongAnswers` |
+
+State management: React state + context เฉพาะ profile/prefs, ข้อมูลถาวรผ่าน storage layer (ไม่ใช้ Redux)
+Exam state เขียนลง IndexedDB แบบ debounce (≤ 500 ms) และทุกครั้งที่เปลี่ยนข้อ → ปิดแท็บ/แบตหมดแล้วกลับมาทำต่อได้
+
+## 7. Storage (IndexedDB) — DB `skl`, version 1
+
+| Store | key | index | เนื้อหา |
+|---|---|---|---|
+| `profiles` | `id` (uuid) | – | `{ id, nickname(ไม่บังคับ, ≤20 ตัว), avatar, createdAt }` — ไม่มีชื่อจริง |
+| `prefs` | `profileId` | – | เสียง, reduced motion, ขนาดตัวอักษร, timer เริ่มต้น |
+| `lessonProgress` | `[profileId, lessonId]` | profileId | completedAt |
+| `attempts` | `id` | profileId, [profileId, subjectId], status | kind, curriculumId, subjectId, questionIds, seed, answers, startedAt, submittedAt, timeLimit, result |
+| `wrongAnswers` | `[profileId, questionId]` | profileId, subjectId, topicId | count, lastWrongAt, resolvedAt |
+| `rewards` | `[profileId, rewardId]` | profileId | stars / badges (แยกจากคะแนนสอบ) |
+| `meta` | `key` | – | schemaVersion, lastBackupAt |
+
+- Migration: `openDB(name, version, { upgrade })` เพิ่ม version ทีละขั้น พร้อม unit test
+- Export: JSON `{ format: "skl-progress", version, exportedAt, profiles: [...] }`
+- Import: ตรวจด้วย Zod (ขนาดไฟล์ ≤ 5 MB, ความยาว string จำกัด, ไม่มี key แปลก) → แสดงสรุป → ยืนยันก่อนเขียน
+- กรณี IndexedDB ใช้ไม่ได้ (เช่น private mode บางเบราว์เซอร์) → fallback เป็น memory + แจ้งเตือนว่าไม่บันทึก
+
+## 8. Routing
+
+ตาม PROJECT_REQUIREMENTS §14 ทุก route อยู่ใต้ curriculum เริ่มต้นโดยปริยาย
+รูปแบบอนาคต: `/c/:curriculumId/...` (alias) — route ปัจจุบันชี้ไปหลักสูตร default
+
+```
+/                         Home
+/subjects                 รายวิชา
+/subjects/:subjectId      หน้าวิชา
+/learn/:subjectId/:lessonId
+/practice/:subjectId/:topicId   (topicId = "all" ได้)
+/exam/:subjectId          ตั้งค่า → ทำข้อสอบ → /exam/:subjectId/result/:attemptId
+/review/:subjectId        (subjectId = "all" ได้)
+/progress  /settings  /offline  *(404)
+```
+
+URL ไม่มีคะแนน คำตอบ หรือข้อมูล profile — attempt id เป็น uuid ภายในเครื่อง (เปิดจากเครื่องอื่นจะขึ้น "ไม่พบผลสอบบนอุปกรณ์นี้")
+Cloudflare Pages: `_redirects` → `/* /index.html 200`
+
+## 9. PWA
+
+- `vite-plugin-pwa` + Workbox `generateSW`: precache app shell, fonts, ไอคอน, content bundles ทุกวิชา (~ < 3 MB)
+- `registerType: 'prompt'`: เมื่อมีเวอร์ชันใหม่ แสดงแถบ "มีเวอร์ชันใหม่" — **ไม่แสดง/ไม่ reload ระหว่างอยู่ในหน้า Exam**
+- Offline fallback page `/offline`
+- Manifest: ชื่อ, ไอคอน 192/512/maskable, `display: standalone`, theme color
+
+## 10. Text-to-speech
+
+`window.speechSynthesis` เลือก voice `zh-CN` / `en-US` ถ้ามีบนเครื่อง ถ้าไม่มีซ่อนปุ่มฟังเสียง — ไม่มี API เสียงแบบเสียเงิน ไม่ส่งข้อความออกนอกเครื่อง
+
+## 11. การตัดสินใจสำคัญ (ADR สั้น)
+
+| # | การตัดสินใจ | ทางเลือกที่ไม่เลือก |
+|---|---|---|
+| 1 | Static SPA + IndexedDB ไม่มี backend | Firebase/Supabase (ขัดข้อกำหนด privacy/ค่าใช้จ่าย) |
+| 2 | เนื้อหาเป็น JSON ใน repo + Zod | Headless CMS (ไม่มี admin ใน MVP) |
+| 3 | กรอง draft ออกตอน build | ซ่อนด้วย flag ใน runtime (เฉลย draft จะรั่วใน bundle) |
+| 4 | Radix + Tailwind (shadcn pattern) | MUI/Chakra (หนักกว่า, ปรับสไตล์เด็กยาก) |
+| 5 | TypeScript 6.0 + ESLint 9 | TS 7 / ESLint 10 (plugin ยังไม่รองรับ) |
+| 6 | Self-host ฟอนต์ OFL | Google Fonts CDN (ส่ง IP ผู้ใช้ไปภายนอก) |
