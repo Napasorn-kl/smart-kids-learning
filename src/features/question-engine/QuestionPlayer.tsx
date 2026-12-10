@@ -74,6 +74,7 @@ export function QuestionPlayer({ question: q, seed, label, onChecked, next, seco
           <>
             <Button
               size="lg"
+              className="w-full sm:w-auto sm:min-w-56"
               onClick={check}
               disabled={!ready}
               icon={<CheckCheck aria-hidden="true" />}

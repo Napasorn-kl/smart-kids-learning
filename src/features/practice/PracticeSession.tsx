@@ -121,7 +121,12 @@ export function PracticeSession({
           </Button>
         }
         next={
-          <Button size="lg" onClick={() => advance(items)} icon={<ArrowRight aria-hidden="true" />}>
+          <Button
+            size="lg"
+            className="w-full sm:w-auto sm:min-w-56"
+            onClick={() => advance(items)}
+            icon={<ArrowRight aria-hidden="true" />}
+          >
             {last ? 'ดูผลคะแนน' : 'ข้อต่อไป'}
           </Button>
         }

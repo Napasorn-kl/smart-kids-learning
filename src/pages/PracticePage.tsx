@@ -1,14 +1,15 @@
 import { RotateCcw } from 'lucide-react';
 import { useState } from 'react';
-import { useParams } from 'react-router';
+import { useParams, useSearchParams } from 'react-router';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { Button, ButtonLink } from '@/components/ui/Button';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { BundleGate } from '@/features/content/BundleGate';
-import { filterQuestions, newSeed, selectQuestions } from '@/features/content/select';
+import { filterQuestions, newSeed, selectQuestions, smartSelect } from '@/features/content/select';
 import { PracticeSession } from '@/features/practice/PracticeSession';
 import { PracticeSetup, type PracticeOptions } from '@/features/practice/PracticeSetup';
 import type { Question } from '@/features/question-engine';
+import { useSession } from '@/features/session/context';
 import { findTopic, getSubject } from '@/lib/catalog';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import type { Subject } from '@/schemas/content';
@@ -49,7 +50,30 @@ function Practice({
   questions: Question[];
 }) {
   const pool = filterQuestions(questions, { topicId });
-  const [run, setRun] = useState<{ seed: string; questions: Question[]; n: number } | null>(null);
+  const wrongState = useSession().state.wrong;
+  const wrongIds = new Set(pool.filter((q) => wrongState[q.id]).map((q) => q.id));
+  const [params] = useSearchParams();
+  const make = (o: PracticeOptions, n: number) => {
+    const seed = newSeed();
+    return {
+      seed,
+      n,
+      questions: o.smart
+        ? smartSelect(subject, pool, { wrongIds, count: o.count, seed })
+        : selectQuestions(subject, pool, {
+            topicId,
+            difficulty: o.difficulty,
+            count: o.count,
+            seed,
+          }),
+    };
+  };
+  // "ทบทวนวันนี้" from the home / subject page starts straight away (one tap for the child).
+  const [run, setRun] = useState<{ seed: string; questions: Question[]; n: number } | null>(() =>
+    params.get('start') === 'smart' && pool.length > 0
+      ? make({ count: Math.min(10, pool.length), difficulty: 'any', smart: true }, 1)
+      : null,
+  );
 
   if (pool.length === 0)
     return (
@@ -65,21 +89,9 @@ function Practice({
       />
     );
 
-  const start = (o: PracticeOptions) => {
-    const seed = newSeed();
-    setRun((r) => ({
-      seed,
-      n: (r?.n ?? 0) + 1,
-      questions: selectQuestions(subject, pool, {
-        topicId,
-        difficulty: o.difficulty,
-        count: o.count,
-        seed,
-      }),
-    }));
-  };
+  const start = (o: PracticeOptions) => setRun((r) => make(o, (r?.n ?? 0) + 1));
 
-  if (!run) return <PracticeSetup pool={pool} onStart={start} />;
+  if (!run) return <PracticeSetup pool={pool} wrongCount={wrongIds.size} onStart={start} />;
 
   return (
     <PracticeSession

@@ -44,6 +44,33 @@ export function selectQuestions(
   return o.count ? ordered.slice(0, o.count) : ordered;
 }
 
+const LEVEL: Record<Difficulty, number> = { easy: 0, medium: 1, challenging: 2 };
+
+/**
+ * "ทบทวนวันนี้" for a child: questions they got wrong before come first (up to half the set),
+ * the rest is filled with new questions, and the whole set runs from easy to hard so the
+ * child warms up before the challenging items. Shuffled within each level by `seed`.
+ */
+export function smartSelect(
+  subject: Subject,
+  pool: Question[],
+  o: { wrongIds: ReadonlySet<string>; count: number; seed: string },
+): Question[] {
+  const ordered = seededShuffle(curriculumOrder(subject, pool), o.seed);
+  const wrong = ordered.filter((q) => o.wrongIds.has(q.id));
+  const fresh = ordered.filter((q) => !o.wrongIds.has(q.id));
+  const wrongPick = wrong.slice(0, Math.max(Math.ceil(o.count / 2), o.count - fresh.length));
+  const freshPick = fresh.slice(0, o.count - wrongPick.length);
+  return byLevel([...wrongPick, ...freshPick]);
+}
+
+/** Stable sort easy → medium → challenging. */
+export const byLevel = (qs: Question[]) =>
+  qs
+    .map((q, i) => ({ q, i }))
+    .sort((a, b) => LEVEL[a.q.difficulty] - LEVEL[b.q.difficulty] || a.i - b.i)
+    .map((x) => x.q);
+
 /** Count choices offered to the child: 10/20/30 when there are more questions, plus "all". */
 export function countChoices(total: number, steps = [10, 20, 30]): number[] {
   return [...steps.filter((n) => n < total), total];

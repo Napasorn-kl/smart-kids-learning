@@ -55,8 +55,8 @@ test('answer every type correctly (tap/click) — feedback, lock and no horizont
   await expect(c.getByText('เก่งมาก! ตอบถูก')).toBeVisible();
 
   c = card(page, 'fx-fill-002');
-  await c.getByRole('combobox', { name: 'ช่องว่างที่ 1' }).selectOption('an');
-  await c.getByRole('combobox', { name: 'ช่องว่างที่ 2' }).selectOption('a');
+  await c.getByRole('radiogroup', { name: 'ช่องว่างที่ 1' }).getByText('an', { exact: true }).click();
+  await c.getByRole('radiogroup', { name: 'ช่องว่างที่ 2' }).getByText('a', { exact: true }).click();
   await check(c);
   await expect(c.getByText('เก่งมาก! ตอบถูก')).toBeVisible();
 

@@ -135,3 +135,18 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Results: earned stars pop in one by one (reduced motion → instant, see above). */
+@keyframes star-pop {
+  0% {
+    transform: scale(0.2) rotate(-30deg);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.25) rotate(8deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}

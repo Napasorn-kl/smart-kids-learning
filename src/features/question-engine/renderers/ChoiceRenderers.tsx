@@ -1,6 +1,10 @@
 import type { McqQuestion, MultiSelectQuestion, TrueFalseQuestion } from '../types';
 import { choiceClass, inputClass, ordered, type Mark } from './helpers';
 import { ItemContent, MarkBadge, type RendererProps } from './shared';
+import { cn } from '@/lib/cn';
+
+/** Thai exam-style option letters (ก ข ค ง …). */
+const LETTERS = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ', 'ช', 'ซ'];
 
 function optionMark(selected: boolean, isAnswer: boolean, show: boolean): Mark {
   if (!show) return undefined;
@@ -19,10 +23,11 @@ export function McqRenderer({
 }: RendererProps<McqQuestion, string>) {
   return (
     <div role="radiogroup" aria-labelledby={`${uid}-prompt`} className="grid gap-3">
-      {ordered(q.options, order.options).map((o) => {
+      {ordered(q.options, order.options).map((o, i) => {
         const mark = optionMark(response === o.id, q.answer === o.id, !!result);
         return (
-          <label key={o.id} className={choiceClass(locked, mark)}>
+          <label key={o.id} className={cn(choiceClass(locked, mark), 'group')}>
+            {/* Native radio kept for keyboard + screen readers; the ก ข ค ง badge shows the state. */}
             <input
               type="radio"
               name={`${uid}-mcq`}
@@ -30,8 +35,14 @@ export function McqRenderer({
               checked={response === o.id}
               disabled={locked}
               onChange={() => onChange(o.id)}
-              className={inputClass}
+              className="sr-only"
             />
+            <span
+              aria-hidden="true"
+              className="grid size-10 shrink-0 place-items-center rounded-full border-2 border-(--subj-strong)/40 font-display text-lg font-bold text-(--subj-strong) group-has-checked:border-(--subj-strong) group-has-checked:bg-(--subj-strong) group-has-checked:text-white"
+            >
+              {LETTERS[i] ?? i + 1}
+            </span>
             <ItemContent item={o} />
             <MarkBadge mark={mark} />
           </label>
@@ -95,7 +106,10 @@ export function TrueFalseRenderer({
       {choices.map((c) => {
         const mark = optionMark(response === c.value, q.answer === c.value, !!result);
         return (
-          <label key={c.label} className={choiceClass(locked, mark) + ' justify-center text-xl'}>
+          <label
+            key={c.label}
+            className={cn(choiceClass(locked, mark), 'min-h-20 justify-center text-2xl')}
+          >
             <input
               type="radio"
               name={`${uid}-tf`}
@@ -104,7 +118,9 @@ export function TrueFalseRenderer({
               onChange={() => onChange(c.value)}
               className={inputClass}
             />
-            <span aria-hidden="true">{c.emoji}</span>
+            <span aria-hidden="true" className="text-3xl">
+              {c.emoji}
+            </span>
             <span className="font-display font-semibold">{c.label}</span>
             <MarkBadge mark={mark} />
           </label>

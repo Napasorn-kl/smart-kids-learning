@@ -7,43 +7,30 @@ import { useSession } from '@/features/session/context';
 import { subjectCounts, thaiDigits, topicCount } from '@/lib/catalog';
 import type { Subject } from '@/schemas/content';
 
-/** Progress = topics practised + lessons finished, out of all topics + lessons (from local storage). */
+/**
+ * Big, colourful tile a child can tap. Shows only what a child cares about: the subject,
+ * a progress bar and stars (topics practised + lessons finished, from local storage).
+ */
 export function SubjectCard({ subject }: { subject: Subject }) {
   const counts = subjectCounts(subject.id);
-  const topics = topicCount(subject);
   const st = subjectStats(useSession().state, subject.id);
-  const progress = {
-    completed: st.topics.length + st.lessonsDone,
-    total: topics + counts.lessons,
-    stars: st.stars,
-  };
+  const completed = st.topics.length + st.lessonsDone;
+  const total = topicCount(subject) + counts.lessons;
   return (
     <Link
       to={`/subjects/${subject.id}`}
       data-subject={subject.id}
-      className="group flex flex-col gap-4 rounded-(--radius-card) bg-surface p-5 shadow-(--shadow-card) transition-transform duration-200 ease-(--ease-playful) hover:-translate-y-1 focus-visible:-translate-y-1"
+      className="group flex flex-col items-center gap-3 rounded-(--radius-card) border-b-4 border-(--subj-strong)/40 bg-surface p-4 text-center shadow-(--shadow-card) transition-transform duration-200 ease-(--ease-playful) hover:-translate-y-1 focus-visible:-translate-y-1 active:translate-y-0.5 sm:p-5"
     >
-      <div className="flex items-start gap-4">
-        <span className="grid size-16 shrink-0 place-items-center rounded-2xl bg-(--subj-soft) text-(--subj-strong)">
-          <SubjectIcon id={subject.id} className="size-9" />
-        </span>
-        <div className="min-w-0">
-          <h2 className="text-xl font-bold">{subject.title}</h2>
-          <p className="text-sm text-muted">{thaiDigits(topics)} หัวข้อ</p>
-          <p className="text-sm text-muted">
-            {counts.questions > 0 ? `${thaiDigits(counts.questions)} ข้อฝึก` : 'กำลังเตรียมแบบฝึก'}
-          </p>
-        </div>
-      </div>
-      <div className="mt-auto flex flex-col gap-2">
-        <ProgressBar
-          value={progress?.completed ?? 0}
-          max={progress?.total || 1}
-          label={`ความคืบหน้าวิชา${subject.title}`}
-        />
-        <p className="flex items-center gap-1 text-sm font-semibold text-muted">
-          <Star className="size-4 fill-star text-star" aria-hidden="true" />
-          {thaiDigits(progress?.stars ?? 0)} ดาว
+      <span className="grid size-20 shrink-0 place-items-center rounded-3xl bg-(--subj-soft) text-(--subj-strong) transition-transform duration-200 ease-(--ease-playful) group-hover:scale-110 sm:size-24">
+        <SubjectIcon id={subject.id} className="size-11 sm:size-12" />
+      </span>
+      <h2 className="text-xl font-bold sm:text-2xl">{subject.title}</h2>
+      <div className="mt-auto flex w-full flex-col gap-2">
+        <ProgressBar value={completed} max={total || 1} label={`ความคืบหน้าวิชา${subject.title}`} />
+        <p className="flex items-center justify-center gap-1 font-semibold text-muted">
+          <Star className="size-5 fill-star text-star" aria-hidden="true" />
+          {thaiDigits(st.stars)} ดาว
         </p>
       </div>
     </Link>

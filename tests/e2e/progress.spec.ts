@@ -34,7 +34,7 @@ test.describe('progress is saved on this device (playground build)', () => {
 
   test('practice result is recorded with topic accuracy', async ({ page }) => {
     await page.goto(`${PLAY}/practice/science/all`);
-    await page.getByRole('button', { name: 'เริ่มฝึก' }).click();
+    await page.getByRole('button', { name: /ฝึกปกติ/ }).click();
     for (let n = 1; n <= 7; n++) {
       await expect(page.getByText(`ข้อ ${n}/7`)).toBeVisible();
       const id = await currentId(page);
@@ -164,7 +164,7 @@ test.describe('PWA (production build)', () => {
     await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
     await context.setOffline(true);
     await page.goto('/practice/thai/all');
-    await expect(page.getByText(/มีแบบฝึกทั้งหมด/)).toContainText('143');
+    await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('143');
     await expect(page.getByText('ตอนนี้ไม่มีอินเทอร์เน็ต ยังเรียนต่อได้ตามปกติ')).toBeVisible();
     await page.goto('/offline');
     await expect(page.getByRole('heading', { name: 'ใช้งานแบบออฟไลน์' })).toBeVisible();
