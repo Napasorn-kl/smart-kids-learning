@@ -342,19 +342,35 @@
     "left": [
       {
         "id": "l1",
-        "text": "ของว่าง (ขนม)"
+        "text": "ของว่าง (ขนม)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
       },
       {
         "id": "l2",
-        "text": "แฮมเบอร์เกอร์"
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
       },
       {
         "id": "l3",
-        "text": "น้ำผลไม้"
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
       },
       {
         "id": "l4",
-        "text": "ดื่ม"
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
       }
     ],
     "right": [
@@ -409,19 +425,35 @@
     "left": [
       {
         "id": "l1",
-        "text": "โค้ก (โคล่า)"
+        "text": "โค้ก (โคล่า)",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
       },
       {
         "id": "l2",
-        "text": "อาหารจานด่วน"
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
       },
       {
         "id": "l3",
-        "text": "ฮอตดอก"
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
       },
       {
         "id": "l4",
-        "text": "ลูกอม"
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
       }
     ],
     "right": [
@@ -476,19 +508,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "อาหารจานด่วน"
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
       },
       {
         "id": "ข",
-        "text": "แฮมเบอร์เกอร์"
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
       },
       {
         "id": "ค",
-        "text": "น้ำผลไม้"
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
       },
       {
         "id": "ง",
-        "text": "ร้อน"
+        "text": "ร้อน",
+        "media": {
+          "src": "/illustrations/icons/hot.svg",
+          "alt": "ภาพชามอาหารมีไอร้อน"
+        }
       }
     ],
     "answer": "ง"
@@ -516,19 +564,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "โคล่า"
+        "text": "โคล่า",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
       },
       {
         "id": "ข",
-        "text": "ขนม (ของว่าง)"
+        "text": "ขนม (ของว่าง)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
       },
       {
         "id": "ค",
-        "text": "ดื่ม"
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
       },
       {
         "id": "ง",
-        "text": "ฮอตดอก"
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
       }
     ],
     "answer": "ค"
@@ -556,19 +620,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ลูกอม"
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
       },
       {
         "id": "ข",
-        "text": "อาหารจานด่วน"
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
       },
       {
         "id": "ค",
-        "text": "แฮมเบอร์เกอร์"
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
       },
       {
         "id": "ง",
-        "text": "น้ำผลไม้"
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
       }
     ],
     "answer": "ข"
@@ -596,19 +676,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ฮอตดอก"
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
       },
       {
         "id": "ข",
-        "text": "โคล่า"
+        "text": "โคล่า",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
       },
       {
         "id": "ค",
-        "text": "ขนม (ของว่าง)"
+        "text": "ขนม (ของว่าง)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
       },
       {
         "id": "ง",
-        "text": "ร้อน"
+        "text": "ร้อน",
+        "media": {
+          "src": "/illustrations/icons/hot.svg",
+          "alt": "ภาพชามอาหารมีไอร้อน"
+        }
       }
     ],
     "answer": "ก"
@@ -636,19 +732,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "น้ำผลไม้"
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
       },
       {
         "id": "ข",
-        "text": "ลูกอม"
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
       },
       {
         "id": "ค",
-        "text": "ดื่ม"
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
       },
       {
         "id": "ง",
-        "text": "แฮมเบอร์เกอร์"
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
       }
     ],
     "answer": "ง"
@@ -676,19 +788,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ร้อน"
+        "text": "ร้อน",
+        "media": {
+          "src": "/illustrations/icons/hot.svg",
+          "alt": "ภาพชามอาหารมีไอร้อน"
+        }
       },
       {
         "id": "ข",
-        "text": "อาหารจานด่วน"
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
       },
       {
         "id": "ค",
-        "text": "โคล่า"
+        "text": "โคล่า",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
       },
       {
         "id": "ง",
-        "text": "ขนม (ของว่าง)"
+        "text": "ขนม (ของว่าง)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
       }
     ],
     "answer": "ค"
@@ -716,19 +844,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ฮอตดอก"
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
       },
       {
         "id": "ข",
-        "text": "น้ำผลไม้"
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
       },
       {
         "id": "ค",
-        "text": "ลูกอม"
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
       },
       {
         "id": "ง",
-        "text": "ดื่ม"
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
       }
     ],
     "answer": "ข"
@@ -756,19 +900,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ขนม (ของว่าง)"
+        "text": "ขนม (ของว่าง)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
       },
       {
         "id": "ข",
-        "text": "ร้อน"
+        "text": "ร้อน",
+        "media": {
+          "src": "/illustrations/icons/hot.svg",
+          "alt": "ภาพชามอาหารมีไอร้อน"
+        }
       },
       {
         "id": "ค",
-        "text": "อาหารจานด่วน"
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
       },
       {
         "id": "ง",
-        "text": "แฮมเบอร์เกอร์"
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
       }
     ],
     "answer": "ก"
@@ -796,19 +956,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ดื่ม"
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
       },
       {
         "id": "ข",
-        "text": "ฮอตดอก"
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
       },
       {
         "id": "ค",
-        "text": "โคล่า"
+        "text": "โคล่า",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
       },
       {
         "id": "ง",
-        "text": "ลูกอม"
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
       }
     ],
     "answer": "ง"
@@ -836,19 +1012,35 @@
     "options": [
       {
         "id": "ก",
-        "text": "ชอบ"
+        "text": "ชอบ",
+        "media": {
+          "src": "/illustrations/icons/like.svg",
+          "alt": "ภาพรูปหัวใจ"
+        }
       },
       {
         "id": "ข",
-        "text": "กิน"
+        "text": "กิน",
+        "media": {
+          "src": "/illustrations/icons/eat.svg",
+          "alt": "ภาพชามข้าวกับช้อน"
+        }
       },
       {
         "id": "ค",
-        "text": "ดื่ม"
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
       },
       {
         "id": "ง",
-        "text": "ทุกวัน"
+        "text": "ทุกวัน",
+        "media": {
+          "src": "/illustrations/icons/everyday.svg",
+          "alt": "ภาพปฏิทิน"
+        }
       }
     ],
     "answer": "ก"
