@@ -20,6 +20,13 @@ feature/claude branch → CI (GitHub Actions) → PR → develop
 ```
 ห้าม merge `main` โดยไม่มีการอนุมัติจากเจ้าของ · ไม่ force push
 
+### 2.1 Pull Request และ CI (Phase 10)
+- ทุก PR ใช้ `.github/pull_request_template.md` (checklist เนื้อหา ความปลอดภัย และผลทดสอบ PASS/FAIL/NOT RUN)
+- CI (`.github/workflows/ci.yml`) รันกับทุก push และ PR: lint → typecheck → validate:content → content:audit → check:sensitive → unit test → build → check:sensitive (dist) → ตรวจว่าไม่มีข้อตัวอย่างใน dist → npm audit (high) → E2E (Chromium 3 ขนาดจอ + axe)
+- **Branch protection / rulesets ใช้ไม่ได้** กับ private repo บน GitHub Free (API ตอบ 403 "Upgrade to GitHub Pro") → บังคับด้วยกติกาการทำงานแทน: เจ้าของกด merge เองหลังเห็น CI เขียวเท่านั้น, Claude ไม่ merge และไม่ push ตรงไป `develop`/`main`
+- ลำดับ merge: PR `claude/*` → `develop` (UAT) → เจ้าของทดสอบ → PR `develop` → `main` (production)
+- แนะนำตั้งค่าใน GitHub → Settings → General → Pull Requests: เปิด "Automatically delete head branches" (ไม่บังคับ)
+
 ## 3. ตั้งค่า Cloudflare Pages ครั้งแรก (มือถือ)
 
 ทำหลังจาก Phase 4 (มีแอปที่ build ได้) ถูก merge เข้า `develop`

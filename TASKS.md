@@ -1,6 +1,6 @@
 # TASKS — Smart Kids Learning
 
-> อัปเดตทุกครั้งที่จบงาน · ปรับปรุงล่าสุด 2026-12-10 (จบ Phase 9)
+> อัปเดตทุกครั้งที่จบงาน · ปรับปรุงล่าสุด 2026-12-10 (Phase 10)
 > Branch ทำงาน: `claude/awesome-sagan-674dj4` · `main` = Production · `develop` = UAT
 
 ## สถานะเฟส
@@ -15,8 +15,8 @@
 | 6 | โหมดเรียน / ฝึก / ข้อสอบจำลอง / ผลคะแนน | ✅ เสร็จ |
 | 7 | ใส่และตรวจเนื้อหา 7 วิชา | ✅ ครบ 7 วิชา อนุมัติแล้ว (689 ข้อ) |
 | 8 | Progress (IndexedDB) + PWA | ✅ เสร็จ |
-| 9 | ตรวจคุณภาพ / ความปลอดภัย / เนื้อหา | ✅ เสร็จ · รอเจ้าของอนุมัติจบเฟส + ตัดสิน R-QA-01..03 |
-| 10 | GitHub CI + Pull Request | ⬜ |
+| 9 | ตรวจคุณภาพ / ความปลอดภัย / เนื้อหา | ✅ เสร็จ |
+| 10 | GitHub CI + Pull Request | ✅ เปิด PR → `develop` แล้ว · รอเจ้าของ review และ merge |
 | 11 | UAT preview (Cloudflare Pages) | ⬜ |
 | 12 | Production release | ⬜ |
 
@@ -82,7 +82,11 @@
 - [x] Phase 9: `npm run content:audit` + `docs/QA_REPORT.md` (ต้องแก้ 0 · ข้อสังเกต 20 → R-QA-01..03 ใน CONTENT_REVIEW) · เพิ่มใน CI
 - [x] Phase 9: ตรวจ license (MIT/ISC/OFL), `/third-party-notices.txt`, `robots.txt`, ป้องกัน session ค้างสถานะหยุดบันทึกเมื่อการจัดการโปรไฟล์ล้มเหลว
 - [x] Phase 9: อักษรจีนในหัวข้อภาษาไทยมี `lang="zh"`, axe เพิ่มเป็น 14 หน้า, ทดสอบจอ 320 px และ iPad แนวตั้ง, Lighthouse mobile ผ่านเกณฑ์
-- [ ] เจ้าของอนุมัติจบ Phase 9 + ตัดสิน R-QA-01..03 → เริ่ม Phase 10 (GitHub CI + Pull Request)
+- [x] เจ้าของอนุมัติจบ Phase 9 และ R-QA-01..03 (2026-12-10)
+- [x] R-QA-01: เขียนตัวลวงใหม่ 20 ข้อ (เฉลยเดิม) · R-QA-02: แยกคำใบ้คำอ่าน 8 ข้อ · audit ข้อสังเกตเหลือ 0
+- [x] Phase 10: PR template, เอกสาร workflow PR/CI (DEPLOYMENT §2.1) — branch protection ใช้ไม่ได้บน private repo แบบ Free
+- [x] Phase 10: เปิด PR `claude/awesome-sagan-674dj4` → `develop`
+- [ ] เจ้าของ review + merge PR เข้า `develop` → Phase 11 (ตั้ง Cloudflare Pages + UAT บน iPad/iPhone จริง)
 - [ ] ค้าง: ข้อบทอ่านภาษาไทยที่ต้องใช้เนื้อเรื่อง (R-TH-07) · ภาพประกอบ SVG เพิ่มเติม
 - [ ] ⚠️ ต้องแนบไฟล์ PDF ต้นฉบับอีกครั้งถ้าเป็น session ใหม่
 
