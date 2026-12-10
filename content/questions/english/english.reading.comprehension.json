@@ -1,0 +1,547 @@
+[
+  {
+    "id": "en-comp-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.reading",
+    "topicId": "english.reading.comprehension",
+    "type": "reading",
+    "prompt": "Read the story “My Family” and answer the questions.",
+    "promptLang": "en",
+    "explanation": "คำตอบทุกข้ออยู่ในเรื่อง",
+    "hint": "อ่านคำถาม แล้วหาคำสำคัญในเรื่อง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 13,
+      "item": "My Family"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "passage": {
+      "title": "My Family",
+      "text": "I love my family. There are five people in my family. I have one brother and one sister. My brother is seven and my sister is two. My mom and dad make the rules for my family. My little sister gets in trouble sometimes. Our favorite thing to do as a family is to play games together.",
+      "lang": "en"
+    },
+    "questions": [
+      {
+        "id": "en-comp-001-1",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "How old is the sister?",
+        "promptLang": "en",
+        "explanation": "เรื่องบอกว่า my sister is two",
+        "hint": "หาประโยคที่มีคำว่า sister",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "two",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "five",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "seven",
+            "lang": "en"
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "en-comp-001-2",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "Who makes the rules?",
+        "promptLang": "en",
+        "explanation": "My mom and dad make the rules",
+        "hint": "หาคำว่า rules",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "my brother",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "my mom and dad",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "my little sister",
+            "lang": "en"
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "en-comp-001-3",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "How many people are in the family?",
+        "promptLang": "en",
+        "explanation": "There are five people in my family",
+        "hint": "หาคำว่า people",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "two",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "five",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "seven",
+            "lang": "en"
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "en-comp-001-4",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "What does the family like to do best?",
+        "promptLang": "en",
+        "explanation": "Our favorite thing ... is to play games together",
+        "hint": "favorite thing = สิ่งที่ชอบที่สุด",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "play games together",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "watch TV",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "go to the farm",
+            "lang": "en"
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "en-comp-001-5",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "Who gets in trouble sometimes?",
+        "promptLang": "en",
+        "explanation": "My little sister gets in trouble sometimes",
+        "hint": "หาคำว่า trouble",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "my brother",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "my little sister",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "my dad",
+            "lang": "en"
+          }
+        ],
+        "answer": "b"
+      }
+    ]
+  },
+  {
+    "id": "en-comp-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.reading",
+    "topicId": "english.reading.comprehension",
+    "type": "reading",
+    "prompt": "Read the story “The Lost Puppy” and answer the questions.",
+    "promptLang": "en",
+    "explanation": "คำถาม Who/What/Where/When/Why ตอบได้จากเรื่อง",
+    "hint": "จำคำถาม: Who ใคร · What อะไร · Where ที่ไหน · When เมื่อไร · Why ทำไม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 14,
+      "item": "The Lost Puppy"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "passage": {
+      "title": "The Lost Puppy",
+      "text": "Leo and his sister, Mia, were walking home from school on Friday afternoon. Suddenly, they heard a soft bark behind a bushy tree. They found a small brown puppy shivering in the cold. Mia wrapped the puppy in her warm jacket so it would feel safe. They took it home to help find its owner.",
+      "lang": "en"
+    },
+    "questions": [
+      {
+        "id": "en-comp-002-1",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "Who found the puppy behind the tree?",
+        "promptLang": "en",
+        "explanation": "Leo and his sister, Mia, ... found a small brown puppy",
+        "hint": "Who = ใคร",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "Leo and Mia",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "Leo and his dad",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "Mia and her friend",
+            "lang": "en"
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "en-comp-002-2",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "What color was the puppy?",
+        "promptLang": "en",
+        "explanation": "a small brown puppy",
+        "hint": "What color = สีอะไร",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "black",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "brown",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "white",
+            "lang": "en"
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "en-comp-002-3",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "Where did they find the puppy?",
+        "promptLang": "en",
+        "explanation": "they heard a soft bark behind a bushy tree",
+        "hint": "Where = ที่ไหน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "behind a bushy tree",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "at school",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "in the house",
+            "lang": "en"
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "en-comp-002-4",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "When were Leo and Mia walking home?",
+        "promptLang": "en",
+        "explanation": "walking home from school on Friday afternoon",
+        "hint": "When = เมื่อไร",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "on Friday afternoon",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "on Sunday morning",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "on Monday night",
+            "lang": "en"
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "en-comp-002-5",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "Why did Mia wrap the puppy in her jacket?",
+        "promptLang": "en",
+        "explanation": "so it would feel safe — ให้ลูกหมารู้สึกปลอดภัย (และอบอุ่น)",
+        "hint": "Why = ทำไม หาคำว่า so",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "so it would feel safe",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "so it would be clean",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "so it could sleep",
+            "lang": "en"
+          }
+        ],
+        "answer": "a"
+      }
+    ]
+  },
+  {
+    "id": "en-comp-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.reading",
+    "topicId": "english.reading.comprehension",
+    "type": "reading",
+    "prompt": "Read the story “King of the Beasts” and answer the questions.",
+    "promptLang": "en",
+    "explanation": "คำตอบอยู่ในย่อหน้าแรก",
+    "hint": "อ่านย่อหน้าแรกให้ละเอียด",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 16,
+      "item": "King of the Beasts"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-EN-06",
+    "verification": "verified",
+    "publication": "draft",
+    "passage": {
+      "title": "King of the Beasts",
+      "text": "The lion is the “King of the Beasts.” Lions go hunting as a family group. They only hunt when they are hungry. They kill their prey with their strong paws and teeth. They usually hunt antelopes and zebras.\nLion cubs are quite playful. They often play near their parents because they know that their parents will protect them. Lion cubs learn to hunt at a young age. All lions are meat-eaters. They move slowly when they are not hunting. They are usually very quiet, but they roar loudly when they are in danger.",
+      "lang": "en"
+    },
+    "questions": [
+      {
+        "id": "en-comp-003-1",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "When do lions go hunting? They go hunting when they are ___.",
+        "promptLang": "en",
+        "explanation": "They only hunt when they are hungry",
+        "hint": "หาคำว่า hunt",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "angry",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "hungry",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "eating",
+            "lang": "en"
+          },
+          {
+            "id": "d",
+            "text": "playing",
+            "lang": "en"
+          }
+        ],
+        "answer": "b",
+        "tags": ["keep-order"]
+      },
+      {
+        "id": "en-comp-003-2",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "What animals do they hunt? They hunt ___.",
+        "promptLang": "en",
+        "explanation": "They usually hunt antelopes and zebras — ทั้งสองอย่าง",
+        "hint": "เรื่องบอกสัตว์ไว้กี่ชนิด",
+        "difficulty": "medium",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "cubs",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "zebras",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "antelopes",
+            "lang": "en"
+          },
+          {
+            "id": "d",
+            "text": "zebras and antelopes",
+            "lang": "en"
+          }
+        ],
+        "answer": "d",
+        "tags": ["keep-order"]
+      },
+      {
+        "id": "en-comp-003-3",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.comprehension",
+        "type": "mcq",
+        "prompt": "How do they kill the animals? They kill them ___.",
+        "promptLang": "en",
+        "explanation": "with their strong paws and teeth",
+        "hint": "How = อย่างไร",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "options": [
+          {
+            "id": "a",
+            "text": "with their feet",
+            "lang": "en"
+          },
+          {
+            "id": "b",
+            "text": "with their sound",
+            "lang": "en"
+          },
+          {
+            "id": "c",
+            "text": "with their paws and teeth",
+            "lang": "en"
+          },
+          {
+            "id": "d",
+            "text": "with their head and teeth",
+            "lang": "en"
+          }
+        ],
+        "answer": "c",
+        "tags": ["keep-order"]
+      }
+    ]
+  }
+]

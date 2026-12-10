@@ -19,7 +19,7 @@ export function FillBlankRenderer({
     <p
       id={`${uid}-sentence`}
       lang={q.promptLang}
-      className="font-display text-xl leading-[2.6] font-semibold sm:text-2xl"
+      className="font-display text-xl leading-[2.6] font-semibold whitespace-pre-line sm:text-2xl"
     >
       {splitBlanks(q.prompt).map((part, i) => {
         if (typeof part === 'string') return <Fragment key={i}>{part}</Fragment>;

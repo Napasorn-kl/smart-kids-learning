@@ -5,6 +5,7 @@
 ## [Unreleased]
 
 ### Added
+- Phase 7 (อังกฤษ): คำถาม 177 ข้อ + บทเรียน Vocabulary และ Pronouns & Articles (draft รออนุมัติ), test ตรวจเฉลยเนื้อหาจริงทุกข้อ
 - Phase 7 (วิทย์นำร่อง): คำถาม 80 ข้อ + บทเรียน "อากาศรอบตัวเรา" และ "ลมรอบตัวเรา" (สถานะ draft รอเจ้าของอนุมัติ), widget แผนภูมิส่วนประกอบอากาศ 100 ช่อง และแผนภาพการเกิดลม, ใบตรวจเนื้อหา `content:review`, พรีวิวเนื้อหา draft `build:review`
 - Phase 6: โหมดฝึก, ข้อสอบจำลอง (จับเวลา, ภาพรวมข้อ, ทำเครื่องหมาย, ยืนยันส่ง, ทำต่อได้), หน้าผลคะแนน + เฉลยรายข้อ, ทบทวนข้อผิด, หน้าสรุปบทเรียน, โหลดเนื้อหาแยกวิชาแบบ lazy
 - Phase 5: question engine — ตัวตรวจคำตอบ 9 ชนิด (mcq, multi_select, true_false, fill_blank, matching/picture_matching, ordering, classification, short_answer, reading), normalize คำตอบ, seeded order (ไม่สุ่มตัวเลือก "ถูกทุกข้อ"), renderer + `QuestionPlayer` (คำใบ้, ตรวจครั้งเดียวแล้วล็อก, feedback + คำอธิบาย)
@@ -18,7 +19,7 @@
 - เริ่ม repository: `README.md`, `.gitignore` (กันไฟล์ PDF และ secrets)
 
 ### Changed
-- คำถามแสดงการขึ้นบรรทัดใหม่ในโจทย์ (เช่น รายการสถานการณ์ A–E)
+- คำถามแสดงการขึ้นบรรทัดใหม่ในโจทย์ (เช่น รายการสถานการณ์ A–E) รวมถึงข้อเติมคำ
 
 ### Decided
 - เจ้าของยืนยันข้อเสนอทั้งหมดใน `docs/CONTENT_REVIEW.md` (2026-12-10)

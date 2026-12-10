@@ -1,0 +1,459 @@
+[
+  {
+    "id": "en-art-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "I have {{1}} mouse.",
+    "promptLang": "en",
+    "explanation": "mouse ขึ้นต้นด้วยเสียงพยัญชนะ ใช้ a",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "a",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "She has {{1}} octopus toy.",
+    "promptLang": "en",
+    "explanation": "octopus ขึ้นต้นด้วยเสียงสระ (o) ใช้ an",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "an",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "Can I borrow {{1}} eraser?",
+    "promptLang": "en",
+    "explanation": "eraser ขึ้นต้นด้วยเสียงสระ (e) ใช้ an",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "an",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "There is {{1}} plate on the table.",
+    "promptLang": "en",
+    "explanation": "plate ขึ้นต้นด้วยเสียงพยัญชนะ ใช้ a",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "a",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "I eat {{1}} apple every day.",
+    "promptLang": "en",
+    "explanation": "apple ขึ้นต้นด้วยเสียงสระ (a) ใช้ an",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "an",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "He has {{1}} umbrella.",
+    "promptLang": "en",
+    "explanation": "umbrella ขึ้นต้นด้วยเสียงสระ (u) ใช้ an",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "an",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "{{1}} sun is very hot today.",
+    "promptLang": "en",
+    "explanation": "ดวงอาทิตย์มีดวงเดียวในโลก ใช้ the",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "the",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "We can see {{1}} moon at night.",
+    "promptLang": "en",
+    "explanation": "ดวงจันทร์มีดวงเดียว ใช้ the",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "the",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "The sun rises in {{1}} east.",
+    "promptLang": "en",
+    "explanation": "ทิศต่าง ๆ ใช้ the เช่น the east",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "the",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "My sister plays {{1}} piano.",
+    "promptLang": "en",
+    "explanation": "เครื่องดนตรีใช้ the เช่น the piano",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "the",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "Tom is {{1}} first in the race.",
+    "promptLang": "en",
+    "explanation": "ลำดับที่ใช้ the เช่น the first",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "the",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "I go to school in {{1}} morning.",
+    "promptLang": "en",
+    "explanation": "ช่วงเวลาใช้ the เช่น in the morning",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "the",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "fill_blank",
+    "prompt": "That is a rabbit. {{1}} rabbit is in the cage.",
+    "promptLang": "en",
+    "explanation": "กล่าวถึงกระต่ายตัวเดิมเป็นครั้งที่ 2 ใช้ the",
+    "hint": "a/an ใช้กับสิ่งที่ไม่เจาะจง 1 สิ่ง · the ใช้กับสิ่งที่เจาะจงหรือมีหนึ่งเดียว",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "the",
+        "wordBank": ["a", "an", "the"]
+      }
+    ]
+  },
+  {
+    "id": "en-art-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "mcq",
+    "prompt": "Which one is correct?",
+    "promptLang": "en",
+    "explanation": "egg ขึ้นต้นด้วยเสียงสระ (e) ใช้ an",
+    "hint": "a, e, i, o, u เป็นสระ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "a egg",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "an egg",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "the egg is a",
+        "lang": "en"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "en-art-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.articles",
+    "type": "mcq",
+    "prompt": "Which one is correct?",
+    "promptLang": "en",
+    "explanation": "cat ขึ้นต้นด้วยเสียงพยัญชนะ ใช้ a",
+    "hint": "c ไม่ใช่สระ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "Articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "an cat",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "a cat",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "an dog",
+        "lang": "en"
+      }
+    ],
+    "answer": "b"
+  }
+]

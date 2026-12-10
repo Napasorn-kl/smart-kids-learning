@@ -1,0 +1,1275 @@
+[
+  {
+    "id": "en-subj-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "The computer turned off suddenly.\nWhich pronoun can replace “The computer”?",
+    "promptLang": "en",
+    "explanation": "“The computer” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-subj-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Grandpa waters his garden every morning.\nWhich pronoun can replace “Grandpa”?",
+    "promptLang": "en",
+    "explanation": "“Grandpa” คือผู้ชาย 1 คน จึงใช้ He",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "en-subj-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "The butterflies landed on the flower petal.\nWhich pronoun can replace “The butterflies”?",
+    "promptLang": "en",
+    "explanation": "“The butterflies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "en-subj-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "My classmates and I won the relay race.\nWhich pronoun can replace “My classmates and I”?",
+    "promptLang": "en",
+    "explanation": "“My classmates and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "I",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "You",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-subj-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Lily plays the piano beautifully.\nWhich pronoun can replace “Lily”?",
+    "promptLang": "en",
+    "explanation": "“Lily” คือผู้หญิง 1 คน จึงใช้ She",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "We",
+        "lang": "en"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "en-subj-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "The popcorn popped inside the microwave.\nWhich pronoun can replace “The popcorn”?",
+    "promptLang": "en",
+    "explanation": "“The popcorn” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-subj-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Mr. Ramirez directs traffic near the school.\nWhich pronoun can replace “Mr. Ramirez”?",
+    "promptLang": "en",
+    "explanation": "“Mr. Ramirez” คือผู้ชาย 1 คน จึงใช้ He",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "en-subj-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "The puppies tumbled over each other on the grass.\nWhich pronoun can replace “The puppies”?",
+    "promptLang": "en",
+    "explanation": "“The puppies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "en-subj-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Dad and I fixed the broken shelf together.\nWhich pronoun can replace “Dad and I”?",
+    "promptLang": "en",
+    "explanation": "“Dad and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "I",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "You",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-subj-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Are Ben and Sam ready to leave for practice?\nWhich pronoun can replace “Ben and Sam”?",
+    "promptLang": "en",
+    "explanation": "“Ben and Sam” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+    "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "en-subj-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Choose the pronoun for the blank.\nAnna is my new classmate. ___ is kind.",
+    "promptLang": "en",
+    "explanation": "คำว่า “Anna” คือผู้หญิง 1 คน จึงใช้ She",
+    "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "We",
+        "lang": "en"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "en-subj-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Choose the pronoun for the blank.\nUncle Tom is playing football. ___ is happy.",
+    "promptLang": "en",
+    "explanation": "คำว่า “Uncle Tom” คือผู้ชาย 1 คน จึงใช้ He",
+    "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "en-subj-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Choose the pronoun for the blank.\nMy mother and I are cooking. ___ are making dinner.",
+    "promptLang": "en",
+    "explanation": "คำว่า “My mother and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We",
+    "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 4,
+      "item": "Choose 13"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "I",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "You",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-subj-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Choose the pronoun for the blank.\nThe dog is sleeping. ___ is tired.",
+    "promptLang": "en",
+    "explanation": "คำว่า “The dog” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It",
+    "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Choose 14"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-subj-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Choose the pronoun for the blank.\nBen and Jack are brothers. ___ are students.",
+    "promptLang": "en",
+    "explanation": "คำว่า “Ben and Jack” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+    "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Choose 15"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "en-subj-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Choose the pronoun for the blank.\nMy father is a teacher. ___ teaches English.",
+    "promptLang": "en",
+    "explanation": "คำว่า “My father” คือผู้ชาย 1 คน จึงใช้ He",
+    "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Choose 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "a"
+  },
+  {
+    "id": "en-subj-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Choose the pronoun for the blank.\nMary and I are friends. ___ play together.",
+    "promptLang": "en",
+    "explanation": "คำว่า “Mary and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We",
+    "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Choose 17"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "I",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "You",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-subj-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "mcq",
+    "prompt": "Choose the pronoun for the blank.\nThe flowers are beautiful. ___ are pink.",
+    "promptLang": "en",
+    "explanation": "คำว่า “The flowers” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+    "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Choose 18"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "It",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "lang": "en"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "lang": "en"
+      }
+    ],
+    "answer": "d"
+  },
+  {
+    "id": "en-subj-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "My brother and I love sports. {{1}} play basketball every Saturday.",
+    "promptLang": "en",
+    "explanation": "My brother and I มีตัวเราอยู่ด้วย จึงใช้ We",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "We",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-020",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "Miss Anna is a great teacher. {{1}} always helps us with English.",
+    "promptLang": "en",
+    "explanation": "Miss Anna เป็นผู้หญิง 1 คน ใช้ She",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "She",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-021",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "Henry lost his favorite pen. {{1}} is searching for it under the bed.",
+    "promptLang": "en",
+    "explanation": "Henry เป็นผู้ชาย 1 คน ใช้ He",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "He",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-022",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "Look at those bright birds! {{1}} are flying south for the winter.",
+    "promptLang": "en",
+    "explanation": "birds มีหลายตัว ใช้ They",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "They",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-023",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "My name is Jinna. {{1}} am in the third grade.",
+    "promptLang": "en",
+    "explanation": "ผู้พูดเล่าเรื่องตัวเอง และกริยาคือ am จึงใช้ I",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "I",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-024",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "The car has a flat tire. {{1}} needs to be fixed.",
+    "promptLang": "en",
+    "explanation": "car เป็นสิ่งของ 1 อย่าง ใช้ It",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "It",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-025",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "Are {{1}} going to the school assembly today, Ben?",
+    "promptLang": "en",
+    "explanation": "เรากำลังพูดกับ Ben โดยตรง จึงใช้ you",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "you",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-026",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "Pam and Nene are in the library. {{1}} are studying for the quiz.",
+    "promptLang": "en",
+    "explanation": "Pam and Nene มี 2 คน และไม่มีตัวเรา ใช้ They",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "They",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-027",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "You and I went to the beach. {{1}} built a huge sandcastle together.",
+    "promptLang": "en",
+    "explanation": "You and I มีตัวเราอยู่ด้วย ใช้ We",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "We",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-028",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "The pizza smells delicious! {{1}} is fresh out of the oven.",
+    "promptLang": "en",
+    "explanation": "pizza เป็นสิ่งของ ใช้ It",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "It",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-029",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "{{1}} am a good student.",
+    "promptLang": "en",
+    "explanation": "กริยา am ใช้กับ I เท่านั้น",
+    "hint": "ดูกริยา am",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 11"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-EN-08",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "I",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-030",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "{{1}} is my mother.",
+    "promptLang": "en",
+    "explanation": "mother (แม่) เป็นผู้หญิง ใช้ She",
+    "hint": "ดูคำว่า mother",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 12"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-EN-08",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "She",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-031",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "{{1}} is my brother.",
+    "promptLang": "en",
+    "explanation": "brother (พี่ชาย/น้องชาย) เป็นผู้ชาย ใช้ He",
+    "hint": "ดูคำว่า brother",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 13"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-EN-08",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "He",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-032",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "{{1}} is a cap.",
+    "promptLang": "en",
+    "explanation": "cap (หมวก) เป็นสิ่งของ ใช้ It",
+    "hint": "ดูคำว่า cap",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 14"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-EN-08",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "It",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-033",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "{{1}} should wash your hands.",
+    "promptLang": "en",
+    "explanation": "your hands (มือของคุณ) บอกว่ากำลังพูดกับ you",
+    "hint": "ดูคำว่า your hands",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 5,
+      "item": "Fill subject 15"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-EN-08",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "You",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-034",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "Jane and I are friends. {{1}} are happy.",
+    "promptLang": "en",
+    "explanation": "Jane and I มีตัวเราอยู่ด้วย ใช้ We",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 6,
+      "item": "Fill subject 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "We",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  },
+  {
+    "id": "en-subj-035",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.subject-pronouns",
+    "type": "fill_blank",
+    "prompt": "Ann and Pat are singers. {{1}} sing sweetly.",
+    "promptLang": "en",
+    "explanation": "Ann and Pat มี 2 คน ใช้ They",
+    "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 6,
+      "item": "Fill subject 17"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "They",
+        "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+      }
+    ]
+  }
+]

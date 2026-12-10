@@ -1,0 +1,412 @@
+[
+  {
+    "id": "en-noart-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "I drink ___ water every day.",
+    "promptLang": "en",
+    "explanation": "water เป็นนามนับไม่ได้ ไม่ใช้ a/an",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "an",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-noart-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "She likes ___ books.",
+    "promptLang": "en",
+    "explanation": "books เป็นพหูพจน์ที่กล่าวถึงทั่วไป ไม่ใช้ a/an",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "an",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-noart-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "We play ___ football after school.",
+    "promptLang": "en",
+    "explanation": "ชื่อกีฬาไม่ใช้ article",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "the",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-noart-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "My birthday is in ___ May.",
+    "promptLang": "en",
+    "explanation": "ชื่อเดือนไม่ใช้ article",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "the",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-noart-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "I live in ___ Thailand.",
+    "promptLang": "en",
+    "explanation": "ชื่อประเทศ (ทั่วไป) ไม่ใช้ article",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "the",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-noart-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "We have ___ lunch at noon.",
+    "promptLang": "en",
+    "explanation": "ชื่อมื้ออาหารไม่ใช้ article",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "the",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-noart-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "Can I have some ___ juice?",
+    "promptLang": "en",
+    "explanation": "juice เป็นนามนับไม่ได้ ไม่ใช้ a/an",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "an",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-noart-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "I like ___ rice.",
+    "promptLang": "en",
+    "explanation": "rice เป็นนามนับไม่ได้ (พูดถึงทั่วไป) ไม่ใช้ article",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "the",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  },
+  {
+    "id": "en-noart-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "___ apple is red.",
+    "promptLang": "en",
+    "explanation": "apple นับได้ 1 ผล ขึ้นต้นด้วยสระ จึงต้องมี An",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "A",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "An",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "b"
+  },
+  {
+    "id": "en-noart-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.grammar",
+    "topicId": "english.grammar.no-article",
+    "type": "mcq",
+    "prompt": "It is cold in ___ winter.",
+    "promptLang": "en",
+    "explanation": "ชื่อฤดูกาลไม่ใช้ a/an",
+    "hint": "นามนับไม่ได้ พหูพจน์ทั่วไป วัน เดือน ปี กีฬา ฤดูกาล มื้ออาหาร ชื่อเมือง/ประเทศ ไม่ใช้ article",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-SUM",
+      "page": 1,
+      "item": "No articles"
+    },
+    "origin": "generated",
+    "reviewRef": "R-EN-11",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "a",
+        "text": "a",
+        "lang": "en"
+      },
+      {
+        "id": "b",
+        "text": "an",
+        "lang": "en"
+      },
+      {
+        "id": "c",
+        "text": "no article (–)",
+        "lang": "en"
+      }
+    ],
+    "answer": "c"
+  }
+]

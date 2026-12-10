@@ -1,0 +1,445 @@
+[
+  {
+    "id": "en-unseen-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.reading",
+    "topicId": "english.reading.unseen",
+    "type": "reading",
+    "prompt": "Read the story “The Funny Pony” and answer the questions.",
+    "promptLang": "en",
+    "explanation": "คำตอบทุกข้ออยู่ในเรื่อง อ่านแล้วเทียบประโยคทีละข้อ",
+    "hint": "อ่านเรื่องให้จบก่อน แล้วค่อยเติมคำ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 12,
+      "item": "The Funny Pony"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-EN-09",
+    "verification": "verified",
+    "publication": "draft",
+    "passage": {
+      "title": "The Funny Pony",
+      "text": "Last Sunday, Mia, her little brother Sam and their parents visited a farm. The children saw a small brown pony with a long tail. It was their favorite animal! Mia asked, “Can I ride the pony?” Her parents said yes. After the ride, Mia and Sam wanted to paint a picture of the pony. They laughed when the pony moved its tail and seemed to say, “Hello!” It was a wonderful day at the farm.",
+      "lang": "en"
+    },
+    "questions": [
+      {
+        "id": "en-unseen-001-1",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.unseen",
+        "type": "fill_blank",
+        "prompt": "The pony was a small {{1}}.",
+        "promptLang": "en",
+        "explanation": "ในเรื่องมีคำว่า “animal” ตรงกับประโยคนี้",
+        "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "blanks": [
+          {
+            "id": "1",
+            "answer": "animal",
+            "wordBank": [
+              "animal",
+              "tail",
+              "say",
+              "children",
+              "favorite",
+              "ride",
+              "parents",
+              "paint"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "en-unseen-001-2",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.unseen",
+        "type": "fill_blank",
+        "prompt": "The pony had a long {{1}}.",
+        "promptLang": "en",
+        "explanation": "ในเรื่องมีคำว่า “tail” ตรงกับประโยคนี้",
+        "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "blanks": [
+          {
+            "id": "1",
+            "answer": "tail",
+            "wordBank": [
+              "animal",
+              "tail",
+              "say",
+              "children",
+              "favorite",
+              "ride",
+              "parents",
+              "paint"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "en-unseen-001-3",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.unseen",
+        "type": "fill_blank",
+        "prompt": "Mia and her brother were {{1}}.",
+        "promptLang": "en",
+        "explanation": "ในเรื่องมีคำว่า “children” ตรงกับประโยคนี้",
+        "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "blanks": [
+          {
+            "id": "1",
+            "answer": "children",
+            "wordBank": [
+              "animal",
+              "tail",
+              "say",
+              "children",
+              "favorite",
+              "ride",
+              "parents",
+              "paint"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "en-unseen-001-4",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.unseen",
+        "type": "fill_blank",
+        "prompt": "The pony was their {{1}} animal.",
+        "promptLang": "en",
+        "explanation": "ในเรื่องมีคำว่า “favorite” ตรงกับประโยคนี้",
+        "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "blanks": [
+          {
+            "id": "1",
+            "answer": "favorite",
+            "wordBank": [
+              "animal",
+              "tail",
+              "say",
+              "children",
+              "favorite",
+              "ride",
+              "parents",
+              "paint"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "en-unseen-001-5",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.unseen",
+        "type": "fill_blank",
+        "prompt": "Mia wanted to {{1}} the pony.",
+        "promptLang": "en",
+        "explanation": "ในเรื่องมีคำว่า “ride” ตรงกับประโยคนี้",
+        "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "blanks": [
+          {
+            "id": "1",
+            "answer": "ride",
+            "wordBank": [
+              "animal",
+              "tail",
+              "say",
+              "children",
+              "favorite",
+              "ride",
+              "parents",
+              "paint"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "en-unseen-001-6",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.unseen",
+        "type": "fill_blank",
+        "prompt": "Mia's {{1}} said yes.",
+        "promptLang": "en",
+        "explanation": "ในเรื่องมีคำว่า “parents” ตรงกับประโยคนี้",
+        "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "blanks": [
+          {
+            "id": "1",
+            "answer": "parents",
+            "wordBank": [
+              "animal",
+              "tail",
+              "say",
+              "children",
+              "favorite",
+              "ride",
+              "parents",
+              "paint"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "en-unseen-001-7",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.unseen",
+        "type": "fill_blank",
+        "prompt": "Mia and her brother wanted to {{1}} a picture.",
+        "promptLang": "en",
+        "explanation": "ในเรื่องมีคำว่า “paint” ตรงกับประโยคนี้",
+        "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "blanks": [
+          {
+            "id": "1",
+            "answer": "paint",
+            "wordBank": [
+              "animal",
+              "tail",
+              "say",
+              "children",
+              "favorite",
+              "ride",
+              "parents",
+              "paint"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "en-unseen-001-8",
+        "curriculumId": "p3-2569-t2-midterm",
+        "subjectId": "english",
+        "chapterId": "english.reading",
+        "topicId": "english.reading.unseen",
+        "type": "fill_blank",
+        "prompt": "The pony seemed to {{1}}, “Hello!”",
+        "promptLang": "en",
+        "explanation": "ในเรื่องมีคำว่า “say” ตรงกับประโยคนี้",
+        "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+        "difficulty": "easy",
+        "origin": "adapted",
+        "verification": "verified",
+        "publication": "draft",
+        "blanks": [
+          {
+            "id": "1",
+            "answer": "say",
+            "wordBank": [
+              "animal",
+              "tail",
+              "say",
+              "children",
+              "favorite",
+              "ride",
+              "parents",
+              "paint"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en-unseen-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.reading",
+    "topicId": "english.reading.unseen",
+    "type": "fill_blank",
+    "prompt": "The Secret Waterfall Adventure (part 1)\nOne sunny morning, Lily and Tom went on an exciting adventure. They lived in a small {{1}} near a beautiful forest. The {{2}} had lots of tall trees. {{3}}, they took a small {{4}} and paddled along the river.",
+    "promptLang": "en",
+    "explanation": "village = หมู่บ้าน · forest = ป่า · First = อย่างแรก · canoe = เรือแคนู (ใช้พาย)",
+    "hint": "ดูคำรอบ ๆ: “lived in a small ...”, “took a small ... and paddled”",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 15,
+      "item": "Cloze 1–4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "village",
+        "wordBank": [
+          "village",
+          "forest",
+          "First",
+          "canoe",
+          "donkey",
+          "Second",
+          "waterfall",
+          "river"
+        ]
+      },
+      {
+        "id": "2",
+        "answer": "forest",
+        "wordBank": [
+          "village",
+          "forest",
+          "First",
+          "canoe",
+          "donkey",
+          "Second",
+          "waterfall",
+          "river"
+        ]
+      },
+      {
+        "id": "3",
+        "answer": "First",
+        "wordBank": [
+          "village",
+          "forest",
+          "First",
+          "canoe",
+          "donkey",
+          "Second",
+          "waterfall",
+          "river"
+        ]
+      },
+      {
+        "id": "4",
+        "answer": "canoe",
+        "wordBank": [
+          "village",
+          "forest",
+          "First",
+          "canoe",
+          "donkey",
+          "Second",
+          "waterfall",
+          "river"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "en-unseen-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.reading",
+    "topicId": "english.reading.unseen",
+    "type": "fill_blank",
+    "prompt": "The Secret Waterfall Adventure (part 2)\nThey saw a small animal. “Look at that {{1}}!” said Tom. {{2}}, they heard a loud sound of splashing water. It was a beautiful {{3}} hidden behind tall trees. Before sunset, they paddled along the {{4}} back to their village.",
+    "promptLang": "en",
+    "explanation": "donkey = ลา · Second = อย่างที่สอง · waterfall = น้ำตก · river = แม่น้ำ",
+    "hint": "เสียงน้ำกระเซ็นมาจากอะไร? เรือแคนูพายไปตามอะไร?",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 15,
+      "item": "Cloze 5–8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "donkey",
+        "wordBank": [
+          "village",
+          "forest",
+          "First",
+          "canoe",
+          "donkey",
+          "Second",
+          "waterfall",
+          "river"
+        ]
+      },
+      {
+        "id": "2",
+        "answer": "Second",
+        "wordBank": [
+          "village",
+          "forest",
+          "First",
+          "canoe",
+          "donkey",
+          "Second",
+          "waterfall",
+          "river"
+        ]
+      },
+      {
+        "id": "3",
+        "answer": "waterfall",
+        "wordBank": [
+          "village",
+          "forest",
+          "First",
+          "canoe",
+          "donkey",
+          "Second",
+          "waterfall",
+          "river"
+        ]
+      },
+      {
+        "id": "4",
+        "answer": "river",
+        "wordBank": [
+          "village",
+          "forest",
+          "First",
+          "canoe",
+          "donkey",
+          "Second",
+          "waterfall",
+          "river"
+        ]
+      }
+    ]
+  }
+]
