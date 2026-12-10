@@ -2,6 +2,7 @@ import { ChartLine, House, Library, Settings, type LucideIcon } from 'lucide-rea
 import { useEffect, useRef } from 'react';
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router';
 import { Mascot } from '@/components/ui/Mascot';
+import { AppStatus } from '@/features/pwa/AppStatus';
 import { SessionProvider } from '@/features/session/SessionProvider';
 import { cn } from '@/lib/cn';
 import { defaultCurriculum } from '@/lib/catalog';
@@ -107,6 +108,7 @@ export function AppLayout() {
           tabIndex={-1}
           className="mx-auto w-full max-w-6xl flex-1 px-4 pt-5 pb-28 outline-none sm:px-6 lg:pb-10"
         >
+          <AppStatus />
           <SessionProvider>
             <Outlet />
           </SessionProvider>

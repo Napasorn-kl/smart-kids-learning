@@ -5,6 +5,7 @@ import { ExamPage } from '@/pages/ExamPage';
 import { HomePage } from '@/pages/HomePage';
 import { LearnPage } from '@/pages/LearnPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
+import { OfflinePage } from '@/pages/OfflinePage';
 import { PracticePage } from '@/pages/PracticePage';
 import { ProgressPage } from '@/pages/ProgressPage';
 import { ReviewPage } from '@/pages/ReviewPage';
@@ -27,6 +28,7 @@ export const routes: RouteObject[] = [
       { path: 'review/:subjectId', element: <ReviewPage /> },
       { path: 'progress', element: <ProgressPage /> },
       { path: 'settings', element: <SettingsPage /> },
+      { path: 'offline', element: <OfflinePage /> },
       // Engine playground: only in `--mode playground` builds (E2E); removed from production.
       ...(import.meta.env.MODE === 'playground'
         ? [

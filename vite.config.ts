@@ -3,6 +3,7 @@ import { fileURLToPath, URL } from 'node:url';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
+import { VitePWA } from 'vite-plugin-pwa';
 
 /** Apply the global headers from public/_headers to `vite preview` so E2E tests run under the production CSP. */
 function productionHeaders(): Record<string, string> {
@@ -18,8 +19,66 @@ function productionHeaders(): Record<string, string> {
   );
 }
 
-export default defineConfig({
-  plugins: [react(), tailwindcss()],
+export default defineConfig(({ mode }) => ({
+  plugins: [
+    react(),
+    tailwindcss(),
+    // docs/ARCHITECTURE.md §9 — generateSW, update only when the child agrees (never during an exam).
+    VitePWA({
+      // The engine playground is a test build; it never gets a service worker.
+      disable: mode === 'playground',
+      registerType: 'prompt',
+      injectRegister: false,
+      includeAssets: ['icons/favicon.svg', 'icons/apple-touch-icon.png'],
+      manifest: {
+        name: 'Smart Kids Learning · ทบทวนบทเรียน ป.3',
+        short_name: 'Smart Kids',
+        description: 'ทบทวนบทเรียนและฝึกทำข้อสอบ ป.3 ฟรี ไม่ต้องสมัคร',
+        lang: 'th',
+        dir: 'ltr',
+        start_url: '/',
+        scope: '/',
+        display: 'standalone',
+        orientation: 'any',
+        background_color: '#f8fafc',
+        theme_color: '#f8fafc',
+        icons: [
+          { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+          {
+            src: '/icons/icon-maskable-512.png',
+            sizes: '512x512',
+            type: 'image/png',
+            purpose: 'maskable',
+          },
+        ],
+      },
+      workbox: {
+        // App shell, every subject's content bundle, icons, and the Thai/Latin fonts.
+        globPatterns: [
+          '**/*.{js,css,html,svg,png,webmanifest}',
+          'assets/{prompt,sarabun,nunito}-{thai,latin,latin-ext}-*.woff2',
+        ],
+        // Chinese glyph files are many and large: cached the first time they are needed instead.
+        runtimeCaching: [
+          {
+            urlPattern: /\/assets\/noto-sans-sc-.*\.woff2$/,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'fonts-zh',
+              expiration: { maxEntries: 120 },
+            },
+          },
+        ],
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
+        navigateFallback: '/index.html',
+        navigateFallbackDenylist: [/^\/dev\//],
+        cleanupOutdatedCaches: true,
+        clientsClaim: false,
+        skipWaiting: false,
+      },
+    }),
+  ],
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
@@ -31,4 +90,4 @@ export default defineConfig({
   },
   server: { host: true },
   preview: { port: 4173, strictPort: true, headers: productionHeaders() },
-});
+}));
