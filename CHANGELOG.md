@@ -5,6 +5,7 @@
 ## [Unreleased]
 
 ### Added
+- Phase 11: เช็กลิสต์ UAT บน iPad/iPhone จริง (`docs/UAT.md`)
 - Phase 10: PR template (checklist เนื้อหา ความปลอดภัย ผลทดสอบ) และเอกสาร workflow PR/CI
 - Phase 10: ขั้นตอนตั้ง branch protection ของ `main`/`develop` (repo เป็น public แล้ว) ใน DEPLOYMENT §2.1
 - Phase 9: `npm run content:audit` ตรวจคุณภาพเนื้อหาที่เผยแพร่ → `docs/QA_REPORT.md` (รันใน CI)

@@ -62,6 +62,8 @@ feature/claude branch → CI (GitHub Actions) → PR → develop
 | `.nvmrc` | `22` |
 
 ## 5. Smoke test หลัง deploy (5 นาที)
+> UAT เต็มรูปแบบบนเครื่องจริง: ดู [UAT.md](UAT.md)
+
 1. เปิด `/` บน iPhone/iPad และ Android → การ์ด 7 วิชาแสดง
 2. เปิด `/subjects/science` ตรง ๆ แล้ว refresh → ไม่ 404
 3. ทำแบบฝึก 3 ข้อ → คะแนนถูก

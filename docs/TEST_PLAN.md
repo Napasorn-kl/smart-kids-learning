@@ -73,5 +73,5 @@ Screenshot สำหรับ review บนมือถือ: เก็บใ�
 | Lighthouse mobile `/learn/chinese/chinese.l12`, `/practice/thai/all`, `/progress` | Performance 93–95 · Accessibility 100 · Best Practices 100 · (SEO 91 ก่อนเพิ่ม robots.txt) |
 | axe (serious/critical) | 0 บน 14 หน้า × 3 อุปกรณ์ + หน้าที่มีข้อมูล (progress, settings) |
 | ไม่มี horizontal scroll | 320×640, 768×1024, Pixel 7, 1024×768, 1366×900 |
-| WebKit / iPad / iPhone จริง | **NOT RUN** — ไม่มีใน container ต้องทดสอบใน UAT |
+| WebKit / iPad / iPhone จริง | **NOT RUN** — ไม่มีใน container ต้องทดสอบใน UAT ([UAT.md](UAT.md)) |
 | Screen reader จริง (VoiceOver/TalkBack) | **NOT RUN** — ทดสอบใน UAT |

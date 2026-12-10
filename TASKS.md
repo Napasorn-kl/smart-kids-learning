@@ -1,6 +1,6 @@
 # TASKS — Smart Kids Learning
 
-> อัปเดตทุกครั้งที่จบงาน · ปรับปรุงล่าสุด 2026-12-10 (Phase 10)
+> อัปเดตทุกครั้งที่จบงาน · ปรับปรุงล่าสุด 2026-12-10 (Phase 11)
 > Branch ทำงาน: `claude/awesome-sagan-674dj4` · `main` = Production · `develop` = UAT
 
 ## สถานะเฟส
@@ -17,7 +17,7 @@
 | 8 | Progress (IndexedDB) + PWA | ✅ เสร็จ |
 | 9 | ตรวจคุณภาพ / ความปลอดภัย / เนื้อหา | ✅ เสร็จ |
 | 10 | GitHub CI + Pull Request | ✅ เปิด PR → `develop` แล้ว · รอเจ้าของ review และ merge |
-| 11 | UAT preview (Cloudflare Pages) | ⬜ |
+| 11 | UAT preview (Cloudflare Pages) | 🔄 เช็กลิสต์ `docs/UAT.md` พร้อม · รอเจ้าของ merge PR #1, ตั้ง Cloudflare Pages และทดสอบบนเครื่องจริง |
 | 12 | Production release | ⬜ |
 
 ## เสร็จแล้ว
@@ -86,7 +86,9 @@
 - [x] R-QA-01: เขียนตัวลวงใหม่ 20 ข้อ (เฉลยเดิม) · R-QA-02: แยกคำใบ้คำอ่าน 8 ข้อ · audit ข้อสังเกตเหลือ 0
 - [x] Phase 10: PR template, เอกสาร workflow PR/CI (DEPLOYMENT §2.1) — repo เป็น public แล้ว; branch protection เจ้าของตั้งเองตามขั้นตอนใน DEPLOYMENT §2.1 (Claude ไม่มีสิทธิ์เขียนการตั้งค่า repo)
 - [x] Phase 10: เปิด PR `claude/awesome-sagan-674dj4` → `develop`
-- [ ] เจ้าของ review + merge PR เข้า `develop` → Phase 11 (ตั้ง Cloudflare Pages + UAT บน iPad/iPhone จริง)
+- [x] Phase 11: เช็กลิสต์ UAT บนเครื่องจริง (`docs/UAT.md`)
+- [ ] Phase 11 (เจ้าของ): ตั้ง branch protection (DEPLOYMENT §2.1) · merge PR #1 เข้า `develop` · ตั้ง Cloudflare Pages (DEPLOYMENT §3)
+- [ ] Phase 11 (เจ้าของ): ทดสอบตาม `docs/UAT.md` บน iPad/iPhone แล้วส่งผลกลับ → Claude แก้ข้อ FAIL
 - [ ] ค้าง: ข้อบทอ่านภาษาไทยที่ต้องใช้เนื้อเรื่อง (R-TH-07) · ภาพประกอบ SVG เพิ่มเติม
 - [ ] ⚠️ ต้องแนบไฟล์ PDF ต้นฉบับอีกครั้งถ้าเป็น session ใหม่
 
