@@ -29,6 +29,11 @@
       ]
     },
     {
+      "type": "image",
+      "src": "/illustrations/english/pronouns.svg",
+      "alt": "I ฉัน · You คุณ · He เขาผู้ชาย · She เธอผู้หญิง · It มัน (สัตว์/สิ่งของ) · We พวกเรา (มีตัวเราด้วย) · They พวกเขา"
+    },
+    {
       "type": "keyPoints",
       "items": [
         "Subject pronoun อยู่หน้ากริยา: She likes cats.",

@@ -21,6 +21,11 @@
       ]
     },
     {
+      "type": "image",
+      "src": "/illustrations/chinese/fast-food.svg",
+      "alt": "快餐 อาหารจานด่วน: 热狗 ฮอตดอก, 汉堡包 แฮมเบอร์เกอร์, 可乐 โคล่า, 果汁 น้ำผลไม้, 糖果 ลูกอม"
+    },
+    {
       "type": "heading",
       "text": "บทสนทนา"
     },
