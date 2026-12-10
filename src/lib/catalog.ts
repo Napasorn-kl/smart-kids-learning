@@ -44,3 +44,9 @@ export function findTopic(subject: Subject, topicId: string | undefined) {
 }
 
 export const thaiDigits = (n: number) => n.toLocaleString('th-TH');
+
+/** Topic title for any subject of the default curriculum (falls back to the id). */
+export function topicTitle(subjectId: string, topicId: string): string {
+  const subject = getSubject(subjectId);
+  return (subject && findTopic(subject, topicId)?.topic.title) ?? topicId;
+}

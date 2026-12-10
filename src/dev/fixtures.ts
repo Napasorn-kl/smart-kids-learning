@@ -4,6 +4,7 @@
  * Not exam content — generic, generated examples to exercise every question type.
  */
 import type { Question } from '@/features/question-engine';
+import type { Lesson } from '@/schemas/content';
 
 const base = {
   curriculumId: 'p3-2569-t2-midterm',
@@ -231,3 +232,40 @@ export const fixtureQuestions: Question[] = [
     explanation: 'คำตอบทุกข้ออยู่ในเรื่องที่อ่าน',
   },
 ];
+
+/** SAMPLE lesson for the playground (science, chapter "air"). */
+export const fixtureLessons: Lesson[] = [
+  {
+    id: 'fx-lesson-air',
+    curriculumId: 'p3-2569-t2-midterm',
+    subjectId: 'science',
+    title: '(ตัวอย่าง) อากาศรอบตัวเรา',
+    topicIds: ['science.air.properties', 'science.air.importance'],
+    verification: 'needs_review',
+    publication: 'draft',
+    blocks: [
+      { type: 'heading', text: 'อากาศคืออะไร' },
+      { type: 'paragraph', text: 'อากาศอยู่รอบตัวเรา เรามองไม่เห็นอากาศ แต่รู้สึกได้เมื่อลมพัด' },
+      { type: 'keyPoints', items: ['อากาศต้องการที่อยู่', 'อากาศมีน้ำหนัก', 'สิ่งมีชีวิตใช้อากาศหายใจ'] },
+      { type: 'conceptCard', title: 'ลองทำดู', body: 'เป่าลูกโป่ง แล้วสังเกตว่าลูกโป่งพองขึ้น', emoji: '🎈' },
+      {
+        type: 'table',
+        columns: ['สมบัติ', 'ตัวอย่าง'],
+        rows: [
+          ['ต้องการที่อยู่', 'ลูกโป่งพอง'],
+          ['มีน้ำหนัก', 'ลูกบอลที่สูบลมหนักขึ้น'],
+        ],
+      },
+      { type: 'interactive', component: 'air-composition-chart' },
+      { type: 'miniQuiz', questionIds: ['fx-mcq-001', 'fx-tf-001'] },
+    ],
+  },
+];
+
+/** Fixture content for one subject (playground build only). */
+export function fixtureBundle(subjectId: string) {
+  return {
+    questions: fixtureQuestions.filter((q) => q.subjectId === subjectId),
+    lessons: fixtureLessons.filter((l) => l.subjectId === subjectId),
+  };
+}

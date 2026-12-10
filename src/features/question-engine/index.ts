@@ -12,3 +12,4 @@ export {
 } from './order';
 export { QuestionView } from './QuestionView';
 export { QuestionPlayer, type CheckedAnswer } from './QuestionPlayer';
+export { FeedbackPanel } from './FeedbackPanel';

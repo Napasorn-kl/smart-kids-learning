@@ -5,6 +5,7 @@
 ## [Unreleased]
 
 ### Added
+- Phase 6: โหมดฝึก, ข้อสอบจำลอง (จับเวลา, ภาพรวมข้อ, ทำเครื่องหมาย, ยืนยันส่ง, ทำต่อได้), หน้าผลคะแนน + เฉลยรายข้อ, ทบทวนข้อผิด, หน้าสรุปบทเรียน, โหลดเนื้อหาแยกวิชาแบบ lazy
 - Phase 5: question engine — ตัวตรวจคำตอบ 9 ชนิด (mcq, multi_select, true_false, fill_blank, matching/picture_matching, ordering, classification, short_answer, reading), normalize คำตอบ, seeded order (ไม่สุ่มตัวเลือก "ถูกทุกข้อ"), renderer + `QuestionPlayer` (คำใบ้, ตรวจครั้งเดียวแล้วล็อก, feedback + คำอธิบาย)
 - Phase 5: playground ทดสอบ (`--mode playground`) + ข้อมูลตัวอย่าง ไม่รวมใน production
 - Phase 4: แอป React 19 + Vite 8 + TypeScript 6 + Tailwind 4 พร้อมหน้าเปล่าทุก route, layout มือถือ/แท็บเล็ต/เดสก์ท็อป, design tokens, ฟอนต์ไทย/อังกฤษ/จีนแบบ self-host

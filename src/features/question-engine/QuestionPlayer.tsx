@@ -23,13 +23,15 @@ interface Props {
   onChecked?: (a: CheckedAnswer) => void;
   /** Rendered after checking, e.g. a "ข้อต่อไป" button. */
   next?: React.ReactNode;
+  /** Extra actions before checking, e.g. a "ข้าม" button. */
+  secondary?: React.ReactNode;
 }
 
 /**
  * Practice flow for ONE question: answer → (hint) → check → feedback.
  * Checking locks the answer so it is scored only once (ARCHITECTURE §5).
  */
-export function QuestionPlayer({ question: q, seed, label, onChecked, next }: Props) {
+export function QuestionPlayer({ question: q, seed, label, onChecked, next, secondary }: Props) {
   const [response, setResponse] = useState<AnyResponse>(() => initialResponse(q, seed));
   const [result, setResult] = useState<GradeResult>();
   const [hintOpen, setHintOpen] = useState(false);
@@ -89,6 +91,7 @@ export function QuestionPlayer({ question: q, seed, label, onChecked, next }: Pr
                 {hintOpen ? 'ซ่อนคำใบ้' : 'ขอคำใบ้'}
               </Button>
             )}
+            {secondary}
           </>
         ) : (
           next

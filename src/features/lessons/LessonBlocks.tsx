@@ -1,0 +1,140 @@
+import { Sparkles } from 'lucide-react';
+import { Card } from '@/components/ui/Card';
+import type { SubjectBundle } from '@/features/content/bundle';
+import { QuestionPlayer } from '@/features/question-engine';
+import { useSession } from '@/features/session/context';
+import type { Lesson } from '@/schemas/content';
+
+type Block = Lesson['blocks'][number];
+
+function MiniQuiz({
+  ids,
+  bundle,
+  lessonId,
+}: {
+  ids: string[];
+  bundle: SubjectBundle;
+  lessonId: string;
+}) {
+  const { dispatch } = useSession();
+  const questions = ids
+    .map((id) => bundle.questions.find((q) => q.id === id))
+    .filter((q) => q !== undefined);
+  if (questions.length === 0) return null;
+  return (
+    <section aria-label="ลองตอบดู" className="grid gap-4">
+      <h3 className="flex items-center gap-2 text-lg font-semibold">
+        <Sparkles className="size-5 text-(--subj-strong)" aria-hidden="true" /> ลองตอบดู
+      </h3>
+      {questions.map((q, i) => (
+        <QuestionPlayer
+          key={q.id}
+          question={q}
+          seed={lessonId}
+          label={`${i + 1}.`}
+          onChecked={(a) =>
+            dispatch({ type: 'answered', question: q, result: a.result, at: Date.now() })
+          }
+        />
+      ))}
+    </section>
+  );
+}
+
+/** Renders a lesson's blocks. Plain text only (no HTML injection). */
+export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: SubjectBundle }) {
+  const render = (b: Block, i: number) => {
+    switch (b.type) {
+      case 'heading':
+        return (
+          <h3 key={i} className="text-xl font-semibold">
+            {b.text}
+          </h3>
+        );
+      case 'paragraph':
+        return (
+          <p key={i} lang={b.lang} className="text-lg">
+            {b.text}
+          </p>
+        );
+      case 'keyPoints':
+        return (
+          <Card key={i} className="bg-(--subj-soft)">
+            <h4 className="mb-2 font-display font-semibold">ประเด็นสำคัญ</h4>
+            <ul className="list-disc space-y-1 pl-6 text-lg">
+              {b.items.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </ul>
+          </Card>
+        );
+      case 'conceptCard':
+        return (
+          <Card key={i} className="flex gap-4 border-2 border-(--subj-soft)">
+            {b.emoji && (
+              <span className="text-4xl" aria-hidden="true">
+                {b.emoji}
+              </span>
+            )}
+            <div>
+              <h4 className="font-display text-lg font-semibold">{b.title}</h4>
+              <p>{b.body}</p>
+            </div>
+          </Card>
+        );
+      case 'table':
+        return (
+          <div
+            key={i}
+            className="overflow-x-auto rounded-(--radius-control) bg-surface shadow-(--shadow-card)"
+          >
+            <table className="w-full text-left">
+              <thead className="bg-(--subj-soft)">
+                <tr>
+                  {b.columns.map((c) => (
+                    <th key={c} scope="col" className="px-4 py-3 font-display font-semibold">
+                      {c}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {b.rows.map((row, r) => (
+                  <tr key={r} className="border-t border-line">
+                    {row.map((cell, c) => (
+                      <td key={c} className="px-4 py-3">
+                        {cell}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        );
+      case 'image':
+        return (
+          <img
+            key={i}
+            src={b.src}
+            alt={b.alt}
+            className="mx-auto max-h-80 rounded-(--radius-card)"
+            loading="lazy"
+          />
+        );
+      case 'interactive':
+        // Interactive widgets are built with the real content (Phase 7); nothing is shown until then.
+        return null;
+      case 'miniQuiz':
+        return <MiniQuiz key={i} ids={b.questionIds} bundle={bundle} lessonId={lesson.id} />;
+    }
+  };
+  return (
+    <article aria-labelledby={`lesson-${lesson.id}`} className="grid gap-5">
+      <h2 id={`lesson-${lesson.id}`} className="text-2xl font-bold">
+        {lesson.title}
+      </h2>
+      {lesson.blocks.map(render)}
+    </article>
+  );
+}

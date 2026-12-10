@@ -124,6 +124,9 @@ Playground `/dev/questions` (ข้อมูลตัวอย่าง `src/dev
 
 ## 6. โหมดการใช้งานและ state
 
+> สถานะปัจจุบัน (Phase 6): state อยู่ใน `features/session` (React context + reducer, ในหน่วยความจำ) — `wrong`, `exams` (รวมข้อสอบค้าง), `attempts`; Phase 8 จะ persist reducer เดียวกันลง IndexedDB
+> โค้ด: `features/content` (โหลด bundle, เลือกข้อ), `features/practice`, `features/exam` (create/submit pure), `features/results` (summarize pure + ResultsView), `features/lessons`
+
 | โหมด | พฤติกรรม | การเก็บ |
 |---|---|---|
 | Learn | อ่านสรุป บัตรคำ mini-quiz | `lessonProgress` |
