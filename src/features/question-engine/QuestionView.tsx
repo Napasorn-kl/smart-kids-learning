@@ -8,6 +8,7 @@ import { OrderingRenderer } from './renderers/OrderingRenderer';
 import { ShortAnswerRenderer } from './renderers/ShortAnswerRenderer';
 import type { AnyResponse, GradeResult, Question, ResponseMap, SingleQuestion } from './types';
 import { cn } from '@/lib/cn';
+import { withBase } from '@/lib/base-url';
 
 export interface QuestionViewProps {
   question: Question;
@@ -129,7 +130,7 @@ export function QuestionView(props: QuestionViewProps) {
 
   const media = q.media && (
     <img
-      src={q.media.src}
+      src={withBase(q.media.src)}
       alt={q.media.alt}
       className="mx-auto max-h-64 rounded-(--radius-card) object-contain"
     />

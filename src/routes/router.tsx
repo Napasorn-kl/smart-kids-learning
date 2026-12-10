@@ -1,4 +1,5 @@
 import { createBrowserRouter, type RouteObject } from 'react-router';
+import { BASE_URL } from '@/lib/base-url';
 import { AppLayout } from '@/components/layout/AppLayout';
 import { ErrorPage } from '@/pages/ErrorPage';
 import { ExamPage } from '@/pages/ExamPage';
@@ -44,4 +45,5 @@ export const routes: RouteObject[] = [
   },
 ];
 
-export const createAppRouter = () => createBrowserRouter(routes);
+export const createAppRouter = () =>
+  createBrowserRouter(routes, { basename: BASE_URL.replace(/\/$/, '') || '/' });

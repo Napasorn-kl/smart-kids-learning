@@ -1,8 +1,10 @@
+import { BASE_URL, withBase } from '@/lib/base-url';
+
 /** Share helpers — URLs never contain scores, answers or profile data. */
 export type ShareResult = 'shared' | 'copied' | 'cancelled' | 'failed';
 
-export function buildShareUrl(path: string, origin = window.location.origin) {
-  const url = new URL(path, origin);
+export function buildShareUrl(path: string, origin = window.location.origin, base = BASE_URL) {
+  const url = new URL(withBase(path, base), origin);
   url.search = '';
   url.hash = '';
   return url.toString();

@@ -7,5 +7,6 @@ src/generated
 package-lock.json
 *.md
 dist-playground
+dist-pages
 dist-review
 docs/review

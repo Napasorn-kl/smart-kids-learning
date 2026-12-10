@@ -1,0 +1,56 @@
+name: Deploy GitHub Pages
+
+# UAT: the site is built from `develop`. When UAT passes, switch the branch below to `main`
+# (docs/DEPLOYMENT.md §3). Merges into `develop` already need a green CI `verify` check.
+on:
+  push:
+    branches: [develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run validate:content
+      - name: Build for https://<owner>.github.io/smart-kids-learning/
+        run: npm run build
+        env:
+          BASE_PATH: /smart-kids-learning/
+      - name: Check build output for sensitive data
+        run: npm run check:sensitive
+      - name: Sample questions and source PDFs must not ship
+        run: |
+          ! grep -rq 'fx-mcq-001' dist
+          test -z "$(find dist -iname '*.pdf')"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

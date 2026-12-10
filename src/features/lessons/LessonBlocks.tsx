@@ -7,6 +7,7 @@ import { QuestionPlayer } from '@/features/question-engine';
 import { useSession } from '@/features/session/context';
 import type { Lesson } from '@/schemas/content';
 import { lessonWidgets } from './widgets';
+import { withBase } from '@/lib/base-url';
 
 type Block = Lesson['blocks'][number];
 
@@ -125,7 +126,7 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
         return (
           <img
             key={i}
-            src={b.src}
+            src={withBase(b.src)}
             alt={b.alt}
             className="mx-auto max-h-80 rounded-(--radius-card)"
             loading="lazy"

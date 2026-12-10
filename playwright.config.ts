@@ -44,5 +44,12 @@ export default defineConfig({
       reuseExistingServer: !process.env.CI,
       timeout: 60_000,
     },
+    {
+      // GitHub Pages build (sub-path, no headers, 404.html fallback) — tests/e2e/pages.spec.ts.
+      command: 'npx tsx scripts/serve-pages.ts',
+      url: 'http://localhost:4175/smart-kids-learning/',
+      reuseExistingServer: !process.env.CI,
+      timeout: 60_000,
+    },
   ],
 });

@@ -2,6 +2,7 @@ import { Check, X } from 'lucide-react';
 import type { DisplayOrder, GradeResult, Item } from '../types';
 import type { Mark } from './helpers';
 import { cn } from '@/lib/cn';
+import { withBase } from '@/lib/base-url';
 
 export interface RendererProps<Q, R> {
   question: Q;
@@ -21,7 +22,7 @@ export function ItemContent({ item, className }: { item: Item; className?: strin
     <span className={cn('flex min-w-0 items-center gap-3', className)}>
       {item.media && (
         <img
-          src={item.media.src}
+          src={withBase(item.media.src)}
           alt={item.media.alt}
           className="size-16 shrink-0 rounded-xl object-contain"
           loading="lazy"

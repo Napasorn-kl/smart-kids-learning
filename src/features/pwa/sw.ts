@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import type { Workbox } from 'workbox-window';
+import { BASE_URL, withBase } from '@/lib/base-url';
 
 /**
  * Service-worker registration (docs/ARCHITECTURE.md §9).
@@ -14,7 +15,7 @@ export async function registerServiceWorker() {
   if (!import.meta.env.PROD || import.meta.env.MODE === 'playground') return;
   if (!('serviceWorker' in navigator)) return;
   const { Workbox } = await import('workbox-window');
-  wb = new Workbox('/sw.js', { scope: '/' });
+  wb = new Workbox(withBase('/sw.js'), { scope: BASE_URL });
   wb.addEventListener('waiting', () => {
     waiting = true;
     emit();

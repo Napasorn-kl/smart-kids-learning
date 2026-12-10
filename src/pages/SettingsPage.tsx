@@ -11,6 +11,7 @@ import type { FontScale } from '@/features/session/types';
 import { thaiDigits } from '@/lib/catalog';
 import { backupSummary, MAX_IMPORT_BYTES, type Backup } from '@/storage/backup';
 import { AVATAR_EMOJI, AVATARS, type AvatarId, type Profile } from '@/storage/db';
+import { withBase } from '@/lib/base-url';
 
 const AVATAR_LABEL: Record<AvatarId, string> = {
   owl: 'นกฮูก',
@@ -40,7 +41,7 @@ export function SettingsPage() {
         <ShareButton path="/" title="Smart Kids Learning" text="เว็บทบทวนบทเรียน ป.3 ฟรี ไม่ต้องสมัคร" />
       </Card>
       <p className="text-center text-sm text-muted">
-        <a href="/third-party-notices.txt" className="underline underline-offset-4">
+        <a href={withBase('/third-party-notices.txt')} className="underline underline-offset-4">
           สัญญาอนุญาตของซอฟต์แวร์และฟอนต์ที่ใช้
         </a>
       </p>
