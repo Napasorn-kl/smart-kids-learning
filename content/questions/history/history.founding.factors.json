@@ -17,7 +17,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "การก่อตั้งอาณาจักรขึ้นมา โดยมีผู้นำปกครองบ้านเมือง",
     "keyConcepts": ["ก่อตั้งอาณาจักร", "มีผู้นำปกครอง"],
     "rubric": [
@@ -54,7 +54,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -93,7 +93,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "o1",
@@ -140,7 +140,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "แม่น้ำให้น้ำในการเพาะปลูก การอุปโภคบริโภค และเป็นเส้นทางคมนาคม",
     "keyConcepts": ["น้ำใช้เพาะปลูก", "น้ำดื่มน้ำใช้", "เส้นทางคมนาคม"],
     "rubric": [
@@ -177,7 +177,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "บริเวณใกล้แม่น้ำ ที่มีดินอุดมสมบูรณ์ เพราะมีน้ำและอาหารเพียงพอ และเดินทางสะดวก",
     "keyConcepts": ["ใกล้แม่น้ำ", "ดินอุดมสมบูรณ์", "ให้เหตุผลเรื่องน้ำ/อาหาร/คมนาคม"],
     "rubric": [
@@ -214,7 +214,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "เพราะผู้คนต้องช่วยเหลือกัน ทั้งการทำมาหากินและการป้องกันภัย",
     "keyConcepts": ["ช่วยเหลือกัน", "ป้องกันภัย / ทำมาหากิน"],
     "rubric": [

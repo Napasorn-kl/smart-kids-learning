@@ -17,7 +17,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -56,7 +56,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -95,7 +95,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -134,7 +134,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "สำคัญ เพราะเมื่อบ้านเมืองปลอดภัย ผู้คนจะอยู่ดีกินดี ทำมาหากินได้โดยไม่ต้องกลัวข้าศึก",
     "keyConcepts": ["สำคัญ", "ผู้คนอยู่ดีกินดี / ไม่ต้องกลัวภัย"],
     "rubric": [
@@ -171,7 +171,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "นำทรัพยากรมาใช้ได้หลายด้าน เช่น เป็นอาหาร สร้างบ้าน และนำไปค้าขาย",
     "keyConcepts": ["ใช้ได้หลายด้าน", "อาหาร / สร้างบ้าน / ค้าขาย"],
     "rubric": [
@@ -208,7 +208,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -247,7 +247,7 @@
     },
     "origin": "adapted",
     "verification": "verified",
-    "publication": "draft",
+    "publication": "approved",
     "modelAnswer": "เพราะต้องการให้สุโขทัยมีเอกราช ปกครองตนเองได้ และบ้านเมืองสงบสุข",
     "keyConcepts": ["ต้องการเอกราช", "ปกครองตนเอง"],
     "rubric": [
