@@ -12,15 +12,27 @@ const axe = async (page: Page) => {
 };
 
 test.describe('production build', () => {
-  test('a subject without published content shows honest empty states', async ({ page }) => {
-    await page.goto('/practice/thai/all');
-    await expect(page.getByText('ยังไม่มีแบบฝึกในหัวข้อนี้')).toBeVisible();
-    await page.goto('/exam/thai');
-    await expect(page.getByText('ข้อสอบจำลองกำลังเตรียมอยู่')).toBeVisible();
+  test('all seven subjects are published; a fresh review list is an honest empty state', async ({
+    page,
+  }) => {
+    const counts: Record<string, number> = {
+      thai: 143,
+      english: 177,
+      science: 80,
+      social: 60,
+      history: 68,
+      health: 64,
+      chinese: 97,
+    };
+    for (const [subject, n] of Object.entries(counts)) {
+      await page.goto(`/practice/${subject}/all`);
+      await expect(page.getByText(/มีแบบฝึกทั้งหมด/)).toContainText(String(n));
+    }
     await page.goto('/review/thai');
     await expect(page.getByText('ยังไม่มีข้อที่ตอบผิดเลย เก่งจัง!')).toBeVisible();
-    await page.goto('/learn/thai/thai.reading');
-    await expect(page.getByText('สรุปบทเรียนกำลังเตรียมอยู่')).toBeVisible();
+    await page.goto('/learn/thai/thai.grammar');
+    await expect(page.getByRole('heading', { name: /การันต์ คำยืม และชนิดของคำ/ })).toBeVisible();
+    expect(await axe(page)).toEqual([]);
   });
 
   test('approved science content is published: practice, exam and lesson', async ({ page }) => {
