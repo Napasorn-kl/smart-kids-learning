@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto';
 import { act, render, screen, waitFor } from '@testing-library/react';
 import { openDB } from 'idb';
-import { useEffect } from 'react';
+import { useLayoutEffect } from 'react';
 import { describe, expect, it, vi } from 'vitest';
 import { fixtureQuestions } from '@/dev/fixtures';
 import { badges, subjectStats } from '@/features/progress/stats';
@@ -203,7 +203,9 @@ function harness(storage: Storage) {
   function Probe() {
     const session = useSession();
     const profiles = useProfiles();
-    useEffect(() => {
+    // Layout effect: runs in the same commit as the DOM update, so `api` is set
+    // before findByText() can see the new text (a passive effect raced on CI).
+    useLayoutEffect(() => {
       api.session = session;
       api.profiles = profiles;
     });
