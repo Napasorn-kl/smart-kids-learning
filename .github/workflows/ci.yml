@@ -28,6 +28,7 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run validate:content
+      - run: npm run content:audit
       - run: npm run check:sensitive
       - run: npm run test
       - run: npm run build

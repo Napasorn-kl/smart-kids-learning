@@ -22,5 +22,8 @@ description: Add or update lessons, questions or flashcards for Smart Kids Learn
 1. หาหัวข้อใน `docs/CURRICULUM_MAP.md` และ source ID ใน `docs/CONTENT_INVENTORY.md`
 2. เพิ่มไฟล์ที่ `content/questions/<subjectId>/<topicId>.json` (หรือ `content/lessons/<subjectId>/<lessonId>.json`, `content/flashcards/`)
 3. รัน `npm run validate:content` → แก้จนผ่าน
-4. รัน `npm run check:sensitive` และ `npm run test`
-5. อัปเดตจำนวนข้อใน `TASKS.md` แล้ว commit แบบ `feat(content): ...`
+4. รัน `npm run content:audit` (ตัวเลือกซ้ำ, ข้อซ้ำ, ไม่มีคำอธิบาย → ต้องแก้) แล้วดู `docs/QA_REPORT.md`
+5. ถ้าเพิ่มอักษรจีนตัวใหม่: `pip install fonttools brotli` แล้ว `python3 scripts/subset-zh-font.py` (test `zh-font` จะ fail ถ้าลืม)
+6. รัน `npm run check:sensitive` และ `npm run test`
+7. id บทเรียนต้องขึ้นต้นด้วยรหัสวิชา เช่น `science.air`
+8. อัปเดตจำนวนข้อใน `TASKS.md` แล้ว commit แบบ `feat(content): ...`
