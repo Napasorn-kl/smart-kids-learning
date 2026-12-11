@@ -22,6 +22,17 @@
       ]
     },
     {
+      "type": "table",
+      "columns": ["Word", "English meaning (จากใบงาน)"],
+      "rows": [
+        ["parents", "People who take care of their children"],
+        ["vegetable", "A plant food such as carrots or broccoli"],
+        ["animals", "Living things such as dogs, cats, and birds"],
+        ["travel", "To go from one place to another"],
+        ["amazing", "Something that is wonderful or surprising"]
+      ]
+    },
+    {
       "type": "image",
       "src": "/illustrations/english/vocabulary.svg",
       "alt": "บัตรคำศัพท์พร้อมภาพ: parents, vegetable, animals, travel, amazing, children, play, paint, ride, country"
