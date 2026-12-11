@@ -544,5 +544,45 @@
       }
     ],
     "review": "parent"
+  },
+  {
+    "id": "sci-aircomp-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "reviewRef": "R-COV-01",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.composition",
+    "type": "mcq",
+    "prompt": "อากาศที่อยู่ตั้งแต่พื้นดินขึ้นไปจนถึงท้องฟ้า เรียกว่าอะไร",
+    "explanation": "อากาศที่ห่อหุ้มโลกตั้งแต่พื้นดินจนถึงท้องฟ้า เรียกว่า บรรยากาศ",
+    "hint": "คำนี้ใช้ในข่าวพยากรณ์อากาศด้วย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 2,
+      "item": "เติมคำ (บรรยากาศ)"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "ลม"
+      },
+      {
+        "id": "ข",
+        "text": "บรรยากาศ"
+      },
+      {
+        "id": "ค",
+        "text": "ไอน้ำ"
+      },
+      {
+        "id": "ง",
+        "text": "เมฆ"
+      }
+    ],
+    "answer": "ข"
   }
 ]
