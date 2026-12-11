@@ -734,5 +734,123 @@
       }
     ],
     "review": "parent"
+  },
+  {
+    "id": "hist-skt-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "อาณาจักรสุโขทัยได้รับการสถาปนาขึ้นในช่วงพุทธศตวรรษใด",
+    "explanation": "สุโขทัยสถาปนาเมื่อ พ.ศ. 1792 ซึ่งอยู่ในพุทธศตวรรษที่ 19 และเป็นรากฐานของประวัติศาสตร์ไทย",
+    "hint": "พ.ศ. 1792 อยู่ในช่วง พ.ศ. 1801–1900 หรือไม่ ลองนับดี ๆ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 4,
+      "item": "ข้อ 10"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "พุทธศตวรรษที่ 17"
+      },
+      {
+        "id": "ข",
+        "text": "พุทธศตวรรษที่ 18"
+      },
+      {
+        "id": "ค",
+        "text": "พุทธศตวรรษที่ 19"
+      },
+      {
+        "id": "ง",
+        "text": "พุทธศตวรรษที่ 20"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-skt-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "multi_select",
+    "prompt": "การก่อตั้งอาณาจักรสุโขทัยส่งผลดีต่อคนไทยอย่างไร (เลือกได้หลายข้อ)",
+    "explanation": "คนไทยมีอิสระในการปกครองตนเอง มีความเป็นอยู่ที่ดีขึ้น และบ้านเมืองมั่นคง",
+    "hint": "มีข้อที่ถูก 3 ข้อ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 3,
+      "item": "ข้อ 9"
+    },
+    "options": [
+      {
+        "id": "o1",
+        "text": "คนไทยมีอิสระในการปกครองตนเอง"
+      },
+      {
+        "id": "o2",
+        "text": "มีความเป็นอยู่ที่ดีขึ้น"
+      },
+      {
+        "id": "o3",
+        "text": "บ้านเมืองมีความมั่นคง"
+      },
+      {
+        "id": "o4",
+        "text": "ต้องอยู่ใต้การปกครองของขอมต่อไป"
+      }
+    ],
+    "answer": ["o1", "o2", "o3"]
+  },
+  {
+    "id": "hist-skt-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "short_answer",
+    "prompt": "ถ้านักเรียนได้เป็นที่ปรึกษาของพ่อขุนศรีอินทราทิตย์ จะเสนอแนะเรื่องใดบ้าง เพื่อให้บ้านเมืองเจริญยิ่งขึ้น",
+    "explanation": "ตัวอย่างคำตอบจากเฉลย: ส่งเสริมการค้าขาย พัฒนาการเกษตร อนุรักษ์ทรัพยากรธรรมชาติ ให้ประชาชนมีอาชีพและรายได้",
+    "hint": "คิดถึงอาชีพและรายได้ของประชาชน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 3,
+      "item": "ข้อ 7"
+    },
+    "modelAnswer": "เสนอให้ส่งเสริมการค้าขายกับเมืองต่าง ๆ พัฒนาการเกษตร และอนุรักษ์ทรัพยากรธรรมชาติ เพื่อให้ประชาชนมีอาชีพและสร้างรายได้เข้าสู่บ้านเมืองมากขึ้น",
+    "keyConcepts": ["การค้าขาย", "การเกษตร", "อนุรักษ์ทรัพยากรธรรมชาติ"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
   }
 ]

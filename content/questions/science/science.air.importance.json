@@ -612,5 +612,143 @@
       }
     ],
     "review": "parent"
+  },
+  {
+    "id": "sci-airimp-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "multi_select",
+    "prompt": "อากาศมีความสำคัญต่อสิ่งมีชีวิตอย่างไร (เลือกได้หลายข้อ)",
+    "explanation": "ความสำคัญของอากาศ: ใช้หายใจ · พืชใช้สังเคราะห์แสง · กรองรังสีอัลตราไวโอเลต (UV) · ควบคุมอุณหภูมิโลก · ทำให้เกิดวัฏจักรธรรมชาติ",
+    "hint": "มีข้อที่ถูก 4 ข้อ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 2,
+      "item": "ความสำคัญของอากาศต่อสิ่งมีชีวิต 1–5"
+    },
+    "options": [
+      {
+        "id": "o1",
+        "text": "ใช้ในการหายใจ"
+      },
+      {
+        "id": "o2",
+        "text": "พืชใช้สังเคราะห์แสง"
+      },
+      {
+        "id": "o3",
+        "text": "กรองรังสีอัลตราไวโอเลต (UV)"
+      },
+      {
+        "id": "o4",
+        "text": "ควบคุมอุณหภูมิโลก"
+      },
+      {
+        "id": "o5",
+        "text": "ทำให้น้ำทะเลมีรสเค็ม"
+      }
+    ],
+    "answer": ["o1", "o2", "o3", "o4"]
+  },
+  {
+    "id": "sci-airimp-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "mcq",
+    "prompt": "แก๊สที่พืชใช้ในการสังเคราะห์แสง เขียนเป็นภาษาวิทยาศาสตร์ (สัญลักษณ์) ได้อย่างไร",
+    "explanation": "แก๊สคาร์บอนไดออกไซด์ เขียนเป็นสัญลักษณ์ว่า CO₂ (O₂ คือออกซิเจน, N₂ คือไนโตรเจน)",
+    "hint": "คาร์บอน = C, ออกซิเจน = O",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 4,
+      "item": "ข้อ 6"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "O₂"
+      },
+      {
+        "id": "ข",
+        "text": "N₂"
+      },
+      {
+        "id": "ค",
+        "text": "CO₂"
+      },
+      {
+        "id": "ง",
+        "text": "Ar"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-airimp-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.importance",
+    "type": "matching",
+    "prompt": "อากาศมีประโยชน์ต่อสิ่งมีชีวิตอย่างไร จับคู่แก๊สกับประโยชน์ให้ถูกต้อง",
+    "explanation": "O₂ ใช้หายใจ สร้างพลังงาน · CO₂ พืชใช้สร้างอาหาร · N₂ ให้ธาตุอาหารแก่พืช · และอากาศยังช่วยปรับอุณหภูมิโลก",
+    "hint": "เริ่มจากแก๊สที่เราใช้หายใจ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 5,
+      "item": "ตอบคำถาม ข้อ 3"
+    },
+    "left": [
+      {
+        "id": "l1",
+        "text": "ออกซิเจน (O₂)"
+      },
+      {
+        "id": "l2",
+        "text": "คาร์บอนไดออกไซด์ (CO₂)"
+      },
+      {
+        "id": "l3",
+        "text": "ไนโตรเจน (N₂)"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "ใช้หายใจ สร้างพลังงาน"
+      },
+      {
+        "id": "r2",
+        "text": "พืชใช้สร้างอาหาร"
+      },
+      {
+        "id": "r3",
+        "text": "ให้ธาตุอาหารแก่พืช"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"]
+    ]
   }
 ]
