@@ -18,9 +18,9 @@ test.describe('production build', () => {
     const counts: Record<string, number> = {
       thai: 143,
       english: 177,
-      science: 80,
+      science: 84,
       social: 60,
-      history: 68,
+      history: 71,
       health: 64,
       chinese: 97,
     };
@@ -37,7 +37,7 @@ test.describe('production build', () => {
 
   test('approved science content is published: practice, exam and lesson', async ({ page }) => {
     await page.goto('/practice/science/all');
-    await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('80');
+    await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('84');
     await page.goto('/exam/science');
     await expect(page.getByText('ข้อสอบจำลองจะสุ่มข้อจากทุกหัวข้อของวิชานี้')).toBeVisible();
     await page.goto('/learn/science/science.air');
