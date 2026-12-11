@@ -106,7 +106,7 @@ export function AppLayout() {
           id="main"
           ref={mainRef}
           tabIndex={-1}
-          className="mx-auto w-full max-w-6xl flex-1 px-4 pt-5 pb-28 outline-none sm:px-6 lg:pb-10"
+          className="mx-auto w-full max-w-6xl min-w-0 flex-1 px-3 pt-5 pb-28 outline-none min-[400px]:px-4 sm:px-6 lg:pb-10"
         >
           <AppStatus />
           <SessionProvider>

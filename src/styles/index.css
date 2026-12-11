@@ -105,6 +105,14 @@
     font-size: 1.125rem;
     line-height: 1.7;
     min-height: 100dvh;
+    /* Text never pushes a box past the screen: words wrap where Thai/English normally
+       break; a word longer than its whole box (e.g. แก๊สคาร์บอนไดออกไซด์ on a 320 px phone
+       with large text) breaks inside as a last resort instead of overflowing. */
+    overflow-wrap: anywhere;
+  }
+  /* Tables keep whole words and scroll sideways inside their own box instead. */
+  table {
+    overflow-wrap: normal;
   }
   h1,
   h2,
