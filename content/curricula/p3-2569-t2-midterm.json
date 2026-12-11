@@ -1,0 +1,11 @@
+{
+  "id": "p3-2569-t2-midterm",
+  "title": "ป.3 ภาคเรียนที่ 2/2569",
+  "grade": "p3",
+  "academicYear": 2569,
+  "term": 2,
+  "exam": "midterm",
+  "examLabel": "สอบกลางภาค",
+  "subjects": ["thai", "english", "science", "social", "history", "health", "chinese"],
+  "default": true
+}

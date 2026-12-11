@@ -1,0 +1,843 @@
+[
+  {
+    "id": "th-voc-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "matching",
+    "prompt": "จับคู่คำศัพท์บทที่ 9 กับความหมาย (ชุดที่ 1)",
+    "explanation": "ทาวน์เฮาส์ = บ้านที่สร้างติดกันเป็นแถว มีหลายชั้น; อีเมล = จดหมายที่ส่งทางอินเทอร์เน็ต; เซฟข้อมูล = บันทึกข้อมูลเก็บไว้; คีย์ข้อมูล = พิมพ์ข้อมูลเข้าไปในคอมพิวเตอร์",
+    "hint": "เริ่มจากคำที่รู้จักแน่ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 3,
+      "item": "คำศัพท์บทที่ 9"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "ทาวน์เฮาส์"
+      },
+      {
+        "id": "l2",
+        "text": "อีเมล"
+      },
+      {
+        "id": "l3",
+        "text": "เซฟข้อมูล"
+      },
+      {
+        "id": "l4",
+        "text": "คีย์ข้อมูล"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "บ้านที่สร้างติดกันเป็นแถว มีหลายชั้น"
+      },
+      {
+        "id": "r2",
+        "text": "จดหมายที่ส่งทางอินเทอร์เน็ต"
+      },
+      {
+        "id": "r3",
+        "text": "บันทึกข้อมูลเก็บไว้"
+      },
+      {
+        "id": "r4",
+        "text": "พิมพ์ข้อมูลเข้าไปในคอมพิวเตอร์"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "th-voc-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "matching",
+    "prompt": "จับคู่คำศัพท์บทที่ 9 กับความหมาย (ชุดที่ 2)",
+    "explanation": "พรินต์ = พิมพ์งานออกมาทางเครื่องพิมพ์; สลัด = อาหารที่มีผักสดเป็นหลัก ราดด้วยน้ำสลัด; อินเทอร์เน็ต = เครือข่ายที่เชื่อมคอมพิวเตอร์ทั่วโลก; คอมพิวเตอร์ = เครื่องคำนวณและประมวลผลข้อมูล",
+    "hint": "เริ่มจากคำที่รู้จักแน่ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 3,
+      "item": "คำศัพท์บทที่ 9"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "พรินต์"
+      },
+      {
+        "id": "l2",
+        "text": "สลัด"
+      },
+      {
+        "id": "l3",
+        "text": "อินเทอร์เน็ต"
+      },
+      {
+        "id": "l4",
+        "text": "คอมพิวเตอร์"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "พิมพ์งานออกมาทางเครื่องพิมพ์"
+      },
+      {
+        "id": "r2",
+        "text": "อาหารที่มีผักสดเป็นหลัก ราดด้วยน้ำสลัด"
+      },
+      {
+        "id": "r3",
+        "text": "เครือข่ายที่เชื่อมคอมพิวเตอร์ทั่วโลก"
+      },
+      {
+        "id": "r4",
+        "text": "เครื่องคำนวณและประมวลผลข้อมูล"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "th-voc-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "matching",
+    "prompt": "จับคู่คำศัพท์บทที่ 12 กับความหมาย",
+    "explanation": "รัฐธรรมนูญ = กฎหมายสูงสุดของประเทศ; ประชาธิปไตย = การปกครองที่อำนาจเป็นของประชาชน; เสรี = อิสระ ไม่มีใครบังคับ; นโยบาย = แนวทางหรือแผนที่จะทำ",
+    "hint": "เริ่มจากคำที่รู้จักแน่ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 8,
+      "item": "เขียนแปลความหมาย"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "รัฐธรรมนูญ"
+      },
+      {
+        "id": "l2",
+        "text": "ประชาธิปไตย"
+      },
+      {
+        "id": "l3",
+        "text": "เสรี"
+      },
+      {
+        "id": "l4",
+        "text": "นโยบาย"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "กฎหมายสูงสุดของประเทศ"
+      },
+      {
+        "id": "r2",
+        "text": "การปกครองที่อำนาจเป็นของประชาชน"
+      },
+      {
+        "id": "r3",
+        "text": "อิสระ ไม่มีใครบังคับ"
+      },
+      {
+        "id": "r4",
+        "text": "แนวทางหรือแผนที่จะทำ"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "th-voc-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำว่า “หัวแข็ง” หมายถึงข้อใด",
+    "explanation": "หัวแข็ง เป็นสำนวน หมายถึง ดื้อรั้น ไม่ยอมเชื่อฟัง",
+    "hint": "ไม่ได้แปลตรงตัว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 5,
+      "item": "ความหมายคำ ข้อ 1"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ศีรษะแข็งแรง"
+      },
+      {
+        "id": "ข",
+        "text": "ดื้อ ไม่ยอมเชื่อฟัง"
+      },
+      {
+        "id": "ค",
+        "text": "ฉลาดมาก"
+      },
+      {
+        "id": "ง",
+        "text": "ขยันเรียน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-voc-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "“ข้าวเหนียวมูน” คำว่า มูน หมายถึงข้อใด",
+    "explanation": "มูน คือการนำกะทิผสมน้ำตาลและเกลือมาคลุกกับข้าวเหนียวสุกให้ซึมเข้าเนื้อข้าว",
+    "hint": "นึกถึงข้าวเหนียวมะม่วง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 5,
+      "item": "ความหมายคำ ข้อ 2"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "นำข้าวเหนียวไปตากแดด"
+      },
+      {
+        "id": "ข",
+        "text": "นำกะทิมาคลุกเคล้ากับข้าวเหนียวสุก"
+      },
+      {
+        "id": "ค",
+        "text": "นำข้าวไปทอด"
+      },
+      {
+        "id": "ง",
+        "text": "นำข้าวไปต้มกับน้ำ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-voc-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำว่า “กองกลาง” หมายถึงข้อใด",
+    "explanation": "กองกลาง คือ สิ่งของหรือเงินที่รวมไว้เพื่อใช้ร่วมกัน",
+    "hint": "ใช้ร่วมกัน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 5,
+      "item": "ความหมายคำ ข้อ 3"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทหารที่อยู่ตรงกลาง"
+      },
+      {
+        "id": "ข",
+        "text": "ส่วนที่รวมไว้ใช้ร่วมกัน"
+      },
+      {
+        "id": "ค",
+        "text": "ของที่ใครเก็บได้ก่อนเป็นเจ้าของ"
+      },
+      {
+        "id": "ง",
+        "text": "กองขยะกลางหมู่บ้าน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-voc-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "matching",
+    "prompt": "จับคู่คำศัพท์กับความหมาย (คำศัพท์บทที่ 11 ชุดที่ 1)",
+    "explanation": "กาลเทศะ = เวลา สถานที่ ความควรหรือไม่ควร; บริกร = ผู้ให้บริการแก่ลูกค้า; ผวน = หวนกลับ เช่น คำผวน; ขึ้นแท่น = ศัพท์ทางกีฬา หมายถึง ชัยชนะ; ค็อกเทล = งานเลี้ยงที่ไม่นั่งโต๊ะ มีเครื่องดื่มและอาหารว่างให้บริการตนเอง",
+    "hint": "อ่านความหมายให้ครบก่อนจับคู่",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "วิเคราะห์คำศัพท์"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "กาลเทศะ"
+      },
+      {
+        "id": "l2",
+        "text": "บริกร"
+      },
+      {
+        "id": "l3",
+        "text": "ผวน"
+      },
+      {
+        "id": "l4",
+        "text": "ขึ้นแท่น"
+      },
+      {
+        "id": "l5",
+        "text": "ค็อกเทล"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "เวลา สถานที่ ความควรหรือไม่ควร"
+      },
+      {
+        "id": "r2",
+        "text": "ผู้ให้บริการแก่ลูกค้า"
+      },
+      {
+        "id": "r3",
+        "text": "หวนกลับ เช่น คำผวน"
+      },
+      {
+        "id": "r4",
+        "text": "ศัพท์ทางกีฬา หมายถึง ชัยชนะ"
+      },
+      {
+        "id": "r5",
+        "text": "งานเลี้ยงที่ไม่นั่งโต๊ะ มีเครื่องดื่มและอาหารว่างให้บริการตนเอง"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"],
+      ["l5", "r5"]
+    ]
+  },
+  {
+    "id": "th-voc-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "matching",
+    "prompt": "จับคู่คำศัพท์กับความหมาย (คำศัพท์บทที่ 11 ชุดที่ 2)",
+    "explanation": "แยม = อาหารรสหวาน ทำจากผลไม้เคี่ยวกับน้ำตาลจนข้น; สังวร = ระมัดระวังให้มาก; เสิร์ฟ = ยกอาหารหรือเครื่องดื่มมาบริการ; พิธีรีตอง = งานพิธีตามธรรมเนียมประเพณี; อาหารบุฟเฟต์ = อาหารและเครื่องดื่มที่จัดไว้ให้บริการตนเอง",
+    "hint": "อ่านความหมายให้ครบก่อนจับคู่",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "วิเคราะห์คำศัพท์"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "แยม"
+      },
+      {
+        "id": "l2",
+        "text": "สังวร"
+      },
+      {
+        "id": "l3",
+        "text": "เสิร์ฟ"
+      },
+      {
+        "id": "l4",
+        "text": "พิธีรีตอง"
+      },
+      {
+        "id": "l5",
+        "text": "อาหารบุฟเฟต์"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "อาหารรสหวาน ทำจากผลไม้เคี่ยวกับน้ำตาลจนข้น"
+      },
+      {
+        "id": "r2",
+        "text": "ระมัดระวังให้มาก"
+      },
+      {
+        "id": "r3",
+        "text": "ยกอาหารหรือเครื่องดื่มมาบริการ"
+      },
+      {
+        "id": "r4",
+        "text": "งานพิธีตามธรรมเนียมประเพณี"
+      },
+      {
+        "id": "r5",
+        "text": "อาหารและเครื่องดื่มที่จัดไว้ให้บริการตนเอง"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"],
+      ["l5", "r5"]
+    ]
+  },
+  {
+    "id": "th-voc-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “เวลา สถานที่ ความควรหรือไม่ควร”",
+    "explanation": "กาลเทศะ หมายถึง เวลา สถานที่ ความควรหรือไม่ควร",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผวน"
+      },
+      {
+        "id": "ข",
+        "text": "แยม"
+      },
+      {
+        "id": "ค",
+        "text": "พิธีรีตอง"
+      },
+      {
+        "id": "ง",
+        "text": "กาลเทศะ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-voc-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “ผู้ให้บริการแก่ลูกค้า”",
+    "explanation": "บริกร หมายถึง ผู้ให้บริการแก่ลูกค้า",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สังวร"
+      },
+      {
+        "id": "ข",
+        "text": "อาหารบุฟเฟต์"
+      },
+      {
+        "id": "ค",
+        "text": "บริกร"
+      },
+      {
+        "id": "ง",
+        "text": "ขึ้นแท่น"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-voc-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “หวนกลับ เช่น คำผวน”",
+    "explanation": "ผวน หมายถึง หวนกลับ เช่น คำผวน",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กาลเทศะ"
+      },
+      {
+        "id": "ข",
+        "text": "ผวน"
+      },
+      {
+        "id": "ค",
+        "text": "ค็อกเทล"
+      },
+      {
+        "id": "ง",
+        "text": "เสิร์ฟ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-voc-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “ศัพท์ทางกีฬา หมายถึง ชัยชนะ”",
+    "explanation": "ขึ้นแท่น หมายถึง ศัพท์ทางกีฬา หมายถึง ชัยชนะ",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ขึ้นแท่น"
+      },
+      {
+        "id": "ข",
+        "text": "แยม"
+      },
+      {
+        "id": "ค",
+        "text": "พิธีรีตอง"
+      },
+      {
+        "id": "ง",
+        "text": "บริกร"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-voc-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “งานเลี้ยงที่ไม่นั่งโต๊ะ มีเครื่องดื่มและอาหารว่างให้บริการตนเอง”",
+    "explanation": "ค็อกเทล หมายถึง งานเลี้ยงที่ไม่นั่งโต๊ะ มีเครื่องดื่มและอาหารว่างให้บริการตนเอง",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สังวร"
+      },
+      {
+        "id": "ข",
+        "text": "อาหารบุฟเฟต์"
+      },
+      {
+        "id": "ค",
+        "text": "ผวน"
+      },
+      {
+        "id": "ง",
+        "text": "ค็อกเทล"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-voc-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “อาหารรสหวาน ทำจากผลไม้เคี่ยวกับน้ำตาลจนข้น”",
+    "explanation": "แยม หมายถึง อาหารรสหวาน ทำจากผลไม้เคี่ยวกับน้ำตาลจนข้น",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กาลเทศะ"
+      },
+      {
+        "id": "ข",
+        "text": "ขึ้นแท่น"
+      },
+      {
+        "id": "ค",
+        "text": "แยม"
+      },
+      {
+        "id": "ง",
+        "text": "เสิร์ฟ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-voc-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “ระมัดระวังให้มาก”",
+    "explanation": "สังวร หมายถึง ระมัดระวังให้มาก",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ค็อกเทล"
+      },
+      {
+        "id": "ข",
+        "text": "สังวร"
+      },
+      {
+        "id": "ค",
+        "text": "พิธีรีตอง"
+      },
+      {
+        "id": "ง",
+        "text": "บริกร"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-voc-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “ยกอาหารหรือเครื่องดื่มมาบริการ”",
+    "explanation": "เสิร์ฟ หมายถึง ยกอาหารหรือเครื่องดื่มมาบริการ",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เสิร์ฟ"
+      },
+      {
+        "id": "ข",
+        "text": "อาหารบุฟเฟต์"
+      },
+      {
+        "id": "ค",
+        "text": "ผวน"
+      },
+      {
+        "id": "ง",
+        "text": "แยม"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-voc-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “งานพิธีตามธรรมเนียมประเพณี”",
+    "explanation": "พิธีรีตอง หมายถึง งานพิธีตามธรรมเนียมประเพณี",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กาลเทศะ"
+      },
+      {
+        "id": "ข",
+        "text": "ขึ้นแท่น"
+      },
+      {
+        "id": "ค",
+        "text": "สังวร"
+      },
+      {
+        "id": "ง",
+        "text": "พิธีรีตอง"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-voc-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.vocab",
+    "topicId": "thai.vocab.ch09-12",
+    "type": "mcq",
+    "prompt": "คำใดมีความหมายว่า “อาหารและเครื่องดื่มที่จัดไว้ให้บริการตนเอง”",
+    "explanation": "อาหารบุฟเฟต์ หมายถึง อาหารและเครื่องดื่มที่จัดไว้ให้บริการตนเอง",
+    "hint": "อ่านความหมายแล้วนึกถึงคำในบทที่ 11",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 14,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ค็อกเทล"
+      },
+      {
+        "id": "ข",
+        "text": "เสิร์ฟ"
+      },
+      {
+        "id": "ค",
+        "text": "อาหารบุฟเฟต์"
+      },
+      {
+        "id": "ง",
+        "text": "บริกร"
+      }
+    ],
+    "answer": "ค"
+  }
+]

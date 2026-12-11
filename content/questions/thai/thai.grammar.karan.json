@@ -1,0 +1,1838 @@
+[
+  {
+    "id": "th-kr-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: พระสง…",
+    "explanation": "เขียนว่า “พระสงฆ์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฆ์"
+      },
+      {
+        "id": "ข",
+        "text": "ค์"
+      },
+      {
+        "id": "ค",
+        "text": "ข์"
+      },
+      {
+        "id": "ง",
+        "text": "ก์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: ประสง…",
+    "explanation": "เขียนว่า “ประสงค์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฆ์"
+      },
+      {
+        "id": "ข",
+        "text": "ค์"
+      },
+      {
+        "id": "ค",
+        "text": "ข์"
+      },
+      {
+        "id": "ง",
+        "text": "ก์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kr-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: นิพน…",
+    "explanation": "เขียนว่า “นิพนธ์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ธ์"
+      },
+      {
+        "id": "ข",
+        "text": "ท์"
+      },
+      {
+        "id": "ค",
+        "text": "ต์"
+      },
+      {
+        "id": "ง",
+        "text": "ถ์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: พระอง…",
+    "explanation": "เขียนว่า “พระองค์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฆ์"
+      },
+      {
+        "id": "ข",
+        "text": "ค์"
+      },
+      {
+        "id": "ค",
+        "text": "ก์"
+      },
+      {
+        "id": "ง",
+        "text": "ข์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kr-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: วง…ตระกูล",
+    "explanation": "เขียนว่า “วงศ์ตระกูล” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ศ์"
+      },
+      {
+        "id": "ข",
+        "text": "ส์"
+      },
+      {
+        "id": "ค",
+        "text": "ษ์"
+      },
+      {
+        "id": "ง",
+        "text": "ซ์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: ไปรษณี…",
+    "explanation": "เขียนว่า “ไปรษณีย์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ย์"
+      },
+      {
+        "id": "ข",
+        "text": "ญ์"
+      },
+      {
+        "id": "ค",
+        "text": "ร์"
+      },
+      {
+        "id": "ง",
+        "text": "ล์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: ธำมรง…",
+    "explanation": "เขียนว่า “ธำมรงค์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ค์"
+      },
+      {
+        "id": "ข",
+        "text": "ฆ์"
+      },
+      {
+        "id": "ค",
+        "text": "ก์"
+      },
+      {
+        "id": "ง",
+        "text": "ข์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: พระพัก…",
+    "explanation": "เขียนว่า “พระพักตร์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ตร์"
+      },
+      {
+        "id": "ข",
+        "text": "ต์"
+      },
+      {
+        "id": "ค",
+        "text": "ทร์"
+      },
+      {
+        "id": "ง",
+        "text": "ร์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: เวทมน…",
+    "explanation": "เขียนว่า “เวทมนตร์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ต์"
+      },
+      {
+        "id": "ข",
+        "text": "ตร์"
+      },
+      {
+        "id": "ค",
+        "text": "ทร์"
+      },
+      {
+        "id": "ง",
+        "text": "ร์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kr-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: ยัก…",
+    "explanation": "เขียนว่า “ยักษ์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ษ์"
+      },
+      {
+        "id": "ข",
+        "text": "ศ์"
+      },
+      {
+        "id": "ค",
+        "text": "ส์"
+      },
+      {
+        "id": "ง",
+        "text": "ข์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: พิทัก…",
+    "explanation": "เขียนว่า “พิทักษ์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ส์"
+      },
+      {
+        "id": "ข",
+        "text": "ศ์"
+      },
+      {
+        "id": "ค",
+        "text": "ษ์"
+      },
+      {
+        "id": "ง",
+        "text": "ข์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-kr-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: เมืองกาญ…",
+    "explanation": "เขียนว่า “เมืองกาญจน์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "จน์"
+      },
+      {
+        "id": "ข",
+        "text": "จ์"
+      },
+      {
+        "id": "ค",
+        "text": "ชน์"
+      },
+      {
+        "id": "ง",
+        "text": "น์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: นายแพท…",
+    "explanation": "เขียนว่า “นายแพทย์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 13"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ย์"
+      },
+      {
+        "id": "ข",
+        "text": "ท์"
+      },
+      {
+        "id": "ค",
+        "text": "ร์"
+      },
+      {
+        "id": "ง",
+        "text": "ญ์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: อารม…",
+    "explanation": "เขียนว่า “อารมณ์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 14"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ณ์"
+      },
+      {
+        "id": "ข",
+        "text": "น์"
+      },
+      {
+        "id": "ค",
+        "text": "ม์"
+      },
+      {
+        "id": "ง",
+        "text": "ร์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: สัปดา…",
+    "explanation": "เขียนว่า “สัปดาห์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 15"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ห์"
+      },
+      {
+        "id": "ข",
+        "text": "ร์"
+      },
+      {
+        "id": "ค",
+        "text": "ย์"
+      },
+      {
+        "id": "ง",
+        "text": "ส์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: พระโอษ…",
+    "explanation": "เขียนว่า “พระโอษฐ์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฐ์"
+      },
+      {
+        "id": "ข",
+        "text": "ธ์"
+      },
+      {
+        "id": "ค",
+        "text": "ถ์"
+      },
+      {
+        "id": "ง",
+        "text": "ท์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: อาจาร…",
+    "explanation": "เขียนว่า “อาจารย์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 17"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ร์"
+      },
+      {
+        "id": "ข",
+        "text": "ย์"
+      },
+      {
+        "id": "ค",
+        "text": "ญ์"
+      },
+      {
+        "id": "ง",
+        "text": "ล์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kr-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: ฤท…",
+    "explanation": "เขียนว่า “ฤทธิ์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 18"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ธิ์"
+      },
+      {
+        "id": "ข",
+        "text": "ธ์"
+      },
+      {
+        "id": "ค",
+        "text": "ทิ์"
+      },
+      {
+        "id": "ง",
+        "text": "ท์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: หฤหรร…",
+    "explanation": "เขียนว่า “หฤหรรษ์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 19"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ษ์"
+      },
+      {
+        "id": "ข",
+        "text": "ศ์"
+      },
+      {
+        "id": "ค",
+        "text": "ส์"
+      },
+      {
+        "id": "ง",
+        "text": "ซ์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-020",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: คฤหาส…",
+    "explanation": "เขียนว่า “คฤหาสน์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 20"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "น์"
+      },
+      {
+        "id": "ข",
+        "text": "ณ์"
+      },
+      {
+        "id": "ค",
+        "text": "ร์"
+      },
+      {
+        "id": "ง",
+        "text": "ม์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-021",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: ชอ…ก",
+    "explanation": "เขียนว่า “ชอล์ก” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 21"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ล์"
+      },
+      {
+        "id": "ข",
+        "text": "ร์"
+      },
+      {
+        "id": "ค",
+        "text": "ห์"
+      },
+      {
+        "id": "ง",
+        "text": "ย์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kr-022",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: เต็น…",
+    "explanation": "เขียนว่า “เต็นท์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 22"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ต์"
+      },
+      {
+        "id": "ข",
+        "text": "ท์"
+      },
+      {
+        "id": "ค",
+        "text": "ธ์"
+      },
+      {
+        "id": "ง",
+        "text": "ด์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kr-023",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "เติมตัวการันต์ให้ถูกต้อง: พิสูจ…",
+    "explanation": "เขียนว่า “พิสูจน์” — ตัวการันต์ไม่ออกเสียง",
+    "hint": "นึกถึงคำที่เคยเห็นเขียน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 9,
+      "item": "เติมการันต์ ข้อ 23"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "น์"
+      },
+      {
+        "id": "ข",
+        "text": "ณ์"
+      },
+      {
+        "id": "ค",
+        "text": "จ์"
+      },
+      {
+        "id": "ง",
+        "text": "ร์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kw-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “ผน-ลับ” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "ผน-ลับ เขียนว่า “ผลลัพธ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผลลัพ"
+      },
+      {
+        "id": "ข",
+        "text": "ผลลับ"
+      },
+      {
+        "id": "ค",
+        "text": "ผนลัพธ์"
+      },
+      {
+        "id": "ง",
+        "text": "ผลลัพธ์"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-kw-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “ประ-ดิด” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "ประ-ดิด เขียนว่า “ประดิษฐ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ประดิด"
+      },
+      {
+        "id": "ข",
+        "text": "ประดิฐ์"
+      },
+      {
+        "id": "ค",
+        "text": "ประดิษฐ์"
+      },
+      {
+        "id": "ง",
+        "text": "ประดิษ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-kw-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “มัด-ทะ-ยัด” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "มัด-ทะ-ยัด เขียนว่า “มัธยัสถ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "มัธยัสต์"
+      },
+      {
+        "id": "ข",
+        "text": "มัธยัสถ์"
+      },
+      {
+        "id": "ค",
+        "text": "มัธยัส"
+      },
+      {
+        "id": "ง",
+        "text": "มัทยัด"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kw-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “ดึก-ดำ-บัน” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "ดึก-ดำ-บัน เขียนว่า “ดึกดำบรรพ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ดึกดำบรรพ์"
+      },
+      {
+        "id": "ข",
+        "text": "ดึกดำบัน"
+      },
+      {
+        "id": "ค",
+        "text": "ดึกดำบรรพ"
+      },
+      {
+        "id": "ง",
+        "text": "ดึกดำบันพ์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kw-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “พิ-พิด-ทะ-พัน” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "พิ-พิด-ทะ-พัน เขียนว่า “พิพิธภัณฑ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พิพิทภัณฑ์"
+      },
+      {
+        "id": "ข",
+        "text": "พิพิธพัน"
+      },
+      {
+        "id": "ค",
+        "text": "พิพิธภัณท์"
+      },
+      {
+        "id": "ง",
+        "text": "พิพิธภัณฑ์"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-kw-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “อัด-สะ-จัน” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "อัด-สะ-จัน เขียนว่า “อัศจรรย์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อัสจรรย์"
+      },
+      {
+        "id": "ข",
+        "text": "อัศจัน"
+      },
+      {
+        "id": "ค",
+        "text": "อัศจรรย์"
+      },
+      {
+        "id": "ง",
+        "text": "อัศจรรณ์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-kw-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “ส้าง-สัน” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "ส้าง-สัน เขียนว่า “สร้างสรรค์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สร้างสรรฆ์"
+      },
+      {
+        "id": "ข",
+        "text": "สร้างสรรค์"
+      },
+      {
+        "id": "ค",
+        "text": "สร้างสรร"
+      },
+      {
+        "id": "ง",
+        "text": "สร้างสันต์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kw-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “ตั้ง-คัน” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "ตั้ง-คัน เขียนว่า “ตั้งครรภ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ตั้งครรภ์"
+      },
+      {
+        "id": "ข",
+        "text": "ตั้งครรพ์"
+      },
+      {
+        "id": "ค",
+        "text": "ตั้งคัน"
+      },
+      {
+        "id": "ง",
+        "text": "ตั้งครรภ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kw-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “มัก-คุ-เทด” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "มัก-คุ-เทด เขียนว่า “มัคคุเทศก์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 9"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-02",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "มัคคุเทศน์"
+      },
+      {
+        "id": "ข",
+        "text": "มักคุเทศ"
+      },
+      {
+        "id": "ค",
+        "text": "มัคคุเทศ"
+      },
+      {
+        "id": "ง",
+        "text": "มัคคุเทศก์"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-kw-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “พราม” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "พราม เขียนว่า “พราหมณ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พราม"
+      },
+      {
+        "id": "ข",
+        "text": "พราหม"
+      },
+      {
+        "id": "ค",
+        "text": "พราหมณ์"
+      },
+      {
+        "id": "ง",
+        "text": "พราหมน์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-kw-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “ทาว-เฮ้า” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "ทาว-เฮ้า เขียนว่า “ทาวน์เฮาส์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทาวน์เฮาซ์"
+      },
+      {
+        "id": "ข",
+        "text": "ทาวน์เฮาส์"
+      },
+      {
+        "id": "ค",
+        "text": "ทาวเฮาส์"
+      },
+      {
+        "id": "ง",
+        "text": "ทาวน์เฮ้า"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kw-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “เวด-มน” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "เวด-มน เขียนว่า “เวทมนตร์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เวทมนตร์"
+      },
+      {
+        "id": "ข",
+        "text": "เวทมนต์"
+      },
+      {
+        "id": "ค",
+        "text": "เวทมนต"
+      },
+      {
+        "id": "ง",
+        "text": "เวชมนตร์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kw-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “พริ้น” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "พริ้น เขียนว่า “พรินต์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 13"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พริ้นท์"
+      },
+      {
+        "id": "ข",
+        "text": "พรินท์"
+      },
+      {
+        "id": "ค",
+        "text": "พริ้น"
+      },
+      {
+        "id": "ง",
+        "text": "พรินต์"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-kw-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “เฟรน-ฟราย” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "เฟรน-ฟราย เขียนว่า “เฟรนช์ฟราย”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 14"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เฟร้นฟราย"
+      },
+      {
+        "id": "ข",
+        "text": "เฟรนซ์ฟราย"
+      },
+      {
+        "id": "ค",
+        "text": "เฟรนช์ฟราย"
+      },
+      {
+        "id": "ง",
+        "text": "เฟรนฟราย"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-kw-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “พา-รา-ลิม-ปิก-เกม” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "พา-รา-ลิม-ปิก-เกม เขียนว่า “พาราลิมปิกเกมส์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 15"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พาราลิมพิกเกมส์"
+      },
+      {
+        "id": "ข",
+        "text": "พาราลิมปิกเกมส์"
+      },
+      {
+        "id": "ค",
+        "text": "พาราลิมปิกเกม"
+      },
+      {
+        "id": "ง",
+        "text": "พาราลิมปิคเกมส์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kw-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “บอ-ริ-สุด” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "บอ-ริ-สุด เขียนว่า “บริสุทธิ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บริสุทธิ์"
+      },
+      {
+        "id": "ข",
+        "text": "บริสุทธ์"
+      },
+      {
+        "id": "ค",
+        "text": "บริสุท"
+      },
+      {
+        "id": "ง",
+        "text": "บอริสุทธิ์"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "th-kw-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “แฮน-ดิ-ไดรฟ์” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "แฮน-ดิ-ไดรฟ์ เขียนว่า “แฮนดีไดรฟ์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 17"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-03",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แฮนดีไดร์"
+      },
+      {
+        "id": "ข",
+        "text": "แฮนดี้ไดรว์"
+      },
+      {
+        "id": "ค",
+        "text": "แฮนไดรฟ์"
+      },
+      {
+        "id": "ง",
+        "text": "แฮนดีไดรฟ์"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "th-kw-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “ไปร-สะ-นี” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "ไปร-สะ-นี เขียนว่า “ไปรษณีย์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 18"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ไปรษณี"
+      },
+      {
+        "id": "ข",
+        "text": "ไปรษณีย"
+      },
+      {
+        "id": "ค",
+        "text": "ไปรษณีย์"
+      },
+      {
+        "id": "ง",
+        "text": "ไปรสนีย์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "th-kw-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำอ่าน “สวด-มน” เขียนอย่างไรให้ถูกต้อง",
+    "explanation": "สวด-มน เขียนว่า “สวดมนต์”",
+    "hint": "สังเกตตัวการันต์ที่ไม่ออกเสียง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 10,
+      "item": "เขียนคำ ข้อ 19"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สวดมนท์"
+      },
+      {
+        "id": "ข",
+        "text": "สวดมนต์"
+      },
+      {
+        "id": "ค",
+        "text": "สวดมนตร์"
+      },
+      {
+        "id": "ง",
+        "text": "สวดมน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kr-024",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "ตัวการันต์ คืออะไร",
+    "explanation": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาตกำกับอยู่ข้างบน และไม่ออกเสียง",
+    "hint": "ดูเครื่องหมาย ์",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 1
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พยัญชนะที่มีไม้ทัณฑฆาต ( ์ ) กำกับ และไม่ออกเสียง"
+      },
+      {
+        "id": "ข",
+        "text": "สระที่ออกเสียงยาว และเขียนไว้หลังพยัญชนะ"
+      },
+      {
+        "id": "ค",
+        "text": "วรรณยุกต์ที่เขียนไว้บนพยัญชนะ และออกเสียงสูง"
+      },
+      {
+        "id": "ง",
+        "text": "พยัญชนะต้นของคำ ที่ต้องออกเสียงชัดเจน"
+      }
+    ],
+    "answer": "ก",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "th-kr-025",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "classification",
+    "prompt": "จัดคำตามลักษณะของตัวการันต์",
+    "explanation": "สัตว์ รถยนต์ มนุษย์ = การันต์ตัวเดียว · จันทร์ (ทร์) วิทยาศาสตร์ (ตร์) สัญลักษณ์ (ษณ์) · บริสุทธิ์ พืชพันธุ์ = การันต์ที่มีสระด้วย",
+    "hint": "นับตัวที่ไม่ออกเสียง",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 1
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "one",
+        "label": "การันต์พยัญชนะตัวเดียว"
+      },
+      {
+        "id": "two",
+        "label": "การันต์พยัญชนะสองตัว"
+      },
+      {
+        "id": "vowel",
+        "label": "การันต์ทั้งพยัญชนะและสระ"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "สัตว์"
+      },
+      {
+        "id": "i2",
+        "text": "รถยนต์"
+      },
+      {
+        "id": "i3",
+        "text": "มนุษย์"
+      },
+      {
+        "id": "i4",
+        "text": "จันทร์"
+      },
+      {
+        "id": "i5",
+        "text": "วิทยาศาสตร์"
+      },
+      {
+        "id": "i6",
+        "text": "สัญลักษณ์"
+      },
+      {
+        "id": "i7",
+        "text": "บริสุทธิ์"
+      },
+      {
+        "id": "i8",
+        "text": "พืชพันธุ์"
+      }
+    ],
+    "answer": {
+      "i1": "one",
+      "i2": "one",
+      "i3": "one",
+      "i4": "two",
+      "i5": "two",
+      "i6": "two",
+      "i7": "vowel",
+      "i8": "vowel"
+    }
+  },
+  {
+    "id": "th-kr-026",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-02",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำใดมีตัวการันต์อยู่กลางคำ ไม่ได้อยู่ท้ายคำ",
+    "explanation": "คอนเสิร์ต (คอน-เสิด) มี ร์ อยู่กลางคำ เช่นเดียวกับ ชอล์ก ฟอร์ม ส่วน สัตว์ จันทร์ มนุษย์ มีการันต์อยู่ท้ายคำ",
+    "hint": "ดูว่าหลังตัวการันต์ยังมีตัวอักษรอื่นต่ออีกไหม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 1,
+      "item": "ตัวการันต์อยู่กลางพยางค์"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "สัตว์"
+      },
+      {
+        "id": "ข",
+        "text": "คอนเสิร์ต"
+      },
+      {
+        "id": "ค",
+        "text": "จันทร์"
+      },
+      {
+        "id": "ง",
+        "text": "มนุษย์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kr-027",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-02",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "ทำไมคำบางคำจึงต้องมีตัวการันต์",
+    "explanation": "ตัวการันต์ช่วยรักษารูปศัพท์เดิมของคำ (มักเป็นคำที่มาจากภาษาอื่น) และทำให้ออกเสียงง่ายขึ้น เพราะตัวการันต์ไม่ออกเสียง",
+    "hint": "ตัวการันต์ไม่ออกเสียง แต่ยังเขียนไว้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 1,
+      "item": "ความหมาย"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "เพื่อรักษารูปศัพท์เดิม และให้ออกเสียงง่ายขึ้น"
+      },
+      {
+        "id": "ข",
+        "text": "เพื่อให้คำออกเสียงยาวขึ้น"
+      },
+      {
+        "id": "ค",
+        "text": "เพื่อเปลี่ยนวรรณยุกต์ของคำ"
+      },
+      {
+        "id": "ง",
+        "text": "เพื่อให้คำมีหลายพยางค์"
+      }
+    ],
+    "answer": "ก"
+  }
+]

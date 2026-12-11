@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" rx="28" fill="#FCE7F3"/>
+  <g font-family="Sarabun,'Noto Sans Thai',Thonburi,'Leelawadee UI',Tahoma,Loma,sans-serif" fill="#243047" text-anchor="middle">
+    <text x="400" y="50" font-size="30" font-weight="700">อาหารหลัก 5 หมู่</text>
+  </g>
+  <!-- card frames -->
+  <g fill="#FFFFFF" stroke="#F9A8D4" stroke-width="3">
+    <rect x="18" y="78" width="140" height="340" rx="22"/>
+    <rect x="173" y="78" width="140" height="340" rx="22"/>
+    <rect x="328" y="78" width="140" height="340" rx="22"/>
+    <rect x="483" y="78" width="140" height="340" rx="22"/>
+    <rect x="638" y="78" width="140" height="340" rx="22"/>
+  </g>
+  <!-- 1 protein: egg + milk + fish -->
+  <g>
+    <ellipse cx="72" cy="182" rx="38" ry="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="72" cy="182" r="14" fill="#FBBF24"/>
+    <path d="M110 150 h26 l-4 62 h-18 z" fill="#FFFFFF" stroke="#93C5FD" stroke-width="3"/>
+    <path d="M112 168 h22 l-3 42 h-16 z" fill="#DBEAFE"/>
+    <path d="M44 228 q28 -22 56 0 q-28 22 -56 0 z" fill="#60A5FA"/>
+    <path d="M100 228 l14 -12 v24 z" fill="#60A5FA"/>
+    <circle cx="56" cy="225" r="3" fill="#243047"/>
+  </g>
+  <!-- 2 carbs: rice bowl -->
+  <g>
+    <ellipse cx="243" cy="168" rx="44" ry="26" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="225" cy="160" r="5" fill="#F1F5F9"/><circle cx="245" cy="152" r="5" fill="#F1F5F9"/><circle cx="262" cy="162" r="5" fill="#F1F5F9"/>
+    <path d="M193 175 h100 q-6 52 -50 52 q-44 0 -50 -52 z" fill="#F59E0B"/>
+    <path d="M203 190 h80" stroke="#FDE68A" stroke-width="5"/>
+    <path d="M232 117 l40 -18 M238 124 l40 -16" stroke="#92400E" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- 3 vegetables: leafy + broccoli -->
+  <g>
+    <circle cx="378" cy="162" r="22" fill="#22C55E"/><circle cx="402" cy="148" r="24" fill="#16A34A"/><circle cx="424" cy="166" r="20" fill="#22C55E"/>
+    <rect x="393" y="172" width="16" height="44" rx="6" fill="#86EFAC"/>
+    <path d="M360 214 q20 -40 34 8 q18 -46 36 -2" fill="none" stroke="#15803D" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- 4 fruit: orange + banana -->
+  <g>
+    <circle cx="525" cy="185" r="32" fill="#FB923C"/>
+    <path d="M525 153 q6 -14 18 -14" stroke="#15803D" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="515" cy="176" r="4" fill="#FDBA74"/>
+    <path d="M552 140 q60 20 40 84 q-6 -50 -48 -74 z" fill="#FACC15" stroke="#CA8A04" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <!-- 5 fat: oil bottle + coconut -->
+  <g>
+    <rect x="672" y="140" width="40" height="82" rx="12" fill="#FDE047" stroke="#CA8A04" stroke-width="3"/>
+    <rect x="682" y="120" width="20" height="22" rx="4" fill="#CA8A04"/>
+    <rect x="678" y="168" width="28" height="24" rx="4" fill="#FFFFFF"/>
+    <circle cx="742" cy="196" r="26" fill="#92400E"/>
+    <circle cx="734" cy="190" r="4" fill="#451A03"/><circle cx="748" cy="186" r="4" fill="#451A03"/><circle cx="741" cy="200" r="4" fill="#451A03"/>
+  </g>
+  <!-- labels -->
+  <g font-family="Sarabun,'Noto Sans Thai',Thonburi,'Leelawadee UI',Tahoma,Loma,sans-serif" fill="#243047" text-anchor="middle">
+    <g font-size="24" font-weight="700" fill="#BE185D">
+      <text x="88" y="276">หมู่ 1</text><text x="243" y="276">หมู่ 2</text><text x="398" y="276">หมู่ 3</text><text x="553" y="276">หมู่ 4</text><text x="708" y="276">หมู่ 5</text>
+    </g>
+    <g font-size="19">
+      <text x="88" y="310">เนื้อสัตว์ นม</text><text x="88" y="334">ไข่ ถั่ว</text>
+      <text x="243" y="310">ข้าว แป้ง</text><text x="243" y="334">เผือก มัน</text>
+      <text x="398" y="310">ผักต่าง ๆ</text>
+      <text x="553" y="310">ผลไม้ต่าง ๆ</text>
+      <text x="708" y="310">ไขมันจาก</text><text x="708" y="334">พืชและสัตว์</text>
+    </g>
+    <g font-size="18" font-weight="700">
+      <rect x="30" y="356" width="116" height="44" rx="14" fill="#FCE7F3"/><text x="88" y="385">โปรตีน</text>
+      <rect x="185" y="356" width="116" height="44" rx="14" fill="#FCE7F3"/><text x="243" y="385">คาร์โบไฮเดรต</text>
+      <rect x="340" y="350" width="116" height="56" rx="14" fill="#FCE7F3"/><text x="398" y="374">วิตามิน</text><text x="398" y="397">เกลือแร่</text>
+      <rect x="495" y="350" width="116" height="56" rx="14" fill="#FCE7F3"/><text x="553" y="374">วิตามิน</text><text x="553" y="397">เกลือแร่</text>
+      <rect x="650" y="356" width="116" height="44" rx="14" fill="#FCE7F3"/><text x="708" y="385">ไขมัน</text>
+    </g>
+  </g>
+</svg>

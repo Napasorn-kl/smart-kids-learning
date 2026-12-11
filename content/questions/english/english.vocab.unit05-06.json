@@ -1,0 +1,244 @@
+[
+  {
+    "id": "en-vocab-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.vocab",
+    "topicId": "english.vocab.unit05-06",
+    "type": "matching",
+    "prompt": "Match each word with its meaning.",
+    "promptLang": "en",
+    "explanation": "parents = พ่อแม่ · vegetable = ผัก · animals = สัตว์ · travel = เดินทาง · amazing = น่าทึ่ง",
+    "hint": "เริ่มจากคำที่รู้ความหมายแน่ ๆ ก่อน เช่น vegetable",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 2,
+      "item": "Match 1–5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "parents",
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/parents.svg",
+          "alt": "ภาพพ่อแม่กับลูก"
+        }
+      },
+      {
+        "id": "l2",
+        "text": "vegetable",
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/vegetables.svg",
+          "alt": "ภาพผัก (แครอท บรอกโคลี)"
+        }
+      },
+      {
+        "id": "l3",
+        "text": "animals",
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/animals.svg",
+          "alt": "ภาพแมวและสุนัข"
+        }
+      },
+      {
+        "id": "l4",
+        "text": "travel",
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/travel.svg",
+          "alt": "ภาพกระเป๋าเดินทางกับเครื่องบิน"
+        }
+      },
+      {
+        "id": "l5",
+        "text": "amazing",
+        "lang": "en",
+        "media": {
+          "src": "/illustrations/icons/amazing.svg",
+          "alt": "ภาพดาวยิ้มตกใจ"
+        }
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "people who take care of their children",
+        "lang": "en"
+      },
+      {
+        "id": "r2",
+        "text": "a plant food such as carrots or broccoli",
+        "lang": "en"
+      },
+      {
+        "id": "r3",
+        "text": "living things such as dogs, cats and birds",
+        "lang": "en"
+      },
+      {
+        "id": "r4",
+        "text": "to go from one place to another",
+        "lang": "en"
+      },
+      {
+        "id": "r5",
+        "text": "wonderful or surprising",
+        "lang": "en"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"],
+      ["l5", "r5"]
+    ]
+  },
+  {
+    "id": "en-vocab-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.vocab",
+    "topicId": "english.vocab.unit05-06",
+    "type": "fill_blank",
+    "prompt": "The {{1}} are playing in the park.",
+    "promptLang": "en",
+    "explanation": "children = เด็ก ๆ (พหูพจน์ของ child) ใช้กับ are",
+    "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 2,
+      "item": "Word bank 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "children",
+        "wordBank": ["children", "play", "paint", "ride", "country"]
+      }
+    ]
+  },
+  {
+    "id": "en-vocab-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.vocab",
+    "topicId": "english.vocab.unit05-06",
+    "type": "fill_blank",
+    "prompt": "We like to {{1}} with our friends.",
+    "promptLang": "en",
+    "explanation": "play with friends = เล่นกับเพื่อน",
+    "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 2,
+      "item": "Word bank 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "play",
+        "wordBank": ["children", "play", "paint", "ride", "country"]
+      }
+    ]
+  },
+  {
+    "id": "en-vocab-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.vocab",
+    "topicId": "english.vocab.unit05-06",
+    "type": "fill_blank",
+    "prompt": "I can {{1}} a picture of a beautiful flower.",
+    "promptLang": "en",
+    "explanation": "paint a picture = วาด/ระบายสีรูปภาพ",
+    "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 2,
+      "item": "Word bank 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "paint",
+        "wordBank": ["children", "play", "paint", "ride", "country"]
+      }
+    ]
+  },
+  {
+    "id": "en-vocab-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.vocab",
+    "topicId": "english.vocab.unit05-06",
+    "type": "fill_blank",
+    "prompt": "Ben likes to {{1}} his bicycle.",
+    "promptLang": "en",
+    "explanation": "ride a bicycle = ขี่จักรยาน",
+    "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 2,
+      "item": "Word bank 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "ride",
+        "wordBank": ["children", "play", "paint", "ride", "country"]
+      }
+    ]
+  },
+  {
+    "id": "en-vocab-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "english",
+    "chapterId": "english.vocab",
+    "topicId": "english.vocab.unit05-06",
+    "type": "fill_blank",
+    "prompt": "Thailand is a beautiful {{1}}.",
+    "promptLang": "en",
+    "explanation": "country = ประเทศ ประเทศไทยเป็นประเทศที่สวยงาม",
+    "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-EN-KEY",
+      "page": 2,
+      "item": "Word bank 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "country",
+        "wordBank": ["children", "play", "paint", "ride", "country"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "id": "history.founding",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "history",
+  "title": "ปัจจัยการสถาปนาอาณาจักร",
+  "topicIds": ["history.founding.factors", "history.analysis.cause-effect"],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "การสถาปนาอาณาจักร คือ การก่อตั้งอาณาจักรขึ้นมา โดยมีผู้นำปกครองบ้านเมือง"
+    },
+    {
+      "type": "heading",
+      "text": "ทำไมคนสมัยก่อนนิยมตั้งเมืองใกล้แม่น้ำ"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "💧",
+          "title": "แหล่งน้ำ",
+          "text": "มีน้ำดื่มน้ำใช้ และน้ำสำหรับเพาะปลูก"
+        },
+        {
+          "emoji": "🌱",
+          "title": "ดินอุดมสมบูรณ์",
+          "text": "ปลูกพืชได้ผลดี มีอาหารเพียงพอ"
+        },
+        {
+          "emoji": "⛵",
+          "title": "คมนาคมสะดวก",
+          "text": "เดินทางและค้าขายง่าย อาณาจักรจึงเจริญรุ่งเรือง"
+        },
+        {
+          "emoji": "🌳",
+          "title": "ทรัพยากรธรรมชาติมาก",
+          "text": "นำมาใช้ได้หลายด้าน เช่น อาหาร สร้างบ้าน ค้าขาย"
+        },
+        {
+          "emoji": "🛡️",
+          "title": "ความปลอดภัย",
+          "text": "ผู้คนอยู่ดีกินดี ไม่ต้องกลัวข้าศึก"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/illustrations/history/river-city.svg",
+      "alt": "เมืองริมแม่น้ำ: 1 แหล่งน้ำ 2 ดินอุดมสมบูรณ์ 3 คมนาคมสะดวก 4 ทรัพยากรธรรมชาติ 5 ความปลอดภัย"
+    },
+    {
+      "type": "conceptCard",
+      "emoji": "🤝",
+      "title": "อยู่รวมกันเป็นอาณาจักร",
+      "body": "ผู้คนรวมตัวกันเป็นชุมชนเพราะต้องช่วยเหลือกันทั้งการทำมาหากินและการป้องกันภัย"
+    },
+    {
+      "type": "miniQuiz",
+      "questionIds": ["hist-fac-002", "hist-ce-001", "hist-ce-002"]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SRC-HI-KEY",
+      "pages": [2]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

@@ -1,0 +1,455 @@
+[
+  {
+    "id": "sci-windform-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "mcq",
+    "prompt": "อากาศที่เคลื่อนที่ ทำให้เกิดสิ่งใด",
+    "explanation": "ลมคืออากาศที่เคลื่อนที่ เราจึงรู้สึกถึงลมได้แม้มองไม่เห็น",
+    "hint": "สิ่งที่ทำให้ใบไม้ไหวและว่าวลอย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 14,
+      "item": "เลือกตอบ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เมฆ"
+      },
+      {
+        "id": "ข",
+        "text": "หมอก"
+      },
+      {
+        "id": "ค",
+        "text": "ลม"
+      },
+      {
+        "id": "ง",
+        "text": "ฝน"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-windform-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "mcq",
+    "prompt": "ข้อใดบอกทิศทางการเคลื่อนที่ของอากาศเมื่อเกิดลมได้ถูกต้อง",
+    "explanation": "อากาศร้อนลอยตัวสูงขึ้น อากาศเย็นที่อยู่ข้าง ๆ จึงเคลื่อนเข้ามาแทนที่ ลมจึงพัดจากที่อากาศเย็นไปที่อากาศร้อน",
+    "hint": "อากาศร้อนลอยขึ้นไป แล้วใครมาแทนที่",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 14,
+      "item": "เลือกตอบ ข้อ 2, 6"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ซ้ายไปขวาเสมอ"
+      },
+      {
+        "id": "ข",
+        "text": "ขวาไปซ้ายเสมอ"
+      },
+      {
+        "id": "ค",
+        "text": "จากบริเวณอากาศเย็นไปยังบริเวณอากาศร้อน"
+      },
+      {
+        "id": "ง",
+        "text": "จากบริเวณอากาศร้อนไปยังบริเวณอากาศเย็น"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-windform-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "mcq",
+    "prompt": "ลมเกิดขึ้นเพราะสาเหตุใด",
+    "explanation": "เมื่อดวงอาทิตย์ทำให้พื้นร้อน อากาศเหนือพื้นจะร้อนและลอยตัวสูงขึ้น อากาศเย็นเคลื่อนเข้ามาแทนที่ จึงเกิดลม",
+    "hint": "อากาศร้อนเบา มันจะไปทางไหน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 14,
+      "item": "เลือกตอบ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฝนตก"
+      },
+      {
+        "id": "ข",
+        "text": "อากาศร้อนลอยตัวสูงขึ้น"
+      },
+      {
+        "id": "ค",
+        "text": "น้ำในแม่น้ำไหล"
+      },
+      {
+        "id": "ง",
+        "text": "มีเมฆมาก"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-windform-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "mcq",
+    "prompt": "เมื่ออากาศร้อนลอยตัวสูงขึ้น อากาศเย็นจะเคลื่อนที่อย่างไร",
+    "explanation": "อากาศเย็นหนักกว่า จะเคลื่อนเข้ามาแทนที่อากาศร้อนที่ลอยขึ้นไป การเคลื่อนที่นี้คือลม",
+    "hint": "ที่ว่างที่อากาศร้อนทิ้งไว้ต้องมีอะไรมาเติม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 14,
+      "item": "เลือกตอบ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ลอยตัวขึ้นตาม"
+      },
+      {
+        "id": "ข",
+        "text": "จมลงไปในดิน"
+      },
+      {
+        "id": "ค",
+        "text": "เคลื่อนที่เข้ามาแทนที่"
+      },
+      {
+        "id": "ง",
+        "text": "หยุดนิ่งอยู่กับที่"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-windform-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "mcq",
+    "prompt": "สิ่งใดต่อไปนี้ช่วยบอกทิศทางของลมได้ชัดเจนที่สุด",
+    "explanation": "ธงปลิวไปตามทิศที่ลมพัด จึงช่วยให้รู้ว่าลมพัดไปทางไหน ส่วนบ้าน ถนน ภูเขาอยู่นิ่ง ไม่ขยับตามลม",
+    "hint": "หาสิ่งที่ขยับได้เมื่อมีลม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 14,
+      "item": "เลือกตอบ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บ้าน"
+      },
+      {
+        "id": "ข",
+        "text": "ธงที่ปลิวไสว"
+      },
+      {
+        "id": "ค",
+        "text": "ถนน"
+      },
+      {
+        "id": "ง",
+        "text": "ภูเขา"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-windform-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "mcq",
+    "prompt": "พิจารณาข้อความต่อไปนี้\n1. อากาศที่มีอุณหภูมิสูงจะขยายตัว\n2. อากาศที่มีอุณหภูมิสูงจะเคลื่อนที่ตามแนวราบ\n3. อากาศที่มีอุณหภูมิสูงจะลอยตัวสูงขึ้นในแนวตั้ง\nข้อใดถูกต้องเกี่ยวกับการเกิดลม",
+    "explanation": "อากาศร้อนจะขยายตัว (ข้อ 1) และลอยตัวสูงขึ้นในแนวตั้ง (ข้อ 3) ส่วนที่เคลื่อนที่ตามแนวราบคืออากาศเย็นที่เข้ามาแทนที่ ข้อ 2 จึงผิด",
+    "hint": "อากาศร้อนเคลื่อนขึ้น หรือเคลื่อนไปด้านข้าง",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 15,
+      "item": "ข้อ 13"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ข้อ 1 และ 2"
+      },
+      {
+        "id": "ข",
+        "text": "ข้อ 2 และ 3"
+      },
+      {
+        "id": "ค",
+        "text": "ข้อ 1 และ 3"
+      },
+      {
+        "id": "ง",
+        "text": "ข้อ 1, 2 และ 3"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-windform-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "mcq",
+    "prompt": "ข้อใดกล่าวถูกต้อง",
+    "explanation": "ลมพัดจากบริเวณที่เย็นกว่า (อุณหภูมิต่ำ) ไปยังบริเวณที่ร้อนกว่า (อุณหภูมิสูง) เพื่อเข้าไปแทนที่อากาศร้อนที่ลอยขึ้น",
+    "hint": "อุณหภูมิต่ำ = เย็น อุณหภูมิสูง = ร้อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 16,
+      "item": "ข้อ 15"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ลมพัดจากบริเวณที่มีอุณหภูมิต่ำไปบริเวณที่มีอุณหภูมิสูงกว่า"
+      },
+      {
+        "id": "ข",
+        "text": "ลมพัดจากบริเวณที่มีอุณหภูมิสูงไปบริเวณที่มีอุณหภูมิต่ำกว่า"
+      },
+      {
+        "id": "ค",
+        "text": "ลมพัดจากที่สูงไปที่ต่ำเสมอ"
+      },
+      {
+        "id": "ง",
+        "text": "ลมพัดจากที่ต่ำไปที่สูงเสมอ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-windform-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "fill_blank",
+    "prompt": "ลม คือ อากาศที่ {{1}}",
+    "explanation": "ลมคืออากาศที่เคลื่อนที่ โดยเฉพาะการเคลื่อนที่ในแนวราบที่เรารู้สึกได้",
+    "hint": "ลมทำให้ใบไม้ไหว เพราะอากาศกำลังทำอะไร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 13,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "เคลื่อนที่",
+        "acceptedAnswers": ["เคลื่อนที่ในแนวราบ", "เคลื่อนไหว"],
+        "wordBank": ["เคลื่อนที่", "หยุดนิ่ง", "ร้อนขึ้น"]
+      }
+    ]
+  },
+  {
+    "id": "sci-windform-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "fill_blank",
+    "prompt": "อากาศร้อนมีน้ำหนักเบา จึง {{1}} ส่วนอากาศเย็นมีน้ำหนักมากกว่า จึง {{2}}",
+    "explanation": "อากาศร้อนเบาจึงลอยขึ้น อากาศเย็นหนักกว่าจึงเคลื่อนเข้ามาแทนที่ ทำให้เกิดลม",
+    "hint": "ของเบาลอยขึ้น ของหนักเข้ามาเติมที่ว่าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 13,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "ลอยตัวสูงขึ้น",
+        "wordBank": ["ลอยตัวสูงขึ้น", "เคลื่อนเข้ามาแทนที่", "หยุดนิ่ง"]
+      },
+      {
+        "id": "2",
+        "answer": "เคลื่อนเข้ามาแทนที่",
+        "wordBank": ["ลอยตัวสูงขึ้น", "เคลื่อนเข้ามาแทนที่", "หยุดนิ่ง"]
+      }
+    ]
+  },
+  {
+    "id": "sci-windform-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "matching",
+    "prompt": "จับคู่เครื่องมือกับสิ่งที่ใช้วัด",
+    "explanation": "ศรลมชี้บอกทิศทางที่ลมพัดมา ส่วนแอนิมอมิเตอร์ (มีถ้วยหมุน) ใช้วัดความเร็วลม",
+    "hint": "“ศร” คือลูกศร ใช้ชี้ทิศทาง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 13,
+      "item": "ข้อ 8–9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "ศรลม",
+        "media": {
+          "src": "/illustrations/icons/wind-vane.svg",
+          "alt": "ภาพศรลม (ลูกศรบนเสา)"
+        }
+      },
+      {
+        "id": "l2",
+        "text": "แอนิมอมิเตอร์",
+        "media": {
+          "src": "/illustrations/icons/anemometer.svg",
+          "alt": "ภาพแอนิมอมิเตอร์ (ถ้วยหมุน 3 ใบบนเสา)"
+        }
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "ทิศทางของลม"
+      },
+      {
+        "id": "r2",
+        "text": "ความเร็วของลม"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"]
+    ]
+  },
+  {
+    "id": "sci-windform-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "fill_blank",
+    "prompt": "ลมบกและลมทะเลเกิดจากความแตกต่างของ {{1}} ระหว่างพื้นดินกับพื้นน้ำ",
+    "explanation": "พื้นดินร้อนเร็วและเย็นเร็วกว่าน้ำ อุณหภูมิที่ต่างกันทำให้อากาศเคลื่อนที่เกิดเป็นลมบกและลมทะเล",
+    "hint": "ดินกับน้ำร้อนไม่เท่ากัน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 13,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "อุณหภูมิ",
+        "acceptedAnswers": ["ความร้อน"],
+        "wordBank": ["อุณหภูมิ", "สีของน้ำ", "จำนวนต้นไม้"]
+      }
+    ]
+  },
+  {
+    "id": "sci-windform-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.formation",
+    "type": "ordering",
+    "prompt": "เรียงลำดับการเกิดลม",
+    "explanation": "แดดทำให้พื้นร้อน → อากาศร้อนขยายตัว → ลอยขึ้น → อากาศเย็นเข้ามาแทนที่ = ลม",
+    "hint": "เริ่มจากดวงอาทิตย์ จบที่ลม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 13,
+      "item": "ข้อ 6"
+    },
+    "origin": "generated",
+    "verification": "verified",
+    "publication": "approved",
+    "items": [
+      {
+        "id": "s1",
+        "text": "แสงแดดทำให้พื้นดินร้อน"
+      },
+      {
+        "id": "s2",
+        "text": "อากาศเหนือพื้นดินร้อนขึ้นและขยายตัว"
+      },
+      {
+        "id": "s3",
+        "text": "อากาศร้อนลอยตัวสูงขึ้น"
+      },
+      {
+        "id": "s4",
+        "text": "อากาศเย็นบริเวณข้าง ๆ เคลื่อนเข้ามาแทนที่ เกิดเป็นลม"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4"]
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "id": "chinese.l12",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "chinese",
+  "title": "第十二课 水果和蔬菜 ผลไม้และผัก",
+  "topicIds": ["chinese.l12.vocab"],
+  "blocks": [
+    {
+      "type": "table",
+      "columns": ["คำศัพท์", "พินอิน", "ความหมาย"],
+      "rows": [
+        ["吃", "chī", "กิน"],
+        ["水", "shuǐ", "น้ำ"],
+        ["每天", "měi tiān", "ทุกวัน"],
+        ["水果", "shuǐ guǒ", "ผลไม้"],
+        ["苹果", "píng guǒ", "แอปเปิล"],
+        ["香蕉", "xiāng jiāo", "กล้วยหอม"],
+        ["蔬菜", "shū cài", "ผัก"],
+        ["黄瓜", "huáng guā", "แตงกวา"],
+        ["胡萝卜", "hú luó bo", "แครอท"],
+        ["和", "hé", "และ"],
+        ["都", "dōu", "ล้วน / ทั้งหมด"],
+        ["喜欢", "xǐ huan", "ชอบ"],
+        ["什么", "shén me", "อะไร"]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/illustrations/chinese/fruits-vegetables.svg",
+      "alt": "ผลไม้ 水果: 苹果 แอปเปิล, 香蕉 กล้วยหอม · ผัก 蔬菜: 黄瓜 แตงกวา, 胡萝卜 แครอท"
+    },
+    {
+      "type": "heading",
+      "text": "บทสนทนา"
+    },
+    {
+      "type": "paragraph",
+      "lang": "zh",
+      "text": "小明：你每天都吃水果吗？\n小美：我每天都吃苹果和香蕉。\n小明：你喜欢吃什么蔬菜？\n小美：胡萝卜和黄瓜。"
+    },
+    {
+      "type": "paragraph",
+      "text": "แปล: เธอกินผลไม้ทุกวันไหม · ฉันกินแอปเปิลและกล้วยหอมทุกวัน · เธอชอบกินผักอะไร · แครอทและแตงกวา"
+    },
+    {
+      "type": "conceptCard",
+      "emoji": "💡",
+      "title": "จำง่าย ๆ",
+      "body": "水 = น้ำ, 果 = ผล → 水果 = ผลไม้ · 吗 ท้ายประโยค = ไหม · 什么 = อะไร"
+    },
+    {
+      "type": "miniQuiz",
+      "questionIds": ["zh-l12-py-003", "zh-l12-th-004", "zh-dlg-001"]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SRC-CN-KEY",
+      "pages": [1, 3, 4]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

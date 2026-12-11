@@ -1,0 +1,856 @@
+[
+  {
+    "id": "hist-who-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "“สถาปนาอาณาจักรแรกของไทย บริเวณลุ่มแม่น้ำยม” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 1"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-who-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "“ร่วมกับพ่อขุนผาเมืองขับไล่ขอมได้สำเร็จ” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 2"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-HI-02",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-who-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "“มีพระนามเดิมว่า “พ่อขุนบางกลางหาว”” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 8"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-who-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "“มีพระราชโอรสที่มีชื่อเสียงคือ พ่อขุนรามคำแหงมหาราช” — เป็นพระราชประวัติหรือพระราชกรณียกิจของพระมหากษัตริย์พระองค์ใด",
+    "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+    "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 5,
+      "item": "จับคู่ ข้อ 17"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+      },
+      {
+        "id": "ค",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+      },
+      {
+        "id": "ง",
+        "text": "รัชกาลที่ 1 (รัตนโกสินทร์)"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-pick-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "เลือกพระนามที่ถูกต้อง: ทรงสถาปนาอาณาจักรสุโขทัย",
+    "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+    "hint": "นึกถึงอาณาจักรในข้อความ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 6,
+      "item": "ขีดเส้นใต้ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-pick-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "เลือกพระนามที่ถูกต้อง: เลือกที่ตั้งเมืองบริเวณลุ่มแม่น้ำยม",
+    "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+    "hint": "นึกถึงอาณาจักรในข้อความ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 6,
+      "item": "ขีดเส้นใต้ ข้อ 6"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-HI-03",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช"
+      },
+      {
+        "id": "ข",
+        "text": "พ่อขุนศรีอินทราทิตย์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-pick-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "เลือกพระนามที่ถูกต้อง: ทำสงครามครั้งแรกกับขอมและได้รับชัยชนะ",
+    "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+    "hint": "นึกถึงอาณาจักรในข้อความ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 6,
+      "item": "ขีดเส้นใต้ ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สมเด็จพระรามาธิบดีที่ 1"
+      },
+      {
+        "id": "ข",
+        "text": "พ่อขุนศรีอินทราทิตย์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-skt-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "fill_blank",
+    "prompt": "พ่อขุนศรีอินทราทิตย์ทรงสถาปนาอาณาจักรสุโขทัย เมื่อ พ.ศ. {{1}}",
+    "explanation": "สุโขทัยสถาปนาเมื่อ พ.ศ. 1792 อยู่ในพุทธศตวรรษที่ 19",
+    "hint": "สุโขทัยเก่าแก่ที่สุดในตัวเลือก ตัวเลขต้องน้อย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 3,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1792",
+        "wordBank": ["1781", "1792", "1893", "2325"]
+      }
+    ]
+  },
+  {
+    "id": "hist-skt-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "อาณาจักรสุโขทัยตั้งขึ้นในปีใด",
+    "explanation": "สุโขทัยสถาปนาเมื่อ พ.ศ. 1792",
+    "hint": "จำเลข 92",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 10,
+      "item": "MCQ ข้อ 21"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ.ศ. 1781"
+      },
+      {
+        "id": "ข",
+        "text": "พ.ศ. 1792"
+      },
+      {
+        "id": "ค",
+        "text": "พ.ศ. 1800"
+      },
+      {
+        "id": "ง",
+        "text": "พ.ศ. 1827"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-skt-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "fill_blank",
+    "prompt": "พ่อขุนศรีอินทราทิตย์ทรงปกครองแบบ {{1}} ทำให้บ้านเมืองสงบสุข ประชาชนอยู่ดีกินดี",
+    "explanation": "การปกครองแบบพ่อปกครองลูก คือผู้ปกครองดูแลประชาชนเหมือนพ่อดูแลลูก",
+    "hint": "ดูแลประชาชนเหมือนคนในครอบครัว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 3,
+      "item": "ข้อ 3–4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "พ่อปกครองลูก",
+        "wordBank": ["พ่อปกครองลูก", "จตุสดมภ์", "เจ้าปกครองข้า"]
+      }
+    ]
+  },
+  {
+    "id": "hist-skt-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "พ่อขุนศรีอินทราทิตย์ทรงมีพระนามเดิมว่าอะไร",
+    "explanation": "พระนามเดิมคือ พ่อขุนบางกลางหาว ส่วนพ่อขุนผาเมืองเป็นผู้ร่วมมือขับไล่ขอม",
+    "hint": "มีคำว่า “กลางหาว”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนเดช"
+      },
+      {
+        "id": "ข",
+        "text": "พ่อขุนสามชน"
+      },
+      {
+        "id": "ค",
+        "text": "พ่อขุนผาเมือง"
+      },
+      {
+        "id": "ง",
+        "text": "พ่อขุนบางกลางหาว"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hist-skt-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "ผู้ใดร่วมมือกับพ่อขุนบางกลางหาวขับไล่ขอม และสถาปนาอาณาจักรสุโขทัย",
+    "explanation": "พ่อขุนผาเมืองร่วมกับพ่อขุนบางกลางหาวต่อสู้ขับไล่ขอม ทำให้สุโขทัยได้รับเอกราช",
+    "hint": "ชื่อขึ้นต้นด้วย “ผา”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 4,
+      "item": "ข้อ 12, 14"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-HI-02",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนผาเมือง"
+      },
+      {
+        "id": "ข",
+        "text": "พ่อขุนรามคำแหง"
+      },
+      {
+        "id": "ค",
+        "text": "พระเจ้าอู่ทอง"
+      },
+      {
+        "id": "ง",
+        "text": "พระยาตาก"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-skt-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "พ่อขุนศรีอินทราทิตย์มีความสำคัญอย่างไร",
+    "explanation": "พ่อขุนศรีอินทราทิตย์นำคนไทยขับไล่ขอม แล้วเป็นปฐมกษัตริย์ของสุโขทัย",
+    "hint": "ท่านต่อสู้กับใคร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 7,
+      "item": "MCQ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เป็นผู้ยึดครองอาณาจักรขอม"
+      },
+      {
+        "id": "ข",
+        "text": "เป็นผู้นำกลุ่มคนไทยที่ขับไล่ขอม"
+      },
+      {
+        "id": "ค",
+        "text": "เป็นกษัตริย์องค์แรกของอยุธยา"
+      },
+      {
+        "id": "ง",
+        "text": "เป็นผู้สร้างวัดพระศรีรัตนศาสดาราม"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-skt-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "ผู้ใดสถาปนาอาณาจักรสุโขทัย",
+    "explanation": "พ่อขุนศรีอินทราทิตย์เป็นผู้สถาปนาและเป็นปฐมกษัตริย์ของสุโขทัย ส่วนพ่อขุนรามคำแหงเป็นพระราชโอรส",
+    "hint": "ไม่ใช่พระราชโอรสที่มีชื่อเสียง แต่เป็นพระราชบิดา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 8, 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พ่อขุนศรีอินทราทิตย์"
+      },
+      {
+        "id": "ข",
+        "text": "สมเด็จพระรามาธิบดีที่ 1"
+      },
+      {
+        "id": "ค",
+        "text": "พ่อขุนรามคำแหงมหาราช"
+      },
+      {
+        "id": "ง",
+        "text": "สมเด็จพระเจ้าตากสินมหาราช"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-skt-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "อาณาจักรใดเป็นอาณาจักรแรกของชาติไทย",
+    "explanation": "สุโขทัยเป็นอาณาจักรแรก (พ.ศ. 1792) ต่อมาคืออยุธยา ธนบุรี และรัตนโกสินทร์",
+    "hint": "เก่าแก่ที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 8,
+      "item": "MCQ ข้อ 14"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "รัตนโกสินทร์"
+      },
+      {
+        "id": "ข",
+        "text": "สุโขทัย"
+      },
+      {
+        "id": "ค",
+        "text": "อยุธยา"
+      },
+      {
+        "id": "ง",
+        "text": "ธนบุรี"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-skt-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "พ่อขุนศรีอินทราทิตย์ทรงปกครองสุโขทัยด้วยวิธีใด",
+    "explanation": "ท่านปกครองด้วยความเป็นธรรมแบบพ่อปกครองลูก ประชาชนจึงอยู่ดีกินดี",
+    "hint": "ปกครองแบบพ่อดูแลลูก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 10,
+      "item": "MCQ ข้อ 22"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ความโหดร้าย"
+      },
+      {
+        "id": "ข",
+        "text": "ความเป็นธรรม"
+      },
+      {
+        "id": "ค",
+        "text": "การเก็บภาษีสูง"
+      },
+      {
+        "id": "ง",
+        "text": "การใช้กำลังทหารขยายดินแดน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-skt-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "อาณาจักรสุโขทัยตั้งอยู่ในจังหวัดใดของประเทศไทยในปัจจุบัน",
+    "explanation": "อาณาจักรสุโขทัยตั้งอยู่ที่จังหวัดสุโขทัย ริมแม่น้ำยม",
+    "hint": "ชื่อเดียวกับอาณาจักร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 4,
+      "item": "ข้อ 15"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สุโขทัย"
+      },
+      {
+        "id": "ข",
+        "text": "อยุธยา"
+      },
+      {
+        "id": "ค",
+        "text": "ลพบุรี"
+      },
+      {
+        "id": "ง",
+        "text": "กรุงเทพมหานคร"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-skt-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "multi_select",
+    "prompt": "สิ่งใดแสดงถึงความเจริญของอาณาจักรสุโขทัย (เลือกได้หลายข้อ)",
+    "explanation": "สุโขทัยมีตัวอักษรไทย (ลายสือไทย) และเครื่องปั้นดินเผา (เครื่องสังคโลก) ที่มีชื่อเสียง",
+    "hint": "รถไฟและโทรศัพท์เป็นของสมัยใหม่",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 3,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "เกิดตัวอักษรไทย"
+      },
+      {
+        "id": "o2",
+        "text": "เครื่องปั้นดินเผาเป็นสินค้าขึ้นชื่อ"
+      },
+      {
+        "id": "o3",
+        "text": "รถไฟ"
+      },
+      {
+        "id": "o4",
+        "text": "โทรศัพท์"
+      }
+    ],
+    "answer": ["o1", "o2"]
+  },
+  {
+    "id": "hist-skt-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "short_answer",
+    "prompt": "อธิบายเหตุการณ์ที่นำไปสู่การสถาปนาอาณาจักรสุโขทัยโดยสังเขป",
+    "explanation": "เหตุการณ์สำคัญคือการร่วมมือขับไล่ขอม",
+    "hint": "ใครร่วมมือกัน และสู้กับใคร",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 4,
+      "item": "ข้อ 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "พ่อขุนบางกลางหาวและพ่อขุนผาเมืองร่วมมือกันต่อสู้ขับไล่ขอมออกจากเมืองสุโขทัย แล้วสถาปนาเป็นอาณาจักรอิสระ พ่อขุนบางกลางหาวขึ้นครองราชย์เป็นพ่อขุนศรีอินทราทิตย์",
+    "keyConcepts": ["ร่วมมือ 2 พ่อขุน", "ขับไล่ขอม", "สถาปนาอาณาจักรอิสระ"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "hist-skt-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "short_answer",
+    "prompt": "นักเรียนจะนำคุณธรรมของพ่อขุนศรีอินทราทิตย์ไปใช้ในชีวิตประจำวันอย่างไร",
+    "explanation": "คำตอบขึ้นกับนักเรียน แต่ควรเชื่อมกับคุณธรรมของพระองค์",
+    "hint": "ท่านกล้าหาญและดูแลประชาชน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 3,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "มีความกล้าหาญในการทำความดี ช่วยเหลือผู้อื่น และมีความยุติธรรมกับเพื่อน",
+    "keyConcepts": ["กล้าหาญทำความดี", "ช่วยเหลือผู้อื่น / ยุติธรรม"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "hist-skt-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "mcq",
+    "prompt": "อาณาจักรสุโขทัยได้รับการสถาปนาขึ้นในช่วงพุทธศตวรรษใด",
+    "explanation": "สุโขทัยสถาปนาเมื่อ พ.ศ. 1792 ซึ่งอยู่ในพุทธศตวรรษที่ 19 และเป็นรากฐานของประวัติศาสตร์ไทย",
+    "hint": "พ.ศ. 1792 อยู่ในช่วง พ.ศ. 1801–1900 หรือไม่ ลองนับดี ๆ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 4,
+      "item": "ข้อ 10"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "พุทธศตวรรษที่ 17"
+      },
+      {
+        "id": "ข",
+        "text": "พุทธศตวรรษที่ 18"
+      },
+      {
+        "id": "ค",
+        "text": "พุทธศตวรรษที่ 19"
+      },
+      {
+        "id": "ง",
+        "text": "พุทธศตวรรษที่ 20"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hist-skt-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "multi_select",
+    "prompt": "การก่อตั้งอาณาจักรสุโขทัยส่งผลดีต่อคนไทยอย่างไร (เลือกได้หลายข้อ)",
+    "explanation": "คนไทยมีอิสระในการปกครองตนเอง มีความเป็นอยู่ที่ดีขึ้น และบ้านเมืองมั่นคง",
+    "hint": "มีข้อที่ถูก 3 ข้อ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 3,
+      "item": "ข้อ 9"
+    },
+    "options": [
+      {
+        "id": "o1",
+        "text": "คนไทยมีอิสระในการปกครองตนเอง"
+      },
+      {
+        "id": "o2",
+        "text": "มีความเป็นอยู่ที่ดีขึ้น"
+      },
+      {
+        "id": "o3",
+        "text": "บ้านเมืองมีความมั่นคง"
+      },
+      {
+        "id": "o4",
+        "text": "ต้องอยู่ใต้การปกครองของขอมต่อไป"
+      }
+    ],
+    "answer": ["o1", "o2", "o3"]
+  },
+  {
+    "id": "hist-skt-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-01",
+    "subjectId": "history",
+    "chapterId": "history.kings",
+    "topicId": "history.kings.sukhothai",
+    "type": "short_answer",
+    "prompt": "ถ้านักเรียนได้เป็นที่ปรึกษาของพ่อขุนศรีอินทราทิตย์ จะเสนอแนะเรื่องใดบ้าง เพื่อให้บ้านเมืองเจริญยิ่งขึ้น",
+    "explanation": "ตัวอย่างคำตอบจากเฉลย: ส่งเสริมการค้าขาย พัฒนาการเกษตร อนุรักษ์ทรัพยากรธรรมชาติ ให้ประชาชนมีอาชีพและรายได้",
+    "hint": "คิดถึงอาชีพและรายได้ของประชาชน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 3,
+      "item": "ข้อ 7"
+    },
+    "modelAnswer": "เสนอให้ส่งเสริมการค้าขายกับเมืองต่าง ๆ พัฒนาการเกษตร และอนุรักษ์ทรัพยากรธรรมชาติ เพื่อให้ประชาชนมีอาชีพและสร้างรายได้เข้าสู่บ้านเมืองมากขึ้น",
+    "keyConcepts": ["การค้าขาย", "การเกษตร", "อนุรักษ์ทรัพยากรธรรมชาติ"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

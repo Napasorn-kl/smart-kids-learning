@@ -1,0 +1,541 @@
+[
+  {
+    "id": "zh-comp-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“艹” ประกอบกับ “平” ได้เป็นตัวอักษรใด",
+    "explanation": "艹 + 平 = 苹 อ่านว่า píng (苹果 แอปเปิล)",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "吃",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "每",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "快",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "苹",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-comp-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“禾” ประกอบกับ “日” ได้เป็นตัวอักษรใด",
+    "explanation": "禾 + 日 = 香 อ่านว่า xiāng (香蕉 กล้วยหอม)",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "热",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "零",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "香",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "胡",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-comp-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“口” ประกอบกับ “乞” ได้เป็นตัวอักษรใด",
+    "explanation": "口 + 乞 = 吃 อ่านว่า chī กิน",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "汉",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "吃",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "果",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "喝",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-comp-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“古” ประกอบกับ “月” ได้เป็นตัวอักษรใด",
+    "explanation": "古 + 月 = 胡 อ่านว่า hú (胡萝卜 แครอท)",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "胡",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "每",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "快",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "苹",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-comp-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“木” ประกอบกับ “日” ได้เป็นตัวอักษรใด",
+    "explanation": "木 + 日 = 果 อ่านว่า guǒ (水果 ผลไม้)",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "热",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "零",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "香",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "果",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-comp-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“𠂉” ประกอบกับ “母” ได้เป็นตัวอักษรใด",
+    "explanation": "𠂉 + 母 = 每 อ่านว่า měi (每天 ทุกวัน)",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "汉",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "吃",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "每",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "喝",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-comp-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“执” ประกอบกับ “灬” ได้เป็นตัวอักษรใด",
+    "explanation": "执 + 灬 = 热 อ่านว่า rè ร้อน",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "胡",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "热",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "快",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "苹",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-comp-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“口” ประกอบกับ “曷” ได้เป็นตัวอักษรใด",
+    "explanation": "口 + 曷 = 喝 อ่านว่า hē ดื่ม",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "喝",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "零",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "香",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "果",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-comp-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“忄” ประกอบกับ “夬” ได้เป็นตัวอักษรใด",
+    "explanation": "忄 + 夬 = 快 อ่านว่า kuài เร็ว (快餐)",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "汉",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "吃",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "每",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "快",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-comp-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“雨” ประกอบกับ “令” ได้เป็นตัวอักษรใด",
+    "explanation": "雨 + 令 = 零 อ่านว่า líng (零食 ของว่าง)",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "胡",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "热",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "零",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "苹",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-comp-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "mcq",
+    "prompt": "“氵” ประกอบกับ “又” ได้เป็นตัวอักษรใด",
+    "explanation": "氵 + 又 = 汉 อ่านว่า hàn (汉堡包 แฮมเบอร์เกอร์)",
+    "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 10,
+      "item": "ประกอบอักษร"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "喝",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "汉",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "香",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "果",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-comp-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.hanzi.components",
+    "type": "matching",
+    "prompt": "จับคู่ส่วนประกอบ (ซ้าย) กับอีกส่วนหนึ่ง (ขวา) เพื่อให้ได้ตัวอักษรในบทเรียน: 吃 喝 快 汉",
+    "explanation": "口+乞=吃 · 口+曷=喝 · 忄+夬=快 · 氵+又=汉",
+    "hint": "忄 มักเกี่ยวกับความรู้สึก 氵 เกี่ยวกับน้ำ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 10,
+      "item": "ส่วนประกอบ"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "口 (ได้ 吃)"
+      },
+      {
+        "id": "l2",
+        "text": "口 (ได้ 喝)"
+      },
+      {
+        "id": "l3",
+        "text": "忄"
+      },
+      {
+        "id": "l4",
+        "text": "氵"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "乞",
+        "lang": "zh"
+      },
+      {
+        "id": "r2",
+        "text": "曷",
+        "lang": "zh"
+      },
+      {
+        "id": "r3",
+        "text": "夬",
+        "lang": "zh"
+      },
+      {
+        "id": "r4",
+        "text": "又",
+        "lang": "zh"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  }
+]

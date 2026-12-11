@@ -1,0 +1,642 @@
+[
+  {
+    "id": "soc-etq-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "fill_blank",
+    "prompt": "การต้อนรับในทางพระพุทธศาสนา เรียกว่า {{1}}",
+    "explanation": "ปฏิสันถาร คือการต้อนรับด้วยความเต็มใจ",
+    "hint": "คำนี้ขึ้นต้นด้วย “ปฏิ”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "ปฏิสันถาร",
+        "wordBank": ["ปฏิสันถาร", "ประเคน", "พุทธมามกะ"]
+      }
+    ]
+  },
+  {
+    "id": "soc-etq-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "fill_blank",
+    "prompt": "การส่งสิ่งของให้พระภิกษุด้วยความเคารพ เรียกว่า {{1}}",
+    "explanation": "การยกของถวายพระภิกษุเรียกว่า ประเคน",
+    "hint": "คำนี้ขึ้นต้นด้วย “ประ”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "ประเคน",
+        "wordBank": ["ประเคน", "ปฏิสันถาร", "กรวดน้ำ"]
+      }
+    ]
+  },
+  {
+    "id": "soc-etq-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "พระภิกษุจะทอดผ้าลงมาเพื่อรับสิ่งของจากใคร",
+    "explanation": "ผู้หญิงจะวางของประเคนบนผ้าที่พระภิกษุทอดไว้ เพราะพระภิกษุไม่รับของจากมือผู้หญิงโดยตรง",
+    "hint": "พระภิกษุไม่สัมผัสมือใคร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผู้ชาย"
+      },
+      {
+        "id": "ข",
+        "text": "ผู้หญิง"
+      },
+      {
+        "id": "ค",
+        "text": "เด็กผู้ชาย"
+      },
+      {
+        "id": "ง",
+        "text": "ทุกคน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "soc-etq-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "การรับสิ่งของจากพระภิกษุ ข้อใดถูกต้อง",
+    "explanation": "ผู้ชายรับของจากมือพระภิกษุได้โดยตรง และควรรับอย่างนอบน้อม ส่วนผู้หญิงไม่รับจากมือท่านโดยตรง",
+    "hint": "ผู้หญิงรับของจากมือพระภิกษุโดยตรงได้หรือไม่",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 4,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SO-02",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผู้ชายรับในท่าที่สะดวก"
+      },
+      {
+        "id": "ข",
+        "text": "ผู้ชายยื่นมือขวารับจากมือท่าน"
+      },
+      {
+        "id": "ค",
+        "text": "ผู้หญิงยื่นมือรับจากมือท่านเหมือนผู้ชาย"
+      },
+      {
+        "id": "ง",
+        "text": "ผู้หญิงยื่นมือซ้ายรับจากมือท่าน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "soc-etq-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "การประเคนสิ่งของแด่พระภิกษุ ข้อใดถูกต้อง",
+    "explanation": "ผู้หญิงประเคนโดยวางของบนผ้าที่พระภิกษุทอดไว้ ส่วนผู้ชายประเคนส่งถึงมือท่านได้",
+    "hint": "นึกถึงผ้าที่พระภิกษุทอดลงมา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 4,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผู้ชายและผู้หญิงยกประเคนพร้อมกัน"
+      },
+      {
+        "id": "ข",
+        "text": "ผู้หญิงส่งของให้ผู้ชายประเคนแทน"
+      },
+      {
+        "id": "ค",
+        "text": "ผู้ชายวางของประเคนบนผ้ารองรับ"
+      },
+      {
+        "id": "ง",
+        "text": "ผู้หญิงวางของประเคนบนผ้าที่ท่านทอดรับ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-etq-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "ถ้านั่งเก้าอี้อยู่ในพิธี เมื่อพระภิกษุเดินผ่านมา ควรทำอย่างไร",
+    "explanation": "ถ้านั่งเก้าอี้ ให้ลุกขึ้นยืนรับ แล้วยกมือไหว้เมื่อท่านมาถึงตรงหน้า",
+    "hint": "นั่งเก้าอี้ ต้องลุกหรือไม่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 3,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "นั่งอยู่กับที่ ห้ามลุก"
+      },
+      {
+        "id": "ข",
+        "text": "ลุกขึ้นยืนและประนมมือไหว้"
+      },
+      {
+        "id": "ค",
+        "text": "ลุกขึ้นเดินนำท่านเข้าไปในพิธี"
+      },
+      {
+        "id": "ง",
+        "text": "นั่งก้มหน้า มือประสานกัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "soc-etq-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "true_false",
+    "prompt": "ถ้านั่งอยู่กับพื้น เมื่อพระภิกษุเดินมาถึง ต้องลุกขึ้นยืนรับเสมอ",
+    "explanation": "ผิด ถ้านั่งกับพื้นไม่ต้องลุกขึ้น ให้ยกมือไหว้หรือกราบตามความเหมาะสมของสถานที่ ส่วนถ้านั่งเก้าอี้จึงลุกขึ้นยืนรับ",
+    "hint": "นั่งพื้นกับนั่งเก้าอี้ปฏิบัติต่างกัน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "answer": false
+  },
+  {
+    "id": "soc-etq-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "เมื่อพระภิกษุเดินผ่าน นักเรียนควรทำอย่างไร",
+    "explanation": "การยกมือไหว้แสดงความเคารพต่อพระภิกษุ",
+    "hint": "แสดงความเคารพอย่างไร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 3,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ยกมือไหว้"
+      },
+      {
+        "id": "ข",
+        "text": "โบกมือทักทาย"
+      },
+      {
+        "id": "ค",
+        "text": "คุยกับเพื่อนต่อ"
+      },
+      {
+        "id": "ง",
+        "text": "เดินผ่านไปโดยไม่สนใจ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "soc-etq-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "ใครปฏิบัติตนในวัดได้เหมาะสมที่สุด",
+    "explanation": "ในวัดควรสำรวมกิริยา ถอดรองเท้าก่อนเข้าโบสถ์หรือวิหาร ไม่วิ่งเล่น ไม่คุยขณะฟังธรรม และไม่ทิ้งขยะ",
+    "hint": "เลือกคนที่สุภาพและเรียบร้อยที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 3,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ภูผาวิ่งเล่นในลานวัด"
+      },
+      {
+        "id": "ข",
+        "text": "ใบเตยคุยกับเพื่อนขณะฟังธรรม"
+      },
+      {
+        "id": "ค",
+        "text": "ข้าวหอมถอดรองเท้าและเดินอย่างสำรวม"
+      },
+      {
+        "id": "ง",
+        "text": "ต้นกล้าวางแก้วน้ำทิ้งไว้ใต้ต้นไม้"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-etq-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "การต้อนรับพระสงฆ์ที่นิมนต์มาในพิธี ควรทำอย่างไร",
+    "explanation": "เจ้าภาพควรนิมนต์ท่านนั่งในที่ที่จัดไว้ แล้วถวายเครื่องรับรอง เช่น น้ำดื่ม",
+    "hint": "ต้อนรับพระสงฆ์ด้วยการเตรียมที่นั่งไว้ให้",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 4,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ให้ท่านยืนรอหน้างานจนกว่าพิธีจะเริ่ม"
+      },
+      {
+        "id": "ข",
+        "text": "ต้อนรับแบบเดียวกับแขกทั่วไปที่มาร่วมงาน"
+      },
+      {
+        "id": "ค",
+        "text": "ให้ท่านนั่งรวมกับแขกจนกว่าแขกจะมาครบ"
+      },
+      {
+        "id": "ง",
+        "text": "นิมนต์ท่านนั่งในที่ที่จัดไว้ และถวายเครื่องรับรอง"
+      }
+    ],
+    "answer": "ง",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "soc-etq-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "short_answer",
+    "prompt": "การต้อนรับพระสงฆ์ที่นิมนต์มาประกอบพิธี ควรปฏิบัติอย่างไร บอกมา 2 ข้อ",
+    "explanation": "เจ้าภาพต้องดูแลพระสงฆ์ให้สะดวกและแสดงความเคารพ",
+    "hint": "นึกถึงตอนพระมาถึงบ้าน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "1) นิมนต์ท่านเข้าไปนั่งในที่ที่จัดไว้ 2) เมื่อท่านนั่งแล้วถวายเครื่องรับรอง 3) เตรียมภัตตาหารและเครื่องไทยธรรมให้พร้อม",
+    "keyConcepts": ["นิมนต์นั่งในที่ที่จัดไว้", "ถวายเครื่องรับรอง", "เตรียมภัตตาหาร/เครื่องไทยธรรม"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "soc-etq-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "matching",
+    "prompt": "จับคู่คำที่ใช้สนทนากับพระภิกษุ",
+    "explanation": "ผู้ชายใช้ กระผม/ผม ผู้หญิงใช้ ดิฉัน/หนู เรียกพระภิกษุว่า พระคุณเจ้า หรือหลวงพ่อ และประนมมือขณะสนทนา",
+    "hint": "คำที่สุภาพสำหรับพระภิกษุ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "คำแทนตัวเรา (ผู้ชาย)"
+      },
+      {
+        "id": "l2",
+        "text": "คำแทนตัวเรา (ผู้หญิง)"
+      },
+      {
+        "id": "l3",
+        "text": "คำเรียกพระภิกษุ"
+      },
+      {
+        "id": "l4",
+        "text": "ขณะสนทนาควร"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "กระผม / ผม"
+      },
+      {
+        "id": "r2",
+        "text": "ดิฉัน / หนู"
+      },
+      {
+        "id": "r3",
+        "text": "พระคุณเจ้า / หลวงพ่อ"
+      },
+      {
+        "id": "r4",
+        "text": "ประนมมือ"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "soc-etq-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "การสนทนากับพระภิกษุ ข้อใดไม่ถูกต้อง",
+    "explanation": "การสนทนากับพระภิกษุต้องสุภาพและสำรวม ไม่คุยเล่นแบบเพื่อน",
+    "hint": "คำถามหาข้อที่ “ไม่ถูกต้อง”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 4,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พูดด้วยถ้อยคำสุภาพ"
+      },
+      {
+        "id": "ข",
+        "text": "สำรวมกิริยาขณะสนทนา"
+      },
+      {
+        "id": "ค",
+        "text": "คุยแบบสนิทสนมเป็นกันเองเหมือนเพื่อน"
+      },
+      {
+        "id": "ง",
+        "text": "นั่งในที่เหมาะสมและห่างพอประมาณ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-etq-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "การแต่งกายและปฏิบัติตนในวัดข้อใดเหมาะสมที่สุด",
+    "explanation": "ไปวัดควรแต่งกายสะอาด มิดชิด สีไม่ฉูดฉาด และสำรวมกิริยา พูดเบา ๆ",
+    "hint": "ต้องถูกทั้งการแต่งกายและกิริยา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 4,
+      "item": "ข้อ 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แต่งกายตามสบาย สำรวมกิริยา"
+      },
+      {
+        "id": "ข",
+        "text": "แต่งกายด้วยเสื้อผ้าสีสดใสฉูดฉาด"
+      },
+      {
+        "id": "ค",
+        "text": "แต่งกายสุภาพ แต่พูดคุยเสียงดัง"
+      },
+      {
+        "id": "ง",
+        "text": "แต่งกายมิดชิด สำรวมกิริยา"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-etq-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "multi_select",
+    "prompt": "ไปวัด ควรปฏิบัติตนอย่างไร (เลือกได้หลายข้อ)",
+    "explanation": "ชาวพุทธที่ดีควรแต่งกายสะอาด มิดชิด ไม่ฉูดฉาด ไม่ใส่เครื่องประดับมาก และพูดจาสุภาพ",
+    "hint": "มี 4 ข้อที่ถูก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "แต่งกายสะอาดเรียบร้อย สีไม่ฉูดฉาด"
+      },
+      {
+        "id": "o2",
+        "text": "แต่งกายมิดชิด"
+      },
+      {
+        "id": "o3",
+        "text": "ไม่สวมเครื่องประดับมากเกินไป"
+      },
+      {
+        "id": "o4",
+        "text": "พูดจาสุภาพ ไม่ส่งเสียงดัง"
+      },
+      {
+        "id": "o5",
+        "text": "ใส่เสื้อแขนกุดกางเกงขาสั้น"
+      },
+      {
+        "id": "o6",
+        "text": "เปิดเพลงเสียงดังในลานวัด"
+      }
+    ],
+    "answer": ["o1", "o2", "o3", "o4"]
+  },
+  {
+    "id": "soc-etq-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "mcq",
+    "prompt": "ควรเก็บรักษาพระพุทธรูปไว้ที่ใด",
+    "explanation": "พระพุทธรูปเป็นสิ่งเคารพ ควรตั้งไว้บนโต๊ะหมู่บูชาหรือหิ้งพระ ซึ่งเป็นที่สูงและสะอาด",
+    "hint": "ที่ที่ใช้สำหรับบูชาโดยเฉพาะ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 5,
+      "item": "ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บนโต๊ะทำงาน"
+      },
+      {
+        "id": "ข",
+        "text": "บนหัวเตียงนอน"
+      },
+      {
+        "id": "ค",
+        "text": "ในตู้เครื่องประดับ"
+      },
+      {
+        "id": "ง",
+        "text": "บนโต๊ะหมู่บูชาหรือหิ้งพระ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-etq-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.etiquette",
+    "type": "fill_blank",
+    "prompt": "มารยาทชาวพุทธ คือ การแสดงออกทาง {{1}} และวาจาอย่างเหมาะสม สำรวมกิริยาต่อศาสนสถาน พระภิกษุ สามเณร และชาวพุทธด้วยกัน",
+    "explanation": "มารยาทคือการแสดงออกทางกายและวาจาให้เหมาะสม",
+    "hint": "การกระทำ (กาย) และคำพูด (วาจา)",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "กาย",
+        "wordBank": ["กาย", "เงิน", "อาหาร"]
+      }
+    ]
+  }
+]

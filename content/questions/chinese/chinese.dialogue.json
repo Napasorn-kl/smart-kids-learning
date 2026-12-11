@@ -1,0 +1,718 @@
+[
+  {
+    "id": "zh-dlg-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "你 {{1}} 都吃水果吗？",
+    "explanation": "你每天都吃水果吗？ = เธอกินผลไม้ทุกวันไหม",
+    "hint": "都 (ล้วน) มักใช้คู่กับ 每天",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ข้อ 32"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "每天",
+        "wordBank": ["喜欢", "每天", "每个"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "我每天都吃 {{1}} 和香蕉。",
+    "explanation": "我每天都吃苹果和香蕉。 = ฉันกินแอปเปิลและกล้วยหอมทุกวัน",
+    "hint": "ผลไม้คนละชนิดกับกล้วยหอม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ข้อ 33"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "苹果",
+        "wordBank": ["水果", "香蕉", "苹果"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "你 {{1}} 吃什么水果？",
+    "explanation": "你喜欢吃什么水果？ = เธอชอบกินผลไม้อะไร",
+    "hint": "ต้องเป็นคำกริยา",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ข้อ 34"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "喜欢",
+        "wordBank": ["蔬菜", "喜欢", "黄瓜"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "我喜欢吃黄瓜 {{1}} 胡萝卜。",
+    "explanation": "我喜欢吃黄瓜和胡萝卜。 = ฉันชอบกินแตงกวาและแครอท",
+    "hint": "คำเชื่อม “และ”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 4,
+      "item": "ข้อ 35"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "和",
+        "wordBank": ["和", "吃", "都"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "你喜欢吃 {{1}} 零食？",
+    "explanation": "你喜欢吃什么零食？ = เธอชอบกินขนมอะไร",
+    "hint": "คำถาม “อะไร”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ข้อ 32"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "什么",
+        "wordBank": ["什么", "每天", "喜欢"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "我喜欢吃 {{1}}。",
+    "explanation": "我喜欢吃快餐。 = ฉันชอบกินอาหารจานด่วน — ใช้ 吃 กับอาหาร ส่วนเครื่องดื่มใช้ 喝",
+    "hint": "吃 ใช้กับสิ่งที่กิน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ข้อ 33"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "快餐",
+        "wordBank": ["可乐", "果汁", "快餐"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "我喜欢吃热狗 {{1}} 汉堡包。",
+    "explanation": "我喜欢吃热狗和汉堡包。 = ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์",
+    "hint": "คำเชื่อม “และ”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ข้อ 34"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "和",
+        "wordBank": ["都", "喝", "和"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "我喜欢 {{1}} 可乐和果汁。",
+    "explanation": "我喜欢喝可乐和果汁。 = ฉันชอบดื่มโคล่าและน้ำผลไม้",
+    "hint": "โคล่าและน้ำผลไม้ต้องดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "ข้อ 35"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "喝",
+        "wordBank": ["喝", "和", "吃"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "我喜欢喝 {{1}}。",
+    "explanation": "我喜欢喝果汁。 = ฉันชอบดื่มน้ำผลไม้ — มีแค่น้ำผลไม้ที่ดื่มได้",
+    "hint": "喝 = ดื่ม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "ข้อ 30"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "果汁",
+        "wordBank": ["汉堡包", "果汁", "胡萝卜", "零食"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "我喜欢 {{1}} 果汁。",
+    "explanation": "喝果汁 = ดื่มน้ำผลไม้",
+    "hint": "เครื่องดื่มใช้ 喝",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "ข้อ 32"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "喝",
+        "wordBank": ["和", "都", "喝", "吃"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "fill_blank",
+    "prompt": "你 {{1}} 吃什么零食？",
+    "explanation": "你喜欢吃什么零食？ = เธอชอบกินขนมอะไร",
+    "hint": "ต้องเป็นคำกริยา “ชอบ”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "ข้อ 33"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "喜欢",
+        "wordBank": ["热狗", "可乐", "喜欢", "黄瓜"]
+      }
+    ],
+    "promptLang": "zh"
+  },
+  {
+    "id": "zh-dlg-tr-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "“你每天都吃水果吗？” แปลว่าอะไร",
+    "explanation": "你每天都吃水果吗？ = เธอกินผลไม้ทุกวันไหม",
+    "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลประโยค"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เธอกินผักทุกวันไหม"
+      },
+      {
+        "id": "ข",
+        "text": "เธอชอบผลไม้อะไร"
+      },
+      {
+        "id": "ค",
+        "text": "ฉันกินผลไม้ทุกวัน"
+      },
+      {
+        "id": "ง",
+        "text": "เธอกินผลไม้ทุกวันไหม"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-dlg-tr-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "“我喜欢吃胡萝卜和黄瓜。” แปลว่าอะไร",
+    "explanation": "我喜欢吃胡萝卜和黄瓜。 = ฉันชอบกินแครอทและแตงกวา",
+    "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลประโยค"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เธอชอบกินผักอะไร"
+      },
+      {
+        "id": "ข",
+        "text": "ฉันไม่ชอบกินแครอท"
+      },
+      {
+        "id": "ค",
+        "text": "ฉันชอบกินแครอทและแตงกวา"
+      },
+      {
+        "id": "ง",
+        "text": "ฉันชอบกินแอปเปิลและกล้วยหอม"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-dlg-tr-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "“你喜欢吃什么蔬菜？” แปลว่าอะไร",
+    "explanation": "你喜欢吃什么蔬菜？ = เธอชอบกินผักอะไร",
+    "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลประโยค"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฉันชอบกินผัก"
+      },
+      {
+        "id": "ข",
+        "text": "เธอชอบกินผักอะไร"
+      },
+      {
+        "id": "ค",
+        "text": "เธอชอบกินผลไม้อะไร"
+      },
+      {
+        "id": "ง",
+        "text": "เธอกินผักทุกวันไหม"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-dlg-tr-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "“我喜欢吃快餐。” แปลว่าอะไร",
+    "explanation": "我喜欢吃快餐。 = ฉันชอบกินอาหารจานด่วน",
+    "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลประโยค"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฉันชอบกินอาหารจานด่วน"
+      },
+      {
+        "id": "ข",
+        "text": "ฉันชอบดื่มน้ำผลไม้"
+      },
+      {
+        "id": "ค",
+        "text": "เธอชอบกินอะไร"
+      },
+      {
+        "id": "ง",
+        "text": "ฉันกินเร็วมาก"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-dlg-tr-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "“你喜欢喝什么？” แปลว่าอะไร",
+    "explanation": "你喜欢喝什么？ = เธอชอบดื่มอะไร",
+    "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "แปลประโยค"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เธอชอบกินอะไร"
+      },
+      {
+        "id": "ข",
+        "text": "ฉันชอบดื่มโคล่า"
+      },
+      {
+        "id": "ค",
+        "text": "เธอดื่มน้ำทุกวันไหม"
+      },
+      {
+        "id": "ง",
+        "text": "เธอชอบดื่มอะไร"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-dlg-tr-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "“我喜欢喝可乐和果汁。” แปลว่าอะไร",
+    "explanation": "我喜欢喝可乐和果汁。 = ฉันชอบดื่มโคล่าและน้ำผลไม้",
+    "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "แปลประโยค"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฉันชอบดื่มน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "เธอชอบดื่มอะไร"
+      },
+      {
+        "id": "ค",
+        "text": "ฉันชอบดื่มโคล่าและน้ำผลไม้"
+      },
+      {
+        "id": "ง",
+        "text": "ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-dlg-tr-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "“我喜欢吃热狗和汉堡包。” แปลว่าอะไร",
+    "explanation": "我喜欢吃热狗和汉堡包。 = ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์",
+    "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "แปลประโยค"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เธอชอบกินอะไร"
+      },
+      {
+        "id": "ข",
+        "text": "ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์"
+      },
+      {
+        "id": "ค",
+        "text": "ฉันชอบดื่มโคล่าและน้ำผลไม้"
+      },
+      {
+        "id": "ง",
+        "text": "ฉันชอบกินขนม"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-dlg-tr-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "“你喜欢吃什么零食？” แปลว่าอะไร",
+    "explanation": "你喜欢吃什么零食？ = เธอชอบกินขนมอะไร",
+    "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 6,
+      "item": "แปลประโยค"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เธอชอบกินขนมอะไร"
+      },
+      {
+        "id": "ข",
+        "text": "เธอชอบกินอะไร"
+      },
+      {
+        "id": "ค",
+        "text": "ฉันชอบกินลูกอม"
+      },
+      {
+        "id": "ง",
+        "text": "เธอชอบดื่มอะไร"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-dlg-q-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "小明: 你喜欢吃什么零食？\n小美: ______\nข้อใดเป็นคำตอบที่เหมาะสม",
+    "explanation": "ถามว่าชอบกินขนม (零食) อะไร คำตอบที่เหมาะคือ 糖果 (ลูกอม)",
+    "hint": "零食 = ขนม/ของว่าง",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 2,
+      "item": "บทสนทนาบทที่ 13"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-06",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "糖果。",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "我喜欢喝果汁。",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "胡萝卜和黄瓜。",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "我每天都吃水果。",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-dlg-q-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.skills",
+    "topicId": "chinese.dialogue",
+    "type": "mcq",
+    "prompt": "小美: 你喜欢吃什么蔬菜？\n小明: ______\nข้อใดเป็นคำตอบที่เหมาะสม",
+    "explanation": "ถามว่าชอบกินผัก (蔬菜) อะไร 胡萝卜 (แครอท) และ 黄瓜 (แตงกวา) เป็นผัก ส่วนแอปเปิลกับกล้วยหอมเป็นผลไม้",
+    "hint": "蔬菜 = ผัก",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 1,
+      "item": "บทสนทนาบทที่ 12"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-06",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "我喜欢喝可乐。",
+        "lang": "zh"
+      },
+      {
+        "id": "ข",
+        "text": "胡萝卜和黄瓜。",
+        "lang": "zh"
+      },
+      {
+        "id": "ค",
+        "text": "苹果和香蕉。",
+        "lang": "zh"
+      },
+      {
+        "id": "ง",
+        "text": "我喜欢吃快餐。",
+        "lang": "zh"
+      }
+    ],
+    "answer": "ข"
+  }
+]

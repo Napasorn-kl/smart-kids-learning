@@ -1,0 +1,298 @@
+[
+  {
+    "id": "soc-duty-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.duties",
+    "type": "fill_blank",
+    "prompt": "หน้าที่ชาวพุทธ คือ กิจที่ชาวพุทธควรปฏิบัติเพื่อ {{1}} และส่งเสริมพระพุทธศาสนาให้คงอยู่สืบต่อไป",
+    "explanation": "หน้าที่ชาวพุทธคือสิ่งที่ชาวพุทธควรทำ เพื่อรักษาและส่งเสริมพระพุทธศาสนาให้อยู่ต่อไป",
+    "hint": "ชาวพุทธช่วยกันดูแลศาสนาให้อยู่ต่อไป",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "รักษา",
+        "wordBank": ["รักษา", "เปลี่ยนแปลง", "ยกเลิก"]
+      }
+    ]
+  },
+  {
+    "id": "soc-duty-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.duties",
+    "type": "multi_select",
+    "prompt": "ข้อใดเป็นหน้าที่ของชาวพุทธ (เลือกได้หลายข้อ)",
+    "explanation": "หน้าที่ชาวพุทธ 3 ประการ คือ บำเพ็ญประโยชน์รักษาวัด เข้าร่วมกิจกรรมและพิธีกรรมทางศาสนา และแสดงตนเป็นพุทธมามกะ",
+    "hint": "มี 3 ข้อที่ถูก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-SUM",
+      "page": 1,
+      "item": "หน้าที่ 3 ประการ"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "บำเพ็ญประโยชน์รักษาวัด เช่น ช่วยทำความสะอาดวัด"
+      },
+      {
+        "id": "o2",
+        "text": "เข้าร่วมกิจกรรมและพิธีกรรมทางศาสนา เช่น ทำบุญตักบาตร"
+      },
+      {
+        "id": "o3",
+        "text": "แสดงตนเป็นพุทธมามกะ"
+      },
+      {
+        "id": "o4",
+        "text": "วิ่งเล่นในโบสถ์"
+      },
+      {
+        "id": "o5",
+        "text": "เก็บดอกไม้ในวัดกลับบ้าน"
+      }
+    ],
+    "answer": ["o1", "o2", "o3"]
+  },
+  {
+    "id": "soc-duty-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.duties",
+    "type": "fill_blank",
+    "prompt": "พุทธมามกะ หมายถึง ผู้ที่ยอมรับนับถือ {{1}} ว่าเป็นสิ่งสูงสุด",
+    "explanation": "พุทธมามกะ คือผู้ที่นับถือพระรัตนตรัย ได้แก่ พระพุทธ พระธรรม และพระสงฆ์ ว่าเป็นสิ่งสูงสุด",
+    "hint": "พระพุทธ พระธรรม พระสงฆ์ รวมเรียกว่าอะไร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "พระรัตนตรัย",
+        "wordBank": ["พระรัตนตรัย", "พระมหากษัตริย์", "ธรรมชาติ"]
+      }
+    ]
+  },
+  {
+    "id": "soc-duty-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.duties",
+    "type": "mcq",
+    "prompt": "การดูแลรักษาศาสนวัตถุและศาสนสถาน เป็นหน้าที่ของใคร",
+    "explanation": "วัดและสิ่งของในวัดเป็นของชาวพุทธทุกคน จึงเป็นหน้าที่ของพุทธศาสนิกชนทุกคนที่ต้องช่วยกันดูแล",
+    "hint": "เด็กก็ช่วยได้ไหม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 2,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พระสงฆ์เท่านั้น"
+      },
+      {
+        "id": "ข",
+        "text": "ผู้ใหญ่ในชุมชนเท่านั้น"
+      },
+      {
+        "id": "ค",
+        "text": "พุทธศาสนิกชนทุกคนต้องช่วยกัน"
+      },
+      {
+        "id": "ง",
+        "text": "เจ้าหน้าที่ของรัฐเท่านั้น"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-duty-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.duties",
+    "type": "mcq",
+    "prompt": "พิธีประกาศตนเป็นผู้นับถือพระรัตนตรัยเป็นที่พึ่ง เรียกว่าอะไร",
+    "explanation": "การแสดงตนเป็นพุทธมามกะ คือพิธีประกาศตนว่านับถือพระพุทธศาสนา ผู้แสดงตนมักมีอายุตั้งแต่ 7 ปีขึ้นไป",
+    "hint": "มีคำว่า “พุทธ” อยู่ในชื่อพิธี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 3,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "การอาราธนาศีล"
+      },
+      {
+        "id": "ข",
+        "text": "การอาราธนาพระปริตร"
+      },
+      {
+        "id": "ค",
+        "text": "การทอดผ้าป่า"
+      },
+      {
+        "id": "ง",
+        "text": "การแสดงตนเป็นพุทธมามกะ"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-duty-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.duties",
+    "type": "mcq",
+    "prompt": "ในสมัยพุทธกาล การประกาศตนเป็นพุทธมามกะ เรียกว่าอะไร",
+    "explanation": "ในสมัยพุทธกาล ผู้ที่ประกาศนับถือพระพุทธศาสนาโดยไม่บวช เรียกว่า อุบาสก (ชาย) และอุบาสิกา (หญิง) ส่วนบรรพชาและอุปสมบทคือการบวช",
+    "hint": "การบวชไม่ใช่คำตอบ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 3,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "การบรรพชา"
+      },
+      {
+        "id": "ข",
+        "text": "การอุปสมบท"
+      },
+      {
+        "id": "ค",
+        "text": "การอุปสมบทเป็นภิกษุณี"
+      },
+      {
+        "id": "ง",
+        "text": "การแสดงตนเป็นอุบาสกอุบาสิกา"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-duty-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.duties",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นการแสดงตนเป็นพุทธมามกะที่ถูกต้อง",
+    "explanation": "การแสดงตนเป็นพุทธมามกะควรทำด้วยความศรัทธา เพราะเป็นหน้าที่ของชาวพุทธ ไม่ใช่ทำตามคนอื่น",
+    "hint": "ทำเพราะใจเราเลื่อมใสเอง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 3,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ไปแสดงตนตามเพื่อน"
+      },
+      {
+        "id": "ข",
+        "text": "ไปแสดงตนเพราะครูสั่ง"
+      },
+      {
+        "id": "ค",
+        "text": "ไปแสดงตนตามหน้าที่ชาวพุทธด้วยความศรัทธา"
+      },
+      {
+        "id": "ง",
+        "text": "ไปแสดงตนเพื่อให้คนอื่นยอมรับ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-duty-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.buddhism",
+    "topicId": "social.buddhism.duties",
+    "type": "ordering",
+    "prompt": "เรียงลำดับขั้นตอนพิธีแสดงตนเป็นพุทธมามกะ",
+    "explanation": "เริ่มจากบูชาพระรัตนตรัย → กล่าวคำแสดงตน → รับศีลและฟังโอวาท → ถวายเครื่องไทยธรรม → กรวดน้ำรับพร",
+    "hint": "เริ่มด้วยการจุดธูปเทียน และจบด้วยการกรวดน้ำ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-SUM",
+      "page": 1,
+      "item": "ขั้นตอนพิธี"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "items": [
+      {
+        "id": "s1",
+        "text": "จุดธูปเทียน กล่าวคำบูชาพระรัตนตรัย"
+      },
+      {
+        "id": "s2",
+        "text": "กล่าวคำแสดงตนเป็นพุทธมามกะ"
+      },
+      {
+        "id": "s3",
+        "text": "อาราธนาศีล สมาทานศีล และรับฟังโอวาทจากพระสงฆ์"
+      },
+      {
+        "id": "s4",
+        "text": "ถวายเครื่องไทยธรรม"
+      },
+      {
+        "id": "s5",
+        "text": "กรวดน้ำ รับพร เป็นอันเสร็จพิธี"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4", "s5"]
+  }
+]

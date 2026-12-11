@@ -1,0 +1,33 @@
+{
+  "$comment": "SHA-256 of normalized forbidden terms (school/student/teacher names from source documents). Do not store plain text. See docs/SECURITY.md",
+  "terms": [
+    {
+      "len": 8,
+      "sha256": "575f671ffee9b041578839e303293e6d99b5f12310b111f7cccab92ad18f7fae"
+    },
+    {
+      "len": 13,
+      "sha256": "2c5f9c9c7415352d87334e6e172c068600e347e49622367ad1ab6b8e2748f8bf"
+    },
+    {
+      "len": 10,
+      "sha256": "6de53ff130a4fc1bab07b43461dd0dc53a731e1b06646467d0da77c5be0a7b31"
+    },
+    {
+      "len": 5,
+      "sha256": "6f720214951d1764bfd21fd0e825421d13cd11e60976c1da63ac82f49df72257"
+    },
+    {
+      "len": 6,
+      "sha256": "865c265d99dd61c1784ec81ebe598dbcda80efa5344a5a7362d2c0aa1e2c94c0"
+    },
+    {
+      "len": 9,
+      "sha256": "07a89061d53d5829441662af7b71eae6dd5af8eb6ac227cc81d2d164d61aa6d2"
+    },
+    {
+      "len": 6,
+      "sha256": "9a4cb66ba5e15f67ddbe452bab18a72831193385c6ce0b09522f2e8ecb6a974f"
+    }
+  ]
+}

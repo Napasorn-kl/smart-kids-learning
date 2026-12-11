@@ -1,0 +1,449 @@
+[
+  {
+    "id": "soc-envs-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "mcq",
+    "prompt": "การใช้ทรัพยากรในข้อใดทำให้เกิดผลกระทบต่อสิ่งแวดล้อมมากที่สุด",
+    "explanation": "การตัดต้นไม้ทำให้ป่าไม้ลดลง ส่งผลต่อดิน น้ำ และสัตว์ป่า จึงกระทบสิ่งแวดล้อมมากที่สุด",
+    "hint": "อะไรทำให้ป่าหายไป",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 7,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "จับปลาจากแหล่งน้ำมากินในครอบครัว"
+      },
+      {
+        "id": "ข",
+        "text": "ตัดต้นไม้เพื่อนำมาสร้างที่อยู่อาศัย"
+      },
+      {
+        "id": "ค",
+        "text": "ปลูกพืชหมุนเวียนโดยไม่ใช้สารเคมี"
+      },
+      {
+        "id": "ง",
+        "text": "เลี้ยงปลาในกระชัง"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "soc-envs-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "mcq",
+    "prompt": "สิ่งแวดล้อมในปัจจุบันแตกต่างจากอดีตอย่างไร",
+    "explanation": "ปัจจุบันป่าไม้ลดลง สัตว์ป่าน้อยลง และมลพิษมากขึ้น เพราะประชากรเพิ่มขึ้นและมีการใช้ทรัพยากรมาก",
+    "hint": "ตรงข้ามกับอดีตที่ธรรมชาติอุดมสมบูรณ์",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 7,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พื้นที่ป่าไม้ลดลง"
+      },
+      {
+        "id": "ข",
+        "text": "อากาศบริสุทธิ์ขึ้น"
+      },
+      {
+        "id": "ค",
+        "text": "ประชากรลดลง"
+      },
+      {
+        "id": "ง",
+        "text": "สัตว์ป่ามีจำนวนเพิ่มขึ้น"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "soc-envs-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นการเปลี่ยนแปลงที่ทำให้สิ่งแวดล้อมทางสังคมเพิ่มขึ้น",
+    "explanation": "ทางรถไฟเป็นสิ่งที่มนุษย์สร้างเพิ่มขึ้น ส่วนการตัดต้นไม้และล่าสัตว์ทำให้ธรรมชาติลดลง",
+    "hint": "อะไรเป็นสิ่งก่อสร้างใหม่",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 7,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "การตัดต้นไม้"
+      },
+      {
+        "id": "ข",
+        "text": "การล่าสัตว์ป่า"
+      },
+      {
+        "id": "ค",
+        "text": "การสร้างทางรถไฟ"
+      },
+      {
+        "id": "ง",
+        "text": "การเกิดน้ำท่วม"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "soc-envs-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่ผลเสียจากการเปลี่ยนแปลงของสิ่งแวดล้อมในชุมชน",
+    "explanation": "ความสะดวกสบายเป็นผลดีของการเปลี่ยนแปลง ส่วนข้ออื่นเป็นผลเสีย",
+    "hint": "คำถามหาข้อที่ “ไม่ใช่ผลเสีย”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 7,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "แม่น้ำลำคลองเน่าเสีย"
+      },
+      {
+        "id": "ข",
+        "text": "อากาศเป็นพิษ มีฝุ่นควัน"
+      },
+      {
+        "id": "ค",
+        "text": "มีความสะดวกสบายมากขึ้น"
+      },
+      {
+        "id": "ง",
+        "text": "มีขยะล้นเมือง"
+      }
+    ],
+    "answer": "ค",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "soc-envs-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "mcq",
+    "prompt": "“ชุมชนมีตึกสูงเพิ่มขึ้น บ้านแออัด และรถติด” การเปลี่ยนแปลงนี้เป็นผลมาจากข้อใด",
+    "explanation": "เมื่อคนเพิ่มขึ้น ต้องการที่อยู่และการเดินทางมากขึ้น จึงมีตึกสูง บ้านแออัด และรถติด",
+    "hint": "มีคนมากขึ้นหรือน้อยลง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 8,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "น้ำเน่าเสีย"
+      },
+      {
+        "id": "ข",
+        "text": "ต้นไม้ลดลง"
+      },
+      {
+        "id": "ค",
+        "text": "อากาศร้อนขึ้น"
+      },
+      {
+        "id": "ง",
+        "text": "ประชากรเพิ่มขึ้น"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-envs-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "mcq",
+    "prompt": "ข้อใดแสดงลักษณะของชุมชนชนบทได้ชัดเจนที่สุด",
+    "explanation": "ชุมชนชนบทส่วนใหญ่ทำเกษตรกรรม เช่น ทำนา ทำไร่ ส่วนข้ออื่นเป็นลักษณะของเมือง",
+    "hint": "ชนบทมีทุ่งนาและสวน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 8,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ผู้คนประกอบอาชีพเกษตรกรรม"
+      },
+      {
+        "id": "ข",
+        "text": "อยู่อาศัยในคอนโดมิเนียม"
+      },
+      {
+        "id": "ค",
+        "text": "เดินทางด้วยรถโดยสารสาธารณะ"
+      },
+      {
+        "id": "ง",
+        "text": "เป็นศูนย์กลางเศรษฐกิจ"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "soc-envs-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นผลจากการที่ประชากรเพิ่มขึ้น",
+    "explanation": "เมื่อคนเพิ่มขึ้นแต่พื้นที่เท่าเดิม จะเกิดชุมชนแออัด",
+    "hint": "คนมาก พื้นที่เท่าเดิม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 10,
+      "item": "ข้อ 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "คุณภาพชีวิตดีขึ้นเสมอ"
+      },
+      {
+        "id": "ข",
+        "text": "รายได้เพิ่มขึ้นทุกคน"
+      },
+      {
+        "id": "ค",
+        "text": "เกิดการคมนาคม"
+      },
+      {
+        "id": "ง",
+        "text": "เกิดชุมชนแออัด"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-envs-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นประโยชน์ที่มนุษย์ได้รับจากการเปลี่ยนแปลงของสิ่งแวดล้อมในชุมชน",
+    "explanation": "การเปลี่ยนแปลงทำให้มีเทคโนโลยี เช่น ไฟฟ้า ถนน อินเทอร์เน็ต ช่วยให้ชีวิตสะดวกขึ้น ส่วนข้ออื่นเป็นผลเสีย",
+    "hint": "หาข้อที่เป็นผลดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 10,
+      "item": "ข้อ 17"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เกิดมลพิษ"
+      },
+      {
+        "id": "ข",
+        "text": "เกิดภัยธรรมชาติมากขึ้น"
+      },
+      {
+        "id": "ค",
+        "text": "ทรัพยากรลดลง"
+      },
+      {
+        "id": "ง",
+        "text": "มีเทคโนโลยีอำนวยความสะดวก"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "soc-envs-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "multi_select",
+    "prompt": "สาเหตุที่ทำให้สิ่งแวดล้อมในชุมชนเปลี่ยนแปลงจากอดีตถึงปัจจุบัน (เลือกได้หลายข้อ)",
+    "explanation": "สาเหตุสำคัญ: ประชากรเพิ่มขึ้น เทคโนโลยีก้าวหน้า เศรษฐกิจขยายตัว และการใช้ทรัพยากรเพื่อความสะดวกสบาย",
+    "hint": "มี 3 ข้อที่ถูก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 6,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "ประชากรเพิ่มขึ้นอย่างรวดเร็ว"
+      },
+      {
+        "id": "o2",
+        "text": "ความเจริญก้าวหน้าทางเทคโนโลยี"
+      },
+      {
+        "id": "o3",
+        "text": "ความเจริญทางเศรษฐกิจจากเมืองกระจายเข้าสู่ชุมชน"
+      },
+      {
+        "id": "o4",
+        "text": "จำนวนคนในชุมชนลดลงทุกปี"
+      },
+      {
+        "id": "o5",
+        "text": "ไม่มีการใช้ทรัพยากรธรรมชาติเลย"
+      }
+    ],
+    "answer": ["o1", "o2", "o3"]
+  },
+  {
+    "id": "soc-envs-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "short_answer",
+    "prompt": "นักเรียนพึ่งพาสิ่งแวดล้อมที่มนุษย์สร้างขึ้นในชุมชนอย่างไร บอกมา 2 ตัวอย่าง",
+    "explanation": "สิ่งที่มนุษย์สร้างช่วยให้ชีวิตสะดวก เช่น บ้าน ถนน ตลาด โรงเรียน",
+    "hint": "นึกถึงสิ่งที่คนสร้างและเราใช้ทุกวัน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-KEY",
+      "page": 6,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ใช้บ้านเป็นที่อยู่อาศัย ใช้ถนนในการเดินทาง ใช้โรงเรียนเป็นที่เรียน ใช้ตลาดซื้ออาหาร",
+    "keyConcepts": ["บ้าน", "ถนน", "โรงเรียน / ตลาด"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "soc-envs-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "reviewRef": "R-COV-02",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "matching",
+    "prompt": "จับคู่อาชีพกับความสัมพันธ์กับสิ่งแวดล้อม",
+    "explanation": "เกษตรกรรมขึ้นอยู่กับภูมิประเทศ ภูมิอากาศ และดิน · อุตสาหกรรมใช้ทรัพยากรธรรมชาติเป็นวัตถุดิบ · บริการและท่องเที่ยวขึ้นอยู่กับทรัพยากรและความต้องการของชุมชน",
+    "hint": "นึกถึงชาวนา โรงงาน และโรงแรม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-SUM",
+      "page": 3,
+      "item": "อาชีพที่สัมพันธ์กับสิ่งแวดล้อม"
+    },
+    "left": [
+      {
+        "id": "l1",
+        "text": "เกษตรกรรม"
+      },
+      {
+        "id": "l2",
+        "text": "อุตสาหกรรม"
+      },
+      {
+        "id": "l3",
+        "text": "บริการและท่องเที่ยว"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "ขึ้นอยู่กับภูมิประเทศ ภูมิอากาศ และดิน"
+      },
+      {
+        "id": "r2",
+        "text": "ใช้ทรัพยากรธรรมชาติเป็นวัตถุดิบ"
+      },
+      {
+        "id": "r3",
+        "text": "ขึ้นอยู่กับทรัพยากรและความต้องการของชุมชน"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"]
+    ]
+  }
+]

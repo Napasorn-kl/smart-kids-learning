@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "zh-l13-py-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “果汁”",
+    "explanation": "果汁 อ่านว่า guǒ zhī แปลว่า น้ำผลไม้",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "guǒ zhì"
+      },
+      {
+        "id": "ข",
+        "text": "gǔo zhī"
+      },
+      {
+        "id": "ค",
+        "text": "guō zhǐ"
+      },
+      {
+        "id": "ง",
+        "text": "guǒ zhī"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-l13-py-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “糖果”",
+    "explanation": "糖果 อ่านว่า táng guǒ แปลว่า ลูกอม",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "tǎng gǒu"
+      },
+      {
+        "id": "ข",
+        "text": "dáng guǒ"
+      },
+      {
+        "id": "ค",
+        "text": "táng guǒ"
+      },
+      {
+        "id": "ง",
+        "text": "tāng guǒ"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-l13-py-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “快餐”",
+    "explanation": "快餐 อ่านว่า kuài cān แปลว่า อาหารจานด่วน",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "kuài chān"
+      },
+      {
+        "id": "ข",
+        "text": "kuài cān"
+      },
+      {
+        "id": "ค",
+        "text": "kuǎi cān"
+      },
+      {
+        "id": "ง",
+        "text": "guài cān"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-l13-py-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “热狗”",
+    "explanation": "热狗 อ่านว่า rè gǒu แปลว่า ฮอตดอก",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "rè gǒu"
+      },
+      {
+        "id": "ข",
+        "text": "rè guǒ"
+      },
+      {
+        "id": "ค",
+        "text": "lè gǒu"
+      },
+      {
+        "id": "ง",
+        "text": "rě gòu"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l13-py-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “可乐”",
+    "explanation": "可乐 อ่านว่า kě lè แปลว่า โคล่า",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "kè lě"
+      },
+      {
+        "id": "ข",
+        "text": "gě lè"
+      },
+      {
+        "id": "ค",
+        "text": "kē lè"
+      },
+      {
+        "id": "ง",
+        "text": "kě lè"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-l13-py-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “零食”",
+    "explanation": "零食 อ่านว่า líng shí แปลว่า ขนม (ของว่าง)",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "líng sí"
+      },
+      {
+        "id": "ข",
+        "text": "lín shí"
+      },
+      {
+        "id": "ค",
+        "text": "líng shí"
+      },
+      {
+        "id": "ง",
+        "text": "lǐng shí"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-l13-py-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “汉堡包”",
+    "explanation": "汉堡包 อ่านว่า hàn bǎo bāo แปลว่า แฮมเบอร์เกอร์",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "hàng bǎo bāo"
+      },
+      {
+        "id": "ข",
+        "text": "hàn bǎo bāo"
+      },
+      {
+        "id": "ค",
+        "text": "hǎn bāo bào"
+      },
+      {
+        "id": "ง",
+        "text": "hàn pǎo bāo"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-l13-py-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "เลือกพินอินที่ถูกต้องของ “喝”",
+    "explanation": "喝 อ่านว่า hē แปลว่า ดื่ม",
+    "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "hē"
+      },
+      {
+        "id": "ข",
+        "text": "hé"
+      },
+      {
+        "id": "ค",
+        "text": "hě"
+      },
+      {
+        "id": "ง",
+        "text": "hè"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l13-mean-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "matching",
+    "prompt": "จับคู่คำภาษาไทยกับคำภาษาจีน บทที่ 13 (ชุดที่ 1)",
+    "explanation": "零食 ของว่าง · 汉堡包 แฮมเบอร์เกอร์ · 果汁 น้ำผลไม้ · 喝 ดื่ม",
+    "hint": "喝 มี 口 เพราะใช้ปากดื่ม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 15–18"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "ของว่าง (ขนม)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
+      },
+      {
+        "id": "l2",
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
+      },
+      {
+        "id": "l3",
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
+      },
+      {
+        "id": "l4",
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "零食",
+        "lang": "zh"
+      },
+      {
+        "id": "r2",
+        "text": "汉堡包",
+        "lang": "zh"
+      },
+      {
+        "id": "r3",
+        "text": "果汁",
+        "lang": "zh"
+      },
+      {
+        "id": "r4",
+        "text": "喝",
+        "lang": "zh"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "zh-l13-mean-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "matching",
+    "prompt": "จับคู่คำภาษาไทยกับคำภาษาจีน บทที่ 13 (ชุดที่ 2)",
+    "explanation": "可乐 โคล่า · 快餐 อาหารจานด่วน · 热狗 ฮอตดอก · 糖果 ลูกอม",
+    "hint": "快 = เร็ว, 餐 = มื้ออาหาร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 5,
+      "item": "ข้อ 19–22"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "left": [
+      {
+        "id": "l1",
+        "text": "โค้ก (โคล่า)",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
+      },
+      {
+        "id": "l2",
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
+      },
+      {
+        "id": "l3",
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
+      },
+      {
+        "id": "l4",
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "可乐",
+        "lang": "zh"
+      },
+      {
+        "id": "r2",
+        "text": "快餐",
+        "lang": "zh"
+      },
+      {
+        "id": "r3",
+        "text": "热狗",
+        "lang": "zh"
+      },
+      {
+        "id": "r4",
+        "text": "糖果",
+        "lang": "zh"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "zh-l13-th-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“热” (rè) แปลว่าอะไร",
+    "explanation": "热 อ่านว่า rè แปลว่า ร้อน",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "ร้อน",
+        "media": {
+          "src": "/illustrations/icons/hot.svg",
+          "alt": "ภาพชามอาหารมีไอร้อน"
+        }
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-l13-th-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“喝” (hē) แปลว่าอะไร",
+    "explanation": "喝 อ่านว่า hē แปลว่า ดื่ม",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "โคล่า",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "ขนม (ของว่าง)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-l13-th-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“快餐” (kuài cān) แปลว่าอะไร",
+    "explanation": "快餐 อ่านว่า kuài cān แปลว่า อาหารจานด่วน",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-l13-th-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“热狗” (rè gǒu) แปลว่าอะไร",
+    "explanation": "热狗 อ่านว่า rè gǒu แปลว่า ฮอตดอก",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "โคล่า",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "ขนม (ของว่าง)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "ร้อน",
+        "media": {
+          "src": "/illustrations/icons/hot.svg",
+          "alt": "ภาพชามอาหารมีไอร้อน"
+        }
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l13-th-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“汉堡包” (hàn bǎo bāo) แปลว่าอะไร",
+    "explanation": "汉堡包 อ่านว่า hàn bǎo bāo แปลว่า แฮมเบอร์เกอร์",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-l13-th-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“可乐” (kě lè) แปลว่าอะไร",
+    "explanation": "可乐 อ่านว่า kě lè แปลว่า โคล่า",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ร้อน",
+        "media": {
+          "src": "/illustrations/icons/hot.svg",
+          "alt": "ภาพชามอาหารมีไอร้อน"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "โคล่า",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "ขนม (ของว่าง)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "zh-l13-th-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“果汁” (guǒ zhī) แปลว่าอะไร",
+    "explanation": "果汁 อ่านว่า guǒ zhī แปลว่า น้ำผลไม้",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "น้ำผลไม้",
+        "media": {
+          "src": "/illustrations/icons/juice.svg",
+          "alt": "ภาพแก้วน้ำส้ม"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "zh-l13-th-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“零食” (líng shí) แปลว่าอะไร",
+    "explanation": "零食 อ่านว่า líng shí แปลว่า ขนม (ของว่าง)",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ขนม (ของว่าง)",
+        "media": {
+          "src": "/illustrations/icons/snack.svg",
+          "alt": "ภาพถุงขนม"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "ร้อน",
+        "media": {
+          "src": "/illustrations/icons/hot.svg",
+          "alt": "ภาพชามอาหารมีไอร้อน"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "อาหารจานด่วน",
+        "media": {
+          "src": "/illustrations/icons/fastfood.svg",
+          "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "แฮมเบอร์เกอร์",
+        "media": {
+          "src": "/illustrations/icons/hamburger.svg",
+          "alt": "ภาพแฮมเบอร์เกอร์"
+        }
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "zh-l13-th-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“糖果” (táng guǒ) แปลว่าอะไร",
+    "explanation": "糖果 อ่านว่า táng guǒ แปลว่า ลูกอม",
+    "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 7,
+      "item": "แปลคำศัพท์"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "ฮอตดอก",
+        "media": {
+          "src": "/illustrations/icons/hotdog.svg",
+          "alt": "ภาพฮอตดอก"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "โคล่า",
+        "media": {
+          "src": "/illustrations/icons/cola.svg",
+          "alt": "ภาพกระป๋องน้ำอัดลม"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "ลูกอม",
+        "media": {
+          "src": "/illustrations/icons/candy.svg",
+          "alt": "ภาพลูกอม"
+        }
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "zh-l13-th-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "chinese",
+    "chapterId": "chinese.l13",
+    "topicId": "chinese.l13.vocab",
+    "type": "mcq",
+    "prompt": "“喜欢” (xǐ huan) แปลว่าอะไร",
+    "explanation": "喜欢 อ่านว่า xǐ huan แปลว่า ชอบ",
+    "hint": "ใช้ในประโยค 我喜欢…",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-CN-KEY",
+      "page": 9,
+      "item": "ข้อ 19"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-CN-04",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ชอบ",
+        "media": {
+          "src": "/illustrations/icons/like.svg",
+          "alt": "ภาพรูปหัวใจ"
+        }
+      },
+      {
+        "id": "ข",
+        "text": "กิน",
+        "media": {
+          "src": "/illustrations/icons/eat.svg",
+          "alt": "ภาพชามข้าวกับช้อน"
+        }
+      },
+      {
+        "id": "ค",
+        "text": "ดื่ม",
+        "media": {
+          "src": "/illustrations/icons/drink.svg",
+          "alt": "ภาพแก้วน้ำกับหลอด"
+        }
+      },
+      {
+        "id": "ง",
+        "text": "ทุกวัน",
+        "media": {
+          "src": "/illustrations/icons/everyday.svg",
+          "alt": "ภาพปฏิทิน"
+        }
+      }
+    ],
+    "answer": "ก"
+  }
+]

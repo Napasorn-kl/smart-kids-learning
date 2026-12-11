@@ -1,0 +1,78 @@
+[
+  {
+    "id": "th-r10-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch10",
+    "type": "short_answer",
+    "prompt": "“ไก่แจ้เป็นเด็กหัวแข็ง” หมายความว่าอย่างไร",
+    "explanation": "หัวแข็ง = ดื้อรั้น ไม่ยอมทำตามคำแนะนำ",
+    "hint": "หัวแข็ง ไม่ได้หมายถึงศีรษะแข็ง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 4,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ไก่แจ้เป็นเด็กดื้อ ไม่ค่อยยอมเชื่อฟังใคร",
+    "keyConcepts": ["ดื้อ", "ไม่ยอมเชื่อฟัง"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "th-r10-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "thai",
+    "chapterId": "thai.reading",
+    "topicId": "thai.reading.ch10",
+    "type": "short_answer",
+    "prompt": "เปรียบเทียบสภาพแวดล้อมในเมืองกับต่างจังหวัด และบอกว่าส่งผลต่อชีวิตประจำวันของเด็กอย่างไร",
+    "explanation": "ไม่มีคำตอบเดียว ต้องเปรียบเทียบและบอกผลได้",
+    "hint": "นึกถึงบ้าน การเดินทาง การเล่น",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-TH-WB",
+      "page": 5,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-TH-07",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ในเมือง: บ้านเรือนหนาแน่น รถติด มีห้างและที่เรียนพิเศษ เด็กใช้เวลาเดินทางนาน · ต่างจังหวัด: มีธรรมชาติ ทุ่งนา ที่กว้าง อากาศดี เด็กได้เล่นกลางแจ้งและช่วยงานบ้าน",
+    "keyConcepts": ["เปรียบเทียบได้อย่างน้อย 2 ด้าน", "บอกผลต่อชีวิตเด็ก"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

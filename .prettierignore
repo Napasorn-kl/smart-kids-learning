@@ -1,0 +1,12 @@
+dist
+node_modules
+coverage
+playwright-report
+test-results
+src/generated
+package-lock.json
+*.md
+dist-playground
+dist-pages
+dist-review
+docs/review

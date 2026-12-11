@@ -1,0 +1,321 @@
+[
+  {
+    "id": "sci-airprop-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นสมบัติของอากาศ",
+    "explanation": "อากาศไม่มีสี ไม่มีกลิ่น ไม่มีรส แต่ต้องการที่อยู่ มีน้ำหนัก และไม่มีรูปร่างคงที่ (เปลี่ยนรูปร่างตามภาชนะ)",
+    "hint": "เรามองไม่เห็นอากาศ และดมไม่ได้กลิ่นของอากาศ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 8,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ไม่ต้องการที่อยู่"
+      },
+      {
+        "id": "ข",
+        "text": "ไม่มีสี ไม่มีกลิ่น"
+      },
+      {
+        "id": "ค",
+        "text": "มีรูปร่างคงที่"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่มีน้ำหนัก"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-airprop-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่สมบัติของอากาศ",
+    "explanation": "อากาศเป็นแก๊ส จึงไม่มีรูปร่างแน่นอน อากาศจะมีรูปร่างตามภาชนะที่บรรจุ เช่น ลูกโป่งกลมหรือยาว อากาศข้างในก็เป็นรูปนั้น",
+    "hint": "ลองนึกถึงอากาศในลูกโป่งรูปทรงต่าง ๆ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 10,
+      "item": "ข้อ 26"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "มีน้ำหนัก"
+      },
+      {
+        "id": "ข",
+        "text": "สัมผัสได้"
+      },
+      {
+        "id": "ค",
+        "text": "ต้องการที่อยู่"
+      },
+      {
+        "id": "ง",
+        "text": "มีรูปร่างแน่นอน"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-airprop-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "mcq",
+    "prompt": "น้องฟ้านำลูกโป่งที่ยังไม่ได้เป่า กับลูกโป่งที่เป่าจนพอง มาชั่งน้ำหนักเปรียบเทียบกัน การทดลองนี้สรุปได้อย่างไร",
+    "explanation": "ลูกโป่งที่มีอากาศอยู่ข้างในหนักกว่าลูกโป่งเปล่า แสดงว่าอากาศมีน้ำหนัก (มีมวล)",
+    "hint": "การทดลองนี้ใช้ “ตาชั่ง” วัดอะไร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 10,
+      "item": "ข้อ 30"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อากาศมีน้ำหนัก"
+      },
+      {
+        "id": "ข",
+        "text": "อากาศมีปริมาตร"
+      },
+      {
+        "id": "ค",
+        "text": "อากาศไม่มีรูปร่าง"
+      },
+      {
+        "id": "ง",
+        "text": "อากาศต้องการที่อยู่"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "sci-airprop-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "mcq",
+    "prompt": "บริเวณใดไม่มีอากาศ",
+    "explanation": "อากาศอยู่รอบตัวเรา มีแทรกอยู่ในดิน ในน้ำ และในร่างกายสิ่งมีชีวิต แต่ในอวกาศไกลออกไปนอกโลกแทบไม่มีอากาศ นักบินอวกาศจึงต้องใส่ชุดที่มีออกซิเจน",
+    "hint": "นักบินอวกาศต้องพกถังออกซิเจนไปที่ไหน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 10,
+      "item": "ข้อ 31"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ในดิน"
+      },
+      {
+        "id": "ข",
+        "text": "ในน้ำทะเล"
+      },
+      {
+        "id": "ค",
+        "text": "ในร่างกายสิ่งมีชีวิต"
+      },
+      {
+        "id": "ง",
+        "text": "ในอวกาศนอกโลก"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-airprop-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "multi_select",
+    "prompt": "ข้อใดเป็นสมบัติของอากาศ (เลือกได้หลายข้อ)",
+    "explanation": "สมบัติของอากาศ: ไม่มีสี ไม่มีกลิ่น ไม่มีรส · ต้องการที่อยู่และสัมผัสได้ · มีน้ำหนัก · มีแรงดันทุกทิศทาง · ขยายตัวเมื่อร้อน หดตัวเมื่อเย็น · ไหลได้ แต่อากาศไม่มีรูปร่างแน่นอนและไม่มีสี",
+    "hint": "มี 4 ข้อที่ถูก ข้อที่ผิดคือข้อที่ขัดกับ “ไม่มีสี” และ “ไหลได้”",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 2,
+      "item": "สมบัติของอากาศ"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "o1",
+        "text": "ต้องการที่อยู่และสัมผัสได้"
+      },
+      {
+        "id": "o2",
+        "text": "มีน้ำหนัก"
+      },
+      {
+        "id": "o3",
+        "text": "มีแรงดันทุกทิศทาง"
+      },
+      {
+        "id": "o4",
+        "text": "ขยายตัวเมื่อได้รับความร้อน"
+      },
+      {
+        "id": "o5",
+        "text": "มีรูปร่างแน่นอน"
+      },
+      {
+        "id": "o6",
+        "text": "มีสีฟ้าอ่อน"
+      }
+    ],
+    "answer": ["o1", "o2", "o3", "o4"]
+  },
+  {
+    "id": "sci-airprop-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "true_false",
+    "prompt": "อากาศขยายตัวเมื่อได้รับความร้อน และหดตัวเมื่อได้รับความเย็น",
+    "explanation": "ถูก อากาศขยายตัวเมื่อร้อนและหดตัวเมื่อเย็น เช่น ลูกโป่งที่ตากแดดจะพองขึ้น",
+    "hint": "นึกถึงลูกโป่งที่ทิ้งไว้กลางแดด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 2,
+      "item": "สมบัติของอากาศ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "answer": true
+  },
+  {
+    "id": "sci-airprop-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "true_false",
+    "prompt": "อากาศดันออกไปได้ทางเดียว คือดันลงพื้นเท่านั้น",
+    "explanation": "ผิด อากาศมีแรงดันทุกทิศทาง ทั้งด้านบน ด้านล่าง และด้านข้าง ลูกโป่งจึงพองกลมออกทุกด้าน",
+    "hint": "ลูกโป่งพองออกไปทางไหนบ้าง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 2,
+      "item": "สมบัติของอากาศ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "answer": false
+  },
+  {
+    "id": "sci-airprop-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "short_answer",
+    "prompt": "เพราะเหตุใดลูกโป่งจึงพองได้เมื่อเราเป่าลมเข้าไป",
+    "explanation": "อากาศที่เป่าเข้าไปต้องการที่อยู่ จึงดันลูกโป่งให้ขยายออกทุกทิศทาง",
+    "hint": "อากาศข้างในลูกโป่งต้องการพื้นที่ และดันไปทางไหนบ้าง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 4,
+      "item": "ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "เพราะอากาศต้องการที่อยู่และมีแรงดันทุกทิศทาง เมื่อเป่าอากาศเข้าไป อากาศจึงดันผิวลูกโป่งให้ขยายพองออก",
+    "keyConcepts": ["อากาศต้องการที่อยู่", "อากาศมีแรงดันทุกทิศทาง"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "sci-airprop-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.air",
+    "topicId": "science.air.properties",
+    "type": "short_answer",
+    "prompt": "สำนวน “ยิ่งสูงยิ่งหนาว” บอกเราว่า เมื่อขึ้นไปที่สูง อากาศจะเป็นอย่างไร",
+    "explanation": "บนภูเขาสูง อากาศเบาบางและเย็นกว่าที่ราบ",
+    "hint": "ลองนึกถึงตอนขึ้นไปบนยอดดอย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 4,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ยิ่งขึ้นที่สูง อากาศยิ่งเบาบาง ความกดอากาศลดลง และอุณหภูมิต่ำลง อากาศจึงเย็นลง",
+    "keyConcepts": ["อุณหภูมิลดลง / อากาศเย็นลง", "อากาศเบาบาง ความกดอากาศลดลง"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

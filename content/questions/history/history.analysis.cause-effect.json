@@ -1,0 +1,271 @@
+[
+  {
+    "id": "hist-ce-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.analysis",
+    "topicId": "history.analysis.cause-effect",
+    "type": "mcq",
+    "prompt": "ถ้าบริเวณหนึ่งไม่มีน้ำ ไม่มีอาหาร และเดินทางลำบาก เหมาะที่จะสร้างอาณาจักรหรือไม่",
+    "explanation": "ผู้คนต้องมีน้ำและอาหารจึงจะอยู่ได้ บริเวณที่ขาดทั้งสองอย่างจึงไม่เหมาะสร้างอาณาจักร",
+    "hint": "คนขาดอะไรไม่ได้",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เหมาะ เพราะไม่มีศัตรูมารบกวน"
+      },
+      {
+        "id": "ข",
+        "text": "ไม่เหมาะ เพราะผู้คนจะขาดแคลนน้ำและอาหาร"
+      },
+      {
+        "id": "ค",
+        "text": "เหมาะ เพราะสร้างเมืองได้ง่าย"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่เหมาะ เพราะอากาศหนาวเกินไป"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hist-ce-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.analysis",
+    "topicId": "history.analysis.cause-effect",
+    "type": "mcq",
+    "prompt": "การมีเส้นทางคมนาคมที่สะดวก ช่วยให้อาณาจักรพัฒนาอย่างไร",
+    "explanation": "เมื่อเดินทางสะดวก การค้าขายก็ง่าย อาณาจักรจึงร่ำรวยและเจริญ",
+    "hint": "คมนาคม = การเดินทาง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทำให้ข้าศึกเดินทัพเข้ามาได้ง่ายและรวดเร็ว"
+      },
+      {
+        "id": "ข",
+        "text": "เดินทางและขนส่งสินค้าสะดวก อาณาจักรจึงเจริญรุ่งเรือง"
+      },
+      {
+        "id": "ค",
+        "text": "ทำให้ผู้คนย้ายออกไปอยู่เมืองอื่นจนหมด"
+      },
+      {
+        "id": "ง",
+        "text": "ทำให้ไม่ต้องปลูกพืชหรือเลี้ยงสัตว์อีก"
+      }
+    ],
+    "answer": "ข",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "hist-ce-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.analysis",
+    "topicId": "history.analysis.cause-effect",
+    "type": "mcq",
+    "prompt": "เพราะเหตุใดพื้นที่ที่ดินอุดมสมบูรณ์จึงเหมาะแก่การตั้งถิ่นฐาน",
+    "explanation": "ดินดีปลูกพืชได้ผลดี ผู้คนจึงมีอาหารกินอย่างเพียงพอ",
+    "hint": "ดินดี ปลูกอะไรได้",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เพราะผลิตอาหารได้ดี ผู้คนมีอาหารเพียงพอ"
+      },
+      {
+        "id": "ข",
+        "text": "เพราะสร้างบ้านได้สูงกว่าที่อื่นมาก"
+      },
+      {
+        "id": "ค",
+        "text": "เพราะไม่มีฝนตกเลยตลอดทั้งปี"
+      },
+      {
+        "id": "ง",
+        "text": "เพราะไม่ต้องใช้น้ำในการเพาะปลูก"
+      }
+    ],
+    "answer": "ก",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "hist-ce-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.analysis",
+    "topicId": "history.analysis.cause-effect",
+    "type": "short_answer",
+    "prompt": "ความปลอดภัยมีความสำคัญต่อการสร้างอาณาจักรหรือไม่ เพราะเหตุใด",
+    "explanation": "ความปลอดภัยทำให้ผู้คนมั่นใจอยู่อาศัยและทำงาน",
+    "hint": "ถ้าบ้านเมืองไม่ปลอดภัย คนจะอยากอยู่ไหม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "สำคัญ เพราะเมื่อบ้านเมืองปลอดภัย ผู้คนจะอยู่ดีกินดี ทำมาหากินได้โดยไม่ต้องกลัวข้าศึก",
+    "keyConcepts": ["สำคัญ", "ผู้คนอยู่ดีกินดี / ไม่ต้องกลัวภัย"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "hist-ce-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.analysis",
+    "topicId": "history.analysis.cause-effect",
+    "type": "short_answer",
+    "prompt": "ถ้าอาณาจักรมีทรัพยากรธรรมชาติมาก จะเกิดประโยชน์ต่อผู้คนอย่างไร",
+    "explanation": "ทรัพยากรมาก ผู้คนก็มีของใช้และสินค้าค้าขาย",
+    "hint": "ทรัพยากร เช่น ไม้ ดิน น้ำ ใช้ทำอะไรได้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 2,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "นำทรัพยากรมาใช้ได้หลายด้าน เช่น เป็นอาหาร สร้างบ้าน และนำไปค้าขาย",
+    "keyConcepts": ["ใช้ได้หลายด้าน", "อาหาร / สร้างบ้าน / ค้าขาย"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "hist-ce-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.analysis",
+    "topicId": "history.analysis.cause-effect",
+    "type": "mcq",
+    "prompt": "การก่อตั้งอาณาจักรสุโขทัยมีความสำคัญอย่างไร",
+    "explanation": "สุโขทัยทำให้คนไทยมีอิสระ ปกครองตนเอง ไม่ต้องอยู่ใต้อำนาจขอม",
+    "hint": "ก่อนหน้านั้นคนไทยอยู่ใต้อำนาจใคร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 10,
+      "item": "MCQ ข้อ 23"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทำให้ไทยมีอาณาจักรเป็นของตนเอง"
+      },
+      {
+        "id": "ข",
+        "text": "ทำให้สุโขทัยตกเป็นเมืองขึ้นของพม่า"
+      },
+      {
+        "id": "ค",
+        "text": "ทำให้ประชาชนต้องอพยพ"
+      },
+      {
+        "id": "ง",
+        "text": "ทำให้เกิดสงครามกับอาณาจักรอื่น"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hist-ce-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "history",
+    "chapterId": "history.analysis",
+    "topicId": "history.analysis.cause-effect",
+    "type": "short_answer",
+    "prompt": "เพราะเหตุใดผู้นำสุโขทัยจึงต้องต่อสู้เพื่อแยกตัวออกจากอำนาจขอม",
+    "explanation": "ก่อนสถาปนา สุโขทัยอยู่ใต้การปกครองและอิทธิพลของขอม",
+    "hint": "เอกราช = เป็นอิสระ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-HI-KEY",
+      "page": 4,
+      "item": "ข้อ 13, 18"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "เพราะต้องการให้สุโขทัยมีเอกราช ปกครองตนเองได้ และบ้านเมืองสงบสุข",
+    "keyConcepts": ["ต้องการเอกราช", "ปกครองตนเอง"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

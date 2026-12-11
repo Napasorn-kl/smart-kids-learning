@@ -1,0 +1,67 @@
+{
+  "id": "english",
+  "curriculumId": "p3-2569-t2-midterm",
+  "title": "ภาษาอังกฤษ",
+  "shortTitle": "อังกฤษ",
+  "lang": "en",
+  "icon": "languages",
+  "scope": [
+    "Vocabulary Unit 5–6",
+    "Subject & Object Pronouns",
+    "Possessive Adjectives",
+    "Articles (a, an, the) และ No Articles",
+    "Unseen Passage"
+  ],
+  "chapters": [
+    {
+      "id": "english.vocab",
+      "title": "Vocabulary",
+      "topics": [
+        {
+          "id": "english.vocab.unit05-06",
+          "title": "Vocabulary Unit 5–6"
+        }
+      ]
+    },
+    {
+      "id": "english.grammar",
+      "title": "Grammar",
+      "topics": [
+        {
+          "id": "english.grammar.subject-pronouns",
+          "title": "Subject Pronouns"
+        },
+        {
+          "id": "english.grammar.object-pronouns",
+          "title": "Object Pronouns"
+        },
+        {
+          "id": "english.grammar.possessive-adj",
+          "title": "Possessive Adjectives"
+        },
+        {
+          "id": "english.grammar.articles",
+          "title": "Articles: a, an, the"
+        },
+        {
+          "id": "english.grammar.no-article",
+          "title": "No Articles"
+        }
+      ]
+    },
+    {
+      "id": "english.reading",
+      "title": "Reading",
+      "topics": [
+        {
+          "id": "english.reading.unseen",
+          "title": "Unseen Passage"
+        },
+        {
+          "id": "english.reading.comprehension",
+          "title": "Reading Comprehension"
+        }
+      ]
+    }
+  ]
+}

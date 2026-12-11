@@ -1,0 +1,568 @@
+[
+  {
+    "id": "sci-windbh-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "classification",
+    "prompt": "จัดกลุ่ม: สิ่งใด “ใช้ประโยชน์จากลม” และสิ่งใด “ไม่ได้ใช้ประโยชน์จากลม”",
+    "explanation": "เรือใบ การตากผ้า กังหันลม และกังหันกระดาษ ใช้แรงลมทำงาน ส่วนควันจากโรงงานและรถยนต์ไม่ได้ใช้ลม",
+    "hint": "ถ้าไม่มีลม สิ่งนั้นยังทำงานได้ไหม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 14,
+      "item": "จัดกลุ่มภาพ 1–12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "use",
+        "label": "ใช้ประโยชน์จากลม"
+      },
+      {
+        "id": "nouse",
+        "label": "ไม่ได้ใช้ประโยชน์จากลม"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "เรือใบแล่นในทะเล",
+        "media": {
+          "src": "/illustrations/icons/sailboat.svg",
+          "alt": "ภาพเรือใบ"
+        }
+      },
+      {
+        "id": "i2",
+        "text": "ตากผ้าให้แห้ง",
+        "media": {
+          "src": "/illustrations/icons/clothesline.svg",
+          "alt": "ภาพราวตากผ้า"
+        }
+      },
+      {
+        "id": "i3",
+        "text": "กังหันลมผลิตไฟฟ้า",
+        "media": {
+          "src": "/illustrations/icons/wind-turbine.svg",
+          "alt": "ภาพกังหันลมผลิตไฟฟ้า"
+        }
+      },
+      {
+        "id": "i4",
+        "text": "กังหันลมวิดน้ำ",
+        "media": {
+          "src": "/illustrations/icons/windmill-pump.svg",
+          "alt": "ภาพกังหันลมวิดน้ำ"
+        }
+      },
+      {
+        "id": "i5",
+        "text": "เด็กเล่นกังหันกระดาษ",
+        "media": {
+          "src": "/illustrations/icons/pinwheel.svg",
+          "alt": "ภาพกังหันกระดาษ"
+        }
+      },
+      {
+        "id": "i6",
+        "text": "ควันลอยออกจากปล่องโรงงาน",
+        "media": {
+          "src": "/illustrations/icons/factory-smoke.svg",
+          "alt": "ภาพโรงงานมีควันออกจากปล่อง"
+        }
+      },
+      {
+        "id": "i7",
+        "text": "รถยนต์แล่นบนถนน",
+        "media": {
+          "src": "/illustrations/icons/car.svg",
+          "alt": "ภาพรถยนต์"
+        }
+      }
+    ],
+    "answer": {
+      "i1": "use",
+      "i2": "use",
+      "i3": "use",
+      "i4": "use",
+      "i5": "use",
+      "i6": "nouse",
+      "i7": "nouse"
+    }
+  },
+  {
+    "id": "sci-windbh-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นการใช้ประโยชน์จากลม",
+    "explanation": "กังหันลมใช้แรงลมหมุนใบพัดเพื่อผลิตกระแสไฟฟ้า",
+    "hint": "สิ่งใดหมุนได้เพราะลม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 15,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-10 R-QA-01",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "การทอดปลาด้วยน้ำมัน"
+      },
+      {
+        "id": "ข",
+        "text": "การอบขนมในเตาอบ"
+      },
+      {
+        "id": "ค",
+        "text": "การผลิตไฟฟ้าจากกังหันลม"
+      },
+      {
+        "id": "ง",
+        "text": "การเก็บน้ำฝนไว้ในโอ่ง"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-windbh-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "การเล่นว่าวใช้ประโยชน์จากอะไร",
+    "explanation": "ว่าวลอยได้เพราะแรงลมดันว่าวขึ้น และต้องหันว่าวตามทิศทางลม",
+    "hint": "ถ้าวันไหนไม่มีลม ว่าวจะเป็นอย่างไร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 15,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สีของว่าว"
+      },
+      {
+        "id": "ข",
+        "text": "ความเร็วในการวิ่งของเด็ก"
+      },
+      {
+        "id": "ค",
+        "text": "แรงลมและทิศทางของลม"
+      },
+      {
+        "id": "ง",
+        "text": "ขนาดเชือกว่าว"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-windbh-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "ลมแรงจัดอาจทำให้เกิดสิ่งใด",
+    "explanation": "ลมแรงจัดมีแรงมากพอจะพัดหลังคาบ้านให้ปลิว และทำให้ต้นไม้หักโค่น",
+    "hint": "คิดถึงแรงของลมที่ปะทะบ้าน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 15,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ฝนตก"
+      },
+      {
+        "id": "ข",
+        "text": "น้ำท่วม"
+      },
+      {
+        "id": "ค",
+        "text": "หลังคาบ้านปลิว"
+      },
+      {
+        "id": "ง",
+        "text": "พระอาทิตย์ขึ้น"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-windbh-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "เมื่อเกิดลมแรง เราควรปฏิบัติอย่างไร",
+    "explanation": "เมื่อลมแรงควรอยู่ในอาคารที่มั่นคง ไม่อยู่ใต้ต้นไม้ใหญ่ ป้าย หรือสิ่งที่อาจหักล้มลงมา",
+    "hint": "เลือกทางที่ปลอดภัยที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 15,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ออกไปยืนดูลมอยู่กลางที่โล่งกว้าง"
+      },
+      {
+        "id": "ข",
+        "text": "ไปเล่นว่าวใกล้เสาไฟฟ้าเพราะลมแรงดี"
+      },
+      {
+        "id": "ค",
+        "text": "หลบในอาคารที่แข็งแรง ไม่อยู่ใต้ต้นไม้หรือป้ายโฆษณา"
+      },
+      {
+        "id": "ง",
+        "text": "หลบอยู่ใต้ต้นไม้ใหญ่หรือใต้ป้ายโฆษณา"
+      }
+    ],
+    "answer": "ค",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "sci-windbh-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่ประโยชน์ของลม",
+    "explanation": "พายุรุนแรงเป็นโทษของลม เพราะทำให้บ้านเรือนและต้นไม้เสียหาย ส่วนข้ออื่นเป็นประโยชน์",
+    "hint": "คำถามถามหาสิ่งที่ “ไม่ใช่ประโยชน์”",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 15,
+      "item": "ข้อ 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ช่วยให้เรือใบแล่น"
+      },
+      {
+        "id": "ข",
+        "text": "ช่วยระบายอากาศ"
+      },
+      {
+        "id": "ค",
+        "text": "ทำให้เกิดพายุรุนแรง"
+      },
+      {
+        "id": "ง",
+        "text": "ช่วยให้ผ้าแห้งเร็ว"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "sci-windbh-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "ข้อใดไม่ใช่วิธีป้องกันอันตรายจากลมแรง",
+    "explanation": "การขับรถเร็วขณะลมแรงอันตรายมาก เพราะรถอาจเสียหลักหรือถูกสิ่งของปลิวมาชน",
+    "hint": "หาข้อที่ทำให้เสี่ยงอันตรายมากขึ้น",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 15,
+      "item": "ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ตรวจสอบบ้านเรือนให้มั่นคง"
+      },
+      {
+        "id": "ข",
+        "text": "หลีกเลี่ยงการอยู่ใต้ต้นไม้ใหญ่"
+      },
+      {
+        "id": "ค",
+        "text": "ปิดหน้าต่างและประตูให้แน่น"
+      },
+      {
+        "id": "ง",
+        "text": "ขับรถด้วยความเร็วสูงเพื่อรีบกลับบ้าน"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-windbh-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "พายุในข้อใดมีความเร็วลมต่ำที่สุด",
+    "explanation": "พายุหมุนเขตร้อนแบ่งตามความแรง: ดีเปรสชัน (อ่อนที่สุด) → โซนร้อน → ไต้ฝุ่น (แรงที่สุด) ส่วนทอร์นาโดเป็นพายุงวงช้างที่แรงมาก",
+    "hint": "พายุชนิดนี้มักทำให้ฝนตกหนัก แต่ลมไม่แรงเท่าชนิดอื่น",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 15,
+      "item": "ข้อ 14"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "พายุไต้ฝุ่น"
+      },
+      {
+        "id": "ข",
+        "text": "พายุโซนร้อน"
+      },
+      {
+        "id": "ค",
+        "text": "พายุทอร์นาโด"
+      },
+      {
+        "id": "ง",
+        "text": "พายุดีเปรสชัน"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "sci-windbh-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "ข้อใดเป็นโทษจากลม",
+    "explanation": "พายุฝนฟ้าคะนองที่มีลมแรงทำให้บ้านเรือนเสียหาย ส่วนการกระจายเกสรและการแล่นเรือใบเป็นประโยชน์ของลม",
+    "hint": "หาข้อที่ทำให้เกิดความเสียหาย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 16,
+      "item": "ข้อ 16"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ทำให้เกสรดอกไม้กระจายในอากาศ"
+      },
+      {
+        "id": "ข",
+        "text": "ทำให้เกิดพายุฝนฟ้าคะนอง"
+      },
+      {
+        "id": "ค",
+        "text": "ทำให้อากาศร้อนอบอ้าว"
+      },
+      {
+        "id": "ง",
+        "text": "ทำให้เรือใบเคลื่อนที่"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-windbh-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "mcq",
+    "prompt": "ใครใช้ประโยชน์จากลมมากที่สุด",
+    "explanation": "ชาวประมงอาศัยลมบกพาเรือออกทะเลตอนกลางคืน และลมทะเลพาเรือกลับฝั่งตอนกลางวัน จึงใช้ประโยชน์จากลมมากที่สุด",
+    "hint": "อาชีพใดต้องดูทิศทางลมทุกวัน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 16,
+      "item": "ข้อ 17"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-SC-09",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ป้าบุญเป็นพนักงานโรงงานทอผ้า"
+      },
+      {
+        "id": "ข",
+        "text": "ลุงเดชเป็นชาวประมงที่ออกเรือในทะเล"
+      },
+      {
+        "id": "ค",
+        "text": "น้าแพรเลี้ยงสัตว์ในฟาร์ม"
+      },
+      {
+        "id": "ง",
+        "text": "ลุงทองเป็นนักดับเพลิง"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "sci-windbh-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "short_answer",
+    "prompt": "เพราะเหตุใดกังหันลมจึงหมุนได้",
+    "explanation": "ลมมีแรง เมื่อพัดชนใบพัดจึงดันให้ใบพัดหมุน",
+    "hint": "ถ้าไม่มีลม กังหันจะหมุนไหม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 13,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "เพราะลมพัดมาปะทะใบพัดของกังหัน แรงลมผลักใบพัดให้หมุน",
+    "keyConcepts": ["ลมปะทะใบพัด", "แรงลมผลักให้หมุน"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "sci-windbh-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "short_answer",
+    "prompt": "ถ้าวันหนึ่งไม่มีลมเลย จะเกิดผลอย่างไร บอกมาอย่างน้อย 3 ข้อ",
+    "explanation": "ลมช่วยเราหลายเรื่อง ถ้าไม่มีลม สิ่งที่ใช้แรงลมจะทำงานไม่ได้",
+    "hint": "นึกถึงประโยชน์ของลมแล้วกลับด้าน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 13,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "1) อากาศร้อนอบอ้าว ไม่ถ่ายเท 2) กังหันลมผลิตไฟฟ้าไม่ได้ เรือใบแล่นไม่ได้ 3) พืชที่อาศัยลมกระจายเกสรและเมล็ดขยายพันธุ์ได้ยาก 4) ผ้าที่ตากแห้งช้า",
+    "keyConcepts": [
+      "อากาศร้อนอบอ้าว ไม่ถ่ายเท",
+      "ผลิตไฟฟ้าจากกังหันลม/แล่นเรือใบไม่ได้",
+      "พืชกระจายเกสร/เมล็ดยากขึ้น"
+    ],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  },
+  {
+    "id": "sci-windbh-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "science",
+    "chapterId": "science.wind",
+    "topicId": "science.wind.benefits-harms",
+    "type": "short_answer",
+    "prompt": "บอกประโยชน์ของลมมา 3 ข้อ",
+    "explanation": "ลมช่วยทั้งคน พืช และการผลิตพลังงาน",
+    "hint": "นึกถึงกังหันลม เรือใบ และราวตากผ้า",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SC-KEY",
+      "page": 13,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "ใช้ผลิตไฟฟ้าจากกังหันลม · ช่วยให้อากาศเย็นสบาย · ใช้แล่นเรือใบ · ช่วยให้ผ้าแห้งเร็ว · ช่วยผสมเกสรและกระจายเมล็ดพืช",
+    "keyConcepts": ["ผลิตไฟฟ้า", "แล่นเรือใบ / ตากผ้า", "กระจายเกสรและเมล็ดพืช / ทำให้อากาศเย็นสบาย"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

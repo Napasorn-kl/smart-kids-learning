@@ -1,0 +1,556 @@
+[
+  {
+    "id": "hlth-fg-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "classification",
+    "prompt": "จัดอาหารแต่ละอย่างให้อยู่ในหมู่อาหารที่ถูกต้อง",
+    "explanation": "หมู่ 1 โปรตีน (เนื้อสัตว์ นม ไข่ ถั่ว เต้าหู้) · หมู่ 2 ข้าว แป้ง · หมู่ 3 ผัก · หมู่ 4 ผลไม้ · หมู่ 5 ไขมันและน้ำมัน",
+    "hint": "เต้าหู้ทำจากถั่วเหลือง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 1,
+      "item": "กิจกรรมที่ 1 ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "g1",
+        "label": "หมู่ที่ 1 เนื้อสัตว์ นม ไข่ ถั่ว"
+      },
+      {
+        "id": "g2",
+        "label": "หมู่ที่ 2 ข้าว แป้ง เผือก มัน"
+      },
+      {
+        "id": "g3",
+        "label": "หมู่ที่ 3 ผัก"
+      },
+      {
+        "id": "g4",
+        "label": "หมู่ที่ 4 ผลไม้"
+      },
+      {
+        "id": "g5",
+        "label": "หมู่ที่ 5 ไขมันจากพืชและสัตว์"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "เนื้อไก่",
+        "media": {
+          "src": "/illustrations/icons/chicken.svg",
+          "alt": "ภาพน่องไก่"
+        }
+      },
+      {
+        "id": "i2",
+        "text": "เต้าหู้",
+        "media": {
+          "src": "/illustrations/icons/tofu.svg",
+          "alt": "ภาพเต้าหู้"
+        }
+      },
+      {
+        "id": "i3",
+        "text": "ข้าวเหนียว",
+        "media": {
+          "src": "/illustrations/icons/sticky-rice.svg",
+          "alt": "ภาพกระติบข้าวเหนียว"
+        }
+      },
+      {
+        "id": "i4",
+        "text": "ขนมปัง",
+        "media": {
+          "src": "/illustrations/icons/bread.svg",
+          "alt": "ภาพขนมปังแผ่น"
+        }
+      },
+      {
+        "id": "i5",
+        "text": "ผักบุ้ง",
+        "media": {
+          "src": "/illustrations/icons/morning-glory.svg",
+          "alt": "ภาพผักใบเขียว"
+        }
+      },
+      {
+        "id": "i6",
+        "text": "แตงกวา",
+        "media": {
+          "src": "/illustrations/icons/cucumber.svg",
+          "alt": "ภาพแตงกวา"
+        }
+      },
+      {
+        "id": "i7",
+        "text": "มะม่วง",
+        "media": {
+          "src": "/illustrations/icons/mango.svg",
+          "alt": "ภาพมะม่วง"
+        }
+      },
+      {
+        "id": "i8",
+        "text": "ส้ม",
+        "media": {
+          "src": "/illustrations/icons/orange.svg",
+          "alt": "ภาพส้ม"
+        }
+      },
+      {
+        "id": "i9",
+        "text": "น้ำมันงา",
+        "media": {
+          "src": "/illustrations/icons/sesame-oil.svg",
+          "alt": "ภาพขวดน้ำมันงา"
+        }
+      },
+      {
+        "id": "i10",
+        "text": "น้ำมันพืช",
+        "media": {
+          "src": "/illustrations/icons/veg-oil.svg",
+          "alt": "ภาพขวดน้ำมันพืช"
+        }
+      }
+    ],
+    "answer": {
+      "i1": "g1",
+      "i2": "g1",
+      "i3": "g2",
+      "i4": "g2",
+      "i5": "g3",
+      "i6": "g3",
+      "i7": "g4",
+      "i8": "g4",
+      "i9": "g5",
+      "i10": "g5"
+    }
+  },
+  {
+    "id": "hlth-fg-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "classification",
+    "prompt": "จัดอาหารต่อไปนี้ลงหมู่อาหาร (ชุดที่ 2)",
+    "explanation": "นมจัดอยู่หมู่ 1 · เผือกเป็นหมู่ 2 · มะเขือเทศจัดเป็นผัก (หมู่ 3) · น้ำมันปลาเป็นไขมัน (หมู่ 5)",
+    "hint": "มะเขือเทศใช้ทำอาหารคาวเหมือนผัก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 1,
+      "item": "กิจกรรมที่ 1 ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "g1",
+        "label": "หมู่ที่ 1 เนื้อสัตว์ นม ไข่ ถั่ว"
+      },
+      {
+        "id": "g2",
+        "label": "หมู่ที่ 2 ข้าว แป้ง เผือก มัน"
+      },
+      {
+        "id": "g3",
+        "label": "หมู่ที่ 3 ผัก"
+      },
+      {
+        "id": "g4",
+        "label": "หมู่ที่ 4 ผลไม้"
+      },
+      {
+        "id": "g5",
+        "label": "หมู่ที่ 5 ไขมันจากพืชและสัตว์"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "เนื้อวัว",
+        "media": {
+          "src": "/illustrations/icons/beef.svg",
+          "alt": "ภาพเนื้อวัว"
+        }
+      },
+      {
+        "id": "i2",
+        "text": "นม",
+        "media": {
+          "src": "/illustrations/icons/milk.svg",
+          "alt": "ภาพกล่องนม"
+        }
+      },
+      {
+        "id": "i3",
+        "text": "เผือก",
+        "media": {
+          "src": "/illustrations/icons/taro.svg",
+          "alt": "ภาพหัวเผือก"
+        }
+      },
+      {
+        "id": "i4",
+        "text": "ข้าวเจ้า",
+        "media": {
+          "src": "/illustrations/icons/rice.svg",
+          "alt": "ภาพชามข้าวสวย"
+        }
+      },
+      {
+        "id": "i5",
+        "text": "คะน้า",
+        "media": {
+          "src": "/illustrations/icons/kale.svg",
+          "alt": "ภาพผักคะน้า"
+        }
+      },
+      {
+        "id": "i6",
+        "text": "มะเขือเทศ",
+        "media": {
+          "src": "/illustrations/icons/tomato.svg",
+          "alt": "ภาพมะเขือเทศ"
+        }
+      },
+      {
+        "id": "i7",
+        "text": "แตงโม",
+        "media": {
+          "src": "/illustrations/icons/watermelon.svg",
+          "alt": "ภาพแตงโม"
+        }
+      },
+      {
+        "id": "i8",
+        "text": "กล้วย",
+        "media": {
+          "src": "/illustrations/icons/banana.svg",
+          "alt": "ภาพกล้วย"
+        }
+      },
+      {
+        "id": "i9",
+        "text": "น้ำมันปลา",
+        "media": {
+          "src": "/illustrations/icons/fish-oil.svg",
+          "alt": "ภาพขวดน้ำมันปลา"
+        }
+      }
+    ],
+    "answer": {
+      "i1": "g1",
+      "i2": "g1",
+      "i3": "g2",
+      "i4": "g2",
+      "i5": "g3",
+      "i6": "g3",
+      "i7": "g4",
+      "i8": "g4",
+      "i9": "g5"
+    }
+  },
+  {
+    "id": "hlth-fg-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "mcq",
+    "prompt": "สำรับอาหาร: ปลา นม ข้าว ผัก ส้ม และใช้น้ำมันปรุงอาหาร มีอาหารครบกี่หมู่",
+    "explanation": "ปลาและนม = หมู่ 1 · ข้าว = หมู่ 2 · ผัก = หมู่ 3 · ส้ม = หมู่ 4 · น้ำมัน = หมู่ 5 จึงครบ 5 หมู่",
+    "hint": "นับทีละหมู่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 2,
+      "item": "ข้อ 1.1"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "2 หมู่"
+      },
+      {
+        "id": "ข",
+        "text": "3 หมู่"
+      },
+      {
+        "id": "ค",
+        "text": "4 หมู่"
+      },
+      {
+        "id": "ง",
+        "text": "ครบ 5 หมู่"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "hlth-fg-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "mcq",
+    "prompt": "สำรับอาหาร: ข้าว ไก่ทอด และปลาทอด ขาดอาหารหมู่ใด",
+    "explanation": "มีข้าว (หมู่ 2) ไก่และปลา (หมู่ 1) น้ำมันที่ใช้ทอด (หมู่ 5) แต่ไม่มีผักและผลไม้",
+    "hint": "มองหาผักและผลไม้ในสำรับ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 2,
+      "item": "ข้อ 1.2"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "หมู่ 1 และหมู่ 2 (เนื้อสัตว์และข้าว)"
+      },
+      {
+        "id": "ข",
+        "text": "หมู่ 3 และหมู่ 4 (ผักและผลไม้)"
+      },
+      {
+        "id": "ค",
+        "text": "หมู่ 5 (ไขมันจากน้ำมัน)"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่ขาดเลย ครบทั้ง 5 หมู่"
+      }
+    ],
+    "answer": "ข",
+    "reviewRef": "R-QA-01"
+  },
+  {
+    "id": "hlth-fg-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "mcq",
+    "prompt": "ถ้ากินอาหารหลากหลายและเหมาะกับวัย จะส่งผลต่อร่างกายอย่างไร",
+    "explanation": "อาหารหลากหลายทำให้ได้สารอาหารครบถ้วน ร่างกายจึงแข็งแรง (ไม่ใช่โตเกินปกติ)",
+    "hint": "ครบถ้วน ≠ มากเกินไป",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 2,
+      "item": "ข้อ 1.4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ได้สารอาหารมาก ตัวโตกว่าปกติ"
+      },
+      {
+        "id": "ข",
+        "text": "ได้สารอาหารครบถ้วน ร่างกายแข็งแรง"
+      },
+      {
+        "id": "ค",
+        "text": "ไม่ต้องออกกำลังกาย"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่ต้องดื่มน้ำ"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "hlth-fg-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "mcq",
+    "prompt": "อาหารชุดใดน่าจะมีครบทั้ง 5 หมู่มากที่สุด",
+    "explanation": "ก๋วยเตี๋ยว (หมู่ 2) ไก่ (หมู่ 1) ผัก (หมู่ 3) มะละกอ (หมู่ 4) น้ำมันในน้ำซุป (หมู่ 5)",
+    "hint": "หาชุดที่มีผลไม้ด้วย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 5,
+      "item": "MCQ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ก๋วยเตี๋ยวไก่ใส่ผัก และมะละกอสุก"
+      },
+      {
+        "id": "ข",
+        "text": "ขนมจีนกับผักสด"
+      },
+      {
+        "id": "ค",
+        "text": "เกาเหลาลูกชิ้นกับนม"
+      },
+      {
+        "id": "ง",
+        "text": "ข้าวเปล่ากับไข่ต้ม"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "hlth-fg-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "mcq",
+    "prompt": "การกินอาหารครบ 5 หมู่ ส่งผลต่อร่างกายอย่างไร",
+    "explanation": "อาหารครบ 5 หมู่ช่วยให้ร่างกายเติบโตเหมาะสมกับวัย",
+    "hint": "สมวัย = เหมาะกับอายุ",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 5,
+      "item": "MCQ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "อ่อนเพลีย เหนื่อยง่าย"
+      },
+      {
+        "id": "ข",
+        "text": "มีพลังมากกว่าคนอื่น"
+      },
+      {
+        "id": "ค",
+        "text": "ร่างกายเจริญเติบโตสมวัย"
+      },
+      {
+        "id": "ง",
+        "text": "ตัวใหญ่กว่าเพื่อนวัยเดียวกัน"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "hlth-fg-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "fill_blank",
+    "prompt": "หมู่ที่ 1 คืออาหารประเภท {{1}} ถั่วเมล็ดแห้ง และงา",
+    "explanation": "อาหารหมู่ที่ 1 ได้แก่ เนื้อสัตว์ นม ไข่ ถั่วเมล็ดแห้ง และงา",
+    "hint": "หมู่ที่ให้โปรตีน",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "reviewRef": "R-HE-03",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "เนื้อสัตว์ นม ไข่",
+        "acceptedAnswers": ["เนื้อสัตว์นมไข่"],
+        "wordBank": ["เนื้อสัตว์ นม ไข่", "ข้าว แป้ง", "ผลไม้", "พืชและสัตว์"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-fg-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "fill_blank",
+    "prompt": "คนไทยกินข้าวเป็นอาหารหลัก ได้แก่ ข้าวเจ้า และ {{1}}",
+    "explanation": "ข้าวที่คนไทยกินเป็นหลักคือ ข้าวเจ้าและข้าวเหนียว",
+    "hint": "ข้าวที่เหนียวนุ่ม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-HE-KEY",
+      "page": 10,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "ข้าวเหนียว",
+        "wordBank": ["ข้าวเหนียว", "ขนมปัง", "เผือก"]
+      }
+    ]
+  },
+  {
+    "id": "hlth-fg-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "health",
+    "chapterId": "health.nutrition",
+    "topicId": "health.nutrition.food-groups",
+    "type": "short_answer",
+    "prompt": "อาหาร หมายถึงอะไร",
+    "explanation": "อาหารช่วยให้ร่างกายเติบโตและซ่อมแซมส่วนที่สึกหรอ",
+    "hint": "อาหารช่วยร่างกายอย่างไร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-NOTE",
+      "page": 3,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "modelAnswer": "สิ่งที่กินเข้าไปแล้วช่วยให้ร่างกายเจริญเติบโต และซ่อมแซมส่วนที่สึกหรอ",
+    "keyConcepts": ["สิ่งที่รับประทาน", "ร่างกายเจริญเติบโต / ซ่อมแซม"],
+    "rubric": [
+      {
+        "score": 2,
+        "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+      },
+      {
+        "score": 1,
+        "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+      },
+      {
+        "score": 0,
+        "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+      }
+    ],
+    "review": "parent"
+  }
+]

@@ -1,0 +1,172 @@
+{
+  "id": "english.grammar",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "english",
+  "title": "Pronouns & Articles",
+  "topicIds": [
+    "english.grammar.subject-pronouns",
+    "english.grammar.object-pronouns",
+    "english.grammar.possessive-adj",
+    "english.grammar.articles",
+    "english.grammar.no-article"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Pronouns — คำแทนชื่อ"
+    },
+    {
+      "type": "table",
+      "columns": ["Subject (ประธาน)", "Object (กรรม)", "Possessive adj. (ของ...)", "ความหมาย"],
+      "rows": [
+        ["I", "me", "my", "ฉัน"],
+        ["You", "you", "your", "คุณ / พวกคุณ"],
+        ["He", "him", "his", "เขา (ผู้ชาย)"],
+        ["She", "her", "her", "เธอ (ผู้หญิง)"],
+        ["It", "it", "its", "มัน (สัตว์ / สิ่งของ)"],
+        ["We", "us", "our", "พวกเรา"],
+        ["They", "them", "their", "พวกเขา / พวกมัน"]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/illustrations/english/pronouns.svg",
+      "alt": "I ฉัน · You คุณ · He เขาผู้ชาย · She เธอผู้หญิง · It มัน (สัตว์/สิ่งของ) · We พวกเรา (มีตัวเราด้วย) · They พวกเขา"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "🙋",
+          "title": "Subject — ประธาน",
+          "text": "อยู่หน้ากริยา เป็นผู้กระทำ: She reads a book."
+        },
+        {
+          "emoji": "🎯",
+          "title": "Object — กรรม",
+          "text": "อยู่หลังกริยาหรือหลัง to / with / at: Tom helps me."
+        },
+        {
+          "emoji": "🎒",
+          "title": "Possessive — ของใคร",
+          "text": "อยู่หน้าคำนามเสมอ: This is my bag."
+        },
+        {
+          "emoji": "💡",
+          "title": "จำให้ดี",
+          "points": [
+            "its (ของมัน) ไม่มี ' — it's = it is",
+            "คนหลายคนที่มีตัวเรา (… and I) ใช้ We / us / our"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "conceptCard",
+      "emoji": "🔍",
+      "title": "วิธีเลือก pronoun",
+      "body": "1) ดูว่าแทนใคร: ผู้ชาย ผู้หญิง สัตว์/สิ่งของ หรือหลายคน  2) ดูว่าอยู่ตรงไหน: หน้ากริยา (He), หลังกริยา (him), หน้าคำนาม (his)"
+    },
+    {
+      "type": "heading",
+      "text": "Articles — a, an, the"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "🐭",
+          "title": "a",
+          "text": "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงพยัญชนะ: a mouse, a plate"
+        },
+        {
+          "emoji": "🐙",
+          "title": "an",
+          "text": "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงสระ (a, e, i, o, u): an octopus, an eraser"
+        },
+        {
+          "emoji": "👆",
+          "title": "the",
+          "text": "สิ่งที่เจาะจง (ดู 6 กรณีข้างล่าง)"
+        }
+      ],
+      "title": "Articles — คำนำหน้านาม"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "🌍",
+          "title": "สิ่งที่มีหนึ่งเดียวในโลก",
+          "text": "the moon, the sun, the earth"
+        },
+        {
+          "emoji": "🧭",
+          "title": "ทิศต่าง ๆ",
+          "text": "the east, the south, the west, the north"
+        },
+        {
+          "emoji": "🎸",
+          "title": "เครื่องดนตรี",
+          "text": "the guitar, the piano, the violin"
+        },
+        {
+          "emoji": "🥇",
+          "title": "ลำดับที่",
+          "text": "the first, the second, the third, the fourth"
+        },
+        {
+          "emoji": "🌅",
+          "title": "ช่วงเวลา",
+          "text": "in the morning, in the afternoon, in the evening"
+        },
+        {
+          "emoji": "🐰",
+          "title": "พูดถึงเป็นครั้งที่ 2",
+          "text": "That is a rabbit. The rabbit is in the cage."
+        }
+      ],
+      "title": "ใช้ the เมื่อ…"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "💧",
+          "title": "นามนับไม่ได้",
+          "text": "water, sugar, juice, rice"
+        },
+        {
+          "emoji": "📚",
+          "title": "นามพหูพจน์ที่พูดถึงทั่วไป",
+          "text": "books"
+        },
+        {
+          "emoji": "📅",
+          "title": "วัน เดือน ปี ค.ศ."
+        },
+        {
+          "emoji": "⚽",
+          "title": "กีฬา ฤดูกาล มื้ออาหาร"
+        },
+        {
+          "emoji": "🗺️",
+          "title": "ชื่อถนน เมือง จังหวัด ประเทศ"
+        }
+      ],
+      "title": "❌ ไม่ใช้ a / an / the กับ…"
+    },
+    {
+      "type": "miniQuiz",
+      "questionIds": ["en-subj-001", "en-obj-002", "en-poss-020"]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SRC-EN-SUM",
+      "pages": [1, 2]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

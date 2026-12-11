@@ -1,0 +1,73 @@
+{
+  "id": "thai",
+  "curriculumId": "p3-2569-t2-midterm",
+  "title": "ภาษาไทย",
+  "shortTitle": "ไทย",
+  "lang": "th",
+  "icon": "book-open-text",
+  "scope": ["ภาษาพาที บทที่ 9–12", "คำที่ใช้การันต์", "คำไทยที่มาจากภาษาต่างประเทศ", "คำนาม คำสรรพนาม คำกริยา"],
+  "chapters": [
+    {
+      "id": "thai.reading",
+      "title": "ภาษาพาที บทที่ 9–12",
+      "topics": [
+        {
+          "id": "thai.reading.ch09",
+          "title": "บทที่ 9 คิดไป รู้ไป"
+        },
+        {
+          "id": "thai.reading.ch10",
+          "title": "บทที่ 10 นอกเมือง ในกรุง"
+        },
+        {
+          "id": "thai.reading.ch11",
+          "title": "บทที่ 11 ส่งข่าว เล่าเรื่อง"
+        },
+        {
+          "id": "thai.reading.ch12",
+          "title": "บทที่ 12 ประชาธิปไตยใบเล็ก"
+        }
+      ]
+    },
+    {
+      "id": "thai.vocab",
+      "title": "คำศัพท์และความหมาย",
+      "topics": [
+        {
+          "id": "thai.vocab.ch09-12",
+          "title": "คำศัพท์บทที่ 9–12"
+        }
+      ]
+    },
+    {
+      "id": "thai.grammar",
+      "title": "หลักภาษา",
+      "topics": [
+        {
+          "id": "thai.grammar.karan",
+          "title": "คำที่ใช้การันต์"
+        },
+        {
+          "id": "thai.grammar.loanwords",
+          "title": "คำไทยที่มาจากภาษาต่างประเทศ"
+        },
+        {
+          "id": "thai.grammar.reading-aloud",
+          "title": "การเขียนคำอ่าน"
+        },
+        {
+          "id": "thai.grammar.nouns",
+          "title": "คำนาม"
+        },
+        {
+          "id": "thai.grammar.pronouns",
+          "title": "คำสรรพนาม"
+        },
+        {
+          "id": "thai.grammar.verbs",
+          "title": "คำกริยา"
+        }
+      ]
+    }
+  ]
+}
