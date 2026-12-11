@@ -16,12 +16,12 @@ test.describe('production build', () => {
     page,
   }) => {
     const counts: Record<string, number> = {
-      thai: 143,
+      thai: 145,
       english: 177,
       science: 84,
-      social: 60,
+      social: 61,
       history: 71,
-      health: 64,
+      health: 67,
       chinese: 97,
     };
     for (const [subject, n] of Object.entries(counts)) {

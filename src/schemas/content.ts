@@ -112,6 +112,37 @@ const lessonBlockSchema = z.discriminatedUnion('type', [
     columns: z.array(safeText(80)).min(1),
     rows: z.array(z.array(safeText(300))).min(1),
   }),
+  // Infographic blocks: kid-friendly cards / numbered steps rendered as real text (readable,
+  // zoomable, screen-reader friendly) instead of dense tables.
+  z.strictObject({
+    type: z.literal('cards'),
+    title: safeText(120).optional(),
+    items: z
+      .array(
+        z.strictObject({
+          emoji: z.string().max(8).optional(),
+          title: safeText(80),
+          text: safeText(300).optional(),
+          points: z.array(safeText(200)).min(1).optional(),
+        }),
+      )
+      .min(2)
+      .max(12),
+  }),
+  z.strictObject({
+    type: z.literal('steps'),
+    title: safeText(120).optional(),
+    items: z
+      .array(
+        z.strictObject({
+          emoji: z.string().max(8).optional(),
+          title: safeText(80),
+          text: safeText(300).optional(),
+        }),
+      )
+      .min(2)
+      .max(10),
+  }),
   z.strictObject({ type: z.literal('interactive'), component: idSchema }),
   z.strictObject({ type: z.literal('image'), ...mediaSchema.shape }),
   z.strictObject({ type: z.literal('miniQuiz'), questionIds: z.array(idSchema).min(1) }),

@@ -52,3 +52,19 @@ describe('real content: every answer key grades as correct', () => {
             ).toContain(b.answer.toLowerCase());
   });
 });
+
+describe('mock exam covers the whole exam scope', () => {
+  it('a 20-question exam includes every topic that has published questions (up to 20 topics)', async () => {
+    const { examSelect } = await import('@/features/content/select');
+    const { subjects } = await import('@/lib/catalog');
+    const published = questions.filter(
+      (q) => q.verification === 'verified' && ['approved', 'published'].includes(q.publication),
+    );
+    for (const subject of subjects) {
+      const pool = published.filter((q) => q.subjectId === subject.id) as unknown as Question[];
+      const topics = new Set(pool.map((q) => q.topicId));
+      const exam = examSelect(subject, pool, { count: 20, seed: 'uat' });
+      expect(new Set(exam.map((q) => q.topicId)).size).toBe(Math.min(topics.size, 20));
+    }
+  });
+});

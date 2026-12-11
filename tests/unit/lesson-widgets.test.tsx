@@ -95,3 +95,36 @@ describe('MixedText', () => {
     expect(container.querySelector('[lang]')).toBeNull();
   });
 });
+
+describe('infographic blocks', () => {
+  it('cards render every title and point as real text; steps are an ordered list', async () => {
+    const { InfoCards, InfoSteps } = await import('@/features/lessons/Infographics');
+    render(
+      <InfoCards
+        block={{
+          type: 'cards',
+          title: 'ชุดการ์ด',
+          items: [
+            { emoji: '🎈', title: 'การ์ดหนึ่ง', text: 'ข้อความ' },
+            { title: 'การ์ดสอง', points: ['ข้อย่อย ก', 'ข้อย่อย ข'] },
+          ],
+        }}
+      />,
+    );
+    expect(screen.getByRole('region', { name: 'ชุดการ์ด' })).toBeInTheDocument();
+    expect(screen.getByText('การ์ดหนึ่ง')).toBeInTheDocument();
+    expect(screen.getByText('ข้อย่อย ข')).toBeInTheDocument();
+    render(
+      <InfoSteps
+        block={{
+          type: 'steps',
+          title: 'ขั้นตอน',
+          items: [{ title: 'ขั้นแรก' }, { title: 'ขั้นสอง', text: 'ทำต่อ' }],
+        }}
+      />,
+    );
+    const steps = screen.getByRole('region', { name: 'ขั้นตอน' });
+    expect(steps.querySelectorAll('ol > li')).toHaveLength(2);
+    expect(steps).toHaveTextContent('ขั้นที่ 1');
+  });
+});

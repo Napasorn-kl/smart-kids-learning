@@ -34,13 +34,31 @@
       "alt": "I ฉัน · You คุณ · He เขาผู้ชาย · She เธอผู้หญิง · It มัน (สัตว์/สิ่งของ) · We พวกเรา (มีตัวเราด้วย) · They พวกเขา"
     },
     {
-      "type": "keyPoints",
+      "type": "cards",
       "items": [
-        "Subject pronoun อยู่หน้ากริยา: She likes cats.",
-        "Object pronoun อยู่หลังกริยาหรือหลัง to / with / at: Cats like her.",
-        "Possessive adjective อยู่หน้าคำนาม บอกความเป็นเจ้าของ: her cat",
-        "its (ของมัน) ไม่มี ' — it's = it is",
-        "คนหลายคนที่มีตัวเรา (… and I) ใช้ We / us / our"
+        {
+          "emoji": "🙋",
+          "title": "Subject — ประธาน",
+          "text": "อยู่หน้ากริยา เป็นผู้กระทำ: She reads a book."
+        },
+        {
+          "emoji": "🎯",
+          "title": "Object — กรรม",
+          "text": "อยู่หลังกริยาหรือหลัง to / with / at: Tom helps me."
+        },
+        {
+          "emoji": "🎒",
+          "title": "Possessive — ของใคร",
+          "text": "อยู่หน้าคำนามเสมอ: This is my bag."
+        },
+        {
+          "emoji": "💡",
+          "title": "จำให้ดี",
+          "points": [
+            "its (ของมัน) ไม่มี ' — it's = it is",
+            "คนหลายคนที่มีตัวเรา (… and I) ใช้ We / us / our"
+          ]
+        }
       ]
     },
     {
@@ -54,26 +72,89 @@
       "text": "Articles — a, an, the"
     },
     {
-      "type": "table",
-      "columns": ["คำ", "ใช้เมื่อ", "ตัวอย่าง"],
-      "rows": [
-        ["a", "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงพยัญชนะ", "a mouse, a plate"],
-        ["an", "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงสระ (a, e, i, o, u)", "an octopus, an eraser"],
-        [
-          "the",
-          "สิ่งที่เจาะจง: มีหนึ่งเดียวในโลก ทิศ เครื่องดนตรี ลำดับที่ ช่วงเวลา และสิ่งที่พูดถึงเป็นครั้งที่ 2",
-          "the sun, the east, the piano, the first, in the morning"
-        ]
-      ]
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "🐭",
+          "title": "a",
+          "text": "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงพยัญชนะ: a mouse, a plate"
+        },
+        {
+          "emoji": "🐙",
+          "title": "an",
+          "text": "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงสระ (a, e, i, o, u): an octopus, an eraser"
+        },
+        {
+          "emoji": "👆",
+          "title": "the",
+          "text": "สิ่งที่เจาะจง (ดู 6 กรณีข้างล่าง)"
+        }
+      ],
+      "title": "Articles — คำนำหน้านาม"
     },
     {
-      "type": "keyPoints",
+      "type": "cards",
       "items": [
-        "ไม่ใช้ a / an / the กับ: นามนับไม่ได้ (water, sugar, juice, rice)",
-        "นามพหูพจน์ที่พูดถึงทั่วไป (books)",
-        "วัน เดือน ปี ค.ศ. · กีฬา · ฤดูกาล · มื้ออาหาร",
-        "ชื่อถนน เมือง จังหวัด ประเทศ"
-      ]
+        {
+          "emoji": "🌍",
+          "title": "สิ่งที่มีหนึ่งเดียวในโลก",
+          "text": "the moon, the sun, the earth"
+        },
+        {
+          "emoji": "🧭",
+          "title": "ทิศต่าง ๆ",
+          "text": "the east, the south, the west, the north"
+        },
+        {
+          "emoji": "🎸",
+          "title": "เครื่องดนตรี",
+          "text": "the guitar, the piano, the violin"
+        },
+        {
+          "emoji": "🥇",
+          "title": "ลำดับที่",
+          "text": "the first, the second, the third, the fourth"
+        },
+        {
+          "emoji": "🌅",
+          "title": "ช่วงเวลา",
+          "text": "in the morning, in the afternoon, in the evening"
+        },
+        {
+          "emoji": "🐰",
+          "title": "พูดถึงเป็นครั้งที่ 2",
+          "text": "That is a rabbit. The rabbit is in the cage."
+        }
+      ],
+      "title": "ใช้ the เมื่อ…"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "💧",
+          "title": "นามนับไม่ได้",
+          "text": "water, sugar, juice, rice"
+        },
+        {
+          "emoji": "📚",
+          "title": "นามพหูพจน์ที่พูดถึงทั่วไป",
+          "text": "books"
+        },
+        {
+          "emoji": "📅",
+          "title": "วัน เดือน ปี ค.ศ."
+        },
+        {
+          "emoji": "⚽",
+          "title": "กีฬา ฤดูกาล มื้ออาหาร"
+        },
+        {
+          "emoji": "🗺️",
+          "title": "ชื่อถนน เมือง จังหวัด ประเทศ"
+        }
+      ],
+      "title": "❌ ไม่ใช้ a / an / the กับ…"
     },
     {
       "type": "miniQuiz",
