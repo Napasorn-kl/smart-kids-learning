@@ -6,6 +6,7 @@ import type { SubjectBundle } from '@/features/content/bundle';
 import { QuestionPlayer } from '@/features/question-engine';
 import { useSession } from '@/features/session/context';
 import type { Lesson } from '@/schemas/content';
+import { InfoCards, InfoSteps } from './Infographics';
 import { lessonWidgets } from './widgets';
 import { withBase } from '@/lib/base-url';
 
@@ -147,6 +148,10 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
             </figcaption>
           </figure>
         );
+      case 'cards':
+        return <InfoCards key={i} block={b} />;
+      case 'steps':
+        return <InfoSteps key={i} block={b} />;
       case 'interactive': {
         const Widget = (lessonWidgets as Record<string, ComponentType | undefined>)[b.component];
         return Widget ? <Widget key={i} /> : null;

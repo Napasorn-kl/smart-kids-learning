@@ -47,6 +47,8 @@ subjectCode: `th` `en` `sci` `soc` `hist` `hlth` `cn`
 
 เนื้อหาแบบ block — **ไม่มี HTML ดิบ** (render ด้วย React เท่านั้น ป้องกัน XSS)
 
+`cards` (การ์ดอินโฟกราฟิก 2–12 ใบ, ไม่มี emoji จะแสดงเลขลำดับ) และ `steps` (ขั้นตอนมีลูกศร 2–10 ขั้น) ใช้แทนตาราง/รายการยาวเพื่อให้เด็กอ่านง่าย — เป็นข้อความจริง ไม่ใช่ภาพ จึงขยายได้และอ่านด้วย screen reader ได้ · ห้ามใช้ emoji แทนพระมหากษัตริย์หรือบุคคลจริง
+
 ```json
 {
   "id": "science.air", "subjectId": "science", "curriculumId": "p3-2569-t2-midterm",
@@ -58,6 +60,8 @@ subjectCode: `th` `en` `sci` `soc` `hist` `hlth` `cn`
     { "type": "conceptCard", "title": "...", "body": "...", "emoji": "🌬️" },
     { "type": "mindmap", "root": "อากาศ", "children": [ { "label": "...", "children": [] } ] },
     { "type": "table", "columns": ["แก๊ส","สัดส่วน"], "rows": [["ไนโตรเจน","78%"]] },
+    { "type": "cards", "title": "สมบัติของอากาศ", "items": [ { "emoji": "🎈", "title": "ต้องการที่อยู่", "text": "...", "points": ["..."] } ] },
+    { "type": "steps", "title": "แปรงฟัน 4 ขั้นตอน", "items": [ { "emoji": "⬆️", "title": "ฟันบน", "text": "..." } ] },
     { "type": "interactive", "component": "air-composition-chart" },
     { "type": "image", "src": "/illustrations/science/wind.svg", "alt": "..." },
     { "type": "miniQuiz", "questionIds": ["sci-aircomp-001"] }

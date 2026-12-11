@@ -34,13 +34,31 @@
       "alt": "I ฉัน · You คุณ · He เขาผู้ชาย · She เธอผู้หญิง · It มัน (สัตว์/สิ่งของ) · We พวกเรา (มีตัวเราด้วย) · They พวกเขา"
     },
     {
-      "type": "keyPoints",
+      "type": "cards",
       "items": [
-        "Subject pronoun อยู่หน้ากริยา ทำหน้าที่ผู้กระทำ: She reads a book.",
-        "Object pronoun อยู่หลังกริยาหรือหลังคำบุพบท (to / with / at) เป็นผู้ถูกกระทำ: Tom helps me.",
-        "Possessive adjective อยู่หน้าคำนามเสมอ บอกความเป็นเจ้าของ: This is my bag.",
-        "its (ของมัน) ไม่มี ' — it's = it is",
-        "คนหลายคนที่มีตัวเรา (… and I) ใช้ We / us / our"
+        {
+          "emoji": "🙋",
+          "title": "Subject — ประธาน",
+          "text": "อยู่หน้ากริยา เป็นผู้กระทำ: She reads a book."
+        },
+        {
+          "emoji": "🎯",
+          "title": "Object — กรรม",
+          "text": "อยู่หลังกริยาหรือหลัง to / with / at: Tom helps me."
+        },
+        {
+          "emoji": "🎒",
+          "title": "Possessive — ของใคร",
+          "text": "อยู่หน้าคำนามเสมอ: This is my bag."
+        },
+        {
+          "emoji": "💡",
+          "title": "จำให้ดี",
+          "points": [
+            "its (ของมัน) ไม่มี ' — it's = it is",
+            "คนหลายคนที่มีตัวเรา (… and I) ใช้ We / us / our"
+          ]
+        }
       ]
     },
     {
@@ -54,34 +72,89 @@
       "text": "Articles — a, an, the"
     },
     {
-      "type": "table",
-      "columns": ["คำ", "ใช้เมื่อ", "ตัวอย่าง"],
-      "rows": [
-        ["a", "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงพยัญชนะ", "a mouse, a plate"],
-        ["an", "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงสระ (a, e, i, o, u)", "an octopus, an eraser"],
-        ["the", "สิ่งที่เจาะจง (ดูตารางข้างล่าง)", "the sun, the east, the piano"]
-      ]
-    },
-    {
-      "type": "table",
-      "columns": ["ใช้ the เมื่อ", "ตัวอย่าง"],
-      "rows": [
-        ["1) สิ่งที่มีหนึ่งเดียวในโลก", "the moon, the sun, the earth"],
-        ["2) ทิศต่าง ๆ", "the east, the south, the west, the north"],
-        ["3) เครื่องดนตรี", "the guitar, the piano, the violin"],
-        ["4) ลำดับที่", "the first, the second, the third, the fourth"],
-        ["5) ช่วงเวลา", "in the morning, in the afternoon, in the evening"],
-        ["6) คำนามที่พูดถึงเป็นครั้งที่ 2", "That is a rabbit. The rabbit is in the cage."]
-      ]
-    },
-    {
-      "type": "keyPoints",
+      "type": "cards",
       "items": [
-        "ไม่ใช้ a / an / the กับ: นามนับไม่ได้ (water, sugar, juice, rice)",
-        "นามพหูพจน์ที่พูดถึงทั่วไป (books)",
-        "วัน เดือน ปี ค.ศ. · กีฬา · ฤดูกาล · มื้ออาหาร",
-        "ชื่อถนน เมือง จังหวัด ประเทศ"
-      ]
+        {
+          "emoji": "🐭",
+          "title": "a",
+          "text": "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงพยัญชนะ: a mouse, a plate"
+        },
+        {
+          "emoji": "🐙",
+          "title": "an",
+          "text": "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงสระ (a, e, i, o, u): an octopus, an eraser"
+        },
+        {
+          "emoji": "👆",
+          "title": "the",
+          "text": "สิ่งที่เจาะจง (ดู 6 กรณีข้างล่าง)"
+        }
+      ],
+      "title": "Articles — คำนำหน้านาม"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "🌍",
+          "title": "สิ่งที่มีหนึ่งเดียวในโลก",
+          "text": "the moon, the sun, the earth"
+        },
+        {
+          "emoji": "🧭",
+          "title": "ทิศต่าง ๆ",
+          "text": "the east, the south, the west, the north"
+        },
+        {
+          "emoji": "🎸",
+          "title": "เครื่องดนตรี",
+          "text": "the guitar, the piano, the violin"
+        },
+        {
+          "emoji": "🥇",
+          "title": "ลำดับที่",
+          "text": "the first, the second, the third, the fourth"
+        },
+        {
+          "emoji": "🌅",
+          "title": "ช่วงเวลา",
+          "text": "in the morning, in the afternoon, in the evening"
+        },
+        {
+          "emoji": "🐰",
+          "title": "พูดถึงเป็นครั้งที่ 2",
+          "text": "That is a rabbit. The rabbit is in the cage."
+        }
+      ],
+      "title": "ใช้ the เมื่อ…"
+    },
+    {
+      "type": "cards",
+      "items": [
+        {
+          "emoji": "💧",
+          "title": "นามนับไม่ได้",
+          "text": "water, sugar, juice, rice"
+        },
+        {
+          "emoji": "📚",
+          "title": "นามพหูพจน์ที่พูดถึงทั่วไป",
+          "text": "books"
+        },
+        {
+          "emoji": "📅",
+          "title": "วัน เดือน ปี ค.ศ."
+        },
+        {
+          "emoji": "⚽",
+          "title": "กีฬา ฤดูกาล มื้ออาหาร"
+        },
+        {
+          "emoji": "🗺️",
+          "title": "ชื่อถนน เมือง จังหวัด ประเทศ"
+        }
+      ],
+      "title": "❌ ไม่ใช้ a / an / the กับ…"
     },
     {
       "type": "miniQuiz",
