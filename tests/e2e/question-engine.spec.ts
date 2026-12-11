@@ -182,3 +182,33 @@ test('screenshot question types', async ({ page }, info) => {
     path: `test-results/screenshots/${info.project.name}-q-feedback-wrong.png`,
   });
 });
+
+test('every answer tile fits a 320 px phone, even with the largest text', async ({ browser }) => {
+  // The narrowest phone + the "ใหญ่มาก" text setting: nothing may poke out of its box
+  // (owner's report: matching words were cut off on a phone).
+  const ctx = await browser.newContext({ viewport: { width: 320, height: 700 } });
+  const page = await ctx.newPage();
+  await page.goto(PLAYGROUND);
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await page.evaluate(() => document.documentElement.style.setProperty('--font-scale', '1.25'));
+  const problems = await page.evaluate(() => {
+    const out: string[] = [];
+    if (document.documentElement.scrollWidth > innerWidth) out.push('page scrolls sideways');
+    for (const el of document.querySelectorAll('main li, main button, main label, main p')) {
+      if (el.closest('.sr-only')) continue; // screen-reader-only text is clipped on purpose
+      const r = el.getBoundingClientRect();
+      const p = el.parentElement!.getBoundingClientRect();
+      if (r.width && (r.right > p.right + 1 || r.left < p.left - 1))
+        out.push(`box wider than its parent: ${el.textContent?.trim().slice(0, 30)}`);
+      // Text inside its own tile.
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      const t = range.getBoundingClientRect();
+      if (t.width && t.right > r.right + 1)
+        out.push(`text cut off: ${el.textContent?.trim().slice(0, 30)}`);
+    }
+    return out;
+  });
+  expect(problems).toEqual([]);
+  await ctx.close();
+});

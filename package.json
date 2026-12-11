@@ -24,6 +24,8 @@
     "build:review": "tsx scripts/build-content.ts --drafts && vite build --outDir dist-review && npm run content:build",
     "content:review": "tsx scripts/review-sheet.ts",
     "content:audit": "tsx scripts/content-audit.ts",
+    "audit:layout": "tsx scripts/layout-audit.ts",
+    "illustrations:build": "tsx scripts/illustrations/build.ts",
     "build:pages": "npm run content:build && tsx scripts/third-party-notices.ts && tsc -b && BASE_PATH=/smart-kids-learning/ vite build --outDir dist-pages"
   },
   "dependencies": {

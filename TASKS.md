@@ -19,6 +19,8 @@
 | 10 | GitHub CI + Pull Request | ✅ PR #1, #2 merge เข้า `develop` แล้ว |
 | 11 | UAT บน GitHub Pages (เดิม Cloudflare Pages) | 🔄 GitHub Pages ใช้งานได้ · ปรับ UX สำหรับเด็ก + ภาพในคำตอบแล้ว · รอเจ้าของทดสอบบนเครื่องจริงตาม `docs/UAT.md` |
 | 11a | ตรวจความครอบคลุมชีททุกวิชา (`docs/COVERAGE.md`) | ✅ เพิ่ม 7 ข้อ (วิทย์ 4 · ประวัติ 3) เจ้าของอนุมัติแล้ว (R-COV-01) |
+| 11b | Layout พอดีจอทุกขนาด ทุกวิชา (ตามภาพที่เจ้าของส่ง: ข้อจับคู่บนมือถือ) | ✅ `npm run audit:layout` ไม่พบปัญหา · `develop` merge เข้า `main` แล้ว (PR #6) |
+| 11c | วาดภาพใหม่ทั้งหมดแบบเหมือนจริงสำหรับเด็ก (ไอคอน 64 + บทเรียน 18) | ✅ สร้างจาก `scripts/illustrations/` · รอเจ้าของดูใน UAT (R-IMG) |
 | 12 | Production release | ⬜ |
 
 ## เสร็จแล้ว

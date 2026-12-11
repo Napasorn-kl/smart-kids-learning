@@ -14,6 +14,7 @@
 | `npm run check:sensitive` | script | PDF / ข้อมูลส่วนตัว / secrets |
 | `npm run test` | Vitest + RTL + fake-indexeddb | unit + component |
 | `npm run build` | Vite | production build + content filter |
+| `npm run audit:layout` | tsx + Playwright (ต้องเปิด `npm run dev` ก่อน; ไม่อยู่ใน CI) | ทุกหน้า ทุกบทเรียน และ**ทุกคำถามที่เผยแพร่** (หน้า `/dev/all/:subject` มีเฉพาะ dev server) ที่ความกว้าง 320–1366 px × ขนาดตัวอักษร ปกติ/ใหญ่/ใหญ่มาก: กล่องล้นกรอบ/จอ ข้อความถูกตัด คำอังกฤษขาดกลางคำ ภาพไม่พอดีจอ |
 | `npm run test:e2e` | Playwright (Chromium จำลองโทรศัพท์/แท็บเล็ต/เดสก์ท็อป; WebKit ใน UAT) + axe | build `dist-playground` แล้วทดสอบบน `vite preview` (production :4173, playground :4174) |
 
 ## 2. Unit tests (Vitest)

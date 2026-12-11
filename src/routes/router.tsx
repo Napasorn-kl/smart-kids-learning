@@ -40,6 +40,16 @@ export const routes: RouteObject[] = [
             },
           ]
         : []),
+      // Layout check (every real question on one page): dev server only.
+      ...(import.meta.env.DEV
+        ? [
+            {
+              path: 'dev/all/:subjectId',
+              lazy: () =>
+                import('@/dev/AllContentPage').then((m) => ({ Component: m.AllContentPage })),
+            },
+          ]
+        : []),
       { path: '*', element: <NotFoundPage /> },
     ],
   },
