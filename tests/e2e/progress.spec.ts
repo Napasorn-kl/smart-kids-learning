@@ -164,7 +164,7 @@ test.describe('PWA (production build)', () => {
     await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
     await context.setOffline(true);
     await page.goto('/practice/thai/all');
-    await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('143');
+    await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('145');
     await expect(page.getByText('ตอนนี้ไม่มีอินเทอร์เน็ต ยังเรียนต่อได้ตามปกติ')).toBeVisible();
     await page.goto('/offline');
     await expect(page.getByRole('heading', { name: 'ใช้งานแบบออฟไลน์' })).toBeVisible();
