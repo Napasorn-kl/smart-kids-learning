@@ -16,6 +16,13 @@
       "text": "Pronouns — คำแทนชื่อ"
     },
     {
+      "type": "keyPoints",
+      "items": [
+        "Personal pronoun = คำสรรพนามที่ใช้แทนคนหรือสิ่งของ แบ่งเป็นประธาน (Subject) และกรรม (Object)",
+        "Possessive adjective = คำที่บอกความเป็นเจ้าของ ต้องวางไว้หน้าคำนามเสมอ"
+      ]
+    },
+    {
       "type": "table",
       "columns": ["Subject (ประธาน)", "Object (กรรม)", "Possessive adj. (ของ...)", "ความหมาย"],
       "rows": [
@@ -68,8 +75,77 @@
       "body": "1) ดูว่าแทนใคร: ผู้ชาย ผู้หญิง สัตว์/สิ่งของ หรือหลายคน  2) ดูว่าอยู่ตรงไหน: หน้ากริยา (He), หลังกริยา (him), หน้าคำนาม (his)"
     },
     {
+      "type": "cards",
+      "title": "เปลี่ยนชื่อเป็น pronoun",
+      "items": [
+        {
+          "emoji": "👨",
+          "title": "ผู้ชาย 1 คน → He / him / his",
+          "text": "Grandpa, Mr. Ramirez, my brother, Uncle Tom → He · I saw Tom. → I saw him."
+        },
+        {
+          "emoji": "👩",
+          "title": "ผู้หญิง 1 คน → She / her / her",
+          "text": "Lily, Miss Anna, my mother → She · Dad gave a present to Anna. → … to her."
+        },
+        {
+          "emoji": "🐶",
+          "title": "สัตว์ / สิ่งของ 1 อย่าง → It / it / its",
+          "text": "The computer, the puppy, the pizza → It · The girl fed the puppy. → The girl fed it."
+        },
+        {
+          "emoji": "👥",
+          "title": "หลายคน / หลายสิ่ง → They / them / their",
+          "text": "Ben and Sam, the butterflies, the flowers → They · The teacher watches the children. → … watches them."
+        },
+        {
+          "emoji": "🙌",
+          "title": "มีตัวเราด้วย → We / us / our",
+          "text": "My classmates and I, Dad and I, You and I → We · They invited my sister and me. → They invited us."
+        },
+        {
+          "emoji": "🫵",
+          "title": "มีคุณด้วย (ไม่มีเรา) → You / you / your",
+          "text": "Min and you → you · This bread is for Bod and you. → It is for you."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "เปลี่ยน ’s เป็น Possessive adjective"
+    },
+    {
+      "type": "table",
+      "columns": ["ประโยคเดิม", "เปลี่ยนเป็น"],
+      "rows": [
+        ["my uncle’s dog", "his dog"],
+        ["my father’s wallet", "his wallet"],
+        ["Mary’s clothes", "her clothes"],
+        ["Cinderella’s glass slippers", "her glass slippers"],
+        ["the dog’s bone", "its bone"],
+        ["my sisters’ dolls", "their dolls"],
+        ["my brothers’ room", "their room"]
+      ]
+    },
+    {
+      "type": "keyPoints",
+      "items": [
+        "’s หลังชื่อคนเดียว → his / her (ดูว่าผู้ชายหรือผู้หญิง)",
+        "s’ (หลายคน) → their",
+        "สัตว์หรือสิ่งของ → its เช่น Pattaya is famous for its beaches."
+      ]
+    },
+    {
       "type": "heading",
       "text": "Articles — a, an, the"
+    },
+    {
+      "type": "keyPoints",
+      "items": [
+        "Article = คำนำหน้านาม วางไว้หน้าคำนาม มี 2 ชนิด",
+        "a / an = คำนำหน้านามที่ไม่ชี้เฉพาะ (Indefinite article)",
+        "the = คำนำหน้านามที่ชี้เฉพาะ (Definite article)"
+      ]
     },
     {
       "type": "cards",
@@ -133,7 +209,7 @@
       "items": [
         {
           "emoji": "💧",
-          "title": "นามนับไม่ได้",
+          "title": "นามนับไม่ได้ที่พูดถึงลอย ๆ",
           "text": "water, sugar, juice, rice"
         },
         {
