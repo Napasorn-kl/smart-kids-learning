@@ -3,6 +3,7 @@ import { fixtureQuestions } from '@/dev/fixtures';
 import {
   countChoices,
   curriculumOrder,
+  examSelect,
   filterQuestions,
   selectQuestions,
   smartSelect,
@@ -37,6 +38,15 @@ describe('select', () => {
     expect(a).toHaveLength(3);
     expect(new Set(a.map((q) => q.id)).size).toBe(3);
     expect(selectQuestions(science, sci, { topicId: 'all', count: 3, seed: 's' })).toEqual(a);
+  });
+  it('examSelect: covers every topic before repeating one, deterministic, no duplicates', () => {
+    const topics = new Set(sci.map((q) => q.topicId));
+    const set = examSelect(science, sci, { count: topics.size, seed: 'e' });
+    expect(new Set(set.map((q) => q.topicId))).toEqual(topics);
+    expect(examSelect(science, sci, { count: topics.size, seed: 'e' })).toEqual(set);
+    const all = examSelect(science, sci, { count: 999, seed: 'e' });
+    expect(all).toHaveLength(sci.length);
+    expect(new Set(all.map((q) => q.id)).size).toBe(sci.length);
   });
   it('smartSelect: wrong-before first (up to half), then easy → hard, no duplicates', () => {
     const levels = ['challenging', 'medium', 'easy'] as const;

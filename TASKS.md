@@ -50,6 +50,7 @@
 - [x] Phase 6: ทบทวนข้อผิด (ตอบถูกแล้วหายจากรายการ), หน้าสรุปบทเรียน (block renderer + mini quiz)
 
 ## รอเจ้าของ
+- [ ] อนุมัติคำถามจากชีทสรุป 6 ข้อ (R-COV-02 ใน `docs/CONTENT_REVIEW.md`)
 - [x] อนุมัติคำถามเพิ่มเพื่อให้ครอบคลุมชีท 7 ข้อ (R-COV-01 ใน `docs/CONTENT_REVIEW.md`, รายการใน `docs/COVERAGE.md`) → เปลี่ยน `publication` เป็น `approved`
 - [x] อนุมัติ Phase 6 และเริ่ม Phase 7
 

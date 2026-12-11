@@ -217,5 +217,45 @@
       }
     ],
     "answer": "ก"
+  },
+  {
+    "id": "hlth-im-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "reviewRef": "R-COV-02",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.importance",
+    "type": "mcq",
+    "prompt": "ส่วนใดของฟันฝังอยู่ในกระดูกเบ้าฟัน",
+    "explanation": "ฟันแบ่งเป็นตัวฟัน (ส่วนที่เห็น มีเคลือบฟัน เนื้อฟัน โพรงประสาทฟัน) และรากฟันที่ฝังอยู่ในกระดูกเบ้าฟัน",
+    "hint": "ส่วนนี้มองไม่เห็นเพราะอยู่ใต้เหงือก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 5,
+      "item": "โครงสร้างของฟัน"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "เคลือบฟัน"
+      },
+      {
+        "id": "ข",
+        "text": "ตัวฟัน"
+      },
+      {
+        "id": "ค",
+        "text": "รากฟัน"
+      },
+      {
+        "id": "ง",
+        "text": "ฟันเขี้ยว"
+      }
+    ],
+    "answer": "ค"
   }
 ]

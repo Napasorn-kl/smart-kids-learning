@@ -6,7 +6,7 @@ import { Button, ButtonLink } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { BundleGate } from '@/features/content/BundleGate';
-import { newSeed, selectQuestions } from '@/features/content/select';
+import { examSelect, newSeed } from '@/features/content/select';
 import { createExam, examProgress, submitExam } from '@/features/exam/exam';
 import { ExamSession } from '@/features/exam/ExamSession';
 import { ExamSetup } from '@/features/exam/ExamSetup';
@@ -96,14 +96,7 @@ function Exam({ subject, questions }: { subject: Subject; questions: Question[] 
 
   const start = (count: number, minutes: number | null) => {
     const seed = newSeed();
-    save(
-      createExam(
-        subject.id,
-        selectQuestions(subject, questions, { topicId: 'all', count, seed }),
-        seed,
-        minutes,
-      ),
-    );
+    save(createExam(subject.id, examSelect(subject, questions, { count, seed }), seed, minutes));
   };
   const restart = () => dispatch({ type: 'exam/clear', subjectId: subject.id });
 

@@ -1754,5 +1754,85 @@
       "i7": "vowel",
       "i8": "vowel"
     }
+  },
+  {
+    "id": "th-kr-026",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "reviewRef": "R-COV-02",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "คำใดมีตัวการันต์อยู่กลางคำ ไม่ได้อยู่ท้ายคำ",
+    "explanation": "คอนเสิร์ต (คอน-เสิด) มี ร์ อยู่กลางคำ เช่นเดียวกับ ชอล์ก ฟอร์ม ส่วน สัตว์ จันทร์ มนุษย์ มีการันต์อยู่ท้ายคำ",
+    "hint": "ดูว่าหลังตัวการันต์ยังมีตัวอักษรอื่นต่ออีกไหม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 1,
+      "item": "ตัวการันต์อยู่กลางพยางค์"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "สัตว์"
+      },
+      {
+        "id": "ข",
+        "text": "คอนเสิร์ต"
+      },
+      {
+        "id": "ค",
+        "text": "จันทร์"
+      },
+      {
+        "id": "ง",
+        "text": "มนุษย์"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "th-kr-027",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "reviewRef": "R-COV-02",
+    "subjectId": "thai",
+    "chapterId": "thai.grammar",
+    "topicId": "thai.grammar.karan",
+    "type": "mcq",
+    "prompt": "ทำไมคำบางคำจึงต้องมีตัวการันต์",
+    "explanation": "ตัวการันต์ช่วยรักษารูปศัพท์เดิมของคำ (มักเป็นคำที่มาจากภาษาอื่น) และทำให้ออกเสียงง่ายขึ้น เพราะตัวการันต์ไม่ออกเสียง",
+    "hint": "ตัวการันต์ไม่ออกเสียง แต่ยังเขียนไว้",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-TH-SUM",
+      "page": 1,
+      "item": "ความหมาย"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "เพื่อรักษารูปศัพท์เดิม และให้ออกเสียงง่ายขึ้น"
+      },
+      {
+        "id": "ข",
+        "text": "เพื่อให้คำออกเสียงยาวขึ้น"
+      },
+      {
+        "id": "ค",
+        "text": "เพื่อเปลี่ยนวรรณยุกต์ของคำ"
+      },
+      {
+        "id": "ง",
+        "text": "เพื่อให้คำมีหลายพยางค์"
+      }
+    ],
+    "answer": "ก"
   }
 ]

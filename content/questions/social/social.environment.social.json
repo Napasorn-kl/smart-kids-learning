@@ -391,5 +391,59 @@
       }
     ],
     "review": "parent"
+  },
+  {
+    "id": "soc-envs-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "reviewRef": "R-COV-02",
+    "subjectId": "social",
+    "chapterId": "social.environment",
+    "topicId": "social.environment.social",
+    "type": "matching",
+    "prompt": "จับคู่อาชีพกับความสัมพันธ์กับสิ่งแวดล้อม",
+    "explanation": "เกษตรกรรมขึ้นอยู่กับภูมิประเทศ ภูมิอากาศ และดิน · อุตสาหกรรมใช้ทรัพยากรธรรมชาติเป็นวัตถุดิบ · บริการและท่องเที่ยวขึ้นอยู่กับทรัพยากรและความต้องการของชุมชน",
+    "hint": "นึกถึงชาวนา โรงงาน และโรงแรม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-SO-SUM",
+      "page": 3,
+      "item": "อาชีพที่สัมพันธ์กับสิ่งแวดล้อม"
+    },
+    "left": [
+      {
+        "id": "l1",
+        "text": "เกษตรกรรม"
+      },
+      {
+        "id": "l2",
+        "text": "อุตสาหกรรม"
+      },
+      {
+        "id": "l3",
+        "text": "บริการและท่องเที่ยว"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "ขึ้นอยู่กับภูมิประเทศ ภูมิอากาศ และดิน"
+      },
+      {
+        "id": "r2",
+        "text": "ใช้ทรัพยากรธรรมชาติเป็นวัตถุดิบ"
+      },
+      {
+        "id": "r3",
+        "text": "ขึ้นอยู่กับทรัพยากรและความต้องการของชุมชน"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"]
+    ]
   }
 ]

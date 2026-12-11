@@ -36,9 +36,9 @@
     {
       "type": "keyPoints",
       "items": [
-        "Subject pronoun อยู่หน้ากริยา: She likes cats.",
-        "Object pronoun อยู่หลังกริยาหรือหลัง to / with / at: Cats like her.",
-        "Possessive adjective อยู่หน้าคำนาม บอกความเป็นเจ้าของ: her cat",
+        "Subject pronoun อยู่หน้ากริยา ทำหน้าที่ผู้กระทำ: She reads a book.",
+        "Object pronoun อยู่หลังกริยาหรือหลังคำบุพบท (to / with / at) เป็นผู้ถูกกระทำ: Tom helps me.",
+        "Possessive adjective อยู่หน้าคำนามเสมอ บอกความเป็นเจ้าของ: This is my bag.",
         "its (ของมัน) ไม่มี ' — it's = it is",
         "คนหลายคนที่มีตัวเรา (… and I) ใช้ We / us / our"
       ]
@@ -59,11 +59,19 @@
       "rows": [
         ["a", "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงพยัญชนะ", "a mouse, a plate"],
         ["an", "นามนับได้ 1 สิ่ง ไม่เจาะจง ขึ้นต้นด้วยเสียงสระ (a, e, i, o, u)", "an octopus, an eraser"],
-        [
-          "the",
-          "สิ่งที่เจาะจง: มีหนึ่งเดียวในโลก ทิศ เครื่องดนตรี ลำดับที่ ช่วงเวลา และสิ่งที่พูดถึงเป็นครั้งที่ 2",
-          "the sun, the east, the piano, the first, in the morning"
-        ]
+        ["the", "สิ่งที่เจาะจง (ดูตารางข้างล่าง)", "the sun, the east, the piano"]
+      ]
+    },
+    {
+      "type": "table",
+      "columns": ["ใช้ the เมื่อ", "ตัวอย่าง"],
+      "rows": [
+        ["1) สิ่งที่มีหนึ่งเดียวในโลก", "the moon, the sun, the earth"],
+        ["2) ทิศต่าง ๆ", "the east, the south, the west, the north"],
+        ["3) เครื่องดนตรี", "the guitar, the piano, the violin"],
+        ["4) ลำดับที่", "the first, the second, the third, the fourth"],
+        ["5) ช่วงเวลา", "in the morning, in the afternoon, in the evening"],
+        ["6) คำนามที่พูดถึงเป็นครั้งที่ 2", "That is a rabbit. The rabbit is in the cage."]
       ]
     },
     {

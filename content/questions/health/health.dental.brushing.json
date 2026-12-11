@@ -430,5 +430,85 @@
       }
     ],
     "answer": ["o1", "o2", "o3"]
+  },
+  {
+    "id": "hlth-br-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "reviewRef": "R-COV-02",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "ordering",
+    "prompt": "เรียงลำดับวิธีใช้ไหมขัดฟันให้ถูกต้อง",
+    "explanation": "ดึงไหมยาวประมาณ 1 ฟุต พันนิ้วกลาง → กดไหมผ่านซอกฟันเบา ๆ → โอบรอบฟันเป็นรูปตัว C → ถูขึ้นลงเบา ๆ ซี่ละ 2–3 รอบ แล้วบ้วนปาก",
+    "hint": "เริ่มจากเตรียมเส้นไหมก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 6,
+      "item": "วิธีการใช้ไหมขัดฟัน"
+    },
+    "items": [
+      {
+        "id": "s1",
+        "text": "ดึงไหมยาวประมาณ 1 ฟุต พันที่นิ้วกลางทั้ง 2 ข้าง"
+      },
+      {
+        "id": "s2",
+        "text": "กดไหมผ่านซอกฟันลงไปเบา ๆ ระวังอย่าให้โดนเหงือกแรง"
+      },
+      {
+        "id": "s3",
+        "text": "โอบไหมรอบฟันเป็นรูปตัว C"
+      },
+      {
+        "id": "s4",
+        "text": "ถูไหมขึ้นลงเบา ๆ ซี่ละ 2–3 รอบ แล้วบ้วนปาก"
+      }
+    ],
+    "answer": ["s1", "s2", "s3", "s4"]
+  },
+  {
+    "id": "hlth-br-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "draft",
+    "reviewRef": "R-COV-02",
+    "subjectId": "health",
+    "chapterId": "health.dental",
+    "topicId": "health.dental.brushing",
+    "type": "mcq",
+    "prompt": "ควรใช้ไหมขัดฟันเมื่อใด และเพื่ออะไร",
+    "explanation": "ใช้ไหมขัดฟันก่อนแปรงฟัน เพื่อขจัดเศษอาหารตามซอกฟัน ทำให้ฟลูออไรด์จากยาสีฟันเข้าถึงได้ง่าย และลดหินปูน",
+    "hint": "ไหมขัดฟันทำความสะอาดส่วนที่แปรงเข้าไม่ถึง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-HE-SUM",
+      "page": 6,
+      "item": "อุปกรณ์ที่ถูกต้อง / วิธีการใช้ไหมขัดฟัน"
+    },
+    "options": [
+      {
+        "id": "ก",
+        "text": "ก่อนแปรงฟัน เพื่อขจัดเศษอาหารตามซอกฟัน"
+      },
+      {
+        "id": "ข",
+        "text": "ระหว่างกินอาหาร เพื่อให้เคี้ยวง่าย"
+      },
+      {
+        "id": "ค",
+        "text": "แทนการแปรงฟันทุกครั้ง"
+      },
+      {
+        "id": "ง",
+        "text": "เฉพาะตอนปวดฟัน"
+      }
+    ],
+    "answer": "ก"
   }
 ]

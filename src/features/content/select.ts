@@ -44,6 +44,34 @@ export function selectQuestions(
   return o.count ? ordered.slice(0, o.count) : ordered;
 }
 
+/**
+ * Mock exam: spread the questions over every topic of the subject (round-robin in curriculum
+ * order, random within a topic), so a short exam still covers the whole exam scope instead of
+ * whatever a pure random draw happens to pick. The final order is shuffled by `seed`.
+ */
+export function examSelect(
+  subject: Subject,
+  questions: Question[],
+  o: { count: number; seed: string },
+): Question[] {
+  const byTopic = new Map<string, Question[]>();
+  for (const q of curriculumOrder(subject, seededShuffle(questions, `${o.seed}:pool`))) {
+    const list = byTopic.get(q.topicId) ?? [];
+    list.push(q);
+    byTopic.set(q.topicId, list);
+  }
+  const queues = [...byTopic.values()];
+  const picked: Question[] = [];
+  for (let round = 0; picked.length < o.count && queues.some((l) => l.length > round); round++) {
+    for (const list of queues) {
+      if (picked.length >= o.count) break;
+      const q = list[round];
+      if (q) picked.push(q);
+    }
+  }
+  return seededShuffle(picked, o.seed);
+}
+
 const LEVEL: Record<Difficulty, number> = { easy: 0, medium: 1, challenging: 2 };
 
 /**
