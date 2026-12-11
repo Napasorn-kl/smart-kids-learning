@@ -23,7 +23,7 @@ export function SubjectCard({ subject }: { subject: Subject }) {
       className="group flex flex-col items-center gap-3 rounded-(--radius-card) border-b-4 border-(--subj-strong)/40 bg-surface p-4 text-center shadow-(--shadow-card) transition-transform duration-200 ease-(--ease-playful) hover:-translate-y-1 focus-visible:-translate-y-1 active:translate-y-0.5 sm:p-5"
     >
       <span className="grid size-20 shrink-0 place-items-center rounded-3xl bg-(--subj-soft) text-(--subj-strong) transition-transform duration-200 ease-(--ease-playful) group-hover:scale-110 sm:size-24">
-        <SubjectIcon id={subject.id} className="size-11 sm:size-12" />
+        <SubjectIcon id={subject.id} className="size-14 sm:size-16" />
       </span>
       <h2 className="text-xl font-bold sm:text-2xl">{subject.title}</h2>
       <div className="mt-auto flex w-full flex-col gap-2">
