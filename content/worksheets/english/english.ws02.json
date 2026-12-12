@@ -1,0 +1,2762 @@
+{
+  "id": "english.ws02",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "english",
+  "title": "Subject & Object Pronoun",
+  "subtitle": "Diagram · Choose · Fill in · Rewrite",
+  "source": {
+    "sourceId": "SRC-EN-KEY",
+    "pages": [3, 4, 5, 6, 7, 8]
+  },
+  "sections": [
+    {
+      "title": "Complete the diagram below. (SUBJECT PRONOUNS → OBJECT PRONOUNS)",
+      "items": [
+        {
+          "label": "1–7",
+          "question": {
+            "id": "en-ws02-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "matching",
+            "prompt": "Complete the diagram: match each subject pronoun with its object pronoun.",
+            "promptLang": "en",
+            "explanation": "I → me · You → you · He → him · She → her · It → it · We → us · They → them",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 1–7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "left": [
+              {
+                "id": "l1",
+                "text": "He"
+              },
+              {
+                "id": "l2",
+                "text": "They"
+              },
+              {
+                "id": "l3",
+                "text": "I"
+              },
+              {
+                "id": "l4",
+                "text": "She"
+              },
+              {
+                "id": "l5",
+                "text": "It"
+              },
+              {
+                "id": "l6",
+                "text": "We"
+              },
+              {
+                "id": "l7",
+                "text": "You"
+              }
+            ],
+            "right": [
+              {
+                "id": "r1",
+                "text": "him"
+              },
+              {
+                "id": "r2",
+                "text": "them"
+              },
+              {
+                "id": "r3",
+                "text": "me"
+              },
+              {
+                "id": "r4",
+                "text": "her"
+              },
+              {
+                "id": "r5",
+                "text": "it"
+              },
+              {
+                "id": "r6",
+                "text": "us"
+              },
+              {
+                "id": "r7",
+                "text": "you"
+              }
+            ],
+            "answer": [
+              ["l1", "r1"],
+              ["l2", "r2"],
+              ["l3", "r3"],
+              ["l4", "r4"],
+              ["l5", "r5"],
+              ["l6", "r6"],
+              ["l7", "r7"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Choose the correct answer.",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws02-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "mcq",
+            "prompt": "Dad gave a present to Anna. Dad gave a present to ___.",
+            "promptLang": "en",
+            "explanation": "Anna เป็นผู้หญิง และอยู่หลัง to จึงใช้ her",
+            "hint": "คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "a",
+                "text": "her",
+                "lang": "en"
+              },
+              {
+                "id": "b",
+                "text": "him",
+                "lang": "en"
+              },
+              {
+                "id": "c",
+                "text": "they",
+                "lang": "en"
+              }
+            ],
+            "answer": "a"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws02-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "mcq",
+            "prompt": "The children are playing. The teacher watches ___.",
+            "promptLang": "en",
+            "explanation": "children หลายคน อยู่หลังกริยา watches ใช้ them (ไม่ใช่ they)",
+            "hint": "คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "a",
+                "text": "them",
+                "lang": "en"
+              },
+              {
+                "id": "b",
+                "text": "they",
+                "lang": "en"
+              },
+              {
+                "id": "c",
+                "text": "us",
+                "lang": "en"
+              }
+            ],
+            "answer": "a"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws02-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "mcq",
+            "prompt": "My friends invited my sister and me. They invited ___.",
+            "promptLang": "en",
+            "explanation": "my sister and me มีตัวเรา อยู่หลังกริยา ใช้ us",
+            "hint": "คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "a",
+                "text": "we",
+                "lang": "en"
+              },
+              {
+                "id": "b",
+                "text": "us",
+                "lang": "en"
+              },
+              {
+                "id": "c",
+                "text": "them",
+                "lang": "en"
+              }
+            ],
+            "answer": "b"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws02-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "mcq",
+            "prompt": "The puppy is cute. I want to hug ___.",
+            "promptLang": "en",
+            "explanation": "puppy เป็นสัตว์ 1 ตัว ใช้ it",
+            "hint": "คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "a",
+                "text": "it",
+                "lang": "en"
+              },
+              {
+                "id": "b",
+                "text": "he",
+                "lang": "en"
+              },
+              {
+                "id": "c",
+                "text": "they",
+                "lang": "en"
+              }
+            ],
+            "answer": "a"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws02-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "mcq",
+            "prompt": "Your friend needs help. You can help ___.",
+            "promptLang": "en",
+            "explanation": "your friend คือเพื่อนของเรา 1 คน (ในข้อนี้เป็นผู้ชาย) จึงใช้ him",
+            "hint": "คำที่อยู่หลังกริยาหรือหลัง to ต้องเป็น object pronoun",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "a",
+                "text": "you",
+                "lang": "en"
+              },
+              {
+                "id": "b",
+                "text": "your",
+                "lang": "en"
+              },
+              {
+                "id": "c",
+                "text": "him",
+                "lang": "en"
+              }
+            ],
+            "answer": "c"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rewrite each sentence. Replace the underlined word(s) with the correct object pronoun.",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws02-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Mrs. Kim called her son. → Mrs. Kim called {{1}}.",
+            "promptLang": "en",
+            "explanation": "her son (ลูกชาย) เป็นผู้ชาย ใช้ him",
+            "hint": "คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "him",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws02-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "I saw Sarah at the park. → I saw {{1}} at the park.",
+            "promptLang": "en",
+            "explanation": "Sarah เป็นผู้หญิง ใช้ her",
+            "hint": "คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws02-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Dad gave my brother and me a gift. → Dad gave {{1}} a gift.",
+            "promptLang": "en",
+            "explanation": "my brother and me มีตัวเรา ใช้ us",
+            "hint": "คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "us",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws02-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "We visited our grandparents on Sunday. → We visited {{1}} on Sunday.",
+            "promptLang": "en",
+            "explanation": "grandparents มีหลายคน ใช้ them (ไม่ต้องมี our)",
+            "hint": "คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "them",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws02-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "The girl fed the puppy. → The girl fed {{1}}.",
+            "promptLang": "en",
+            "explanation": "puppy เป็นสัตว์ ใช้ it",
+            "hint": "คำที่ถูกแทนเป็นใคร ชาย/หญิง/สิ่งของ/หลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 3,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Choose the correct subject pronoun to replace the underlined word(s). (He · She · They · We · I · You · It)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws02-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "The computer turned off suddenly.\n(replace “The computer”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“The computer” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "It",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws02-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Grandpa waters his garden every morning.\n(replace “Grandpa”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“Grandpa” คือผู้ชาย 1 คน จึงใช้ He",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws02-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "The butterflies landed on the flower petal.\n(replace “The butterflies”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“The butterflies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws02-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "My classmates and I won the relay race.\n(replace “My classmates and I”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“My classmates and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws02-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Lily plays the piano beautifully.\n(replace “Lily”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“Lily” คือผู้หญิง 1 คน จึงใช้ She",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "She",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "en-ws02-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "The popcorn popped inside the microwave.\n(replace “The popcorn”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“The popcorn” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "It",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "en-ws02-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Mr. Ramirez directs traffic near the school.\n(replace “Mr. Ramirez”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“Mr. Ramirez” คือผู้ชาย 1 คน จึงใช้ He",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "en-ws02-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "The puppies tumbled over each other on the grass.\n(replace “The puppies”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“The puppies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "en-ws02-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Dad and I fixed the broken shelf together.\n(replace “Dad and I”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“Dad and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "en-ws02-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Are Ben and Sam ready to leave for practice?\n(replace “Ben and Sam”) → {{1}}",
+            "promptLang": "en",
+            "explanation": "“Ben and Sam” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+            "hint": "ถามตัวเองว่าเป็นคนหรือสิ่งของ ผู้ชายหรือผู้หญิง และมีกี่คน/กี่อย่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "en-ws02-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Anna is my new classmate. {{1}} is kind.",
+            "promptLang": "en",
+            "explanation": "คำว่า “Anna” คือผู้หญิง 1 คน จึงใช้ She",
+            "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "She",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "en-ws02-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Uncle Tom is playing football. {{1}} is happy.",
+            "promptLang": "en",
+            "explanation": "คำว่า “Uncle Tom” คือผู้ชาย 1 คน จึงใช้ He",
+            "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "en-ws02-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "My mother and I are cooking. {{1}} are making dinner.",
+            "promptLang": "en",
+            "explanation": "คำว่า “My mother and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We",
+            "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 4,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "en-ws02-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "The dog is sleeping. {{1}} is tired.",
+            "promptLang": "en",
+            "explanation": "คำว่า “The dog” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It",
+            "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "It",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "en-ws02-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Ben and Jack are brothers. {{1}} are students.",
+            "promptLang": "en",
+            "explanation": "คำว่า “Ben and Jack” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+            "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "en-ws02-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "My father is a teacher. {{1}} teaches English.",
+            "promptLang": "en",
+            "explanation": "คำว่า “My father” คือผู้ชาย 1 คน จึงใช้ He",
+            "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "en-ws02-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Mary and I are friends. {{1}} play together.",
+            "promptLang": "en",
+            "explanation": "คำว่า “Mary and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We",
+            "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "en-ws02-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "The flowers are beautiful. {{1}} are pink.",
+            "promptLang": "en",
+            "explanation": "คำว่า “The flowers” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They",
+            "hint": "ดูว่าช่องว่างแทนใครในประโยคแรก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["He", "She", "They", "We", "I", "You", "It"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fill in the blanks with the correct subject pronoun. (He, She, They, We, I, You, It)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws02-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "My brother and I love sports. {{1}} play basketball every Saturday.",
+            "promptLang": "en",
+            "explanation": "My brother and I มีตัวเราอยู่ด้วย จึงใช้ We",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws02-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Miss Anna is a great teacher. {{1}} always helps us with English.",
+            "promptLang": "en",
+            "explanation": "Miss Anna เป็นผู้หญิง 1 คน ใช้ She",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "She",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws02-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Henry lost his favorite pen. {{1}} is searching for it under the bed.",
+            "promptLang": "en",
+            "explanation": "Henry เป็นผู้ชาย 1 คน ใช้ He",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws02-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Look at those bright birds! {{1}} are flying south for the winter.",
+            "promptLang": "en",
+            "explanation": "birds มีหลายตัว ใช้ They",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws02-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "My name is Jinna. {{1}} am in the third grade.",
+            "promptLang": "en",
+            "explanation": "ผู้พูดเล่าเรื่องตัวเอง และกริยาคือ am จึงใช้ I",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "I",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "en-ws02-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "The car has a flat tire. {{1}} needs to be fixed.",
+            "promptLang": "en",
+            "explanation": "car เป็นสิ่งของ 1 อย่าง ใช้ It",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "It",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "en-ws02-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Are {{1}} going to the school assembly today, Ben?",
+            "promptLang": "en",
+            "explanation": "เรากำลังพูดกับ Ben โดยตรง จึงใช้ you",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "you",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "en-ws02-037",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Pam and Nene are in the library. {{1}} are studying for the quiz.",
+            "promptLang": "en",
+            "explanation": "Pam and Nene มี 2 คน และไม่มีตัวเรา ใช้ They",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "en-ws02-038",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "You and I went to the beach. {{1}} built a huge sandcastle together.",
+            "promptLang": "en",
+            "explanation": "You and I มีตัวเราอยู่ด้วย ใช้ We",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "en-ws02-039",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "The pizza smells delicious! {{1}} is fresh out of the oven.",
+            "promptLang": "en",
+            "explanation": "pizza เป็นสิ่งของ ใช้ It",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "It",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "en-ws02-040",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "{{1}} am a good student.",
+            "promptLang": "en",
+            "explanation": "กริยา am ใช้กับ I เท่านั้น",
+            "hint": "ดูกริยา am",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "I",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "en-ws02-041",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "{{1}} is my mother.",
+            "promptLang": "en",
+            "explanation": "mother (แม่) เป็นผู้หญิง ใช้ She",
+            "hint": "ดูคำว่า mother",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "She",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "en-ws02-042",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "{{1}} is my brother.",
+            "promptLang": "en",
+            "explanation": "brother (พี่ชาย/น้องชาย) เป็นผู้ชาย ใช้ He",
+            "hint": "ดูคำว่า brother",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "en-ws02-043",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "{{1}} is a cap.",
+            "promptLang": "en",
+            "explanation": "cap (หมวก) เป็นสิ่งของ ใช้ It",
+            "hint": "ดูคำว่า cap",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "It",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "en-ws02-044",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "{{1}} should wash your hands.",
+            "promptLang": "en",
+            "explanation": "your hands (มือของคุณ) บอกว่ากำลังพูดกับ you",
+            "hint": "ดูคำว่า your hands",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "You",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "en-ws02-045",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Jane and I are friends. {{1}} are happy.",
+            "promptLang": "en",
+            "explanation": "Jane and I มีตัวเราอยู่ด้วย ใช้ We",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "en-ws02-046",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.subject-pronouns",
+            "type": "fill_blank",
+            "prompt": "Ann and Pat are singers. {{1}} sing sweetly.",
+            "promptLang": "en",
+            "explanation": "Ann and Pat มี 2 คน ใช้ They",
+            "hint": "ช่องว่างแทนใครในประโยค? เป็นคนหรือสิ่งของ กี่คน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 5,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fill in the gaps with the corresponding object pronoun.",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws02-047",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "I haven't got a pen. Can you give {{1}} your pen, please?",
+            "promptLang": "en",
+            "explanation": "ผู้พูดขอปากกาให้ตัวเอง ใช้ me",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "me",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws02-048",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Look at {{1}}. She is so beautiful.",
+            "promptLang": "en",
+            "explanation": "ประโยคต่อมาบอก She จึงใช้ her",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws02-049",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "John is my best friend. I can tell {{1}} everything.",
+            "promptLang": "en",
+            "explanation": "John เป็นผู้ชาย ใช้ him",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "him",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws02-050",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Manchester United is my favourite football team. I like {{1}}.",
+            "promptLang": "en",
+            "explanation": "ทีมฟุตบอล 1 ทีมถือเป็นสิ่ง 1 อย่าง ใช้ it",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws02-051",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "My favourite food is pizza. I love {{1}}.",
+            "promptLang": "en",
+            "explanation": "pizza เป็นสิ่งของ ใช้ it",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "en-ws02-052",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Tom, can I ask {{1}} something?",
+            "promptLang": "en",
+            "explanation": "พูดกับ Tom โดยตรง ใช้ you",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "you",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "en-ws02-053",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Please invite {{1}} to your party. We really want to go!",
+            "promptLang": "en",
+            "explanation": "We อยากไป → เชิญ us",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "us",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "en-ws02-054",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Kate plays with Jenny and me. Kate plays with {{1}}.",
+            "promptLang": "en",
+            "explanation": "Jenny and me มีตัวเรา ใช้ us",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "us",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "en-ws02-055",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Mom cooks pasta for dinner. Mom cooks {{1}} for dinner.",
+            "promptLang": "en",
+            "explanation": "pasta เป็นอาหาร ใช้ it",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "en-ws02-056",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "The teacher helps the students with their project. The teacher helps {{1}} with their project.",
+            "promptLang": "en",
+            "explanation": "students หลายคน ใช้ them",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "them",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "en-ws02-057",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Dad is calling my sister. Dad is calling {{1}}.",
+            "promptLang": "en",
+            "explanation": "sister เป็นผู้หญิง ใช้ her",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "en-ws02-058",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "I like our Math teacher, Mr. Ben. I like {{1}}.",
+            "promptLang": "en",
+            "explanation": "Mr. Ben เป็นผู้ชาย ใช้ him",
+            "hint": "ช่องว่างอยู่หลังกริยาหรือหลังคำ with/at/to ใช้ object pronoun",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "him",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Rewrite the sentences by using Subject and Object Pronoun.",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws02-059",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "That postman delivers these letters every day.\n→ {{1}} delivers {{2}} every day.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "them",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws02-060",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "David loves Helen.\n→ {{1}} loves {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "her",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws02-061",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "My parents like your daughter.\n→ {{1}} like {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "her",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws02-062",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "His uncle feeds this puppy very well.\n→ {{1}} feeds {{2}} very well.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws02-063",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "This present is for you and me.\n→ {{1}} is for {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “It” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "It",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "us",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "en-ws02-064",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Mary and I are playing with John.\n→ {{1}} are playing with {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "him",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "en-ws02-065",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Mrs. Helen made Japanese tea for her husband.\n→ {{1}} made Japanese tea for {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "She",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "him",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "en-ws02-066",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "The Smiths are kind to Min and you.\n→ {{1}} are kind to {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “you” — “... and you” รวมคนที่เราพูดด้วย จึงใช้ you",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "you",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "en-ws02-067",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Ann's father reads this book every night.\n→ {{1}} reads {{2}} every night.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "en-ws02-068",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "These children are playing with my niece.\n→ {{1}} are playing with {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "her",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "en-ws02-069",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "My uncle is riding a horse.\n→ {{1}} is riding {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "en-ws02-070",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "A postman is sending some letters.\n→ {{1}} is sending {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "them",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "en-ws02-071",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "This big bread is for Bob and you.\n→ {{1}} is for {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “It” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “you” — “... and you” รวมคนที่เราพูดด้วย จึงใช้ you",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "It",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "you",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "en-ws02-072",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "His aunt gives money to you and me.\n→ {{1}} gives money to {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "She",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "us",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "en-ws02-073",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Bell and I like to play with Peter.\n→ {{1}} like to play with {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "him",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "en-ws02-074",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "The children are playing with their dog.\n→ {{1}} are playing with {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "They",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "en-ws02-075",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "This woman dropped the glasses on the floor.\n→ {{1}} dropped {{2}} on the floor.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "She",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "them",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "en-ws02-076",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "My uncle likes to drink Japanese tea.\n→ {{1}} likes to drink {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "it",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "en-ws02-077",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "My friend and I want to play with your sister.\n→ {{1}} want to play with {{2}}.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "We",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "her",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "en-ws02-078",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.object-pronouns",
+            "type": "fill_blank",
+            "prompt": "Our teacher invites Joe and me to his party.\n→ {{1}} invites {{2}} to his party.",
+            "promptLang": "en",
+            "explanation": "ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”",
+            "hint": "ช่องแรกเป็นผู้ทำ (ประธาน) ช่องที่สองเป็นผู้ถูกกระทำ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 6,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "He",
+                "wordBank": ["I", "You", "He", "She", "It", "We", "They"]
+              },
+              {
+                "id": "2",
+                "answer": "us",
+                "wordBank": ["me", "you", "him", "her", "it", "us", "them"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

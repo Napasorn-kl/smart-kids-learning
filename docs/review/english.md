@@ -2046,3 +2046,1550 @@
 - อธิบาย: คำตอบอยู่ในย่อหน้าแรก
 - คำใบ้: อ่านย่อหน้าแรกให้ละเอียด
 - ที่มา: SRC-EN-KEY หน้า 16 King of the Beasts (adapted) · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved · ดู R-EN-06 R-QA-01
+
+---
+
+# แบบฝึกตามใบงาน
+
+## Vocabulary Unit 5–6 (6 ข้อ) · SRC-EN-KEY หน้า 2 · ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Match each word with its meaning. Write the letter on the line.
+
+### ข้อ 1–5 · en-ws01-001 · จับคู่
+
+> Match each word with its meaning.
+
+- parents ↔ **people who take care of their children**
+- vegetable ↔ **a plant food such as carrots or broccoli**
+- animals ↔ **living things such as dogs, cats and birds**
+- travel ↔ **to go from one place to another**
+- amazing ↔ **wonderful or surprising**
+
+- อธิบาย: parents = พ่อแม่ · vegetable = ผัก · animals = สัตว์ · travel = เดินทาง · amazing = น่าทึ่ง
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Choose the correct word from the word bank. (children · play · paint · ride · country)
+
+### ข้อ 1 · en-ws01-002 · เติมคำ
+
+> The {{1}} are playing in the park.
+
+- ช่อง 1: **children** · ตัวเลือก: children / play / paint / ride / country
+
+- อธิบาย: children = เด็ก ๆ (พหูพจน์ของ child) ใช้กับ are
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws01-003 · เติมคำ
+
+> We like to {{1}} with our friends.
+
+- ช่อง 1: **play** · ตัวเลือก: children / play / paint / ride / country
+
+- อธิบาย: play with friends = เล่นกับเพื่อน
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws01-004 · เติมคำ
+
+> I can {{1}} a picture of a beautiful flower.
+
+- ช่อง 1: **paint** · ตัวเลือก: children / play / paint / ride / country
+
+- อธิบาย: paint a picture = วาด/ระบายสีรูปภาพ
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws01-005 · เติมคำ
+
+> Ben likes to {{1}} his bicycle.
+
+- ช่อง 1: **ride** · ตัวเลือก: children / play / paint / ride / country
+
+- อธิบาย: ride a bicycle = ขี่จักรยาน
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws01-006 · เติมคำ
+
+> Thailand is a beautiful {{1}}.
+
+- ช่อง 1: **country** · ตัวเลือก: children / play / paint / ride / country
+
+- อธิบาย: country = ประเทศ ประเทศไทยเป็นประเทศที่สวยงาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+## Subject & Object Pronoun (78 ข้อ) · SRC-EN-KEY หน้า 3, 4, 5, 6, 7, 8 · ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Complete the diagram below. (SUBJECT PRONOUNS → OBJECT PRONOUNS)
+
+### ข้อ 1–7 · en-ws02-001 · จับคู่
+
+> Complete the diagram: match each subject pronoun with its object pronoun.
+
+- He ↔ **him**
+- They ↔ **them**
+- I ↔ **me**
+- She ↔ **her**
+- It ↔ **it**
+- We ↔ **us**
+- You ↔ **you**
+
+- อธิบาย: I → me · You → you · He → him · She → her · It → it · We → us · They → them
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Choose the correct answer.
+
+### ข้อ 1 · en-ws02-002 · ปรนัย
+
+> Dad gave a present to Anna. Dad gave a present to ___.
+
+- **✔ a. her**
+-    b. him
+-    c. they
+
+- อธิบาย: Anna เป็นผู้หญิง และอยู่หลัง to จึงใช้ her
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws02-003 · ปรนัย
+
+> The children are playing. The teacher watches ___.
+
+- **✔ a. them**
+-    b. they
+-    c. us
+
+- อธิบาย: children หลายคน อยู่หลังกริยา watches ใช้ them (ไม่ใช่ they)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws02-004 · ปรนัย
+
+> My friends invited my sister and me. They invited ___.
+
+-    a. we
+- **✔ b. us**
+-    c. them
+
+- อธิบาย: my sister and me มีตัวเรา อยู่หลังกริยา ใช้ us
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws02-005 · ปรนัย
+
+> The puppy is cute. I want to hug ___.
+
+- **✔ a. it**
+-    b. he
+-    c. they
+
+- อธิบาย: puppy เป็นสัตว์ 1 ตัว ใช้ it
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws02-006 · ปรนัย
+
+> Your friend needs help. You can help ___.
+
+-    a. you
+-    b. your
+- **✔ c. him**
+
+- อธิบาย: your friend คือเพื่อนของเรา 1 คน (ในข้อนี้เป็นผู้ชาย) จึงใช้ him
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Rewrite each sentence. Replace the underlined word(s) with the correct object pronoun.
+
+### ข้อ 1 · en-ws02-007 · เติมคำ
+
+> Mrs. Kim called her son. → Mrs. Kim called {{1}}.
+
+- ช่อง 1: **him** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: her son (ลูกชาย) เป็นผู้ชาย ใช้ him
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws02-008 · เติมคำ
+
+> I saw Sarah at the park. → I saw {{1}} at the park.
+
+- ช่อง 1: **her** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: Sarah เป็นผู้หญิง ใช้ her
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws02-009 · เติมคำ
+
+> Dad gave my brother and me a gift. → Dad gave {{1}} a gift.
+
+- ช่อง 1: **us** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: my brother and me มีตัวเรา ใช้ us
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws02-010 · เติมคำ
+
+> We visited our grandparents on Sunday. → We visited {{1}} on Sunday.
+
+- ช่อง 1: **them** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: grandparents มีหลายคน ใช้ them (ไม่ต้องมี our)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws02-011 · เติมคำ
+
+> The girl fed the puppy. → The girl fed {{1}}.
+
+- ช่อง 1: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: puppy เป็นสัตว์ ใช้ it
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Choose the correct subject pronoun to replace the underlined word(s). (He · She · They · We · I · You · It)
+
+### ข้อ 1 · en-ws02-012 · เติมคำ
+
+> The computer turned off suddenly.
+> (replace “The computer”) → {{1}}
+
+- ช่อง 1: **It** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “The computer” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws02-013 · เติมคำ
+
+> Grandpa waters his garden every morning.
+> (replace “Grandpa”) → {{1}}
+
+- ช่อง 1: **He** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “Grandpa” คือผู้ชาย 1 คน จึงใช้ He
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws02-014 · เติมคำ
+
+> The butterflies landed on the flower petal.
+> (replace “The butterflies”) → {{1}}
+
+- ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “The butterflies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws02-015 · เติมคำ
+
+> My classmates and I won the relay race.
+> (replace “My classmates and I”) → {{1}}
+
+- ช่อง 1: **We** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “My classmates and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws02-016 · เติมคำ
+
+> Lily plays the piano beautifully.
+> (replace “Lily”) → {{1}}
+
+- ช่อง 1: **She** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “Lily” คือผู้หญิง 1 คน จึงใช้ She
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 6 · en-ws02-017 · เติมคำ
+
+> The popcorn popped inside the microwave.
+> (replace “The popcorn”) → {{1}}
+
+- ช่อง 1: **It** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “The popcorn” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 7 · en-ws02-018 · เติมคำ
+
+> Mr. Ramirez directs traffic near the school.
+> (replace “Mr. Ramirez”) → {{1}}
+
+- ช่อง 1: **He** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “Mr. Ramirez” คือผู้ชาย 1 คน จึงใช้ He
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 8 · en-ws02-019 · เติมคำ
+
+> The puppies tumbled over each other on the grass.
+> (replace “The puppies”) → {{1}}
+
+- ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “The puppies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 9 · en-ws02-020 · เติมคำ
+
+> Dad and I fixed the broken shelf together.
+> (replace “Dad and I”) → {{1}}
+
+- ช่อง 1: **We** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “Dad and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 10 · en-ws02-021 · เติมคำ
+
+> Are Ben and Sam ready to leave for practice?
+> (replace “Ben and Sam”) → {{1}}
+
+- ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: “Ben and Sam” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 11 · en-ws02-022 · เติมคำ
+
+> Anna is my new classmate. {{1}} is kind.
+
+- ช่อง 1: **She** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: คำว่า “Anna” คือผู้หญิง 1 คน จึงใช้ She
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 12 · en-ws02-023 · เติมคำ
+
+> Uncle Tom is playing football. {{1}} is happy.
+
+- ช่อง 1: **He** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: คำว่า “Uncle Tom” คือผู้ชาย 1 คน จึงใช้ He
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 13 · en-ws02-024 · เติมคำ
+
+> My mother and I are cooking. {{1}} are making dinner.
+
+- ช่อง 1: **We** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: คำว่า “My mother and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 14 · en-ws02-025 · เติมคำ
+
+> The dog is sleeping. {{1}} is tired.
+
+- ช่อง 1: **It** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: คำว่า “The dog” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 15 · en-ws02-026 · เติมคำ
+
+> Ben and Jack are brothers. {{1}} are students.
+
+- ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: คำว่า “Ben and Jack” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 16 · en-ws02-027 · เติมคำ
+
+> My father is a teacher. {{1}} teaches English.
+
+- ช่อง 1: **He** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: คำว่า “My father” คือผู้ชาย 1 คน จึงใช้ He
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 17 · en-ws02-028 · เติมคำ
+
+> Mary and I are friends. {{1}} play together.
+
+- ช่อง 1: **We** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: คำว่า “Mary and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 18 · en-ws02-029 · เติมคำ
+
+> The flowers are beautiful. {{1}} are pink.
+
+- ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
+
+- อธิบาย: คำว่า “The flowers” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Fill in the blanks with the correct subject pronoun. (He, She, They, We, I, You, It)
+
+### ข้อ 1 · en-ws02-030 · เติมคำ
+
+> My brother and I love sports. {{1}} play basketball every Saturday.
+
+- ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: My brother and I มีตัวเราอยู่ด้วย จึงใช้ We
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws02-031 · เติมคำ
+
+> Miss Anna is a great teacher. {{1}} always helps us with English.
+
+- ช่อง 1: **She** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: Miss Anna เป็นผู้หญิง 1 คน ใช้ She
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws02-032 · เติมคำ
+
+> Henry lost his favorite pen. {{1}} is searching for it under the bed.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: Henry เป็นผู้ชาย 1 คน ใช้ He
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws02-033 · เติมคำ
+
+> Look at those bright birds! {{1}} are flying south for the winter.
+
+- ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: birds มีหลายตัว ใช้ They
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws02-034 · เติมคำ
+
+> My name is Jinna. {{1}} am in the third grade.
+
+- ช่อง 1: **I** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: ผู้พูดเล่าเรื่องตัวเอง และกริยาคือ am จึงใช้ I
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 6 · en-ws02-035 · เติมคำ
+
+> The car has a flat tire. {{1}} needs to be fixed.
+
+- ช่อง 1: **It** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: car เป็นสิ่งของ 1 อย่าง ใช้ It
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 7 · en-ws02-036 · เติมคำ
+
+> Are {{1}} going to the school assembly today, Ben?
+
+- ช่อง 1: **you** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: เรากำลังพูดกับ Ben โดยตรง จึงใช้ you
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 8 · en-ws02-037 · เติมคำ
+
+> Pam and Nene are in the library. {{1}} are studying for the quiz.
+
+- ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: Pam and Nene มี 2 คน และไม่มีตัวเรา ใช้ They
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 9 · en-ws02-038 · เติมคำ
+
+> You and I went to the beach. {{1}} built a huge sandcastle together.
+
+- ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: You and I มีตัวเราอยู่ด้วย ใช้ We
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 10 · en-ws02-039 · เติมคำ
+
+> The pizza smells delicious! {{1}} is fresh out of the oven.
+
+- ช่อง 1: **It** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: pizza เป็นสิ่งของ ใช้ It
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 11 · en-ws02-040 · เติมคำ
+
+> {{1}} am a good student.
+
+- ช่อง 1: **I** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: กริยา am ใช้กับ I เท่านั้น
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 12 · en-ws02-041 · เติมคำ
+
+> {{1}} is my mother.
+
+- ช่อง 1: **She** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: mother (แม่) เป็นผู้หญิง ใช้ She
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 13 · en-ws02-042 · เติมคำ
+
+> {{1}} is my brother.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: brother (พี่ชาย/น้องชาย) เป็นผู้ชาย ใช้ He
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 14 · en-ws02-043 · เติมคำ
+
+> {{1}} is a cap.
+
+- ช่อง 1: **It** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: cap (หมวก) เป็นสิ่งของ ใช้ It
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 15 · en-ws02-044 · เติมคำ
+
+> {{1}} should wash your hands.
+
+- ช่อง 1: **You** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: your hands (มือของคุณ) บอกว่ากำลังพูดกับ you
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 16 · en-ws02-045 · เติมคำ
+
+> Jane and I are friends. {{1}} are happy.
+
+- ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: Jane and I มีตัวเราอยู่ด้วย ใช้ We
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 17 · en-ws02-046 · เติมคำ
+
+> Ann and Pat are singers. {{1}} sing sweetly.
+
+- ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
+
+- อธิบาย: Ann and Pat มี 2 คน ใช้ They
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Fill in the gaps with the corresponding object pronoun.
+
+### ข้อ 1 · en-ws02-047 · เติมคำ
+
+> I haven't got a pen. Can you give {{1}} your pen, please?
+
+- ช่อง 1: **me** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ผู้พูดขอปากกาให้ตัวเอง ใช้ me
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws02-048 · เติมคำ
+
+> Look at {{1}}. She is so beautiful.
+
+- ช่อง 1: **her** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประโยคต่อมาบอก She จึงใช้ her
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws02-049 · เติมคำ
+
+> John is my best friend. I can tell {{1}} everything.
+
+- ช่อง 1: **him** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: John เป็นผู้ชาย ใช้ him
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws02-050 · เติมคำ
+
+> Manchester United is my favourite football team. I like {{1}}.
+
+- ช่อง 1: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ทีมฟุตบอล 1 ทีมถือเป็นสิ่ง 1 อย่าง ใช้ it
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws02-051 · เติมคำ
+
+> My favourite food is pizza. I love {{1}}.
+
+- ช่อง 1: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: pizza เป็นสิ่งของ ใช้ it
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 6 · en-ws02-052 · เติมคำ
+
+> Tom, can I ask {{1}} something?
+
+- ช่อง 1: **you** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: พูดกับ Tom โดยตรง ใช้ you
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 7 · en-ws02-053 · เติมคำ
+
+> Please invite {{1}} to your party. We really want to go!
+
+- ช่อง 1: **us** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: We อยากไป → เชิญ us
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 8 · en-ws02-054 · เติมคำ
+
+> Kate plays with Jenny and me. Kate plays with {{1}}.
+
+- ช่อง 1: **us** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: Jenny and me มีตัวเรา ใช้ us
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 9 · en-ws02-055 · เติมคำ
+
+> Mom cooks pasta for dinner. Mom cooks {{1}} for dinner.
+
+- ช่อง 1: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: pasta เป็นอาหาร ใช้ it
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 10 · en-ws02-056 · เติมคำ
+
+> The teacher helps the students with their project. The teacher helps {{1}} with their project.
+
+- ช่อง 1: **them** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: students หลายคน ใช้ them
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 11 · en-ws02-057 · เติมคำ
+
+> Dad is calling my sister. Dad is calling {{1}}.
+
+- ช่อง 1: **her** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: sister เป็นผู้หญิง ใช้ her
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 12 · en-ws02-058 · เติมคำ
+
+> I like our Math teacher, Mr. Ben. I like {{1}}.
+
+- ช่อง 1: **him** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: Mr. Ben เป็นผู้ชาย ใช้ him
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Rewrite the sentences by using Subject and Object Pronoun.
+
+### ข้อ 1 · en-ws02-059 · เติมคำ
+
+> That postman delivers these letters every day.
+> → {{1}} delivers {{2}} every day.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **them** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws02-060 · เติมคำ
+
+> David loves Helen.
+> → {{1}} loves {{2}}.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **her** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws02-061 · เติมคำ
+
+> My parents like your daughter.
+> → {{1}} like {{2}}.
+
+- ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **her** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws02-062 · เติมคำ
+
+> His uncle feeds this puppy very well.
+> → {{1}} feeds {{2}} very well.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws02-063 · เติมคำ
+
+> This present is for you and me.
+> → {{1}} is for {{2}}.
+
+- ช่อง 1: **It** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **us** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “It” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 6 · en-ws02-064 · เติมคำ
+
+> Mary and I are playing with John.
+> → {{1}} are playing with {{2}}.
+
+- ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **him** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 7 · en-ws02-065 · เติมคำ
+
+> Mrs. Helen made Japanese tea for her husband.
+> → {{1}} made Japanese tea for {{2}}.
+
+- ช่อง 1: **She** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **him** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 8 · en-ws02-066 · เติมคำ
+
+> The Smiths are kind to Min and you.
+> → {{1}} are kind to {{2}}.
+
+- ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **you** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “you” — “... and you” รวมคนที่เราพูดด้วย จึงใช้ you
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 9 · en-ws02-067 · เติมคำ
+
+> Ann's father reads this book every night.
+> → {{1}} reads {{2}} every night.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 10 · en-ws02-068 · เติมคำ
+
+> These children are playing with my niece.
+> → {{1}} are playing with {{2}}.
+
+- ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **her** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 11 · en-ws02-069 · เติมคำ
+
+> My uncle is riding a horse.
+> → {{1}} is riding {{2}}.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 12 · en-ws02-070 · เติมคำ
+
+> A postman is sending some letters.
+> → {{1}} is sending {{2}}.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **them** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 13 · en-ws02-071 · เติมคำ
+
+> This big bread is for Bob and you.
+> → {{1}} is for {{2}}.
+
+- ช่อง 1: **It** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **you** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “It” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “you” — “... and you” รวมคนที่เราพูดด้วย จึงใช้ you
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 14 · en-ws02-072 · เติมคำ
+
+> His aunt gives money to you and me.
+> → {{1}} gives money to {{2}}.
+
+- ช่อง 1: **She** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **us** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 15 · en-ws02-073 · เติมคำ
+
+> Bell and I like to play with Peter.
+> → {{1}} like to play with {{2}}.
+
+- ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **him** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 16 · en-ws02-074 · เติมคำ
+
+> The children are playing with their dog.
+> → {{1}} are playing with {{2}}.
+
+- ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 17 · en-ws02-075 · เติมคำ
+
+> This woman dropped the glasses on the floor.
+> → {{1}} dropped {{2}} on the floor.
+
+- ช่อง 1: **She** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **them** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 18 · en-ws02-076 · เติมคำ
+
+> My uncle likes to drink Japanese tea.
+> → {{1}} likes to drink {{2}}.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 19 · en-ws02-077 · เติมคำ
+
+> My friend and I want to play with your sister.
+> → {{1}} want to play with {{2}}.
+
+- ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **her** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 20 · en-ws02-078 · เติมคำ
+
+> Our teacher invites Joe and me to his party.
+> → {{1}} invites {{2}} to his party.
+
+- ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
+- ช่อง 2: **us** · ตัวเลือก: me / you / him / her / it / us / them
+
+- อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+## Possessive Adjective (62 ข้อ) · SRC-EN-KEY หน้า 9, 10, 11 · ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Fill in the blanks with correct possessive adjectives. (my, your, his, her, its, our, their)
+
+### ข้อ 1 · en-ws03-001 · เติมคำ
+
+> I have a book. This is {{1}} book.
+
+- ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws03-002 · เติมคำ
+
+> She has a cat. This is {{1}} cat.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws03-003 · เติมคำ
+
+> He has a ball. That is {{1}} ball.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws03-004 · เติมคำ
+
+> We have a school. This is {{1}} school.
+
+- ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws03-005 · เติมคำ
+
+> You have a pencil. That is {{1}} pencil.
+
+- ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 6 · en-ws03-006 · เติมคำ
+
+> The dog has a tail. It is {{1}} tail.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 7 · en-ws03-007 · เติมคำ
+
+> They have a car. That is {{1}} car.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 8 · en-ws03-008 · เติมคำ
+
+> You have a ruler. This is {{1}} ruler.
+
+- ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 9 · en-ws03-009 · เติมคำ
+
+> He has a kite. This is {{1}} kite.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 10 · en-ws03-010 · เติมคำ
+
+> The cat has milk. It is drinking {{1}} milk.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 11 · en-ws03-011 · เติมคำ
+
+> I have a fish. {{1}} fish is fast.
+
+- ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 12 · en-ws03-012 · เติมคำ
+
+> Ted has a drum. {{1}} drum is fun.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 13 · en-ws03-013 · เติมคำ
+
+> Ann has a kite. {{1}} kite is red.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 14 · en-ws03-014 · เติมคำ
+
+> The frog has a leg. {{1}} leg is thin.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 15 · en-ws03-015 · เติมคำ
+
+> I have a desk. {{1}} desk is neat.
+
+- ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 16 · en-ws03-016 · เติมคำ
+
+> Ted has a truck. {{1}} truck is old.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 17 · en-ws03-017 · เติมคำ
+
+> Ann has a bag. {{1}} bag is full.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 18 · en-ws03-018 · เติมคำ
+
+> The duck has a nest. {{1}} nest is soft.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 19 · en-ws03-019 · เติมคำ
+
+> This is my uncle's dog. It is {{1}} dog.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 20 · en-ws03-020 · เติมคำ
+
+> These are my sisters' dolls. These are {{1}} dolls.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 21 · en-ws03-021 · เติมคำ
+
+> This is my father's wallet. It is {{1}} wallet.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 22 · en-ws03-022 · เติมคำ
+
+> These are Mary's clothes. They are {{1}} clothes.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 23 · en-ws03-023 · เติมคำ
+
+> That is the dog's bone. It is {{1}} bone.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 24 · en-ws03-024 · เติมคำ
+
+> That is my horses' hay. That is {{1}} hay.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 25 · en-ws03-025 · เติมคำ
+
+> That is my brothers' room. That is {{1}} room.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 26 · en-ws03-026 · เติมคำ
+
+> This is Mary's purse. This is {{1}} purse.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 27 · en-ws03-027 · เติมคำ
+
+> The monster's cave is on the hill. {{1}} cave is on the hill.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 28 · en-ws03-028 · เติมคำ
+
+> These are Cinderella's glass slippers. These are {{1}} glass slippers.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 29 · en-ws03-029 · เติมคำ
+
+> You need to clean {{1}} room before you go out.
+
+- ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 30 · en-ws03-030 · เติมคำ
+
+> Be careful, Tom! Don't sit on this chair because {{1}} legs are broken.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 31 · en-ws03-031 · เติมคำ
+
+> Bangkok is a big city. It has many buildings. {{1}} buildings are very high.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 32 · en-ws03-032 · เติมคำ
+
+> I see him a lot, but I forgot {{1}} name.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 33 · en-ws03-033 · เติมคำ
+
+> Mary and I like {{1}} new English teacher.
+
+- ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 34 · en-ws03-034 · เติมคำ
+
+> My nephew is riding {{1}} bicycle to the park.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 35 · en-ws03-035 · เติมคำ
+
+> It's {{1}} birthday today. I'm 9.
+
+- ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 36 · en-ws03-036 · เติมคำ
+
+> I have a new bag. This is {{1}} bag.
+
+- ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 37 · en-ws03-037 · เติมคำ
+
+> Sarah has a doll. This is {{1}} doll.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 38 · en-ws03-038 · เติมคำ
+
+> Tom has a bicycle. This is {{1}} bicycle.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 39 · en-ws03-039 · เติมคำ
+
+> We have a big house. This is {{1}} house.
+
+- ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 40 · en-ws03-040 · เติมคำ
+
+> The cat is eating {{1}} food.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 41 · en-ws03-041 · เติมคำ
+
+> You have a nice pencil. This is {{1}} pencil.
+
+- ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 42 · en-ws03-042 · เติมคำ
+
+> The children are playing with {{1}} toys.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 43 · en-ws03-043 · เติมคำ
+
+> My brother and I love {{1}} parents.
+
+- ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 44 · en-ws03-044 · เติมคำ
+
+> The girl is wearing {{1}} pink dress.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 45 · en-ws03-045 · เติมคำ
+
+> The boys are cleaning {{1}} classroom.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 46 · en-ws03-046 · เติมคำ
+
+> These horses are eating {{1}} hay.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 47 · en-ws03-047 · เติมคำ
+
+> My niece is washing {{1}} dress.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 48 · en-ws03-048 · เติมคำ
+
+> Pattaya is famous for {{1}} beaches.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 49 · en-ws03-049 · เติมคำ
+
+> Don't use this table. {{1}} legs are broken.
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 50 · en-ws03-050 · เติมคำ
+
+> What is {{1}} name? My name is Anna.
+
+- ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 51 · en-ws03-051 · เติมคำ
+
+> She is my cousin. {{1}} name is Kitty.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 52 · en-ws03-052 · เติมคำ
+
+> Nun and I have pets. {{1}} pets are cute.
+
+- ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 53 · en-ws03-053 · เติมคำ
+
+> Jay and Joy are feeding {{1}} puppies.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 54 · en-ws03-054 · เติมคำ
+
+> It is {{1}} birthday party. I am 9 years old.
+
+- ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 55 · en-ws03-055 · เติมคำ
+
+> Her nephew is playing with {{1}} friends.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** Complete the sentences from the pictures by using possessive adjective. (my · its · his · her · their · your · our)
+
+### ข้อ 1 · en-ws03-056 · เติมคำ
+
+> Anna says: “I have a small dog. {{1}} dog is small.”
+
+- ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: ผู้พูดเป็นเจ้าของสุนัขเอง ใช้ My
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 2 · en-ws03-057 · เติมคำ
+
+> Anna says: “My dog has a house. {{1}} house is big.”
+
+- ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: บ้านเป็นของสุนัข (it) ใช้ Its
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 3 · en-ws03-058 · เติมคำ
+
+> Look at the picture of a boy on a bike. He is riding {{1}} bike.
+
+- ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เด็กผู้ชายเป็นเจ้าของจักรยาน ใช้ his
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 4 · en-ws03-059 · เติมคำ
+
+> Look at the picture of a girl on a bike. She is riding {{1}} bike.
+
+- ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: เด็กผู้หญิงเป็นเจ้าของจักรยาน ใช้ her
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5 · en-ws03-060 · เติมคำ
+
+> A boy and a girl are on their bikes. They are riding {{1}} bikes.
+
+- ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: มี 2 คน (they) ใช้ their
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 6 · en-ws03-061 · เติมคำ
+
+> Nida talks to her friend, who is holding a puppy: “{{1}} dog is small.”
+
+- ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: สุนัขเป็นของเพื่อนที่เรากำลังพูดด้วย ใช้ Your
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 7 · en-ws03-062 · เติมคำ
+
+> Two friends hug their puppies and say: “We love {{1}} dogs.”
+
+- ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
+
+- อธิบาย: ผู้พูดคือ We จึงใช้ our
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+## Unseen Passage (6 ข้อ) · SRC-EN-KEY หน้า 12, 13, 14, 15, 16 · ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** The Funny Pony — Complete each sentence with the correct word from the box.
+
+### ข้อ 1–8 · en-ws04-001 · อ่านจับใจความ
+
+> Read the story “The Funny Pony” and answer the questions.
+
+- ข้อย่อย 1: The pony was a small {{1}}.
+  - ช่อง 1: **animal** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
+- ข้อย่อย 2: The pony had a long {{1}}.
+  - ช่อง 1: **tail** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
+- ข้อย่อย 3: Mia and her brother were {{1}}.
+  - ช่อง 1: **children** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
+- ข้อย่อย 4: The pony was their {{1}} animal.
+  - ช่อง 1: **favorite** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
+- ข้อย่อย 5: Mia wanted to {{1}} the pony.
+  - ช่อง 1: **ride** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
+- ข้อย่อย 6: Mia's {{1}} said yes.
+  - ช่อง 1: **parents** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
+- ข้อย่อย 7: Mia and her brother wanted to {{1}} a picture.
+  - ช่อง 1: **paint** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
+- ข้อย่อย 8: The pony seemed to {{1}}, “Hello!”
+  - ช่อง 1: **say** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
+
+- อธิบาย: คำตอบทุกข้ออยู่ในเรื่อง อ่านแล้วเทียบประโยคทีละข้อ
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** My Family — Answer the questions.
+
+### ข้อ 1–5 · en-ws04-002 · อ่านจับใจความ
+
+> Read the story “My Family” and answer the questions.
+
+- ข้อย่อย 1: How old is the sister?
+→ She is {{1}} years old.
+  - ช่อง 1: **two** (รับ: 2)
+- ข้อย่อย 2: Who makes the rules?
+→ {{1}} make the rules.
+  - ช่อง 1: **My mom and dad** (รับ: mom and dad, my mom and my dad, Mom and Dad, my mom and dad)
+- ข้อย่อย 3: How many people are in the family?
+→ There are {{1}} people in my family.
+  - ช่อง 1: **five** (รับ: 5)
+- ข้อย่อย 4: What does the family like to do best?
+→ They like to {{1}} together.
+  - ช่อง 1: **play games**
+- ข้อย่อย 5: Who gets in trouble sometimes?
+→ {{1}} gets in trouble sometimes.
+  - ช่อง 1: **My little sister** (รับ: my little sister, little sister, the little sister, her little sister)
+
+- อธิบาย: คำตอบทุกข้ออยู่ในเรื่อง
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** The Lost Puppy — Questions
+
+### ข้อ 1–5 · en-ws04-003 · อ่านจับใจความ
+
+> Read the story “The Lost Puppy” and answer the questions.
+
+- ข้อย่อย 1: Who found the puppy behind the tree?
+Answer: {{1}}
+  - ช่อง 1: **Leo and Mia** (รับ: Leo and his sister Mia, Leo and his sister, Mia and Leo)
+- ข้อย่อย 2: What color was the shivering puppy?
+Answer: {{1}}
+  - ช่อง 1: **brown** (รับ: It was brown, Brown)
+- ข้อย่อย 3: Where did Mia and Leo find the puppy?
+Answer: {{1}}
+  - ช่อง 1: **behind a bushy tree** (รับ: behind the bushy tree, behind a tree, behind the tree)
+- ข้อย่อย 4: When were Leo and Mia walking home from school?
+Answer: {{1}}
+  - ช่อง 1: **on Friday afternoon** (รับ: Friday afternoon, on Friday)
+- ข้อย่อย 5: Why did Mia wrap the puppy in her warm jacket?
+Answer: {{1}}
+  - ช่อง 1: **so it would feel safe** (รับ: it would feel safe, to make it feel safe, so that it would feel safe)
+
+- อธิบาย: คำถาม Who/What/Where/When/Why ตอบได้จากเรื่อง
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** The Secret Waterfall Adventure — Read the passage carefully. Choose the correct words from the Word Bank to complete the sentences. Use each word only once.
+
+### ข้อ 1–4 · en-ws04-004 · เติมคำ
+
+> The Secret Waterfall Adventure (part 1)
+> One sunny morning, Lily and Tom went on an exciting adventure. They lived in a small {{1}} near a beautiful forest. The {{2}} had lots of tall trees. {{3}}, they took a small {{4}} and paddled along the river.
+
+- ช่อง 1: **village** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
+- ช่อง 2: **forest** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
+- ช่อง 3: **First** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
+- ช่อง 4: **canoe** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
+
+- อธิบาย: village = หมู่บ้าน · forest = ป่า · First = อย่างแรก · canoe = เรือแคนู (ใช้พาย)
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+### ข้อ 5–8 · en-ws04-005 · เติมคำ
+
+> The Secret Waterfall Adventure (part 2)
+> They saw a small animal. “Look at that {{1}}!” said Tom. {{2}}, they heard a loud sound of splashing water. It was a beautiful {{3}} hidden behind tall trees. Before sunset, they paddled along the {{4}} back to their village.
+
+- ช่อง 1: **donkey** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
+- ช่อง 2: **Second** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
+- ช่อง 3: **waterfall** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
+- ช่อง 4: **river** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
+
+- อธิบาย: donkey = ลา · Second = อย่างที่สอง · waterfall = น้ำตก · river = แม่น้ำ
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+
+**คำสั่ง:** King of the Beasts — Choose the correct answer.
+
+### ข้อ 1–3 · en-ws04-006 · อ่านจับใจความ
+
+> Read the story “King of the Beasts” and answer the questions.
+
+- ข้อย่อย 1: When do lions go hunting? They go hunting when they are ___.
+  -    a. angry
+  - **✔ b. hungry**
+  -    c. eating
+  -    d. playing
+- ข้อย่อย 2: What animals do they hunt? They hunt ___.
+  -    a. lions and cubs
+  -    b. zebras and lions
+  -    c. antelopes and cubs
+  - **✔ d. zebras and antelopes**
+- ข้อย่อย 3: How do they kill the animals? They kill them ___.
+  -    a. with their feet
+  -    b. with their sound
+  - **✔ c. with their paws and teeth**
+  -    d. with their head and teeth
+
+- อธิบาย: คำตอบอยู่ในย่อหน้าแรก
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft

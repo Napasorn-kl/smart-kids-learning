@@ -1,0 +1,1806 @@
+{
+  "id": "science.ws03",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "science",
+  "title": "อากาศ — เลือกคำตอบที่ถูกต้องที่สุด (ข้อ 1–42)",
+  "subtitle": "กากบาททับข้อที่ถูกต้องที่สุด 42 ข้อ",
+  "source": {
+    "sourceId": "SRC-SC-KEY",
+    "pages": [7, 8, 9, 10, 11, 12]
+  },
+  "sections": [
+    {
+      "title": "จงกากบาททับข้อที่ถูกต้องที่สุด — จากรูปใช้ตอบข้อ 1 และ 2 (แผนภูมิวงกลม: ส่วน A ประมาณ 21% · ส่วน B ประมาณ 1% · ส่วน C ประมาณ 78%)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "sc-ws03-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ส่วนประกอบใดในอากาศ ที่คนใช้ในการหายใจ",
+            "explanation": "A มีประมาณ 21% คือแก๊สออกซิเจน ซึ่งคนใช้หายใจ",
+            "hint": "ส่วนที่ใหญ่ที่สุดคือแก๊สที่มีมากที่สุดในอากาศ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 7,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "A"
+              },
+              {
+                "id": "ข",
+                "text": "B"
+              },
+              {
+                "id": "ค",
+                "text": "C"
+              },
+              {
+                "id": "ง",
+                "text": "ไม่มีข้อถูก"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "sc-ws03-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ส่วนประกอบใดในอากาศ ที่ช่วยเจือจางแก๊สออกซิเจนไม่ให้ติดไฟ",
+            "explanation": "C มีประมาณ 78% คือแก๊สไนโตรเจน ช่วยเจือจางแก๊สออกซิเจน",
+            "hint": "ส่วนที่ใหญ่ที่สุดคือแก๊สที่มีมากที่สุดในอากาศ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 7,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "A"
+              },
+              {
+                "id": "ข",
+                "text": "B"
+              },
+              {
+                "id": "ค",
+                "text": "C"
+              },
+              {
+                "id": "ง",
+                "text": "ไม่มีข้อถูก"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    },
+    {
+      "title": "ใช้แผนภูมิตอบข้อ 3–6 (หมายเลข 1 ≈ 78% · หมายเลข 2 ≈ 21% · หมายเลข 3 ≈ 0.93% · หมายเลข 4 ≈ 0.04% · หมายเลข 5 = แก๊สอื่น ๆ น้อยมาก)",
+      "items": [
+        {
+          "label": "3",
+          "question": {
+            "id": "sc-ws03-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "หมายเลข 4 คือแก๊สชนิดใด",
+            "explanation": "หมายเลข 4 มีประมาณ 0.04% คือแก๊สคาร์บอนไดออกไซด์",
+            "hint": "เรียงจากมากไปน้อย: ไนโตรเจน ออกซิเจน อาร์กอน คาร์บอนไดออกไซด์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 7,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สไฮโดรเจน"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "sc-ws03-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ข้อใดกล่าวถูกต้อง",
+            "explanation": "หมายเลข 2 (21%) คือแก๊สออกซิเจน สิ่งมีชีวิตใช้หายใจ · หมายเลข 1 คือไนโตรเจน ไม่ใช่ออกซิเจน",
+            "hint": "เรียงจากมากไปน้อย: ไนโตรเจน ออกซิเจน อาร์กอน คาร์บอนไดออกไซด์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 7,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "หมายเลข 1 คือแก๊สออกซิเจน เป็นแก๊สที่มีปริมาณมากที่สุดในอากาศ"
+              },
+              {
+                "id": "ข",
+                "text": "สิ่งมีชีวิตจะใช้หมายเลข 2 ในการหายใจ"
+              },
+              {
+                "id": "ค",
+                "text": "หมายเลข 4 คือความชื้นในอากาศ"
+              },
+              {
+                "id": "ง",
+                "text": "หมายเลข 5 คือของเหลวที่อยู่ในอากาศ"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "sc-ws03-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "พืชใช้หมายเลขใดสร้างอาหาร",
+            "explanation": "หมายเลข 4 คือแก๊สคาร์บอนไดออกไซด์ ซึ่งพืชใช้สร้างอาหาร",
+            "hint": "เรียงจากมากไปน้อย: ไนโตรเจน ออกซิเจน อาร์กอน คาร์บอนไดออกไซด์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 7,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "หมายเลข 1"
+              },
+              {
+                "id": "ข",
+                "text": "หมายเลข 2"
+              },
+              {
+                "id": "ค",
+                "text": "หมายเลข 4"
+              },
+              {
+                "id": "ง",
+                "text": "หมายเลข 5"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "sc-ws03-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "แก๊สอาร์กอนคือหมายเลขใด",
+            "explanation": "อาร์กอนมีประมาณ 0.93% เป็นอันดับ 3 คือหมายเลข 3",
+            "hint": "เรียงจากมากไปน้อย: ไนโตรเจน ออกซิเจน อาร์กอน คาร์บอนไดออกไซด์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 7,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "หมายเลข 1"
+              },
+              {
+                "id": "ข",
+                "text": "หมายเลข 2"
+              },
+              {
+                "id": "ค",
+                "text": "หมายเลข 3"
+              },
+              {
+                "id": "ง",
+                "text": "หมายเลข 4"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    },
+    {
+      "title": "จงกากบาททับข้อที่ถูกต้องที่สุด (ข้อ 7–42)",
+      "items": [
+        {
+          "label": "7",
+          "question": {
+            "id": "sc-ws03-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ข้อใดไม่ใช่ส่วนประกอบของอากาศแห้ง",
+            "explanation": "อากาศแห้ง คืออากาศที่ไม่นับไอน้ำ จึงมีแต่แก๊สต่าง ๆ เช่น ไนโตรเจน ออกซิเจน อาร์กอน รวมถึงแก๊สปริมาณน้อยอย่างมีเทนและโอโซน ส่วนไอน้ำไม่นับรวมในอากาศแห้ง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ไอน้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สมีเทน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สโอโซน"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สไนโตรเจน"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "sc-ws03-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.properties",
+            "type": "mcq",
+            "prompt": "ข้อใดคือสมบัติของอากาศ",
+            "explanation": "อากาศไม่มีสี ไม่มีกลิ่น ไม่มีรส แต่ต้องการที่อยู่ มีน้ำหนัก และไม่มีรูปร่างคงที่ (เปลี่ยนรูปร่างตามภาชนะ)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ไม่ต้องการที่อยู่"
+              },
+              {
+                "id": "ข",
+                "text": "ไม่มีสี ไม่มีกลิ่น"
+              },
+              {
+                "id": "ค",
+                "text": "มีรูปร่างคงที่"
+              },
+              {
+                "id": "ง",
+                "text": "ไม่มีน้ำหนัก"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "sc-ws03-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "แก๊สชนิดใดมีปริมาณมากที่สุดในอากาศ",
+            "explanation": "ในอากาศมีแก๊สไนโตรเจนมากที่สุด ประมาณร้อยละ 78 รองลงมาคือแก๊สออกซิเจน ประมาณร้อยละ 21",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สอาร์กอน"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "sc-ws03-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "ข้อใดกล่าวถูก",
+            "explanation": "มนุษย์และสัตว์ใช้ออกซิเจนในการหายใจ ส่วนพืชใช้คาร์บอนไดออกไซด์ในการสังเคราะห์ด้วยแสง และอากาศอยู่รอบตัวเราทุกที่ ไม่ใช่เฉพาะบนท้องฟ้า",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "มนุษย์และสัตว์ใช้ออกซิเจนในการหายใจ"
+              },
+              {
+                "id": "ข",
+                "text": "พืชใช้ออกซิเจนในการสังเคราะห์แสง"
+              },
+              {
+                "id": "ค",
+                "text": "กิจกรรมที่ใช้ประโยชน์จากอากาศคือ กิจกรรมปั่นจักรยาน"
+              },
+              {
+                "id": "ง",
+                "text": "อากาศอยู่ได้ในท้องฟ้าเท่านั้น"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "sc-ws03-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "อากาศประกอบด้วยแก๊สชนิดใดบ้าง",
+            "explanation": "อากาศเป็นของผสม มีทั้งแก๊สไนโตรเจน ออกซิเจน คาร์บอนไดออกไซด์ แก๊สอื่น ๆ และไอน้ำ ข้อที่ครบที่สุดจึงถูก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ออกซิเจน คาร์บอนไดออกไซด์"
+              },
+              {
+                "id": "ข",
+                "text": "ออกซิเจน ไนโตรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "ไนโตรเจน คาร์บอนไดออกไซด์"
+              },
+              {
+                "id": "ง",
+                "text": "ออกซิเจน ไนโตรเจน คาร์บอนไดออกไซด์ ไอน้ำ และอื่น ๆ"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "sc-ws03-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "อากาศที่ไม่มีไอน้ำผสมอยู่เลยหรือมีน้อยมาก เรียกว่าอะไร",
+            "explanation": "อากาศที่ไม่มีไอน้ำหรือมีไอน้ำน้อยมาก เรียกว่า อากาศแห้ง ส่วนอากาศที่มีไอน้ำมากเรียกว่า อากาศชื้น",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "อากาศชื้น"
+              },
+              {
+                "id": "ข",
+                "text": "อากาศดิบ"
+              },
+              {
+                "id": "ค",
+                "text": "อากาศแล้ง"
+              },
+              {
+                "id": "ง",
+                "text": "อากาศแห้ง"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "sc-ws03-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "ไอน้ำในอากาศทำให้เกิดสิ่งใด",
+            "explanation": "ไอน้ำในอากาศเมื่อเย็นลงจะรวมตัวเป็นละอองน้ำ กลายเป็นเมฆ หมอก และตกลงมาเป็นฝน",
+            "hint": "นึกถึงสิ่งที่เห็นบนท้องฟ้าก่อนฝนตก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ลมกรรโชก"
+              },
+              {
+                "id": "ข",
+                "text": "เมฆ หมอก และฝน"
+              },
+              {
+                "id": "ค",
+                "text": "ฟ้าแลบ"
+              },
+              {
+                "id": "ง",
+                "text": "ฝุ่นละออง"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "sc-ws03-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ในอากาศมีไอน้ำผสมอยู่ร้อยละเท่าไร",
+            "explanation": "ไอน้ำในอากาศมีไม่คงที่ บางวันแทบไม่มี บางวันมีมาก แต่โดยทั่วไปอยู่ระหว่างร้อยละ 0 ถึง 4",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "0 – 4"
+              },
+              {
+                "id": "ข",
+                "text": "5 – 8"
+              },
+              {
+                "id": "ค",
+                "text": "9 – 12"
+              },
+              {
+                "id": "ง",
+                "text": "13 – 15"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "sc-ws03-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "พืชใช้แก๊สชนิดใดในกระบวนการสร้างอาหาร",
+            "explanation": "พืชใช้แก๊สคาร์บอนไดออกไซด์ น้ำ และแสงแดด ในการสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สคาร์บอนมอนอกไซด์"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "sc-ws03-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "ในกระบวนการสร้างอาหาร พืชคายแก๊สชนิดใดออกมา",
+            "explanation": "ขณะสังเคราะห์ด้วยแสง พืชปล่อยแก๊สออกซิเจนออกมา ซึ่งคนและสัตว์นำไปใช้หายใจ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สคาร์บอนมอนอกไซด์"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "sc-ws03-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ในอากาศมีแก๊สไนโตรเจนผสมอยู่เท่าไร",
+            "explanation": "แก๊สไนโตรเจนมีอยู่ในอากาศประมาณร้อยละ 78 หรือเกือบ 4 ใน 5 ส่วนของอากาศ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "21 %"
+              },
+              {
+                "id": "ข",
+                "text": "40 %"
+              },
+              {
+                "id": "ค",
+                "text": "65 %"
+              },
+              {
+                "id": "ง",
+                "text": "78 %"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "sc-ws03-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "แก๊สอะไรที่ช่วยให้ไฟติด",
+            "explanation": "แก๊สออกซิเจนช่วยให้เกิดการเผาไหม้ ถ้าครอบเทียนไว้จนออกซิเจนหมด เปลวไฟจะดับ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สอาร์กอน"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "sc-ws03-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ในอากาศมีน้ำเป็นส่วนประกอบอยู่ในลักษณะใด",
+            "explanation": "น้ำในอากาศอยู่ในรูปของไอน้ำ ซึ่งเป็นแก๊สที่มองไม่เห็น เมื่อไอน้ำเย็นลงจึงกลายเป็นเมฆ หมอก ฝน หรือน้ำค้าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "หิมะ"
+              },
+              {
+                "id": "ข",
+                "text": "ไอน้ำ"
+              },
+              {
+                "id": "ค",
+                "text": "น้ำฝน"
+              },
+              {
+                "id": "ง",
+                "text": "น้ำค้าง"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "sc-ws03-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "สิ่งมีชีวิตหายใจเอาแก๊สชนิดใด",
+            "explanation": "มนุษย์ สัตว์ และพืช ใช้แก๊สออกซิเจนในการหายใจ เพื่อนำไปสร้างพลังงานให้ร่างกาย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สคาร์บอนมอนอกไซด์"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "21",
+          "question": {
+            "id": "sc-ws03-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "โลกของเราประกอบด้วยแก๊สอะไรเป็นส่วนใหญ่",
+            "explanation": "อากาศรอบโลกมีแก๊สไนโตรเจนมากที่สุด ประมาณร้อยละ 78",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 21"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สคาร์บอนมอนอกไซด์"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "22",
+          "question": {
+            "id": "sc-ws03-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ข้อใดจัดเป็นส่วนประกอบของอากาศทั้งหมด",
+            "explanation": "อากาศประกอบด้วยแก๊สต่าง ๆ ไอน้ำ และฝุ่นละออง ส่วนแมลงเป็นสิ่งมีชีวิต และลมคืออากาศที่เคลื่อนที่ ไม่ใช่ส่วนประกอบ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 22"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สต่าง ๆ ฝุ่น ไอน้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สต่าง ๆ แมลง ควัน"
+              },
+              {
+                "id": "ค",
+                "text": "ฝุ่น ควัน ขี้เถ้า"
+              },
+              {
+                "id": "ง",
+                "text": "ไอน้ำ ลม ควัน"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "23",
+          "question": {
+            "id": "sc-ws03-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "นักเรียนกลุ่มหนึ่งติดอยู่ในลิฟต์ที่ไม่มีอากาศถ่ายเทเป็นเวลานาน ทำให้อ่อนแรง หน้าซีดและตัวเย็น อาการดังกล่าวเกิดจากการขาดสิ่งที่จำเป็นต่อการดำรงชีวิตข้อใด",
+            "explanation": "ห้องที่ปิดสนิทและไม่มีอากาศถ่ายเท ออกซิเจนจะค่อย ๆ ลดลง ทำให้ร่างกายขาดอากาศหายใจ จึงอ่อนแรงและหน้าซีด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 23"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ขาดน้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "ขาดอาหาร"
+              },
+              {
+                "id": "ค",
+                "text": "ขาดอากาศ"
+              },
+              {
+                "id": "ง",
+                "text": "ขาดยารักษาโรค"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "24",
+          "question": {
+            "id": "sc-ws03-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "แก๊สชนิดใดที่ร่างกายของมนุษย์ต้องใช้ในการหายใจ",
+            "explanation": "มนุษย์ สัตว์ และพืช ใช้แก๊สออกซิเจนในการหายใจ เพื่อนำไปสร้างพลังงานให้ร่างกาย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 24"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ออกซิเจน"
+              },
+              {
+                "id": "ข",
+                "text": "ไฮโดรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "ฮีเลียม"
+              },
+              {
+                "id": "ง",
+                "text": "คาร์บอนไดออกไซด์"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "25",
+          "question": {
+            "id": "sc-ws03-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "แก๊สชนิดใดที่พืชใช้ในการสร้างอาหาร",
+            "explanation": "พืชใช้แก๊สคาร์บอนไดออกไซด์ น้ำ และแสงแดด ในการสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 25"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ออกซิเจน"
+              },
+              {
+                "id": "ข",
+                "text": "ไฮโดรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "ฮีเลียม"
+              },
+              {
+                "id": "ง",
+                "text": "คาร์บอนไดออกไซด์"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "26",
+          "question": {
+            "id": "sc-ws03-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.properties",
+            "type": "mcq",
+            "prompt": "ข้อใดไม่ใช่สมบัติของอากาศ",
+            "explanation": "อากาศเป็นแก๊ส จึงไม่มีรูปร่างแน่นอน อากาศจะมีรูปร่างตามภาชนะที่บรรจุ เช่น ลูกโป่งกลมหรือยาว อากาศข้างในก็เป็นรูปนั้น",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 26"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "มีน้ำหนัก"
+              },
+              {
+                "id": "ข",
+                "text": "สัมผัสได้"
+              },
+              {
+                "id": "ค",
+                "text": "ต้องการที่อยู่"
+              },
+              {
+                "id": "ง",
+                "text": "มีรูปร่างแน่นอน"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "27",
+          "question": {
+            "id": "sc-ws03-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "mcq",
+            "prompt": "ส่วนประกอบของอากาศข้อใดมีปริมาณมากที่สุด",
+            "explanation": "ในอากาศมีแก๊สไนโตรเจนมากที่สุด ประมาณร้อยละ 78 รองลงมาคือแก๊สออกซิเจน ประมาณร้อยละ 21",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 27"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แก๊สไฮโดรเจน"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "28",
+          "question": {
+            "id": "sc-ws03-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "สิ่งใดทำให้อากาศเสีย",
+            "explanation": "เขม่าควันรถ ควันจากโรงงาน และกลิ่นจากกองขยะเน่า ล้วนทำให้อากาศเสีย จึงถูกทุกข้อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 28"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เขม่าควันรถ"
+              },
+              {
+                "id": "ข",
+                "text": "ควันดำจากโรงงาน"
+              },
+              {
+                "id": "ค",
+                "text": "กองขยะเน่าเหม็น"
+              },
+              {
+                "id": "ง",
+                "text": "ถูกทุกข้อ"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "29",
+          "question": {
+            "id": "sc-ws03-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "บริเวณใดน่าจะมีอากาศบริสุทธิ์ที่สุด",
+            "explanation": "ป่าที่มีต้นไม้มากและอยู่ไกลจากรถและโรงงาน มีอากาศบริสุทธิ์ เพราะต้นไม้ช่วยฟอกอากาศ ส่วนภูเขาไฟปล่อยควันและเถ้า",
+            "hint": "มองหาที่ที่ไกลจากควันและมีต้นไม้มาก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 29"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ริมคลองที่มีน้ำเน่า"
+              },
+              {
+                "id": "ข",
+                "text": "ทุ่งนาริมถนนใหญ่"
+              },
+              {
+                "id": "ค",
+                "text": "บริเวณภูเขาไฟที่กำลังปะทุ"
+              },
+              {
+                "id": "ง",
+                "text": "น้ำตกกลางป่าที่มีต้นไม้มาก"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "30",
+          "question": {
+            "id": "sc-ws03-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.properties",
+            "type": "mcq",
+            "prompt": "น้องฟ้านำลูกโป่งที่ยังไม่ได้เป่า กับลูกโป่งที่เป่าจนพอง มาชั่งน้ำหนักเปรียบเทียบกัน การทดลองนี้สรุปได้อย่างไร",
+            "explanation": "ลูกโป่งที่มีอากาศอยู่ข้างในหนักกว่าลูกโป่งเปล่า แสดงว่าอากาศมีน้ำหนัก (มีมวล)",
+            "hint": "การทดลองนี้ใช้ “ตาชั่ง” วัดอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 30"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "อากาศมีน้ำหนัก"
+              },
+              {
+                "id": "ข",
+                "text": "อากาศมีปริมาตร"
+              },
+              {
+                "id": "ค",
+                "text": "อากาศไม่มีรูปร่าง"
+              },
+              {
+                "id": "ง",
+                "text": "อากาศต้องการที่อยู่"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "31",
+          "question": {
+            "id": "sc-ws03-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.properties",
+            "type": "mcq",
+            "prompt": "ที่ใดไม่มีอากาศ",
+            "explanation": "อากาศอยู่รอบตัวเรา มีแทรกอยู่ในดิน ในน้ำ และในร่างกายสิ่งมีชีวิต แต่ในอวกาศไกลออกไปนอกโลกแทบไม่มีอากาศ นักบินอวกาศจึงต้องใส่ชุดที่มีออกซิเจน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 31"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ในดิน"
+              },
+              {
+                "id": "ข",
+                "text": "ในทะเล"
+              },
+              {
+                "id": "ค",
+                "text": "ในสิ่งมีชีวิต"
+              },
+              {
+                "id": "ง",
+                "text": "ในอวกาศนอกโลก"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "32",
+          "question": {
+            "id": "sc-ws03-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "มลพิษทางอากาศจากแหล่งอุตสาหกรรมเกิดจากอะไร",
+            "explanation": "โรงงานปล่อยมลพิษจากการเผาเชื้อเพลิง และจากกระบวนการผลิตสินค้า เช่น ฝุ่นและควัน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 32"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "การเผาไหม้ของเชื้อเพลิง"
+              },
+              {
+                "id": "ข",
+                "text": "กระบวนการผลิต"
+              },
+              {
+                "id": "ค",
+                "text": "การขนส่ง"
+              },
+              {
+                "id": "ง",
+                "text": "ถูกทั้ง ก และ ข"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "33",
+          "question": {
+            "id": "sc-ws03-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "ข้อใดกล่าวถึงมลพิษทางอากาศไม่ถูกต้อง",
+            "explanation": "มลพิษทางอากาศ คืออากาศที่มีสารเจือปนมากกว่าปกติจนเป็นอันตราย อากาศที่มีคาร์บอนไดออกไซด์น้อยตามธรรมชาติไม่ใช่มลพิษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 33"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "อากาศที่ไม่บริสุทธิ์"
+              },
+              {
+                "id": "ข",
+                "text": "อากาศที่เป็นอันตรายต่อร่างกาย"
+              },
+              {
+                "id": "ค",
+                "text": "อากาศที่มีสารพิษเจือปนอยู่ในปริมาณมาก"
+              },
+              {
+                "id": "ง",
+                "text": "อากาศที่มีแก๊สคาร์บอนไดออกไซด์เจือปนอยู่ในอากาศน้อย"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "34",
+          "question": {
+            "id": "sc-ws03-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "กิจกรรมในข้อใดก่อให้เกิดมลพิษทางอากาศมากที่สุด",
+            "explanation": "การเผาตอซังข้าวทำให้เกิดควันและฝุ่นละอองจำนวนมากลอยไปในอากาศ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 34"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "การฝังกลบขยะ"
+              },
+              {
+                "id": "ข",
+                "text": "การใช้ถุงผ้าใส่ของ"
+              },
+              {
+                "id": "ค",
+                "text": "การเผาตอซังข้าวในทุ่งนา"
+              },
+              {
+                "id": "ง",
+                "text": "การปั่นจักรยานไปโรงเรียน"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "35",
+          "question": {
+            "id": "sc-ws03-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "ใครปฏิบัติตนช่วยลดมลพิษทางอากาศได้เหมาะสมที่สุด",
+            "explanation": "การปลูกต้นไม้ช่วยดูดซับแก๊สคาร์บอนไดออกไซด์และฝุ่น ทำให้อากาศสะอาดขึ้น ส่วนการเผาขยะและเตาถ่านทำให้เกิดควัน",
+            "hint": "เลือกการกระทำที่ทำให้อากาศสะอาดขึ้น ไม่ใช่สร้างควัน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 35"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ต้นกล้าแยกขยะแล้วนำไปเผา"
+              },
+              {
+                "id": "ข",
+                "text": "ใบเตยใช้เตาถ่านทำอาหารทุกวัน"
+              },
+              {
+                "id": "ค",
+                "text": "ภูผาร่วมโครงการปลูกต้นไม้ทดแทน"
+              },
+              {
+                "id": "ง",
+                "text": "ข้าวหอมซ้อมดับเพลิงเป็นประจำ"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "36",
+          "question": {
+            "id": "sc-ws03-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นผลกระทบของฝุ่นละอองในอากาศที่ส่งผลต่อสิ่งแวดล้อมมากที่สุด",
+            "explanation": "ฝุ่นที่เกาะใบไม้จะบังแสงแดด ทำให้พืชสร้างอาหารได้น้อย ต้นไม้จึงไม่เจริญเติบโต ซึ่งเป็นผลต่อสิ่งแวดล้อมทางธรรมชาติ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 36"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ทำให้การมองเห็นลดลง"
+              },
+              {
+                "id": "ข",
+                "text": "ทำให้ต้นไม้ไม่เจริญเติบโต"
+              },
+              {
+                "id": "ค",
+                "text": "ทำให้อาคารเสื่อมโทรมและสกปรก"
+              },
+              {
+                "id": "ง",
+                "text": "ทำให้มนุษย์เป็นโรคเกี่ยวกับระบบทางเดินหายใจ"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "37",
+          "question": {
+            "id": "sc-ws03-037",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "อ่านเหตุการณ์ แล้วเลือกข้อที่เป็นผลกระทบจากมลพิษทางอากาศทั้งหมด\nA เป็นลมหมดสติเพราะเที่ยวทะเลในวันที่ร้อนจัด\nB เป็นหวัดเพราะแพ้อากาศชื้นในป่า\nC การเผาฟางข้าวทำให้เกิดหมอกควันและฝุ่นละออง\nD บ้านใกล้เตาเผาขยะ ได้กลิ่นแล้วแสบตา แสบจมูก เวียนหัว\nE ต้องยกเลิกการเที่ยวเพราะมีหมอกควันจากไฟป่า",
+            "explanation": "C D และ E เกี่ยวกับควันและฝุ่นที่ทำให้อากาศเสีย ส่วน A เกิดจากอากาศร้อน และ B เกิดจากอากาศชื้น ซึ่งไม่ใช่มลพิษ",
+            "hint": "หาเหตุการณ์ที่มี “ควัน” หรือ “ฝุ่น”",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 37"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "A B และ C"
+              },
+              {
+                "id": "ข",
+                "text": "B C และ D"
+              },
+              {
+                "id": "ค",
+                "text": "C D และ E"
+              },
+              {
+                "id": "ง",
+                "text": "A D และ E"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "38",
+          "question": {
+            "id": "sc-ws03-038",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นวิธีช่วยลด/จัดการมลพิษทางอากาศที่เหมาะสมที่สุด",
+            "explanation": "การนำแกลบไปทำปุ๋ยหมักแทนการเผา ทำให้ไม่มีควันเกิดขึ้น และยังได้ปุ๋ยไปใช้ประโยชน์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 38"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "นำขยะประเภทเศษอาหารไปทิ้งรวมกันในที่ห่างไกลชุมชนของตน"
+              },
+              {
+                "id": "ข",
+                "text": "ใช้รถจักรยานยนต์แทนรถยนต์"
+              },
+              {
+                "id": "ค",
+                "text": "นำแกลบมาผสมมูลสัตว์ทำเป็นปุ๋ยหมักแทนการเผา"
+              },
+              {
+                "id": "ง",
+                "text": "ใช้ภาชนะที่ทำด้วยโฟมซ้ำหลาย ๆ ครั้ง แล้วจึงนำไปเผา"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "39",
+          "question": {
+            "id": "sc-ws03-039",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "บริเวณใดที่มีโอกาสเกิดมลพิษทางอากาศมากที่สุด",
+            "explanation": "ริมถนนมีรถยนต์จำนวนมากปล่อยไอเสียและฝุ่นตลอดเวลา จึงมีมลพิษทางอากาศมาก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 39"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "โรงเรียน"
+              },
+              {
+                "id": "ข",
+                "text": "สวนสาธารณะ"
+              },
+              {
+                "id": "ค",
+                "text": "ทะเล"
+              },
+              {
+                "id": "ง",
+                "text": "ริมถนน"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "40",
+          "question": {
+            "id": "sc-ws03-040",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "เพราะเหตุใด เราจึงควรช่วยกันลดการเกิดมลพิษทางอากาศ",
+            "explanation": "สิ่งมีชีวิตทุกชนิดต้องใช้อากาศหายใจ ถ้าอากาศเสียจะส่งผลต่อสุขภาพ จึงต้องช่วยกันรักษาอากาศให้สะอาด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 40"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เพราะอากาศมีความสำคัญต่อการดำรงชีวิตของสิ่งมีชีวิต"
+              },
+              {
+                "id": "ข",
+                "text": "เพราะอากาศสามารถป้องกันอันตรายจากวัตถุนอกโลกได้"
+              },
+              {
+                "id": "ค",
+                "text": "เพราะมลพิษทางอากาศจะทำให้เกิดภัยพิบัติธรรมชาติที่รุนแรง"
+              },
+              {
+                "id": "ง",
+                "text": "เพราะมลพิษทางอากาศจะทำให้สิ่งมีชีวิตสูญพันธุ์"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "41",
+          "question": {
+            "id": "sc-ws03-041",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "mcq",
+            "prompt": "ใครช่วยลดมลพิษทางอากาศได้เหมาะสมที่สุด",
+            "explanation": "การปลูกต้นไม้เป็นประจำช่วยเพิ่มต้นไม้ที่ฟอกอากาศ ส่วนการทิ้งขยะลงถังเป็นนิสัยดี แต่ช่วยเรื่องอากาศได้น้อยกว่า",
+            "hint": "ต้นไม้ช่วยอากาศได้อย่างไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 41"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ดาวเหนือทิ้งขยะลงถัง"
+              },
+              {
+                "id": "ข",
+                "text": "น้ำใสเข้าร่วมโครงการปลูกต้นไม้เป็นประจำ"
+              },
+              {
+                "id": "ค",
+                "text": "ข้าวปุ้นซ้อมดับเพลิงเป็นประจำ"
+              },
+              {
+                "id": "ง",
+                "text": "ทองดีใช้เตาถ่านหุงข้าว"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "42",
+          "question": {
+            "id": "sc-ws03-042",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "mcq",
+            "prompt": "สัตว์ต้องการส่วนประกอบใดของอากาศในการดำรงชีวิต",
+            "explanation": "สัตว์ต้องหายใจเอาแก๊สออกซิเจนเข้าไปใช้ในร่างกายเหมือนมนุษย์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 8,
+              "item": "ข้อ 42"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ไอน้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "ค",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "ง",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

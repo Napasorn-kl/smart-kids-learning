@@ -1,0 +1,994 @@
+{
+  "id": "social.ws02",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "social",
+  "title": "สิ่งแวดล้อมทางธรรมชาติและสิ่งแวดล้อมทางสังคม",
+  "subtitle": "ตอบคำถาม 5 ข้อ · เลือกคำตอบ 18 ข้อ",
+  "source": {
+    "sourceId": "SRC-SO-KEY",
+    "pages": [6, 7, 8, 9, 10]
+  },
+  "sections": [
+    {
+      "title": "สิ่งแวดล้อมทางธรรมชาติและสิ่งแวดล้อมทางสังคม — ตอบคำถาม",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "so-ws02-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.natural",
+            "type": "fill_blank",
+            "prompt": "สิ่งแวดล้อมที่อยู่รอบตัวเรามีความสำคัญต่อการดำเนินชีวิต จำแนกได้ 2 ประเภท คือ\n1) สิ่งแวดล้อมที่ {{1}}\n2) สิ่งแวดล้อมที่ {{2}}",
+            "explanation": "สิ่งแวดล้อมทางธรรมชาติเกิดขึ้นเอง ส่วนสิ่งแวดล้อมทางสังคมคือสิ่งที่มนุษย์สร้างขึ้น",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 6,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เกิดขึ้นเองตามธรรมชาติ",
+                "acceptedAnswers": ["เกิดเองตามธรรมชาติ", "เกิดขึ้นตามธรรมชาติ"]
+              },
+              {
+                "id": "2",
+                "answer": "มนุษย์สร้างขึ้น",
+                "acceptedAnswers": ["มนุษย์สร้าง", "คนสร้างขึ้น"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "so-ws02-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "short_answer",
+            "prompt": "นักเรียนคิดว่าสาเหตุของการเปลี่ยนแปลงสิ่งต่าง ๆ ของสิ่งแวดล้อมชุมชนจากอดีตสู่ปัจจุบัน มีอะไรบ้าง",
+            "explanation": "สาเหตุสำคัญ: ประชากรเพิ่มขึ้น เทคโนโลยีก้าวหน้า เศรษฐกิจขยายตัว และการใช้ทรัพยากรเพื่อความสะดวกสบาย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 6,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) ความเจริญก้าวหน้าทางเทคโนโลยี 2) คนมีการศึกษามากขึ้น 3) ความเจริญทางเศรษฐกิจจากในเมืองกระจายเข้าสู่ชุมชน 4) การเปลี่ยนแปลงตามธรรมชาติของสภาพแวดล้อม 5) จำนวนประชากรที่เพิ่มมากขึ้น",
+            "keyConcepts": ["เทคโนโลยี", "ประชากรเพิ่ม", "เศรษฐกิจ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "so-ws02-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.natural",
+            "type": "short_answer",
+            "prompt": "นักเรียนพึ่งพาสิ่งแวดล้อมที่เกิดขึ้นเองตามธรรมชาติในชุมชนอย่างไร",
+            "explanation": "เราใช้ประโยชน์จากธรรมชาติทุกวัน เช่น น้ำ ป่าไม้ ดิน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 6,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ใช้น้ำจากแม่น้ำในการอุปโภคบริโภค และใช้ป่าไม้เป็นแหล่งอาหารและวัสดุสร้างบ้าน",
+            "keyConcepts": ["น้ำจากแม่น้ำ", "ป่าไม้เป็นแหล่งอาหาร/สร้างบ้าน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "so-ws02-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "short_answer",
+            "prompt": "นักเรียนพึ่งพาสิ่งแวดล้อมที่มนุษย์สร้างขึ้นในชุมชนอย่างไร",
+            "explanation": "สิ่งที่มนุษย์สร้างช่วยให้ชีวิตสะดวก เช่น บ้าน ถนน ตลาด โรงเรียน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 6,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ใช้บ้านเป็นที่อยู่อาศัย ใช้ถนนในการเดินทาง ใช้โรงเรียนเป็นที่เรียน ใช้ตลาดซื้ออาหาร",
+            "keyConcepts": ["บ้าน", "ถนน", "โรงเรียน / ตลาด"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "so-ws02-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.7r",
+            "type": "short_answer",
+            "prompt": "เราทุกคนสามารถมีส่วนร่วมในการจัดการสิ่งแวดล้อมในชุมชนได้ด้วยการปฏิบัติอย่างไร (หลัก 7R)",
+            "explanation": "Reduce ใช้น้อย · Reuse ใช้ซ้ำ · Recycle แปรรูป · Repair ซ่อม · Refuse ปฏิเสธของที่ทำลายสิ่งแวดล้อม · Return คืนสู่ธรรมชาติ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 6,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) เปลี่ยนความคิดว่าทรัพยากรมีจำกัด ต้องใช้อย่างประหยัด 2) เลือกใช้ทรัพยากรเท่าที่จำเป็น 3) นำสิ่งของกลับมาใช้ซ้ำ 4) แปรรูปเพื่อนำกลับมาใช้ใหม่ 5) ซ่อมแซมสิ่งของที่ชำรุด 6) ไม่ใช้ผลิตภัณฑ์ที่ทำลายสิ่งแวดล้อม 7) เพิ่มปริมาณทรัพยากรธรรมชาติ เช่น ปลูกต้นไม้",
+            "keyConcepts": ["ใช้ประหยัด", "ใช้ซ้ำ", "แปรรูปใช้ใหม่", "ซ่อมแซม", "ปลูกเพิ่ม"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        }
+      ]
+    },
+    {
+      "title": "คำสั่ง จงเลือกคำตอบที่ถูกต้องที่สุดเพียงคำตอบเดียว",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "so-ws02-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.natural",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นสิ่งแวดล้อมทางธรรมชาติทั้งหมด",
+            "explanation": "อากาศและป่าไม้เกิดขึ้นเองตามธรรมชาติ ส่วนบ้าน ถนน สะพาน รถยนต์ มนุษย์สร้างขึ้น",
+            "hint": "ทั้งสองคำต้องเกิดขึ้นเอง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "บ้าน ถนน"
+              },
+              {
+                "id": "ข",
+                "text": "แม่น้ำ สะพาน"
+              },
+              {
+                "id": "ค",
+                "text": "รถยนต์ แสงอาทิตย์"
+              },
+              {
+                "id": "ง",
+                "text": "อากาศ ป่าไม้"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "so-ws02-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "mcq",
+            "prompt": "การใช้ประโยชน์จากสิ่งแวดล้อมและทรัพยากรธรรมชาติของมนุษย์ในข้อใดก่อให้เกิดผลกระทบต่อสิ่งแวดล้อมมากที่สุด",
+            "explanation": "การตัดต้นไม้ทำให้ป่าไม้ลดลง ส่งผลต่อดิน น้ำ และสัตว์ป่า จึงกระทบสิ่งแวดล้อมมากที่สุด",
+            "hint": "อะไรทำให้ป่าหายไป",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "การจับปลาจากแหล่งน้ำมาบริโภคในครอบครัว"
+              },
+              {
+                "id": "ข",
+                "text": "การตัดต้นไม้เพื่อนำมาสร้างเป็นที่อยู่อาศัย"
+              },
+              {
+                "id": "ค",
+                "text": "การปลูกพืชหมุนเวียนโดยไม่ใช้สารเคมี"
+              },
+              {
+                "id": "ง",
+                "text": "การเลี้ยงปลาในกระชัง"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "so-ws02-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "mcq",
+            "prompt": "สิ่งแวดล้อมในปัจจุบันแตกต่างจากในอดีตอย่างไร",
+            "explanation": "ปัจจุบันป่าไม้ลดลง สัตว์ป่าน้อยลง และมลพิษมากขึ้น เพราะประชากรเพิ่มขึ้นและมีการใช้ทรัพยากรมาก",
+            "hint": "ตรงข้ามกับอดีตที่ธรรมชาติอุดมสมบูรณ์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พื้นที่ป่าไม้ลดลง"
+              },
+              {
+                "id": "ข",
+                "text": "อากาศบริสุทธิ์"
+              },
+              {
+                "id": "ค",
+                "text": "ประชากรลดลง"
+              },
+              {
+                "id": "ง",
+                "text": "จำนวนสัตว์ป่าเพิ่มขึ้น"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "so-ws02-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นการเปลี่ยนแปลงในลักษณะของการเพิ่มขึ้นของสิ่งแวดล้อม",
+            "explanation": "ทางรถไฟเป็นสิ่งที่มนุษย์สร้างเพิ่มขึ้น ส่วนการตัดต้นไม้และล่าสัตว์ทำให้ธรรมชาติลดลง",
+            "hint": "อะไรเป็นสิ่งก่อสร้างใหม่",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "การตัดต้นไม้"
+              },
+              {
+                "id": "ข",
+                "text": "การล่าสัตว์ป่า"
+              },
+              {
+                "id": "ค",
+                "text": "การสร้างทางรถไฟ"
+              },
+              {
+                "id": "ง",
+                "text": "การเกิดอุทกภัย"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "so-ws02-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "mcq",
+            "prompt": "ข้อใดไม่ใช่ผลเสียจากการเปลี่ยนแปลงของสิ่งแวดล้อมในชุมชน",
+            "explanation": "ความสะดวกสบายเป็นผลดีของการเปลี่ยนแปลง ส่วนข้ออื่นเป็นผลเสีย",
+            "hint": "คำถามหาข้อที่ “ไม่ใช่ผลเสีย”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "น้ำเน่าเสีย"
+              },
+              {
+                "id": "ข",
+                "text": "อากาศเป็นพิษ"
+              },
+              {
+                "id": "ค",
+                "text": "เกิดความสะดวกสบาย"
+              },
+              {
+                "id": "ง",
+                "text": "เกิดปัญหาขยะล้นเมือง"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "so-ws02-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "mcq",
+            "prompt": "“ในปัจจุบันชุมชนมีอาคารสูงเพิ่มขึ้น ชุมชนแออัด และการจราจรหนาแน่น” การเปลี่ยนแปลงดังกล่าวเป็นผลมาจากข้อใด",
+            "explanation": "เมื่อคนเพิ่มขึ้น ต้องการที่อยู่และการเดินทางมากขึ้น จึงมีตึกสูง บ้านแออัด และรถติด",
+            "hint": "มีคนมากขึ้นหรือน้อยลง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "น้ำเน่าเสีย"
+              },
+              {
+                "id": "ข",
+                "text": "ต้นไม้ลดลง"
+              },
+              {
+                "id": "ค",
+                "text": "อากาศร้อนขึ้น"
+              },
+              {
+                "id": "ง",
+                "text": "ประชากรเพิ่มขึ้น"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "so-ws02-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "mcq",
+            "prompt": "ข้อใดแสดงลักษณะของชุมชนชนบทได้ชัดเจนที่สุด",
+            "explanation": "ชุมชนชนบทส่วนใหญ่ทำเกษตรกรรม เช่น ทำนา ทำไร่ ส่วนข้ออื่นเป็นลักษณะของเมือง",
+            "hint": "ชนบทมีทุ่งนาและสวน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ผู้คนประกอบอาชีพเกษตรกรรม"
+              },
+              {
+                "id": "ข",
+                "text": "ที่พักอาศัยเป็นแบบคอนโดมิเนียม"
+              },
+              {
+                "id": "ค",
+                "text": "การเดินทางด้วยรถโดยสารสาธารณะ"
+              },
+              {
+                "id": "ง",
+                "text": "พื้นที่ศูนย์กลางความเจริญด้านเศรษฐกิจ"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "so-ws02-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.7r",
+            "type": "mcq",
+            "prompt": "การกระทำของใครช่วยรักษาสิ่งแวดล้อมในชุมชน",
+            "explanation": "การนำน้ำที่ใช้แล้วมารดต้นไม้เป็นการใช้น้ำซ้ำ (Reuse) ช่วยประหยัดน้ำ",
+            "hint": "หาคนที่ประหยัดทรัพยากร",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ดาวเหนือทิ้งขยะลงคลอง"
+              },
+              {
+                "id": "ข",
+                "text": "น้ำใสเปิดน้ำทิ้งไว้ขณะแปรงฟัน"
+              },
+              {
+                "id": "ค",
+                "text": "ภูผานำน้ำจากการซักผ้ามารดต้นไม้"
+              },
+              {
+                "id": "ง",
+                "text": "ข้าวปุ้นเปิดแอร์ทั้งวัน"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "so-ws02-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.7r",
+            "type": "mcq",
+            "prompt": "การอนุรักษ์สิ่งแวดล้อมในข้อใดเหมาะสมกับวัยของนักเรียนมากที่สุด",
+            "explanation": "นักเรียนร่วมกิจกรรมปลูกป่ากับครูและเพื่อนได้ ส่วนข้ออื่นเป็นเรื่องของผู้ใหญ่",
+            "hint": "เด็กทำอะไรได้ด้วยตัวเอง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สอดส่องพฤติกรรมของคนในชุมชน"
+              },
+              {
+                "id": "ข",
+                "text": "ร่วมกิจกรรมค่ายอาสาปลูกป่าชายเลน"
+              },
+              {
+                "id": "ค",
+                "text": "รณรงค์เพิ่มบทลงโทษการกระทำที่ก่อมลพิษ"
+              },
+              {
+                "id": "ง",
+                "text": "บริจาคเงินในการจัดกิจกรรมสิ่งแวดล้อมในชุมชน"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "so-ws02-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.7r",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นการดูแลรักษาแหล่งน้ำในชุมชนที่ถูกต้อง",
+            "explanation": "การไม่ทิ้งขยะลงแหล่งน้ำช่วยให้น้ำสะอาด ส่วนข้ออื่นทำให้น้ำเสียหรือสัตว์น้ำลดลง",
+            "hint": "ข้อใดทำให้น้ำสะอาด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ปล่อยน้ำเสียจากโรงงานอุตสาหกรรมลงในแหล่งน้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "จับปลาในแหล่งน้ำช่วงขยายพันธุ์"
+              },
+              {
+                "id": "ค",
+                "text": "ไม่ทิ้งขยะลงในแหล่งน้ำของชุมชน"
+              },
+              {
+                "id": "ง",
+                "text": "ทิ้งน้ำเสียจากบ้านลงในแหล่งน้ำ"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "so-ws02-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.natural",
+            "type": "mcq",
+            "prompt": "ข้อใดไม่ใช่ลักษณะทางกายภาพของชุมชน",
+            "explanation": "ลักษณะทางกายภาพคือสิ่งที่เป็นธรรมชาติของพื้นที่ เช่น ภูมิประเทศ ภูมิอากาศ ทรัพยากร ส่วนอาชีพเป็นเรื่องของคน (สังคม)",
+            "hint": "สิ่งใดเป็นเรื่องที่คนทำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "การประกอบอาชีพของคนในชุมชน"
+              },
+              {
+                "id": "ข",
+                "text": "ทรัพยากรธรรมชาติ"
+              },
+              {
+                "id": "ค",
+                "text": "ลักษณะภูมิประเทศ"
+              },
+              {
+                "id": "ง",
+                "text": "ลักษณะภูมิอากาศ"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "so-ws02-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.natural",
+            "type": "mcq",
+            "prompt": "ชุมชนที่ตั้งอยู่บริเวณที่ราบลุ่ม ควรประกอบอาชีพใดจึงจะเหมาะสมที่สุด",
+            "explanation": "ที่ราบลุ่มมีน้ำอุดมสมบูรณ์และดินดี เหมาะกับการทำนา",
+            "hint": "ข้าวต้องการน้ำมาก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ทำไร่"
+              },
+              {
+                "id": "ข",
+                "text": "ทำนา"
+              },
+              {
+                "id": "ค",
+                "text": "ทำประมง"
+              },
+              {
+                "id": "ง",
+                "text": "ค้าขาย"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "so-ws02-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.natural",
+            "type": "mcq",
+            "prompt": "ถ้าชุมชนของนักเรียนประกอบอาชีพเลี้ยงโค แสดงว่าชุมชนของนักเรียนมีลักษณะภูมิประเทศเป็นแบบใด",
+            "explanation": "ที่ดอนเป็นพื้นที่สูงกว่าที่ราบลุ่ม น้ำไม่ท่วม มีทุ่งหญ้าเหมาะกับการเลี้ยงโค",
+            "hint": "ที่ที่มีทุ่งหญ้าและน้ำไม่ท่วม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ที่ราบลุ่มริมแม่น้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "ที่ราบชายฝั่งทะเล"
+              },
+              {
+                "id": "ค",
+                "text": "ที่ดอน"
+              },
+              {
+                "id": "ง",
+                "text": "ภูเขาสูง"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "so-ws02-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.natural",
+            "type": "mcq",
+            "prompt": "ข้อใดไม่ใช่ลักษณะของชุมชนที่ตั้งอยู่ในภูมิประเทศที่เป็นชายฝั่งทะเล",
+            "explanation": "การปลูกพืชแบบขั้นบันไดทำบนภูเขาที่ลาดชัน ไม่ใช่ชายทะเล",
+            "hint": "ขั้นบันไดทำบนพื้นที่แบบใด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "มีการเพาะปลูกพืชแบบขั้นบันได"
+              },
+              {
+                "id": "ข",
+                "text": "มีอาชีพให้บริการการท่องเที่ยว"
+              },
+              {
+                "id": "ค",
+                "text": "มีการประกอบอาชีพประมง"
+              },
+              {
+                "id": "ง",
+                "text": "มีทรัพยากรทางทะเล"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "so-ws02-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.natural",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นการดำเนินชีวิตของคนที่อาศัยในภูมิประเทศที่เป็นภูเขาสูง",
+            "explanation": "บนภูเขาสูงอากาศเย็น จึงปลูกพืชเมืองหนาว เช่น สตรอว์เบอร์รี และใส่เสื้อผ้าหนา",
+            "hint": "ยิ่งสูงยิ่งหนาว",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แต่งกายด้วยเสื้อผ้าเนื้อบาง"
+              },
+              {
+                "id": "ข",
+                "text": "มีการเพาะปลูกพืชเมืองหนาว"
+              },
+              {
+                "id": "ค",
+                "text": "มีการสร้างที่อยู่อาศัยเป็นเรือนแพ"
+              },
+              {
+                "id": "ง",
+                "text": "มีพิธีกรรมที่ขอให้ฝนตกตามฤดูกาล"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "so-ws02-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นผลที่เกิดจากการเพิ่มขึ้นของประชากร",
+            "explanation": "เมื่อคนเพิ่มขึ้นแต่พื้นที่เท่าเดิม จะเกิดชุมชนแออัด",
+            "hint": "คนมาก พื้นที่เท่าเดิม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ประชากรมีคุณภาพชีวิตที่ดีขึ้น"
+              },
+              {
+                "id": "ข",
+                "text": "รายได้ของประชากรเพิ่มขึ้น"
+              },
+              {
+                "id": "ค",
+                "text": "เกิดการคมนาคมขนส่ง"
+              },
+              {
+                "id": "ง",
+                "text": "เกิดชุมชนแออัด"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "so-ws02-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.social",
+            "type": "mcq",
+            "prompt": "ข้อใดคือประโยชน์ที่มนุษย์ได้รับจากการเปลี่ยนแปลงของสิ่งแวดล้อมในชุมชน",
+            "explanation": "การเปลี่ยนแปลงทำให้มีเทคโนโลยี เช่น ไฟฟ้า ถนน อินเทอร์เน็ต ช่วยให้ชีวิตสะดวกขึ้น ส่วนข้ออื่นเป็นผลเสีย",
+            "hint": "หาข้อที่เป็นผลดี",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เกิดปัญหามลพิษ"
+              },
+              {
+                "id": "ข",
+                "text": "เกิดภัยธรรมชาติมากขึ้น"
+              },
+              {
+                "id": "ค",
+                "text": "ทรัพยากรธรรมชาติลดลง"
+              },
+              {
+                "id": "ง",
+                "text": "มีเทคโนโลยีอำนวยความสะดวก"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "so-ws02-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.environment",
+            "topicId": "social.environment.7r",
+            "type": "mcq",
+            "prompt": "นักเรียนควรปฏิบัติตนอย่างไรในการดูแลรักษาสิ่งแวดล้อมในชุมชน",
+            "explanation": "การช่วยกันทำความสะอาดชุมชนเป็นสิ่งที่นักเรียนทำได้และช่วยให้ชุมชนน่าอยู่",
+            "hint": "ข้อใดทำให้ชุมชนสะอาด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 7,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ทิ้งขยะลงในท่อระบายน้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "ช่วยกันทำความสะอาดชุมชน"
+              },
+              {
+                "id": "ค",
+                "text": "นำทรัพย์สินของชุมชนมารักษาที่บ้าน"
+              },
+              {
+                "id": "ง",
+                "text": "นำขยะในชุมชนตนเองไปทิ้งในชุมชนอื่น"
+              }
+            ],
+            "answer": "ข"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

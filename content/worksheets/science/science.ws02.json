@@ -1,0 +1,294 @@
+{
+  "id": "science.ws02",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "science",
+  "title": "มลพิษทางอากาศ",
+  "subtitle": "เติมคำ · วิธีลดมลพิษ · สาเหตุและผลกระทบ",
+  "source": {
+    "sourceId": "SRC-SC-KEY",
+    "pages": [6]
+  },
+  "sections": [
+    {
+      "title": "มลพิษทางอากาศ — เติมคำจากกล่องคำ (มลพิษทางอากาศ · ฝุ่นละออง · มลพิษ · ควันดำ · ฝุ่น PM 2.5)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "sc-ws02-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "fill_blank",
+            "prompt": "{{1}} คือ อนุภาคของถ่านหรือคาร์บอนเป็นผง เขม่าเล็ก ๆ ที่เหลือจากการเผาไหม้ของเครื่องยนต์ที่ใช้น้ำมันดีเซลเป็นส่วนใหญ่ เช่น รถเมล์ รถปิกอัพดีเซล",
+            "explanation": "คำตอบคือ “ควันดำ”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 6,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ควันดำ",
+                "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "sc-ws02-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "fill_blank",
+            "prompt": "{{1}} หมายถึง สภาวะแวดล้อมที่มีการเปลี่ยนแปลงหรือมีองค์ประกอบไม่เหมาะสม โดยส่งผลให้เกิดอันตรายต่อสิ่งมีชีวิตชนิดต่าง ๆ",
+            "explanation": "คำตอบคือ “มลพิษ”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 6,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "มลพิษ",
+                "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "sc-ws02-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "fill_blank",
+            "prompt": "{{1}} หมายถึง อากาศที่มีแก๊สบางชนิด เช่น คาร์บอนมอนอกไซด์ ซัลเฟอร์ไดออกไซด์ และไนโตรเจนไดออกไซด์ หรือฝุ่นละอองปะปนในอากาศเป็นปริมาณมาก จนส่งผลให้เกิดอันตรายต่อสิ่งมีชีวิตชนิดต่าง ๆ",
+            "explanation": "คำตอบคือ “มลพิษทางอากาศ”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 6,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "มลพิษทางอากาศ",
+                "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "sc-ws02-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "fill_blank",
+            "prompt": "{{1}} ฝุ่นละอองที่มีขนาดเล็กกว่า 2.5 ไมครอน หรือมีขนาดประมาณ 1 ใน 25 ของเส้นผ่านศูนย์กลางของเส้นผมมนุษย์ ฝุ่นขนาดเล็กจิ๋วนี้เกิดขึ้นจากกิจกรรมหลายชนิด",
+            "explanation": "คำตอบคือ “ฝุ่น PM 2.5”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 6,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ฝุ่น PM 2.5",
+                "acceptedAnswers": ["PM 2.5", "PM2.5", "ฝุ่นPM2.5"],
+                "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "sc-ws02-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "fill_blank",
+            "prompt": "{{1}} เป็นสารที่มีความหลากหลายทางด้านกายภาพและองค์ประกอบ อาจมีสภาพเป็นของแข็งหรือของเหลวก็ได้ ฝุ่นละอองที่มีอยู่ในบรรยากาศ",
+            "explanation": "คำตอบคือ “ฝุ่นละออง”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 6,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ฝุ่นละออง",
+                "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "sc-ws02-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "short_answer",
+            "prompt": "นักเรียนสามารถช่วยลดการเกิดมลพิษทางอากาศในชีวิตประจำวันได้อย่างไรบ้าง (3 ข้อ)",
+            "explanation": "วิธีที่ดีคือลดสิ่งที่ทำให้เกิดควันและไอเสีย และเพิ่มต้นไม้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 6,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) ไม่เผาขยะหรือใบไม้ 2) เดิน ปั่นจักรยาน หรือใช้รถโดยสารแทนรถส่วนตัว 3) ประหยัดพลังงาน ปิดไฟและเครื่องใช้ไฟฟ้าเมื่อไม่ใช้ 4) ช่วยกันปลูกต้นไม้",
+            "keyConcepts": ["ลดการเผา", "ลดการใช้รถส่วนตัว", "ประหยัดพลังงาน / ปลูกต้นไม้"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    },
+    {
+      "title": "นำคำในกรอบไปเขียนให้ถูกช่อง: สาเหตุของมลพิษทางอากาศ / ผลกระทบของมลพิษทางอากาศ",
+      "items": [
+        {
+          "label": "7–8",
+          "question": {
+            "id": "sc-ws02-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "classification",
+            "prompt": "จัดกลุ่ม: ข้อใดเป็น “สาเหตุ” และข้อใดเป็น “ผลกระทบ” ของมลพิษทางอากาศ",
+            "explanation": "สาเหตุคือสิ่งที่ปล่อยควันหรือฝุ่นออกมา ส่วนผลกระทบคือสิ่งที่เกิดขึ้นตามมากับคนและสิ่งแวดล้อม",
+            "hint": "ถามตัวเองว่า “สิ่งนี้ทำให้อากาศเสีย” หรือ “เกิดขึ้นเพราะอากาศเสีย”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 6,
+              "item": "ข้อ 7–8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "categories": [
+              {
+                "id": "cause",
+                "label": "สาเหตุ"
+              },
+              {
+                "id": "effect",
+                "label": "ผลกระทบ"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "ควันไฟจากการเผา"
+              },
+              {
+                "id": "i2",
+                "text": "ควันจากโรงงานอุตสาหกรรม"
+              },
+              {
+                "id": "i3",
+                "text": "ไอเสียจากเครื่องยนต์"
+              },
+              {
+                "id": "i4",
+                "text": "ภูเขาไฟระเบิด"
+              },
+              {
+                "id": "i5",
+                "text": "โรคภูมิแพ้"
+              },
+              {
+                "id": "i6",
+                "text": "โรคระบบทางเดินหายใจ"
+              },
+              {
+                "id": "i7",
+                "text": "หมอกควันบังสายตา ทำให้เกิดอุบัติเหตุ"
+              },
+              {
+                "id": "i8",
+                "text": "เสียค่ารักษาพยาบาล"
+              }
+            ],
+            "answer": {
+              "i1": "cause",
+              "i2": "cause",
+              "i3": "cause",
+              "i4": "cause",
+              "i5": "effect",
+              "i6": "effect",
+              "i7": "effect",
+              "i8": "effect"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

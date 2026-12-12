@@ -1,0 +1,1566 @@
+{
+  "id": "chinese.ws01",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "chinese",
+  "title": "บทที่ 12 — ผักและผลไม้",
+  "subtitle": "พินอิน · ความหมาย · ลำดับขีด · ประกอบอักษร · เติมคำและแปล",
+  "source": {
+    "sourceId": "SRC-CN-KEY",
+    "pages": [3, 4]
+  },
+  "sections": [
+    {
+      "title": "一、เลือกพินอินที่ถูกต้อง",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ch-ws01-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “和”",
+            "explanation": "hé (เสียง 2) แปลว่า และ",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "hē"
+              },
+              {
+                "id": "ข",
+                "text": "hé"
+              },
+              {
+                "id": "ค",
+                "text": "hě"
+              },
+              {
+                "id": "ง",
+                "text": "hè"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ch-ws01-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “都”",
+            "explanation": "dōu (เสียง 1) แปลว่า ล้วน / ทั้งหมด",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "dōu"
+              },
+              {
+                "id": "ข",
+                "text": "yá"
+              },
+              {
+                "id": "ค",
+                "text": "dū"
+              },
+              {
+                "id": "ง",
+                "text": "dà"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ch-ws01-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “水”",
+            "explanation": "shuǐ (เสียง 3) แปลว่า น้ำ — ใช้ sh ไม่ใช่ s หรือ zh",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "zhuǐ"
+              },
+              {
+                "id": "ข",
+                "text": "suǐ"
+              },
+              {
+                "id": "ค",
+                "text": "cuǐ"
+              },
+              {
+                "id": "ง",
+                "text": "shuǐ"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ch-ws01-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “吃”",
+            "explanation": "chī (เสียง 1) แปลว่า กิน",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "chì"
+              },
+              {
+                "id": "ข",
+                "text": "chí"
+              },
+              {
+                "id": "ค",
+                "text": "chī"
+              },
+              {
+                "id": "ง",
+                "text": "chǐ"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "ch-ws01-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “每天”",
+            "explanation": "měi tiān แปลว่า ทุกวัน (míng tiān = พรุ่งนี้, zuó tiān = เมื่อวาน)",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "měi tiān"
+              },
+              {
+                "id": "ข",
+                "text": "míng tiān"
+              },
+              {
+                "id": "ค",
+                "text": "měi tiào"
+              },
+              {
+                "id": "ง",
+                "text": "zuó tiān"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "ch-ws01-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “蔬菜”",
+            "explanation": "shū cài แปลว่า ผัก",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "shī cài"
+              },
+              {
+                "id": "ข",
+                "text": "shū cài"
+              },
+              {
+                "id": "ค",
+                "text": "shū chài"
+              },
+              {
+                "id": "ง",
+                "text": "chū cǎi"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "ch-ws01-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “水果”",
+            "explanation": "shuǐ guǒ แปลว่า ผลไม้ (guǒ zhī = น้ำผลไม้)",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "shuǐ guǒ"
+              },
+              {
+                "id": "ข",
+                "text": "guǒ shí"
+              },
+              {
+                "id": "ค",
+                "text": "guǒ zhī"
+              },
+              {
+                "id": "ง",
+                "text": "zhuǐ guǒ"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "ch-ws01-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “苹果”",
+            "explanation": "píng guǒ แปลว่า แอปเปิล",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "píng guǒ"
+              },
+              {
+                "id": "ข",
+                "text": "pīng gǔo"
+              },
+              {
+                "id": "ค",
+                "text": "píng gǒu"
+              },
+              {
+                "id": "ง",
+                "text": "pēng guǒ"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "ch-ws01-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “香蕉”",
+            "explanation": "xiāng jiāo แปลว่า กล้วยหอม",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "xiāng jiāo"
+              },
+              {
+                "id": "ข",
+                "text": "xiōng jiāo"
+              },
+              {
+                "id": "ค",
+                "text": "jiāng xiào"
+              },
+              {
+                "id": "ง",
+                "text": "xiàng jiāo"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "ch-ws01-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “黄瓜”",
+            "explanation": "huáng guā แปลว่า แตงกวา (xī guā = แตงโม)",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "huáng guā"
+              },
+              {
+                "id": "ข",
+                "text": "xī guā"
+              },
+              {
+                "id": "ค",
+                "text": "cǎo méi"
+              },
+              {
+                "id": "ง",
+                "text": "huǎng guā"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "ch-ws01-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “胡萝卜”",
+            "explanation": "hú luó bo แปลว่า แครอท (bo อ่านเสียงเบา)",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "xī hóng shì"
+              },
+              {
+                "id": "ข",
+                "text": "píng guǒ zhī"
+              },
+              {
+                "id": "ค",
+                "text": "hú luó bo"
+              },
+              {
+                "id": "ง",
+                "text": "hàn bǎo bāo"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    },
+    {
+      "title": "二、เขียนคำภาษาจีนของภาษาไทยต่อไปนี้ (黄瓜 · 水果 · 吃 · 胡萝卜 · 每天 · 香蕉 · 苹果 · 蔬菜)",
+      "items": [
+        {
+          "label": "12",
+          "question": {
+            "id": "ch-ws01-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "แตงกวา = {{1}}",
+            "explanation": "แตงกวา = 黄瓜 (huáng guā)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "黄瓜",
+                "wordBank": ["黄瓜", "水果", "吃", "胡萝卜", "每天", "香蕉", "苹果", "蔬菜"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "ch-ws01-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "ทุกวัน = {{1}}",
+            "explanation": "ทุกวัน = 每天 (měi tiān)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "每天",
+                "wordBank": ["黄瓜", "水果", "吃", "胡萝卜", "每天", "香蕉", "苹果", "蔬菜"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "ch-ws01-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "ผัก = {{1}}",
+            "explanation": "ผัก = 蔬菜 (shū cài)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "蔬菜",
+                "wordBank": ["黄瓜", "水果", "吃", "胡萝卜", "每天", "香蕉", "苹果", "蔬菜"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "ch-ws01-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "ผลไม้ = {{1}}",
+            "explanation": "ผลไม้ = 水果 (shuǐ guǒ)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "水果",
+                "wordBank": ["黄瓜", "水果", "吃", "胡萝卜", "每天", "香蕉", "苹果", "蔬菜"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "ch-ws01-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "กล้วยหอม = {{1}}",
+            "explanation": "กล้วยหอม = 香蕉 (xiāng jiāo)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "香蕉",
+                "wordBank": ["黄瓜", "水果", "吃", "胡萝卜", "每天", "香蕉", "苹果", "蔬菜"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "ch-ws01-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "แครอท = {{1}}",
+            "explanation": "แครอท = 胡萝卜 (hú luó bo)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "胡萝卜",
+                "wordBank": ["黄瓜", "水果", "吃", "胡萝卜", "每天", "香蕉", "苹果", "蔬菜"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "ch-ws01-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "แอปเปิ้ล = {{1}}",
+            "explanation": "แอปเปิ้ล = 苹果 (píng guǒ)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "苹果",
+                "wordBank": ["黄瓜", "水果", "吃", "胡萝卜", "每天", "香蕉", "苹果", "蔬菜"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "ch-ws01-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "กิน = {{1}}",
+            "explanation": "กิน = 吃 (chī)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 3,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "吃",
+                "wordBank": ["黄瓜", "水果", "吃", "胡萝卜", "每天", "香蕉", "苹果", "蔬菜"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "三、จงเขียนลำดับขีดตัวอักษรจีนให้ถูกต้อง",
+      "items": [
+        {
+          "label": "20",
+          "question": {
+            "id": "ch-ws01-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "ordering",
+            "prompt": "เรียงลำดับขีดของตัวอักษร “水” (น้ำ) ให้ถูกต้อง",
+            "explanation": "水 เขียน 4 ขีด: ขีดตั้งตวัดขอตรงกลางก่อน → ขีดนอนหักเฉียงด้านซ้าย → ขีดเฉียงซ้าย → ขีดเฉียงขวา",
+            "hint": "เริ่มจากขีดตรงกลางก่อน",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "items": [
+              {
+                "id": "s1",
+                "text": "亅 ขีดตั้งตวัดขอ (竖钩)"
+              },
+              {
+                "id": "s2",
+                "text": "㇇ ขีดนอนหักเฉียง (横撇)"
+              },
+              {
+                "id": "s3",
+                "text": "ノ ขีดเฉียงซ้าย (撇)"
+              },
+              {
+                "id": "s4",
+                "text": "㇏ ขีดเฉียงขวา (捺)"
+              }
+            ],
+            "answer": ["s1", "s2", "s3", "s4"]
+          }
+        },
+        {
+          "label": "21",
+          "question": {
+            "id": "ch-ws01-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “瓜” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“瓜” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 21"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ตัวอักษร “瓜” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "22",
+          "question": {
+            "id": "ch-ws01-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “吃” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“吃” เขียน 6 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 22"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ตัวอักษร “吃” มีทั้งหมด 6 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 6 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "23",
+          "question": {
+            "id": "ch-ws01-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “果” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“果” เขียน 8 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 23"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ตัวอักษร “果” มีทั้งหมด 8 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 8 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "24",
+          "question": {
+            "id": "ch-ws01-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “胡” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“胡” เขียน 9 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 24"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ตัวอักษร “胡” มีทั้งหมด 9 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 9 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "25",
+          "question": {
+            "id": "ch-ws01-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “香” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“香” เขียน 9 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 25"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ตัวอักษร “香” มีทั้งหมด 9 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 9 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        }
+      ]
+    },
+    {
+      "title": "四、ลากเส้นจับคู่ แล้วเขียนออกมาเป็นตัวอักษรจีนที่สมบูรณ์",
+      "items": [
+        {
+          "label": "26",
+          "question": {
+            "id": "ch-ws01-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“艹” ประกอบกับ “平” ได้เป็นตัวอักษรใด",
+            "explanation": "艹 + 平 = 苹 อ่านว่า píng (苹果 แอปเปิล)",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 26"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "吃",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "每",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "快",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "苹",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "27",
+          "question": {
+            "id": "ch-ws01-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“禾” ประกอบกับ “日” ได้เป็นตัวอักษรใด",
+            "explanation": "禾 + 日 = 香 อ่านว่า xiāng (香蕉 กล้วยหอม)",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 27"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "热",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "零",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "香",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "胡",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "28",
+          "question": {
+            "id": "ch-ws01-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“口” ประกอบกับ “乞” ได้เป็นตัวอักษรใด",
+            "explanation": "口 + 乞 = 吃 อ่านว่า chī กิน",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 28"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "汉",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "吃",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "果",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "喝",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "29",
+          "question": {
+            "id": "ch-ws01-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“古” ประกอบกับ “月” ได้เป็นตัวอักษรใด",
+            "explanation": "古 + 月 = 胡 อ่านว่า hú (胡萝卜 แครอท)",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 29"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "胡",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "每",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "快",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "苹",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "30",
+          "question": {
+            "id": "ch-ws01-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“木” ประกอบกับ “日” ได้เป็นตัวอักษรใด",
+            "explanation": "木 + 日 = 果 อ่านว่า guǒ (水果 ผลไม้)",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 30"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "热",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "零",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "香",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "果",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "31",
+          "question": {
+            "id": "ch-ws01-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“𠂉” ประกอบกับ “母” ได้เป็นตัวอักษรใด",
+            "explanation": "𠂉 + 母 = 每 อ่านว่า měi (每天 ทุกวัน)",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 31"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "汉",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "吃",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "每",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "喝",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    },
+    {
+      "title": "五、เลือกคำเติมในช่องว่าง และแปลภาษาจีนเป็นภาษาไทย",
+      "items": [
+        {
+          "label": "32",
+          "question": {
+            "id": "ch-ws01-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "fill_blank",
+            "prompt": "你 {{1}} 都吃水果吗？",
+            "promptLang": "zh",
+            "explanation": "你每天都吃水果吗？ = เธอกินผลไม้ทุกวันไหม",
+            "hint": "都 (ล้วน) มักใช้คู่กับ 每天",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 32"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "每天",
+                "wordBank": ["喜欢", "每天", "每个"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "32 (แปล)",
+          "question": {
+            "id": "ch-ws01-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "你每天都吃水果吗？\nแปลเป็นภาษาไทย",
+            "explanation": "你每天都吃水果吗？ = เธอกินผลไม้ทุกวันไหม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 32 (แปล)"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เธอกินผลไม้ทุกวันไหม",
+            "keyConcepts": ["เธอกินผลไม้ทุกวันไหม"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "33",
+          "question": {
+            "id": "ch-ws01-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "fill_blank",
+            "prompt": "我每天都吃 {{1}} 和香蕉。",
+            "promptLang": "zh",
+            "explanation": "我每天都吃苹果和香蕉。 = ฉันกินแอปเปิลและกล้วยหอมทุกวัน",
+            "hint": "ผลไม้คนละชนิดกับกล้วยหอม",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 33"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "苹果",
+                "wordBank": ["水果", "香蕉", "苹果"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "33 (แปล)",
+          "question": {
+            "id": "ch-ws01-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "我每天都吃苹果和香蕉。\nแปลเป็นภาษาไทย",
+            "explanation": "我每天都吃苹果和香蕉。 = ฉันกินแอปเปิ้ลและกล้วยหอมทุกวัน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 33 (แปล)"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ฉันกินแอปเปิ้ลและกล้วยหอมทุกวัน",
+            "keyConcepts": ["ฉันกินแอปเปิ้ลและกล้วยหอมทุกวัน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "34",
+          "question": {
+            "id": "ch-ws01-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "fill_blank",
+            "prompt": "你 {{1}} 吃什么水果？",
+            "promptLang": "zh",
+            "explanation": "你喜欢吃什么水果？ = เธอชอบกินผลไม้อะไร",
+            "hint": "ต้องเป็นคำกริยา",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 34"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "喜欢",
+                "wordBank": ["蔬菜", "喜欢", "黄瓜"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "34 (แปล)",
+          "question": {
+            "id": "ch-ws01-037",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "你喜欢吃什么水果？\nแปลเป็นภาษาไทย",
+            "explanation": "你喜欢吃什么水果？ = เธอชอบกินผลไม้อะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 34 (แปล)"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เธอชอบกินผลไม้อะไร",
+            "keyConcepts": ["เธอชอบกินผลไม้อะไร"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "35",
+          "question": {
+            "id": "ch-ws01-038",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "fill_blank",
+            "prompt": "我喜欢吃黄瓜 {{1}} 胡萝卜。",
+            "promptLang": "zh",
+            "explanation": "我喜欢吃黄瓜和胡萝卜。 = ฉันชอบกินแตงกวาและแครอท",
+            "hint": "คำเชื่อม “และ”",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 35"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "和",
+                "wordBank": ["和", "吃", "都"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "35 (แปล)",
+          "question": {
+            "id": "ch-ws01-039",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "我喜欢吃黄瓜和胡萝卜。\nแปลเป็นภาษาไทย",
+            "explanation": "我喜欢吃黄瓜和胡萝卜。 = ฉันชอบกินแตงกวาและแครอท",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 4,
+              "item": "ข้อ 35 (แปล)"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ฉันชอบกินแตงกวาและแครอท",
+            "keyConcepts": ["ฉันชอบกินแตงกวาและแครอท"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

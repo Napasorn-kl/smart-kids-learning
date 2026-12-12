@@ -1,0 +1,599 @@
+{
+  "id": "thai.ws04",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "thai",
+  "title": "ภาษาพาที บทที่ 12 เรื่อง ประชาธิปไตยใบเล็ก",
+  "subtitle": "ตอบคำถามจากเรื่อง · เขียนแปลความหมาย",
+  "source": {
+    "sourceId": "SRC-TH-WB",
+    "pages": [7, 8]
+  },
+  "sections": [
+    {
+      "title": "จงตอบคำถาม",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws04-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch12",
+            "type": "short_answer",
+            "prompt": "หลักการของประชาธิปไตยมีว่าอย่างไร",
+            "explanation": "ประชาธิปไตยใช้เสียงข้างมากตัดสิน แต่ต้องรับฟังและเคารพเสียงข้างน้อย",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 7,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ถือเสียงข้างมาก และเคารพเสียงข้างน้อย",
+            "keyConcepts": ["เสียงข้างมาก", "เคารพเสียงข้างน้อย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws04-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch12",
+            "type": "short_answer",
+            "prompt": "ครูวรรณาสอนเรื่องเกี่ยวกับประชาธิปไตยให้แก่นักเรียนอย่างไร",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 12 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 7,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 12",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws04-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch12",
+            "type": "short_answer",
+            "prompt": "กลุ่มที่ได้คะแนนสูงสุด คุณครูวรรณาจะให้สิ่งใดเป็นรางวัล",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 12 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 7,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 12",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws04-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch12",
+            "type": "short_answer",
+            "prompt": "การที่ต้นไทรคัดค้านการตั้งชื่อกลุ่ม ยอมรับชื่อที่เพื่อนเลือก แสดงว่าต้นไทรเป็นคนอย่างไร",
+            "explanation": "ประชาธิปไตยให้ทุกคนแสดงความเห็นได้ แต่ต้องยอมรับมติของกลุ่ม",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 7,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เป็นคนมีน้ำใจนักประชาธิปไตย กล้าแสดงความคิดเห็น และยอมรับเสียงส่วนใหญ่",
+            "keyConcepts": ["ยอมรับเสียงส่วนใหญ่"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws04-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch12",
+            "type": "short_answer",
+            "prompt": "ในการเลือกตั้งหัวหน้าห้อง แสดงให้เห็นว่าห้องนี้สนใจในเรื่องอะไร",
+            "explanation": "การเลือกตั้งเป็นวิถีประชาธิปไตย",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 7,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ประชาธิปไตย",
+            "keyConcepts": ["ประชาธิปไตย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "th-ws04-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch12",
+            "type": "short_answer",
+            "prompt": "ผลการเลือกตั้งมีคะแนนของ 2 หมายเลขเท่ากัน ต้องทำอย่างไร",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 12 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 7,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 12",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "th-ws04-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch12",
+            "type": "short_answer",
+            "prompt": "การตัดสินความขัดแย้งอย่างสันติวิธี สามารถแก้ปัญหาต่าง ๆ ได้ด้วยวิธีการใด",
+            "explanation": "สันติวิธี คือแก้ปัญหาโดยไม่ใช้ความรุนแรง เช่น เจรจา รับฟัง และลงมติ",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 7,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "พูดคุยด้วยเหตุผล · รับฟังความคิดเห็นของกันและกัน · ลงคะแนนเสียง",
+            "keyConcepts": ["พูดคุยด้วยเหตุผล", "รับฟังกัน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "th-ws04-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch12",
+            "type": "short_answer",
+            "prompt": "ทำไมต้นไทรจึงคัดค้านการตั้งชื่อกลุ่มว่า 1",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 12 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 7,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 12",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        }
+      ]
+    },
+    {
+      "title": "เขียนแปลความหมาย",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws04-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "รัฐธรรมนูญ ความหมาย ……",
+            "explanation": "รัฐธรรมนูญ หมายถึง กฎหมายสูงสุดของประเทศ",
+            "hint": "คำศัพท์บทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 8,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "กฎหมายสูงสุดของประเทศ",
+            "keyConcepts": ["กฎหมายสูงสุดของประเทศ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws04-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "ประชาธิปไตย ความหมาย ……",
+            "explanation": "ประชาธิปไตย หมายถึง การปกครองที่อำนาจเป็นของประชาชน",
+            "hint": "คำศัพท์บทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 8,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "การปกครองที่อำนาจเป็นของประชาชน",
+            "keyConcepts": ["การปกครองที่อำนาจเป็นของประชาชน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws04-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "สิทธิพิเศษ ความหมาย ……",
+            "explanation": "คำนี้อยู่ในคำศัพท์บทที่ 12 ลองเปิดหนังสือดูความหมาย",
+            "hint": "คำศัพท์บทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 8,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 12",
+            "keyConcepts": ["ความหมายตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws04-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "นโยบาย ความหมาย ……",
+            "explanation": "นโยบาย หมายถึง แนวทางหรือแผนที่จะทำ",
+            "hint": "คำศัพท์บทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 8,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "แนวทางหรือแผนที่จะทำ",
+            "keyConcepts": ["แนวทางหรือแผนที่จะทำ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws04-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "เสรี ความหมาย ……",
+            "explanation": "เสรี หมายถึง อิสระ ไม่มีใครบังคับ",
+            "hint": "คำศัพท์บทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 8,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "อิสระ ไม่มีใครบังคับ",
+            "keyConcepts": ["อิสระ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "th-ws04-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "พันธุ์เผ่า ความหมาย ……",
+            "explanation": "คำนี้อยู่ในคำศัพท์บทที่ 12 ลองเปิดหนังสือดูความหมาย",
+            "hint": "คำศัพท์บทที่ 12",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 8,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 12",
+            "keyConcepts": ["ความหมายตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "needs_review",
+  "publication": "draft"
+}

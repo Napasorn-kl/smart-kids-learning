@@ -1,0 +1,637 @@
+{
+  "id": "health.ws01",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "health",
+  "title": "อาหารหลัก 5 หมู่ และธงโภชนาการ — กิจกรรม",
+  "subtitle": "เรียงตามลำดับกิจกรรมในใบงาน (ถ้อยคำเขียนใหม่)",
+  "source": {
+    "sourceId": "SRC-HE-KEY",
+    "pages": [1, 2, 3]
+  },
+  "sections": [
+    {
+      "title": "กิจกรรมที่ 1 — จัดอาหารแต่ละอย่างลงหมู่ให้ถูกต้อง",
+      "items": [
+        {
+          "label": "2 (ชุดที่ 1)",
+          "question": {
+            "id": "he-ws01-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "classification",
+            "prompt": "จัดอาหารแต่ละอย่างให้อยู่ในหมู่อาหารที่ถูกต้อง",
+            "explanation": "หมู่ 1 โปรตีน (เนื้อสัตว์ นม ไข่ ถั่ว เต้าหู้) · หมู่ 2 ข้าว แป้ง · หมู่ 3 ผัก · หมู่ 4 ผลไม้ · หมู่ 5 ไขมันและน้ำมัน",
+            "hint": "เต้าหู้ทำจากถั่วเหลือง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 1,
+              "item": "ข้อ 2 (ชุดที่ 1)"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "categories": [
+              {
+                "id": "g1",
+                "label": "หมู่ที่ 1 เนื้อสัตว์ นม ไข่ ถั่ว"
+              },
+              {
+                "id": "g2",
+                "label": "หมู่ที่ 2 ข้าว แป้ง เผือก มัน"
+              },
+              {
+                "id": "g3",
+                "label": "หมู่ที่ 3 ผัก"
+              },
+              {
+                "id": "g4",
+                "label": "หมู่ที่ 4 ผลไม้"
+              },
+              {
+                "id": "g5",
+                "label": "หมู่ที่ 5 ไขมันจากพืชและสัตว์"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "เนื้อไก่",
+                "media": {
+                  "src": "/illustrations/icons/chicken.svg",
+                  "alt": "ภาพน่องไก่"
+                }
+              },
+              {
+                "id": "i2",
+                "text": "เต้าหู้",
+                "media": {
+                  "src": "/illustrations/icons/tofu.svg",
+                  "alt": "ภาพเต้าหู้"
+                }
+              },
+              {
+                "id": "i3",
+                "text": "ข้าวเหนียว",
+                "media": {
+                  "src": "/illustrations/icons/sticky-rice.svg",
+                  "alt": "ภาพกระติบข้าวเหนียว"
+                }
+              },
+              {
+                "id": "i4",
+                "text": "ขนมปัง",
+                "media": {
+                  "src": "/illustrations/icons/bread.svg",
+                  "alt": "ภาพขนมปังแผ่น"
+                }
+              },
+              {
+                "id": "i5",
+                "text": "ผักบุ้ง",
+                "media": {
+                  "src": "/illustrations/icons/morning-glory.svg",
+                  "alt": "ภาพผักใบเขียว"
+                }
+              },
+              {
+                "id": "i6",
+                "text": "แตงกวา",
+                "media": {
+                  "src": "/illustrations/icons/cucumber.svg",
+                  "alt": "ภาพแตงกวา"
+                }
+              },
+              {
+                "id": "i7",
+                "text": "มะม่วง",
+                "media": {
+                  "src": "/illustrations/icons/mango.svg",
+                  "alt": "ภาพมะม่วง"
+                }
+              },
+              {
+                "id": "i8",
+                "text": "ส้ม",
+                "media": {
+                  "src": "/illustrations/icons/orange.svg",
+                  "alt": "ภาพส้ม"
+                }
+              },
+              {
+                "id": "i9",
+                "text": "น้ำมันงา",
+                "media": {
+                  "src": "/illustrations/icons/sesame-oil.svg",
+                  "alt": "ภาพขวดน้ำมันงา"
+                }
+              },
+              {
+                "id": "i10",
+                "text": "น้ำมันพืช",
+                "media": {
+                  "src": "/illustrations/icons/veg-oil.svg",
+                  "alt": "ภาพขวดน้ำมันพืช"
+                }
+              }
+            ],
+            "answer": {
+              "i1": "g1",
+              "i2": "g1",
+              "i3": "g2",
+              "i4": "g2",
+              "i5": "g3",
+              "i6": "g3",
+              "i7": "g4",
+              "i8": "g4",
+              "i9": "g5",
+              "i10": "g5"
+            }
+          }
+        },
+        {
+          "label": "2 (ชุดที่ 2)",
+          "question": {
+            "id": "he-ws01-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "classification",
+            "prompt": "จัดอาหารต่อไปนี้ลงหมู่อาหาร (ชุดที่ 2)",
+            "explanation": "นมจัดอยู่หมู่ 1 · เผือกเป็นหมู่ 2 · มะเขือเทศจัดเป็นผัก (หมู่ 3) · น้ำมันปลาเป็นไขมัน (หมู่ 5)",
+            "hint": "มะเขือเทศใช้ทำอาหารคาวเหมือนผัก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 1,
+              "item": "ข้อ 2 (ชุดที่ 2)"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "categories": [
+              {
+                "id": "g1",
+                "label": "หมู่ที่ 1 เนื้อสัตว์ นม ไข่ ถั่ว"
+              },
+              {
+                "id": "g2",
+                "label": "หมู่ที่ 2 ข้าว แป้ง เผือก มัน"
+              },
+              {
+                "id": "g3",
+                "label": "หมู่ที่ 3 ผัก"
+              },
+              {
+                "id": "g4",
+                "label": "หมู่ที่ 4 ผลไม้"
+              },
+              {
+                "id": "g5",
+                "label": "หมู่ที่ 5 ไขมันจากพืชและสัตว์"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "เนื้อวัว",
+                "media": {
+                  "src": "/illustrations/icons/beef.svg",
+                  "alt": "ภาพเนื้อวัว"
+                }
+              },
+              {
+                "id": "i2",
+                "text": "นม",
+                "media": {
+                  "src": "/illustrations/icons/milk.svg",
+                  "alt": "ภาพกล่องนม"
+                }
+              },
+              {
+                "id": "i3",
+                "text": "เผือก",
+                "media": {
+                  "src": "/illustrations/icons/taro.svg",
+                  "alt": "ภาพหัวเผือก"
+                }
+              },
+              {
+                "id": "i4",
+                "text": "ข้าวเจ้า",
+                "media": {
+                  "src": "/illustrations/icons/rice.svg",
+                  "alt": "ภาพชามข้าวสวย"
+                }
+              },
+              {
+                "id": "i5",
+                "text": "คะน้า",
+                "media": {
+                  "src": "/illustrations/icons/kale.svg",
+                  "alt": "ภาพผักคะน้า"
+                }
+              },
+              {
+                "id": "i6",
+                "text": "มะเขือเทศ",
+                "media": {
+                  "src": "/illustrations/icons/tomato.svg",
+                  "alt": "ภาพมะเขือเทศ"
+                }
+              },
+              {
+                "id": "i7",
+                "text": "แตงโม",
+                "media": {
+                  "src": "/illustrations/icons/watermelon.svg",
+                  "alt": "ภาพแตงโม"
+                }
+              },
+              {
+                "id": "i8",
+                "text": "กล้วย",
+                "media": {
+                  "src": "/illustrations/icons/banana.svg",
+                  "alt": "ภาพกล้วย"
+                }
+              },
+              {
+                "id": "i9",
+                "text": "น้ำมันปลา",
+                "media": {
+                  "src": "/illustrations/icons/fish-oil.svg",
+                  "alt": "ภาพขวดน้ำมันปลา"
+                }
+              }
+            ],
+            "answer": {
+              "i1": "g1",
+              "i2": "g1",
+              "i3": "g2",
+              "i4": "g2",
+              "i5": "g3",
+              "i6": "g3",
+              "i7": "g4",
+              "i8": "g4",
+              "i9": "g5"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "สำรับอาหารนี้ครบ 5 หมู่หรือไม่",
+      "items": [
+        {
+          "label": "1.1",
+          "question": {
+            "id": "he-ws01-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "mcq",
+            "prompt": "สำรับอาหาร: ปลา นม ข้าว ผัก ส้ม และใช้น้ำมันปรุงอาหาร มีอาหารครบกี่หมู่",
+            "explanation": "ปลาและนม = หมู่ 1 · ข้าว = หมู่ 2 · ผัก = หมู่ 3 · ส้ม = หมู่ 4 · น้ำมัน = หมู่ 5 จึงครบ 5 หมู่",
+            "hint": "นับทีละหมู่",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 2,
+              "item": "ข้อ 1.1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "2 หมู่"
+              },
+              {
+                "id": "ข",
+                "text": "3 หมู่"
+              },
+              {
+                "id": "ค",
+                "text": "4 หมู่"
+              },
+              {
+                "id": "ง",
+                "text": "ครบ 5 หมู่"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "1.2",
+          "question": {
+            "id": "he-ws01-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "mcq",
+            "prompt": "สำรับอาหาร: ข้าว ไก่ทอด และปลาทอด ขาดอาหารหมู่ใด",
+            "explanation": "มีข้าว (หมู่ 2) ไก่และปลา (หมู่ 1) น้ำมันที่ใช้ทอด (หมู่ 5) แต่ไม่มีผักและผลไม้",
+            "hint": "มองหาผักและผลไม้ในสำรับ",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 2,
+              "item": "ข้อ 1.2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "หมู่ 1 และหมู่ 2 (เนื้อสัตว์และข้าว)"
+              },
+              {
+                "id": "ข",
+                "text": "หมู่ 3 และหมู่ 4 (ผักและผลไม้)"
+              },
+              {
+                "id": "ค",
+                "text": "หมู่ 5 (ไขมันจากน้ำมัน)"
+              },
+              {
+                "id": "ง",
+                "text": "ไม่ขาดเลย ครบทั้ง 5 หมู่"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "1.4",
+          "question": {
+            "id": "he-ws01-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "mcq",
+            "prompt": "ถ้ากินอาหารหลากหลายและเหมาะกับวัย จะส่งผลต่อร่างกายอย่างไร",
+            "explanation": "อาหารหลากหลายทำให้ได้สารอาหารครบถ้วน ร่างกายจึงแข็งแรง (ไม่ใช่โตเกินปกติ)",
+            "hint": "ครบถ้วน ≠ มากเกินไป",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 2,
+              "item": "ข้อ 1.4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ได้สารอาหารมาก ตัวโตกว่าปกติ"
+              },
+              {
+                "id": "ข",
+                "text": "ได้สารอาหารครบถ้วน ร่างกายแข็งแรง"
+              },
+              {
+                "id": "ค",
+                "text": "ไม่ต้องออกกำลังกาย"
+              },
+              {
+                "id": "ง",
+                "text": "ไม่ต้องดื่มน้ำ"
+              }
+            ],
+            "answer": "ข"
+          }
+        }
+      ]
+    },
+    {
+      "title": "ธงโภชนาการ — ควรกินอาหารใดมาก ใดน้อย",
+      "items": [
+        {
+          "label": "2.1",
+          "question": {
+            "id": "he-ws01-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.flag",
+            "type": "mcq",
+            "prompt": "อาหารที่ควรกินตามธงโภชนาการ ได้แก่อาหารหมู่ใดบ้าง",
+            "explanation": "ธงโภชนาการรวมอาหารครบทั้ง 5 หมู่ แต่บอกสัดส่วนที่ต่างกัน",
+            "hint": "ธงมีหลายชั้น",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 3,
+              "item": "ข้อ 2.1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "หมู่ที่ 1 และ 2 เท่านั้น"
+              },
+              {
+                "id": "ข",
+                "text": "ผักและผลไม้เท่านั้น"
+              },
+              {
+                "id": "ค",
+                "text": "ครบทั้ง 5 หมู่"
+              },
+              {
+                "id": "ง",
+                "text": "หมู่ที่ 5 เท่านั้น"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "2.2",
+          "question": {
+            "id": "he-ws01-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.flag",
+            "type": "mcq",
+            "prompt": "ตามธงโภชนาการ ควรกินอาหารประเภทใดมากที่สุด",
+            "explanation": "ชั้นที่ 1 (ชั้นบนสุดที่กว้างที่สุด) คือข้าว แป้ง ให้กินมากที่สุด",
+            "hint": "ชั้นที่กว้างที่สุด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 3,
+              "item": "ข้อ 2.2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ข้าว แป้ง"
+              },
+              {
+                "id": "ข",
+                "text": "ผัก"
+              },
+              {
+                "id": "ค",
+                "text": "เนื้อสัตว์ นม"
+              },
+              {
+                "id": "ง",
+                "text": "น้ำมัน น้ำตาล เกลือ"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "2.3",
+          "question": {
+            "id": "he-ws01-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.flag",
+            "type": "mcq",
+            "prompt": "ตามธงโภชนาการ ควรกินอาหารประเภทใดน้อยที่สุด",
+            "explanation": "ชั้นล่างสุด (ปลายธง) คือ น้ำมัน น้ำตาล เกลือ กินน้อยเท่าที่จำเป็น",
+            "hint": "ปลายธงเล็กที่สุด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 3,
+              "item": "ข้อ 2.3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ข้าว แป้ง"
+              },
+              {
+                "id": "ข",
+                "text": "ผัก ผลไม้"
+              },
+              {
+                "id": "ค",
+                "text": "เนื้อสัตว์ นม ถั่ว"
+              },
+              {
+                "id": "ง",
+                "text": "น้ำมัน น้ำตาล เกลือ"
+              }
+            ],
+            "answer": "ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "พฤติกรรมการกินตามโภชนบัญญัติ",
+      "items": [
+        {
+          "label": "3",
+          "question": {
+            "id": "he-ws01-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.choosing",
+            "type": "classification",
+            "prompt": "พฤติกรรมใดเป็นไปตามโภชนบัญญัติ 9 ประการ",
+            "explanation": "โภชนบัญญัติให้กินผัก ผลไม้ อาหารสะอาดปรุงสุก และหลีกเลี่ยงหวานจัด เค็มจัด ไขมันมาก",
+            "hint": "น้ำหวานและขนมขบเคี้ยวมีน้ำตาลมาก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "categories": [
+              {
+                "id": "yes",
+                "label": "ถูกต้องตามโภชนบัญญัติ"
+              },
+              {
+                "id": "no",
+                "label": "ไม่ถูกต้อง"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "กินผักทุกมื้อ"
+              },
+              {
+                "id": "i2",
+                "text": "กินข้าวสลับกับก๋วยเตี๋ยว"
+              },
+              {
+                "id": "i3",
+                "text": "กินผลไม้เป็นประจำตามฤดูกาล"
+              },
+              {
+                "id": "i4",
+                "text": "หลีกเลี่ยงอาหารที่มีไขมันมาก"
+              },
+              {
+                "id": "i5",
+                "text": "เลือกกินอาหารที่ปรุงสุกใหม่"
+              },
+              {
+                "id": "i6",
+                "text": "ดื่มน้ำหวานตอนมื้อเย็น"
+              },
+              {
+                "id": "i7",
+                "text": "ดื่มนมรสหวานกับขนมขบเคี้ยว"
+              }
+            ],
+            "answer": {
+              "i1": "yes",
+              "i2": "yes",
+              "i3": "yes",
+              "i4": "yes",
+              "i5": "yes",
+              "i6": "no",
+              "i7": "no"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

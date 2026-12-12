@@ -1,0 +1,780 @@
+{
+  "id": "thai.ws01",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "thai",
+  "title": "ภาษาพาที บทที่ 9 เรื่อง คิดไป รู้ไป",
+  "subtitle": "ตอบคำถามจากเรื่อง · คำศัพท์บทที่ 9",
+  "source": {
+    "sourceId": "SRC-TH-WB",
+    "pages": [2, 3]
+  },
+  "sections": [
+    {
+      "title": "จงตอบคำถามต่อไปนี้",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws01-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch09",
+            "type": "short_answer",
+            "prompt": "เหตุใดป๊อกจึงมาบ้านแม่นช้า",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 9 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 9",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 2,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 9",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws01-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch09",
+            "type": "fill_blank",
+            "prompt": "กีฬาโอลิมปิกจัดขึ้นครั้งแรกที่ใด\nตอบ {{1}}",
+            "explanation": "กีฬาโอลิมปิกเริ่มที่เมืองโอลิมเปีย ประเทศกรีซ",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 9",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 2,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ประเทศกรีซ",
+                "acceptedAnswers": ["กรีซ", "ประเทศกรีก", "กรีก", "ประเทศกรีซโบราณ", "กรีซโบราณ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws01-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch09",
+            "type": "short_answer",
+            "prompt": "ในช่วงแรกเหตุใดผู้เข้าแข่งขันจึงเป็นแต่ผู้ชายเท่านั้น",
+            "explanation": "ธรรมเนียมในสมัยโบราณไม่ให้ผู้หญิงเข้าร่วมแข่งขัน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 9",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 2,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เพราะในสมัยนั้นไม่อนุญาตให้ผู้หญิงเข้าร่วมการแข่งขัน",
+            "keyConcepts": ["ไม่อนุญาตให้ผู้หญิงแข่ง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws01-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch09",
+            "type": "fill_blank",
+            "prompt": "กีฬาสำหรับคนพิการเรียกว่า\nตอบ {{1}}",
+            "explanation": "พาราลิมปิกเกมส์เป็นการแข่งขันกีฬาของนักกีฬาคนพิการ",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 9",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 2,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พาราลิมปิกเกมส์",
+                "acceptedAnswers": [
+                  "พาราลิมปิก",
+                  "กีฬาพาราลิมปิก",
+                  "กีฬาพาราลิมปิกเกมส์",
+                  "พาราลิมปิคเกมส์",
+                  "พาราลิมปิค"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws01-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch09",
+            "type": "fill_blank",
+            "prompt": "การแข่งขันกีฬาโอลิมปิกกำหนดให้มีการแข่งขันทุกกี่ปี\nตอบ ทุก {{1}} ปี",
+            "explanation": "กีฬาโอลิมปิกจัดขึ้นทุก 4 ปี",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 9",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 2,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "4",
+                "acceptedAnswers": ["๔", "สี่"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "th-ws01-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch09",
+            "type": "short_answer",
+            "prompt": "การแข่งขันกีฬาของคนพิการระดับนานาชาติจัดขึ้นครั้งแรกที่ใด",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 9 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 9",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 2,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 9",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "th-ws01-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch09",
+            "type": "short_answer",
+            "prompt": "จากบทเรียนที่นักเรียนสังเกต คำมาจากต่างประเทศที่ป๊อกและแม่นใช้ มีภาษาอะไรบ้าง",
+            "explanation": "คำเกี่ยวกับคอมพิวเตอร์ส่วนใหญ่ยืมมาจากภาษาอังกฤษ",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 9",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 2,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ภาษาอังกฤษ เช่น คอมพิวเตอร์ อีเมล อินเทอร์เน็ต เซฟข้อมูล พรินต์",
+            "keyConcepts": ["ภาษาอังกฤษ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    },
+    {
+      "title": "จงบอกว่าความหมายต่อไปนี้ตรงกับคำศัพท์ว่าอะไร (คำศัพท์บทที่ 9)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws01-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "ออทิสติก\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า ออ-ทิด-ติก · หมายถึง ภาวะที่เด็กมีพัฒนาการด้านการสื่อสารและการเข้าสังคมแตกต่างจากเด็กทั่วไป",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า ออ-ทิด-ติก · หมายถึง ภาวะที่เด็กมีพัฒนาการด้านการสื่อสารและการเข้าสังคมแตกต่างจากเด็กทั่วไป",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws01-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "คอมพิวเตอร์\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า คอม-พิว-เต้อ · หมายถึง เครื่องคำนวณและประมวลผลข้อมูล",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า คอม-พิว-เต้อ · หมายถึง เครื่องคำนวณและประมวลผลข้อมูล",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws01-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "เซฟข้อมูล\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า เซฟ-ข้อ-มูน · หมายถึง บันทึกข้อมูลเก็บไว้",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า เซฟ-ข้อ-มูน · หมายถึง บันทึกข้อมูลเก็บไว้",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws01-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "คีย์ข้อมูล\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า คี-ข้อ-มูน · หมายถึง พิมพ์ข้อมูลเข้าไปในคอมพิวเตอร์",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า คี-ข้อ-มูน · หมายถึง พิมพ์ข้อมูลเข้าไปในคอมพิวเตอร์",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws01-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "ทาวน์เฮาส์\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า ทาว-เฮ้า · หมายถึง บ้านที่สร้างติดกันเป็นแถว มีหลายชั้น",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า ทาว-เฮ้า · หมายถึง บ้านที่สร้างติดกันเป็นแถว มีหลายชั้น",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "th-ws01-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "อินเทอร์เน็ต\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า อิน-เทอ-เน็ด · หมายถึง เครือข่ายที่เชื่อมคอมพิวเตอร์ทั่วโลก",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า อิน-เทอ-เน็ด · หมายถึง เครือข่ายที่เชื่อมคอมพิวเตอร์ทั่วโลก",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "th-ws01-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "อีเมล\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า อี-เมว · หมายถึง จดหมายที่ส่งทางอินเทอร์เน็ต",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า อี-เมว · หมายถึง จดหมายที่ส่งทางอินเทอร์เน็ต",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "th-ws01-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "พรินต์\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า พริ้น · หมายถึง พิมพ์งานออกมาทางเครื่องพิมพ์",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า พริ้น · หมายถึง พิมพ์งานออกมาทางเครื่องพิมพ์",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "th-ws01-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "เว็บไซต์\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า เว็บ-ไซ · หมายถึง แหล่งรวมข้อมูลหรือหน้าเว็บบนอินเทอร์เน็ต",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า เว็บ-ไซ · หมายถึง แหล่งรวมข้อมูลหรือหน้าเว็บบนอินเทอร์เน็ต",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "th-ws01-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "แผ่นดิสก์\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า แผ่น-ดิด · หมายถึง แผ่นสำหรับบันทึกข้อมูลคอมพิวเตอร์",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า แผ่น-ดิด · หมายถึง แผ่นสำหรับบันทึกข้อมูลคอมพิวเตอร์",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "th-ws01-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "สลัด\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า สะ-หลัด · หมายถึง อาหารที่มีผักสดเป็นหลัก ราดด้วยน้ำสลัด",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า สะ-หลัด · หมายถึง อาหารที่มีผักสดเป็นหลัก ราดด้วยน้ำสลัด",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "th-ws01-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "คริสต์ศักราช\nอ่านว่า …… หมายถึง ……",
+            "explanation": "แนวคำตอบ: อ่านว่า คริด-สัก-กะ-หราด · หมายถึง ปีที่นับตามแบบสากล (ค.ศ.) เริ่มนับจากปีที่พระเยซูประสูติ",
+            "hint": "อ่านออกเสียงตามพยางค์ แล้วนึกว่าคำนี้ใช้ทำอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 3,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "อ่านว่า คริด-สัก-กะ-หราด · หมายถึง ปีที่นับตามแบบสากล (ค.ศ.) เริ่มนับจากปีที่พระเยซูประสูติ",
+            "keyConcepts": ["คำอ่าน", "ความหมาย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "needs_review",
+  "publication": "draft"
+}

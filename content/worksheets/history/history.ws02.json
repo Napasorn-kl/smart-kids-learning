@@ -1,0 +1,708 @@
+{
+  "id": "history.ws02",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "history",
+  "title": "พ่อขุนศรีอินทราทิตย์",
+  "subtitle": "อ่านประวัติโดยย่อ แล้วตอบคำถาม 18 ข้อ",
+  "source": {
+    "sourceId": "SRC-HI-KEY",
+    "pages": [3, 4]
+  },
+  "sections": [
+    {
+      "title": "ให้นักเรียนตอบคำถามต่อไปนี้ให้ถูกต้อง — ประวัติโดยย่อ: พ่อขุนศรีอินทราทิตย์ทรงเป็นกษัตริย์พระองค์แรกแห่งอาณาจักรสุโขทัย ทรงสถาปนาอาณาจักรสุโขทัยเมื่อ พ.ศ. 1792 และทรงปกครองด้วยพ่อปกครองลูก ทำให้บ้านเมืองสงบสุข ประชาชนอยู่ดีกินดี",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "hi-ws02-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "fill_blank",
+            "prompt": "พ่อขุนศรีอินทราทิตย์ เป็นกษัตริย์พระองค์แรกของอาณาจักรใด\nตอบ {{1}}",
+            "explanation": "สุโขทัยเป็นอาณาจักรแรก (พ.ศ. 1792) ต่อมาคืออยุธยา ธนบุรี และรัตนโกสินทร์",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "สุโขทัย",
+                "acceptedAnswers": ["อาณาจักรสุโขทัย"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "hi-ws02-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "fill_blank",
+            "prompt": "พ่อขุนศรีอินทราทิตย์ สถาปนาอาณาจักรสุโขทัยเมื่อ พ.ศ. ใด\nตอบ พ.ศ. {{1}}",
+            "explanation": "สุโขทัยสถาปนาเมื่อ พ.ศ. 1792 อยู่ในพุทธศตวรรษที่ 19",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "1792",
+                "acceptedAnswers": ["๑๗๙๒"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "hi-ws02-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "fill_blank",
+            "prompt": "พ่อขุนศรีอินทราทิตย์ ทรงปกครองด้วยหลักธรรมใด\nตอบ {{1}}",
+            "explanation": "การปกครองแบบพ่อปกครองลูก คือผู้ปกครองดูแลประชาชนเหมือนพ่อดูแลลูก",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พ่อปกครองลูก",
+                "acceptedAnswers": ["แบบพ่อปกครองลูก", "การปกครองแบบพ่อปกครองลูก"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "hi-ws02-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "การปกครองของพ่อขุนศรีอินทราทิตย์ ส่งผลให้บ้านเมืองเป็นอย่างไร",
+            "explanation": "การปกครองแบบพ่อปกครองลูก คือผู้ปกครองดูแลประชาชนเหมือนพ่อดูแลลูก",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "บ้านเมืองสงบสุข ประชาชนอยู่ดีกินดี",
+            "keyConcepts": ["สงบสุข", "อยู่ดีกินดี"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "hi-ws02-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "สิ่งใดบ้างที่แสดงถึงความเจริญของอาณาจักรสุโขทัย",
+            "explanation": "สุโขทัยมีตัวอักษรไทย (ลายสือไทย) และเครื่องปั้นดินเผา (เครื่องสังคโลก) ที่มีชื่อเสียง",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เกิดภาษาไทย (อักษรไทย) และมีสินค้าขึ้นชื่อคือเครื่องปั้นดินเผา",
+            "keyConcepts": ["ภาษาไทย", "เครื่องปั้นดินเผา"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "hi-ws02-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "นักเรียนจะนำคุณธรรมของพ่อขุนศรีอินทราทิตย์ไปใช้ในชีวิตประจำวันอย่างไร",
+            "explanation": "คำตอบขึ้นกับนักเรียน แต่ควรเชื่อมกับคุณธรรมของพระองค์",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "มีความกล้าหาญในการทำความดี ช่วยเหลือผู้อื่น และมีความยุติธรรมกับเพื่อน",
+            "keyConcepts": ["กล้าหาญทำความดี", "ช่วยเหลือผู้อื่น / ยุติธรรม"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "hi-ws02-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "ถ้านักเรียนได้เป็นที่ปรึกษาของพ่อขุนศรีอินทราทิตย์ นักเรียนจะเสนอแนะเรื่องใดบ้าง เพื่อให้บ้านเมืองเจริญยิ่งขึ้น",
+            "explanation": "ตัวอย่างคำตอบจากเฉลย: ส่งเสริมการค้าขาย พัฒนาการเกษตร อนุรักษ์ทรัพยากรธรรมชาติ ให้ประชาชนมีอาชีพและรายได้",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เสนอให้ส่งเสริมการค้าขายกับเมืองต่าง ๆ พัฒนาการเกษตร และอนุรักษ์ทรัพยากรธรรมชาติ เพื่อให้ประชาชนมีอาชีพและสร้างรายได้เข้าสู่บ้านเมืองมากขึ้น",
+            "keyConcepts": ["การค้าขาย", "การเกษตร", "อนุรักษ์ทรัพยากรธรรมชาติ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "hi-ws02-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "short_answer",
+            "prompt": "ทำไมพ่อขุนศรีอินทราทิตย์จึงทรงสถาปนาอาณาจักรสุโขทัย",
+            "explanation": "ก่อนสถาปนา สุโขทัยอยู่ใต้การปกครองและอิทธิพลของขอม",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เพื่อปลดปล่อยจากการปกครองของขอม และสร้างอาณาจักรที่เป็นอิสระของตนเอง",
+            "keyConcepts": ["พ้นจากขอม", "เป็นอิสระ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "hi-ws02-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "การก่อตั้งอาณาจักรสุโขทัยส่งผลดีต่อประชาชนไทยอย่างไรบ้าง",
+            "explanation": "คนไทยมีอิสระในการปกครองตนเอง มีความเป็นอยู่ที่ดีขึ้น และบ้านเมืองมั่นคง",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 3,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ทำให้คนไทยมีอิสระในการปกครองตนเอง มีความเป็นอยู่ที่ดีขึ้น และเกิดความมั่นคงในบ้านเมือง",
+            "keyConcepts": ["ปกครองตนเอง", "มั่นคง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "hi-ws02-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "อาณาจักรสุโขทัยได้รับการสถาปนาขึ้นในช่วงพุทธศตวรรษใด และมีความสำคัญต่อประวัติศาสตร์ไทยอย่างไร",
+            "explanation": "สุโขทัยสถาปนาเมื่อ พ.ศ. 1792 ซึ่งอยู่ในพุทธศตวรรษที่ 19 และเป็นรากฐานของประวัติศาสตร์ไทย",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "พุทธศตวรรษที่ 19 เป็นอาณาจักรแรก ๆ ที่มีความสำคัญต่อการสร้างชาติ และเป็นรากฐานประวัติศาสตร์ไทย",
+            "keyConcepts": ["พุทธศตวรรษที่ 19", "รากฐานของชาติไทย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "hi-ws02-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "fill_blank",
+            "prompt": "พ่อขุนศรีอินทราทิตย์มีพระนามเดิมว่าอะไร\nตอบ {{1}}",
+            "explanation": "พระนามเดิมคือ พ่อขุนบางกลางหาว ส่วนพ่อขุนผาเมืองเป็นผู้ร่วมมือขับไล่ขอม",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พ่อขุนบางกลางหาว",
+                "acceptedAnswers": ["บางกลางหาว"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "hi-ws02-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "บุคคลใดเป็นผู้ร่วมมือกับพ่อขุนบางกลางหาวในการสถาปนาอาณาจักรสุโขทัย และมีบทบาทอย่างไร",
+            "explanation": "พ่อขุนผาเมืองร่วมกับพ่อขุนบางกลางหาวต่อสู้ขับไล่ขอม ทำให้สุโขทัยได้รับเอกราช",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "พ่อขุนผาเมือง เป็นผู้ร่วมมือในการต่อสู้ขับไล่ขอม และช่วยให้สุโขทัยได้รับเอกราช",
+            "keyConcepts": ["พ่อขุนผาเมือง", "ขับไล่ขอม"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "hi-ws02-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "short_answer",
+            "prompt": "เพราะเหตุใดผู้นำสุโขทัยในขณะนั้นจึงต้องต่อสู้เพื่อแยกตัวออกจากอำนาจขอม",
+            "explanation": "ก่อนสถาปนา สุโขทัยอยู่ใต้การปกครองและอิทธิพลของขอม",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เพราะต้องการให้สุโขทัยมีเอกราช มีความสงบสุข และสามารถปกครองตนเองได้",
+            "keyConcepts": ["เอกราช", "ปกครองตนเอง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "hi-ws02-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "จงอธิบายบทบาทของพ่อขุนผาเมืองในการสถาปนาอาณาจักรสุโขทัย",
+            "explanation": "พ่อขุนผาเมืองร่วมกับพ่อขุนบางกลางหาวต่อสู้ขับไล่ขอม ทำให้สุโขทัยได้รับเอกราช",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ร่วมมือกับพ่อขุนบางกลางหาวในการต่อสู้ขับไล่ขอม ทำให้สุโขทัยได้รับเอกราช",
+            "keyConcepts": ["ร่วมมือ", "ขับไล่ขอม"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "hi-ws02-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "fill_blank",
+            "prompt": "อาณาจักรสุโขทัยตั้งอยู่ในบริเวณจังหวัดใดของประเทศไทยในปัจจุบัน\nตอบ จังหวัด {{1}}",
+            "explanation": "อาณาจักรสุโขทัยตั้งอยู่ที่จังหวัดสุโขทัย ริมแม่น้ำยม",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "สุโขทัย",
+                "acceptedAnswers": ["จังหวัดสุโขทัย"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "hi-ws02-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "การสถาปนาอาณาจักรสุโขทัยเกิดขึ้นจากเหตุการณ์สำคัญใดบ้าง จงอธิบายโดยสังเขป",
+            "explanation": "เหตุการณ์สำคัญคือการร่วมมือขับไล่ขอม",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "พ่อขุนบางกลางหาวและพ่อขุนผาเมืองร่วมมือกันต่อสู้ขับไล่ขอมออกจากเมืองสุโขทัย และสถาปนาเป็นอาณาจักรอิสระ",
+            "keyConcepts": ["ร่วมมือกัน", "ขับไล่ขอม", "อาณาจักรอิสระ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "hi-ws02-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "short_answer",
+            "prompt": "พ่อขุนศรีอินทราทิตย์มีความสำคัญต่อการปกครองอาณาจักรสุโขทัยอย่างไร",
+            "explanation": "พ่อขุนศรีอินทราทิตย์นำคนไทยขับไล่ขอม แล้วเป็นปฐมกษัตริย์ของสุโขทัย",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ทรงเป็นผู้สถาปนาอาณาจักรสุโขทัย และวางรากฐานการปกครองอาณาจักรสุโขทัย",
+            "keyConcepts": ["ผู้สถาปนา", "วางรากฐาน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "hi-ws02-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "short_answer",
+            "prompt": "จงอธิบายความสัมพันธ์ระหว่างอาณาจักรสุโขทัยกับขอมก่อนการสถาปนาอาณาจักรสุโขทัย",
+            "explanation": "ก่อนสถาปนา สุโขทัยอยู่ใต้การปกครองและอิทธิพลของขอม",
+            "hint": "คำตอบหลายข้ออยู่ในประวัติโดยย่อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 4,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ก่อนการสถาปนา ดินแดนสุโขทัยอยู่ภายใต้การปกครองและอิทธิพลของอาณาจักรขอม",
+            "keyConcepts": ["อยู่ใต้การปกครองของขอม"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

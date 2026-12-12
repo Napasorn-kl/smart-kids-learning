@@ -1,0 +1,965 @@
+{
+  "id": "english.ws04",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "english",
+  "title": "Unseen Passage",
+  "subtitle": "The Funny Pony · My Family · The Lost Puppy · The Secret Waterfall · King of the Beasts",
+  "source": {
+    "sourceId": "SRC-EN-KEY",
+    "pages": [12, 13, 14, 15, 16]
+  },
+  "sections": [
+    {
+      "title": "The Funny Pony — Complete each sentence with the correct word from the box.",
+      "items": [
+        {
+          "label": "1–8",
+          "question": {
+            "id": "en-ws04-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.reading",
+            "topicId": "english.reading.unseen",
+            "type": "reading",
+            "prompt": "Read the story “The Funny Pony” and answer the questions.",
+            "promptLang": "en",
+            "explanation": "คำตอบทุกข้ออยู่ในเรื่อง อ่านแล้วเทียบประโยคทีละข้อ",
+            "hint": "อ่านเรื่องให้จบก่อน แล้วค่อยเติมคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 12,
+              "item": "ข้อ 1–8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "passage": {
+              "title": "The Funny Pony",
+              "text": "Last Sunday, Mia, her little brother Sam and their parents visited a farm. The children saw a small brown pony with a long tail. It was their favorite animal! Mia asked, “Can I ride the pony?” Her parents said yes. After the ride, Mia and Sam wanted to paint a picture of the pony. They laughed when the pony moved its tail and seemed to say, “Hello!” It was a wonderful day at the farm.",
+              "lang": "en"
+            },
+            "questions": [
+              {
+                "id": "en-ws04-001-1",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.unseen",
+                "type": "fill_blank",
+                "prompt": "The pony was a small {{1}}.",
+                "promptLang": "en",
+                "explanation": "ในเรื่องมีคำว่า “animal” ตรงกับประโยคนี้",
+                "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "animal",
+                    "wordBank": [
+                      "animal",
+                      "tail",
+                      "say",
+                      "children",
+                      "favorite",
+                      "ride",
+                      "parents",
+                      "paint"
+                    ]
+                  }
+                ],
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-001-2",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.unseen",
+                "type": "fill_blank",
+                "prompt": "The pony had a long {{1}}.",
+                "promptLang": "en",
+                "explanation": "ในเรื่องมีคำว่า “tail” ตรงกับประโยคนี้",
+                "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "tail",
+                    "wordBank": [
+                      "animal",
+                      "tail",
+                      "say",
+                      "children",
+                      "favorite",
+                      "ride",
+                      "parents",
+                      "paint"
+                    ]
+                  }
+                ],
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-001-3",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.unseen",
+                "type": "fill_blank",
+                "prompt": "Mia and her brother were {{1}}.",
+                "promptLang": "en",
+                "explanation": "ในเรื่องมีคำว่า “children” ตรงกับประโยคนี้",
+                "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "children",
+                    "wordBank": [
+                      "animal",
+                      "tail",
+                      "say",
+                      "children",
+                      "favorite",
+                      "ride",
+                      "parents",
+                      "paint"
+                    ]
+                  }
+                ],
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-001-4",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.unseen",
+                "type": "fill_blank",
+                "prompt": "The pony was their {{1}} animal.",
+                "promptLang": "en",
+                "explanation": "ในเรื่องมีคำว่า “favorite” ตรงกับประโยคนี้",
+                "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "favorite",
+                    "wordBank": [
+                      "animal",
+                      "tail",
+                      "say",
+                      "children",
+                      "favorite",
+                      "ride",
+                      "parents",
+                      "paint"
+                    ]
+                  }
+                ],
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-001-5",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.unseen",
+                "type": "fill_blank",
+                "prompt": "Mia wanted to {{1}} the pony.",
+                "promptLang": "en",
+                "explanation": "ในเรื่องมีคำว่า “ride” ตรงกับประโยคนี้",
+                "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "ride",
+                    "wordBank": [
+                      "animal",
+                      "tail",
+                      "say",
+                      "children",
+                      "favorite",
+                      "ride",
+                      "parents",
+                      "paint"
+                    ]
+                  }
+                ],
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-001-6",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.unseen",
+                "type": "fill_blank",
+                "prompt": "Mia's {{1}} said yes.",
+                "promptLang": "en",
+                "explanation": "ในเรื่องมีคำว่า “parents” ตรงกับประโยคนี้",
+                "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "parents",
+                    "wordBank": [
+                      "animal",
+                      "tail",
+                      "say",
+                      "children",
+                      "favorite",
+                      "ride",
+                      "parents",
+                      "paint"
+                    ]
+                  }
+                ],
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-001-7",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.unseen",
+                "type": "fill_blank",
+                "prompt": "Mia and her brother wanted to {{1}} a picture.",
+                "promptLang": "en",
+                "explanation": "ในเรื่องมีคำว่า “paint” ตรงกับประโยคนี้",
+                "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "paint",
+                    "wordBank": [
+                      "animal",
+                      "tail",
+                      "say",
+                      "children",
+                      "favorite",
+                      "ride",
+                      "parents",
+                      "paint"
+                    ]
+                  }
+                ],
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-001-8",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.unseen",
+                "type": "fill_blank",
+                "prompt": "The pony seemed to {{1}}, “Hello!”",
+                "promptLang": "en",
+                "explanation": "ในเรื่องมีคำว่า “say” ตรงกับประโยคนี้",
+                "hint": "หาประโยคในเรื่องที่พูดถึงเรื่องเดียวกัน",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "say",
+                    "wordBank": [
+                      "animal",
+                      "tail",
+                      "say",
+                      "children",
+                      "favorite",
+                      "ride",
+                      "parents",
+                      "paint"
+                    ]
+                  }
+                ],
+                "tags": ["keep-order", "worksheet"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "My Family — Answer the questions.",
+      "items": [
+        {
+          "label": "1–5",
+          "question": {
+            "id": "en-ws04-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.reading",
+            "topicId": "english.reading.comprehension",
+            "type": "reading",
+            "prompt": "Read the story “My Family” and answer the questions.",
+            "promptLang": "en",
+            "explanation": "คำตอบทุกข้ออยู่ในเรื่อง",
+            "hint": "อ่านคำถาม แล้วหาคำสำคัญในเรื่อง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 13,
+              "item": "ข้อ 1–5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "passage": {
+              "title": "My Family",
+              "text": "I love my family. There are five people in my family. I have one brother and one sister. My brother is seven and my sister is two. My mom and dad make the rules for my family. My little sister gets in trouble sometimes. Our favorite thing to do as a family is to play games together.",
+              "lang": "en"
+            },
+            "questions": [
+              {
+                "id": "en-ws04-002-1",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "How old is the sister?\n→ She is {{1}} years old.",
+                "promptLang": "en",
+                "explanation": "เรื่องบอกว่า my sister is two",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "two",
+                    "acceptedAnswers": ["2"]
+                  }
+                ]
+              },
+              {
+                "id": "en-ws04-002-2",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "Who makes the rules?\n→ {{1}} make the rules.",
+                "promptLang": "en",
+                "explanation": "My mom and dad make the rules",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "My mom and dad",
+                    "acceptedAnswers": [
+                      "mom and dad",
+                      "my mom and my dad",
+                      "Mom and Dad",
+                      "my mom and dad"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "en-ws04-002-3",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "How many people are in the family?\n→ There are {{1}} people in my family.",
+                "promptLang": "en",
+                "explanation": "There are five people in my family",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "five",
+                    "acceptedAnswers": ["5"]
+                  }
+                ]
+              },
+              {
+                "id": "en-ws04-002-4",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "What does the family like to do best?\n→ They like to {{1}} together.",
+                "promptLang": "en",
+                "explanation": "Our favorite thing ... is to play games together",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "play games"
+                  }
+                ]
+              },
+              {
+                "id": "en-ws04-002-5",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "Who gets in trouble sometimes?\n→ {{1}} gets in trouble sometimes.",
+                "promptLang": "en",
+                "explanation": "My little sister gets in trouble sometimes",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "My little sister",
+                    "acceptedAnswers": [
+                      "my little sister",
+                      "little sister",
+                      "the little sister",
+                      "her little sister"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Lost Puppy — Questions",
+      "items": [
+        {
+          "label": "1–5",
+          "question": {
+            "id": "en-ws04-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.reading",
+            "topicId": "english.reading.comprehension",
+            "type": "reading",
+            "prompt": "Read the story “The Lost Puppy” and answer the questions.",
+            "promptLang": "en",
+            "explanation": "คำถาม Who/What/Where/When/Why ตอบได้จากเรื่อง",
+            "hint": "จำคำถาม: Who ใคร · What อะไร · Where ที่ไหน · When เมื่อไร · Why ทำไม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 14,
+              "item": "ข้อ 1–5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "passage": {
+              "title": "The Lost Puppy",
+              "text": "Leo and his sister, Mia, were walking home from school on Friday afternoon. Suddenly, they heard a soft bark behind a bushy tree. They found a small brown puppy shivering in the cold. Mia wrapped the puppy in her warm jacket so it would feel safe. They took it home to help find its owner.",
+              "lang": "en"
+            },
+            "questions": [
+              {
+                "id": "en-ws04-003-1",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "Who found the puppy behind the tree?\nAnswer: {{1}}",
+                "promptLang": "en",
+                "explanation": "Leo and his sister, Mia, ... found a small brown puppy",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "Leo and Mia",
+                    "acceptedAnswers": [
+                      "Leo and his sister Mia",
+                      "Leo and his sister",
+                      "Mia and Leo"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "en-ws04-003-2",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "What color was the shivering puppy?\nAnswer: {{1}}",
+                "promptLang": "en",
+                "explanation": "a small brown puppy",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "brown",
+                    "acceptedAnswers": ["It was brown", "Brown"]
+                  }
+                ]
+              },
+              {
+                "id": "en-ws04-003-3",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "Where did Mia and Leo find the puppy?\nAnswer: {{1}}",
+                "promptLang": "en",
+                "explanation": "they heard a soft bark behind a bushy tree",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "behind a bushy tree",
+                    "acceptedAnswers": ["behind the bushy tree", "behind a tree", "behind the tree"]
+                  }
+                ]
+              },
+              {
+                "id": "en-ws04-003-4",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "When were Leo and Mia walking home from school?\nAnswer: {{1}}",
+                "promptLang": "en",
+                "explanation": "walking home from school on Friday afternoon",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "on Friday afternoon",
+                    "acceptedAnswers": ["Friday afternoon", "on Friday"]
+                  }
+                ]
+              },
+              {
+                "id": "en-ws04-003-5",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "fill_blank",
+                "prompt": "Why did Mia wrap the puppy in her warm jacket?\nAnswer: {{1}}",
+                "promptLang": "en",
+                "explanation": "so it would feel safe — ให้ลูกหมารู้สึกปลอดภัย (และอบอุ่น)",
+                "difficulty": "medium",
+                "origin": "original",
+                "tags": ["keep-order", "worksheet"],
+                "verification": "verified",
+                "publication": "draft",
+                "blanks": [
+                  {
+                    "id": "1",
+                    "answer": "so it would feel safe",
+                    "acceptedAnswers": [
+                      "it would feel safe",
+                      "to make it feel safe",
+                      "so that it would feel safe"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "The Secret Waterfall Adventure — Read the passage carefully. Choose the correct words from the Word Bank to complete the sentences. Use each word only once.",
+      "items": [
+        {
+          "label": "1–4",
+          "question": {
+            "id": "en-ws04-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.reading",
+            "topicId": "english.reading.unseen",
+            "type": "fill_blank",
+            "prompt": "The Secret Waterfall Adventure (part 1)\nOne sunny morning, Lily and Tom went on an exciting adventure. They lived in a small {{1}} near a beautiful forest. The {{2}} had lots of tall trees. {{3}}, they took a small {{4}} and paddled along the river.",
+            "promptLang": "en",
+            "explanation": "village = หมู่บ้าน · forest = ป่า · First = อย่างแรก · canoe = เรือแคนู (ใช้พาย)",
+            "hint": "ดูคำรอบ ๆ: “lived in a small ...”, “took a small ... and paddled”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 15,
+              "item": "ข้อ 1–4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "village",
+                "wordBank": [
+                  "village",
+                  "forest",
+                  "First",
+                  "canoe",
+                  "donkey",
+                  "Second",
+                  "waterfall",
+                  "river"
+                ]
+              },
+              {
+                "id": "2",
+                "answer": "forest",
+                "wordBank": [
+                  "village",
+                  "forest",
+                  "First",
+                  "canoe",
+                  "donkey",
+                  "Second",
+                  "waterfall",
+                  "river"
+                ]
+              },
+              {
+                "id": "3",
+                "answer": "First",
+                "wordBank": [
+                  "village",
+                  "forest",
+                  "First",
+                  "canoe",
+                  "donkey",
+                  "Second",
+                  "waterfall",
+                  "river"
+                ]
+              },
+              {
+                "id": "4",
+                "answer": "canoe",
+                "wordBank": [
+                  "village",
+                  "forest",
+                  "First",
+                  "canoe",
+                  "donkey",
+                  "Second",
+                  "waterfall",
+                  "river"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5–8",
+          "question": {
+            "id": "en-ws04-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.reading",
+            "topicId": "english.reading.unseen",
+            "type": "fill_blank",
+            "prompt": "The Secret Waterfall Adventure (part 2)\nThey saw a small animal. “Look at that {{1}}!” said Tom. {{2}}, they heard a loud sound of splashing water. It was a beautiful {{3}} hidden behind tall trees. Before sunset, they paddled along the {{4}} back to their village.",
+            "promptLang": "en",
+            "explanation": "donkey = ลา · Second = อย่างที่สอง · waterfall = น้ำตก · river = แม่น้ำ",
+            "hint": "เสียงน้ำกระเซ็นมาจากอะไร? เรือแคนูพายไปตามอะไร?",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 15,
+              "item": "ข้อ 5–8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "donkey",
+                "wordBank": [
+                  "village",
+                  "forest",
+                  "First",
+                  "canoe",
+                  "donkey",
+                  "Second",
+                  "waterfall",
+                  "river"
+                ]
+              },
+              {
+                "id": "2",
+                "answer": "Second",
+                "wordBank": [
+                  "village",
+                  "forest",
+                  "First",
+                  "canoe",
+                  "donkey",
+                  "Second",
+                  "waterfall",
+                  "river"
+                ]
+              },
+              {
+                "id": "3",
+                "answer": "waterfall",
+                "wordBank": [
+                  "village",
+                  "forest",
+                  "First",
+                  "canoe",
+                  "donkey",
+                  "Second",
+                  "waterfall",
+                  "river"
+                ]
+              },
+              {
+                "id": "4",
+                "answer": "river",
+                "wordBank": [
+                  "village",
+                  "forest",
+                  "First",
+                  "canoe",
+                  "donkey",
+                  "Second",
+                  "waterfall",
+                  "river"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "King of the Beasts — Choose the correct answer.",
+      "items": [
+        {
+          "label": "1–3",
+          "question": {
+            "id": "en-ws04-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.reading",
+            "topicId": "english.reading.comprehension",
+            "type": "reading",
+            "prompt": "Read the story “King of the Beasts” and answer the questions.",
+            "promptLang": "en",
+            "explanation": "คำตอบอยู่ในย่อหน้าแรก",
+            "hint": "อ่านย่อหน้าแรกให้ละเอียด",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 16,
+              "item": "ข้อ 1–3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "passage": {
+              "title": "King of the Beasts",
+              "text": "The lion is the “King of the Beasts.” Lions go hunting as a family group. They only hunt when they are hungry. They kill their prey with their strong paws and teeth. They usually hunt antelopes and zebras.\nLion cubs are quite playful. They often play near their parents because they know that their parents will protect them. Lion cubs learn to hunt at a young age. All lions are meat-eaters. They move slowly when they are not hunting. They are usually very quiet, but they roar loudly when they are in danger.",
+              "lang": "en"
+            },
+            "questions": [
+              {
+                "id": "en-ws04-006-1",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "mcq",
+                "prompt": "When do lions go hunting? They go hunting when they are ___.",
+                "promptLang": "en",
+                "explanation": "They only hunt when they are hungry",
+                "hint": "หาคำว่า hunt",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "angry",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "b",
+                    "text": "hungry",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "c",
+                    "text": "eating",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "d",
+                    "text": "playing",
+                    "lang": "en"
+                  }
+                ],
+                "answer": "b",
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-006-2",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "mcq",
+                "prompt": "What animals do they hunt? They hunt ___.",
+                "promptLang": "en",
+                "explanation": "They usually hunt antelopes and zebras — ทั้งสองอย่าง",
+                "hint": "เรื่องบอกสัตว์ไว้กี่ชนิด",
+                "difficulty": "medium",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "lions and cubs",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "b",
+                    "text": "zebras and lions",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "c",
+                    "text": "antelopes and cubs",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "d",
+                    "text": "zebras and antelopes",
+                    "lang": "en"
+                  }
+                ],
+                "answer": "d",
+                "tags": ["keep-order", "worksheet"]
+              },
+              {
+                "id": "en-ws04-006-3",
+                "curriculumId": "p3-2569-t2-midterm",
+                "subjectId": "english",
+                "chapterId": "english.reading",
+                "topicId": "english.reading.comprehension",
+                "type": "mcq",
+                "prompt": "How do they kill the animals? They kill them ___.",
+                "promptLang": "en",
+                "explanation": "with their strong paws and teeth",
+                "hint": "How = อย่างไร",
+                "difficulty": "easy",
+                "origin": "original",
+                "verification": "verified",
+                "publication": "draft",
+                "options": [
+                  {
+                    "id": "a",
+                    "text": "with their feet",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "b",
+                    "text": "with their sound",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "c",
+                    "text": "with their paws and teeth",
+                    "lang": "en"
+                  },
+                  {
+                    "id": "d",
+                    "text": "with their head and teeth",
+                    "lang": "en"
+                  }
+                ],
+                "answer": "c",
+                "tags": ["keep-order", "worksheet"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

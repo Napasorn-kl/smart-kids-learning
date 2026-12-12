@@ -42,6 +42,8 @@ export function mustKeepOptionOrder(q: Question): boolean {
   return q.options.some((o) => REFERS_TO_OTHERS.test(o.text));
 }
 
+const keep = (q: Question) => q.tags?.includes('keep-order') ?? false;
+
 /** Decide the on-screen order of options / right column / items for one attempt. */
 export function displayOrder(q: Question, seed: string): DisplayOrder {
   const s = `${seed}:${q.id}`;
@@ -51,26 +53,19 @@ export function displayOrder(q: Question, seed: string): DisplayOrder {
       const ids = q.options.map((o) => o.id);
       return { options: mustKeepOptionOrder(q) ? ids : seededShuffle(ids, s) };
     }
+    // `keep-order` (worksheet mode): show the right column / items exactly as on the sheet.
     case 'matching':
-    case 'picture_matching':
-      return {
-        right: seededShuffle(
-          q.right.map((i) => i.id),
-          s,
-        ),
-      };
-    case 'classification':
-      return {
-        items: seededShuffle(
-          q.items.map((i) => i.id),
-          s,
-        ),
-      };
+    case 'picture_matching': {
+      const ids = q.right.map((i) => i.id);
+      return { right: keep(q) ? ids : seededShuffle(ids, s) };
+    }
+    case 'classification': {
+      const ids = q.items.map((i) => i.id);
+      return { items: keep(q) ? ids : seededShuffle(ids, s) };
+    }
     case 'ordering': {
-      const shuffled = seededShuffle(
-        q.items.map((i) => i.id),
-        s,
-      );
+      const ids = q.items.map((i) => i.id);
+      const shuffled = keep(q) ? ids : seededShuffle(ids, s);
       // Never start in the correct order — rotate by one if the shuffle produced it.
       if (shuffled.every((id, i) => id === q.answer[i])) shuffled.push(shuffled.shift()!);
       return { items: shuffled };

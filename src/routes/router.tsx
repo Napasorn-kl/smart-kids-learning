@@ -13,6 +13,7 @@ import { ReviewPage } from '@/pages/ReviewPage';
 import { SettingsPage } from '@/pages/SettingsPage';
 import { SubjectPage } from '@/pages/SubjectPage';
 import { SubjectsPage } from '@/pages/SubjectsPage';
+import { WorksheetPage } from '@/pages/WorksheetPage';
 
 /** Stable public routes — PROJECT_REQUIREMENTS §8. */
 export const routes: RouteObject[] = [
@@ -25,6 +26,7 @@ export const routes: RouteObject[] = [
       { path: 'subjects/:subjectId', element: <SubjectPage /> },
       { path: 'learn/:subjectId/:lessonId', element: <LearnPage /> },
       { path: 'practice/:subjectId/:topicId', element: <PracticePage /> },
+      { path: 'worksheet/:subjectId/:worksheetId', element: <WorksheetPage /> },
       { path: 'exam/:subjectId', element: <ExamPage /> },
       { path: 'review/:subjectId', element: <ReviewPage /> },
       { path: 'progress', element: <ProgressPage /> },

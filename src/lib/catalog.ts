@@ -4,7 +4,19 @@ import type { Curriculum, Subject, SubjectId } from '@/schemas/content';
 interface Catalog {
   curricula: Curriculum[];
   subjects: Subject[];
-  counts: Record<string, { questions: number; lessons: number; flashcards: number }>;
+  counts: Record<
+    string,
+    { questions: number; lessons: number; flashcards: number; worksheets?: number }
+  >;
+  /** Published worksheets per subject ("แบบฝึกตามใบงาน"), in sheet order. */
+  worksheets?: Record<string, WorksheetSummary[]>;
+}
+
+export interface WorksheetSummary {
+  id: string;
+  title: string;
+  subtitle?: string;
+  items: number;
 }
 
 const catalog = catalogJson as unknown as Catalog;
@@ -27,8 +39,17 @@ export function isSubjectId(id: string | undefined): id is SubjectId {
 
 export function subjectCounts(id: SubjectId) {
   return (
-    catalog.counts[`${defaultCurriculum.id}/${id}`] ?? { questions: 0, lessons: 0, flashcards: 0 }
+    catalog.counts[`${defaultCurriculum.id}/${id}`] ?? {
+      questions: 0,
+      lessons: 0,
+      flashcards: 0,
+      worksheets: 0,
+    }
   );
+}
+
+export function subjectWorksheets(id: SubjectId): WorksheetSummary[] {
+  return catalog.worksheets?.[`${defaultCurriculum.id}/${id}`] ?? [];
 }
 
 export function topicCount(subject: Subject) {

@@ -1,0 +1,475 @@
+{
+  "id": "health.ws04",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "health",
+  "title": "สารอาหาร และธงโภชนาการ — เติมคำและตอบคำถาม",
+  "subtitle": "เรียงตามลำดับข้อในใบงาน (ถ้อยคำเขียนใหม่)",
+  "source": {
+    "sourceId": "SRC-HE-KEY",
+    "pages": [10, 11]
+  },
+  "sections": [
+    {
+      "title": "เติมคำให้ถูกต้อง",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "he-ws04-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "fill_blank",
+            "prompt": "หมู่ที่ 1 คืออาหารประเภท {{1}} ถั่วเมล็ดแห้ง และงา",
+            "explanation": "อาหารหมู่ที่ 1 ได้แก่ เนื้อสัตว์ นม ไข่ ถั่วเมล็ดแห้ง และงา",
+            "hint": "หมู่ที่ให้โปรตีน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เนื้อสัตว์ นม ไข่",
+                "acceptedAnswers": ["เนื้อสัตว์นมไข่"],
+                "wordBank": ["เนื้อสัตว์ นม ไข่", "ข้าว แป้ง", "ผลไม้", "พืชและสัตว์"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "he-ws04-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "fill_blank",
+            "prompt": "{{1}} ช่วยให้ร่างกายเจริญเติบโต และซ่อมแซมส่วนที่สึกหรอ",
+            "explanation": "โปรตีน (จากหมู่ 1) ช่วยสร้างและซ่อมแซมร่างกาย",
+            "hint": "สารอาหารจากเนื้อสัตว์ นม ไข่",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "โปรตีน",
+                "wordBank": ["โปรตีน", "คาร์โบไฮเดรต", "ไขมัน", "เส้นใยอาหาร"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "he-ws04-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "fill_blank",
+            "prompt": "หมู่ที่ 2 คืออาหารประเภทข้าว แป้ง ให้สารอาหารประเภท {{1}}",
+            "explanation": "ข้าว แป้ง ให้คาร์โบไฮเดรต ซึ่งให้พลังงานแก่ร่างกาย",
+            "hint": "ให้พลังงาน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "คาร์โบไฮเดรต",
+                "wordBank": ["โปรตีน", "คาร์โบไฮเดรต", "วิตามิน", "ไขมัน"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "he-ws04-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "fill_blank",
+            "prompt": "คนไทยกินข้าวเป็นอาหารหลัก ได้แก่ ข้าวเจ้า และ {{1}}",
+            "explanation": "ข้าวที่คนไทยกินเป็นหลักคือ ข้าวเจ้าและข้าวเหนียว",
+            "hint": "ข้าวที่เหนียวนุ่ม",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ข้าวเหนียว",
+                "wordBank": ["ข้าวเหนียว", "ขนมปัง", "เผือก"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "he-ws04-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "fill_blank",
+            "prompt": "ผักใบเขียวและผักชนิดต่าง ๆ ให้สารอาหารประเภท {{1}} และเกลือแร่",
+            "explanation": "ผัก (หมู่ 3) ให้วิตามินและเกลือแร่",
+            "hint": "ผักกับผลไม้ให้สารอาหารเหมือนกัน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "วิตามิน",
+                "wordBank": ["วิตามิน", "โปรตีน", "ไขมัน"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "he-ws04-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "fill_blank",
+            "prompt": "เพราะผักมี {{1}} มาก จึงทำให้ลำไส้ทำงานได้อย่างปกติ",
+            "explanation": "เส้นใยอาหาร (ใยอาหาร) ช่วยให้ขับถ่ายดี ลดอาการท้องผูก",
+            "hint": "ช่วยการขับถ่าย",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 6"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เส้นใยอาหาร",
+                "wordBank": ["เส้นใยอาหาร", "วิตามินเอสูง", "ไขมัน", "น้ำตาล"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "he-ws04-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "fill_blank",
+            "prompt": "ผลไม้ที่สุกแล้วมีสีเหลือง เช่น มะละกอสุก มะม่วงสุก จะให้ {{1}}",
+            "explanation": "ผลไม้สีเหลืองส้มมีวิตามินเอสูง ช่วยบำรุงสายตาและผิวพรรณ",
+            "hint": "ผลไม้สีเหลืองส้ม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 7"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "วิตามินเอสูง",
+                "wordBank": ["เส้นใยอาหาร", "วิตามินเอสูง", "โปรตีน", "คาร์โบไฮเดรต"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "he-ws04-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "fill_blank",
+            "prompt": "สารอาหารของ {{1}} นั้นมีความคล้ายคลึงกับผัก",
+            "explanation": "ผักและผลไม้ให้วิตามินและเกลือแร่เหมือนกัน",
+            "hint": "หมู่ 3 กับหมู่ 4",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 8"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ผลไม้",
+                "wordBank": ["ผลไม้", "เนื้อสัตว์", "ข้าว"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "he-ws04-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "fill_blank",
+            "prompt": "อาหารประเภทน้ำมันและไขมันจาก {{1}} ให้สารอาหารประเภทไขมัน",
+            "explanation": "หมู่ 5 คือไขมันจากพืชและสัตว์ เช่น น้ำมันพืช น้ำมันหมู เนย",
+            "hint": "ไขมันมาจากสองแหล่ง",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 9"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พืชและสัตว์",
+                "wordBank": ["พืชและสัตว์", "ผลไม้", "ข้าวเหนียว"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "he-ws04-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "fill_blank",
+            "prompt": "ในทุกวันเราจึงต้องกินอาหารให้ {{1}}",
+            "explanation": "กินอาหารหลากหลายเพื่อให้ได้สารอาหารครบถ้วน",
+            "hint": "ไม่กินแบบเดิมทุกวัน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 10,
+              "item": "ข้อ 10"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "หลากหลาย",
+                "wordBank": ["หลากหลาย", "ซ้ำ ๆ", "น้อยที่สุด"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "ธงโภชนาการ",
+      "items": [
+        {
+          "label": "1.1",
+          "question": {
+            "id": "he-ws04-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.flag",
+            "type": "short_answer",
+            "prompt": "ธงโภชนาการ คืออะไร",
+            "explanation": "ธงโภชนาการเป็นภาพธงหัวกลับ บอกว่าควรกินอาหารแต่ละประเภทมากน้อยแค่ไหนใน 1 วัน",
+            "hint": "ธงบอกปริมาณอาหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 11,
+              "item": "ข้อ 1.1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ภาพจำลองสัดส่วนอาหารที่ควรกินใน 1 วัน",
+            "keyConcepts": ["ภาพจำลอง", "สัดส่วนอาหารใน 1 วัน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบครบตามประเด็นสำคัญ และให้เหตุผลถูกต้อง"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน หรือบอกคำตอบได้แต่ยังไม่ให้เหตุผล"
+              },
+              {
+                "score": 0,
+                "description": "ยังตอบไม่ตรงประเด็น ลองอ่านสรุปบทเรียนอีกครั้ง"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "1.2–1.5",
+          "question": {
+            "id": "he-ws04-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.flag",
+            "type": "ordering",
+            "prompt": "เรียงชั้นของธงโภชนาการ จากชั้นที่ควรกินมากที่สุดไปน้อยที่สุด",
+            "explanation": "ชั้น 1 ข้าว-แป้ง (มากที่สุด) → ชั้น 2 ผัก-ผลไม้ (รองลงมา) → ชั้น 3 เนื้อสัตว์ นม ถั่ว (พอเหมาะ) → ชั้น 4 น้ำมัน น้ำตาล เกลือ (น้อยเท่าที่จำเป็น)",
+            "hint": "ธงกว้างด้านบน แคบด้านล่าง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 11,
+              "item": "ข้อ 1.2–1.5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "items": [
+              {
+                "id": "s1",
+                "text": "ข้าว แป้ง"
+              },
+              {
+                "id": "s2",
+                "text": "ผัก ผลไม้"
+              },
+              {
+                "id": "s3",
+                "text": "เนื้อสัตว์ นม ถั่ว"
+              },
+              {
+                "id": "s4",
+                "text": "น้ำมัน น้ำตาล เกลือ"
+              }
+            ],
+            "answer": ["s1", "s2", "s3", "s4"]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "he-ws04-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.choosing",
+            "type": "multi_select",
+            "prompt": "หลักการเลือกกินอาหารตามธงโภชนาการ มีข้อใดบ้าง (เลือกได้หลายข้อ)",
+            "explanation": "หลัก 5 ข้อ: หลากหลาย · ผักครึ่งหนึ่ง · ปริมาณเหมาะสม · ไม่หวาน มัน เค็มจัด · ดื่มนมหรือน้ำสะอาด",
+            "hint": "มีข้อถูก 5 ข้อ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 11,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "o1",
+                "text": "กินอาหารหลากหลายชนิด"
+              },
+              {
+                "id": "o2",
+                "text": "ผักครึ่งหนึ่ง อย่างอื่นครึ่งหนึ่ง"
+              },
+              {
+                "id": "o3",
+                "text": "กินในปริมาณที่เหมาะสม"
+              },
+              {
+                "id": "o4",
+                "text": "ไม่กินหวานจัด มันจัด เค็มจัด"
+              },
+              {
+                "id": "o5",
+                "text": "ดื่มนมหรือน้ำสะอาด งดน้ำอัดลม"
+              },
+              {
+                "id": "o6",
+                "text": "ดื่มน้ำอัดลมแทนน้ำเปล่า"
+              },
+              {
+                "id": "o7",
+                "text": "กินขนมแทนข้าว"
+              }
+            ],
+            "answer": ["o1", "o2", "o3", "o4", "o5"]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

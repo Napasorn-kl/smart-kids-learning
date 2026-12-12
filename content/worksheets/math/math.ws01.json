@@ -1,0 +1,1203 @@
+{
+  "id": "math.ws01",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "math",
+  "title": "ใบงาน การหาร (หน้า 1–6)",
+  "subtitle": "หารสั้น · ประโยคสัญลักษณ์ · หารยาว · ลูกโป่ง · โจทย์ปัญหา",
+  "source": {
+    "sourceId": "SRC-MA-WB",
+    "pages": [1, 2, 3, 4, 5, 6]
+  },
+  "sections": [
+    {
+      "title": "หน้า 1 — หารสั้น แล้วเขียนผลหารและเศษ",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ma-ws01-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 9,491 ÷ 9 = {{1}} เศษ {{2}}",
+            "explanation": "9,491 ÷ 9 = 1,054 เศษ 5 (ตรวจ: 1,054 × 9 + 5 = 9,491)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "1,054"
+              },
+              {
+                "id": "2",
+                "answer": "5"
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ma-ws01-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 6,885 ÷ 9 = {{1}}",
+            "explanation": "6,885 ÷ 9 = 765 ลงตัว (ตรวจ: 765 × 9 = 6,885)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "765"
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ma-ws01-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 7,367 ÷ 4 = {{1}} เศษ {{2}}",
+            "explanation": "7,367 ÷ 4 = 1,841 เศษ 3 (ตรวจ: 1,841 × 4 + 3 = 7,367)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "1,841"
+              },
+              {
+                "id": "2",
+                "answer": "3"
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ma-ws01-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 4,453 ÷ 3 = {{1}} เศษ {{2}}",
+            "explanation": "4,453 ÷ 3 = 1,484 เศษ 1 (ตรวจ: 1,484 × 3 + 1 = 4,453)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "1,484"
+              },
+              {
+                "id": "2",
+                "answer": "1"
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "ma-ws01-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 1,580 ÷ 8 = {{1}} เศษ {{2}}",
+            "explanation": "1,580 ÷ 8 = 197 เศษ 4 (ตรวจ: 197 × 8 + 4 = 1,580)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "197"
+              },
+              {
+                "id": "2",
+                "answer": "4"
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "ma-ws01-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 6,098 ÷ 4 = {{1}} เศษ {{2}}",
+            "explanation": "6,098 ÷ 4 = 1,524 เศษ 2 (ตรวจ: 1,524 × 4 + 2 = 6,098)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 6"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "1,524"
+              },
+              {
+                "id": "2",
+                "answer": "2"
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "ma-ws01-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 5,596 ÷ 9 = {{1}} เศษ {{2}}",
+            "explanation": "5,596 ÷ 9 = 621 เศษ 7 (ตรวจ: 621 × 9 + 7 = 5,596)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 7"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "621"
+              },
+              {
+                "id": "2",
+                "answer": "7"
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "ma-ws01-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 2,898 ÷ 6 = {{1}}",
+            "explanation": "2,898 ÷ 6 = 483 ลงตัว (ตรวจ: 483 × 6 = 2,898)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 8"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "483"
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "ma-ws01-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 3,604 ÷ 7 = {{1}} เศษ {{2}}",
+            "explanation": "3,604 ÷ 7 = 514 เศษ 6 (ตรวจ: 514 × 7 + 6 = 3,604)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 9"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "514"
+              },
+              {
+                "id": "2",
+                "answer": "6"
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "ma-ws01-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 4,271 ÷ 9 = {{1}} เศษ {{2}}",
+            "explanation": "4,271 ÷ 9 = 474 เศษ 5 (ตรวจ: 474 × 9 + 5 = 4,271)",
+            "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 1,
+              "item": "ข้อ 10"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "474"
+              },
+              {
+                "id": "2",
+                "answer": "5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "หน้า 2 — เขียนประโยคสัญลักษณ์และหาคำตอบของโจทย์การหาร",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ma-ws01-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "แม่ค้ามีเงาะ 500 กิโลกรัม จัดใส่กล่อง กล่องละ 9 กิโลกรัม จะได้เงาะกี่กล่อง และเหลือเงาะกี่กิโลกรัม\nประโยคสัญลักษณ์: 500 ÷ 9 = □\nตอบ ได้ {{1}} กล่อง เหลือ {{2}} กิโลกรัม",
+            "explanation": "500 ÷ 9 = 55 เศษ 5 จึงได้ 55 กล่อง เหลือ 5 กิโลกรัม (ตรวจ: 55 × 9 + 5 = 500)",
+            "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 2,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "55"
+              },
+              {
+                "id": "2",
+                "answer": "5"
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ma-ws01-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "มีเสื้อ 300 ตัว จัดใส่ถุง ถุงละ 8 ตัว จะได้เสื้อกี่ถุง และเหลือเสื้อกี่ตัว\nประโยคสัญลักษณ์: 300 ÷ 8 = □\nตอบ ได้ {{1}} ถุง เหลือ {{2}} ตัว",
+            "explanation": "300 ÷ 8 = 37 เศษ 4 จึงได้ 37 ถุง เหลือ 4 ตัว (ตรวจ: 37 × 8 + 4 = 300)",
+            "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 2,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "37"
+              },
+              {
+                "id": "2",
+                "answer": "4"
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ma-ws01-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "คุณครูมีดินสอ 70 แท่ง แบ่งให้เด็ก 6 คน คนละเท่า ๆ กัน จะได้คนละกี่แท่ง และคุณครูเหลือดินสอกี่แท่ง\nประโยคสัญลักษณ์: 70 ÷ 6 = □\nตอบ ได้ {{1}} แท่ง เหลือ {{2}} แท่ง",
+            "explanation": "70 ÷ 6 = 11 เศษ 4 จึงได้ 11 แท่ง เหลือ 4 แท่ง (ตรวจ: 11 × 6 + 4 = 70)",
+            "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 2,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "11"
+              },
+              {
+                "id": "2",
+                "answer": "4"
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ma-ws01-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "ร้านค้ามีขนม 250 ห่อ จัดใส่กล่อง กล่องละ 7 ห่อ จะได้กี่กล่อง และเหลือขนมกี่ห่อ\nประโยคสัญลักษณ์: 250 ÷ 7 = □\nตอบ ได้ {{1}} กล่อง เหลือ {{2}} ห่อ",
+            "explanation": "250 ÷ 7 = 35 เศษ 5 จึงได้ 35 กล่อง เหลือ 5 ห่อ (ตรวจ: 35 × 7 + 5 = 250)",
+            "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 2,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "35"
+              },
+              {
+                "id": "2",
+                "answer": "5"
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "ma-ws01-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "มีน้ำอ้อย 310 ขวด แจกเด็ก 4 คน คนละเท่า ๆ กัน จะได้คนละกี่ขวด และเหลือน้ำอ้อยกี่ขวด\nประโยคสัญลักษณ์: 310 ÷ 4 = □\nตอบ ได้ {{1}} ขวด เหลือ {{2}} ขวด",
+            "explanation": "310 ÷ 4 = 77 เศษ 2 จึงได้ 77 ขวด เหลือ 2 ขวด (ตรวจ: 77 × 4 + 2 = 310)",
+            "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 2,
+              "item": "ข้อ 5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "77"
+              },
+              {
+                "id": "2",
+                "answer": "2"
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "ma-ws01-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "โรงเรียนมีนักเรียน 180 คน จัดเป็นแถว แถวละ 7 คน จะได้กี่แถว และเหลือนักเรียนที่ไม่มีแถวกี่คน\nประโยคสัญลักษณ์: 180 ÷ 7 = □\nตอบ ได้ {{1}} แถว เหลือ {{2}} คน",
+            "explanation": "180 ÷ 7 = 25 เศษ 5 จึงได้ 25 แถว เหลือ 5 คน (ตรวจ: 25 × 7 + 5 = 180)",
+            "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 2,
+              "item": "ข้อ 6"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "25"
+              },
+              {
+                "id": "2",
+                "answer": "5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "หน้า 3 — หารยาว",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ma-ws01-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "fill_blank",
+            "prompt": "หารยาว: 405 ÷ 3 = {{1}}",
+            "explanation": "405 ÷ 3 = 135 (ตรวจ: 135 × 3 = 405)",
+            "hint": "หารยาวทำซ้ำ 4 ขั้น: หาร → คูณ → ลบ → ดึงหลักถัดไปลงมา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 3,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "135"
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ma-ws01-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "fill_blank",
+            "prompt": "หารยาว: 710 ÷ 2 = {{1}}",
+            "explanation": "710 ÷ 2 = 355 (ตรวจ: 355 × 2 = 710)",
+            "hint": "หารยาวทำซ้ำ 4 ขั้น: หาร → คูณ → ลบ → ดึงหลักถัดไปลงมา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 3,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "355"
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ma-ws01-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "fill_blank",
+            "prompt": "หารยาว: 668 ÷ 4 = {{1}}",
+            "explanation": "668 ÷ 4 = 167 (ตรวจ: 167 × 4 = 668)",
+            "hint": "หารยาวทำซ้ำ 4 ขั้น: หาร → คูณ → ลบ → ดึงหลักถัดไปลงมา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "167"
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ma-ws01-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "fill_blank",
+            "prompt": "หารยาว: 215 ÷ 5 = {{1}}",
+            "explanation": "215 ÷ 5 = 43 (ตรวจ: 43 × 5 = 215)",
+            "hint": "หารยาวทำซ้ำ 4 ขั้น: หาร → คูณ → ลบ → ดึงหลักถัดไปลงมา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 3,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "43"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "หน้า 4 — ลูกโป่ง: หาผลหารและเศษ แล้วตอบคำถาม",
+      "items": [
+        {
+          "label": "2 ผลหารมากที่สุด",
+          "question": {
+            "id": "ma-ws01-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "mcq",
+            "prompt": "ข้อใดมีผลหารมากที่สุด",
+            "explanation": "481 ÷ 9 = 53 เศษ 4 · 319 ÷ 2 = 159 เศษ 1 · 556 ÷ 2 = 278 · 679 ÷ 9 = 75 เศษ 4 จึงตอบ 556 ÷ 2",
+            "hint": "หารทุกข้อ แล้วเปรียบเทียบผลหาร",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 4,
+              "item": "ข้อ 2 ผลหารมากที่สุด"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "481 ÷ 9"
+              },
+              {
+                "id": "ข",
+                "text": "319 ÷ 2"
+              },
+              {
+                "id": "ค",
+                "text": "556 ÷ 2"
+              },
+              {
+                "id": "ง",
+                "text": "679 ÷ 9"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "2 ผลหารน้อยที่สุด",
+          "question": {
+            "id": "ma-ws01-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "mcq",
+            "prompt": "ข้อใดมีผลหารน้อยที่สุด",
+            "explanation": "502 ÷ 5 = 100 เศษ 2 · 683 ÷ 5 = 136 เศษ 3 · 911 ÷ 8 = 113 เศษ 7 · 560 ÷ 4 = 140 จึงตอบ 502 ÷ 5",
+            "hint": "หารทุกข้อ แล้วเปรียบเทียบผลหาร",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 4,
+              "item": "ข้อ 2 ผลหารน้อยที่สุด"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "502 ÷ 5"
+              },
+              {
+                "id": "ข",
+                "text": "683 ÷ 5"
+              },
+              {
+                "id": "ค",
+                "text": "911 ÷ 8"
+              },
+              {
+                "id": "ง",
+                "text": "560 ÷ 4"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "2 เศษมากที่สุด",
+          "question": {
+            "id": "ma-ws01-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "mcq",
+            "prompt": "ข้อใดมีเศษมากที่สุด",
+            "explanation": "187 ÷ 2 = 93 เศษ 1 · 609 ÷ 9 = 67 เศษ 6 · 824 ÷ 6 = 137 เศษ 2 · 726 ÷ 2 = 363 จึงตอบ 609 ÷ 9",
+            "hint": "หารให้ได้ทั้งผลหารและเศษ แล้วเปรียบเทียบเศษ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 4,
+              "item": "ข้อ 2 เศษมากที่สุด"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "187 ÷ 2"
+              },
+              {
+                "id": "ข",
+                "text": "609 ÷ 9"
+              },
+              {
+                "id": "ค",
+                "text": "824 ÷ 6"
+              },
+              {
+                "id": "ง",
+                "text": "726 ÷ 2"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "2 เศษน้อยที่สุด",
+          "question": {
+            "id": "ma-ws01-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "mcq",
+            "prompt": "ข้อใดมีเศษน้อยที่สุด",
+            "explanation": "269 ÷ 5 = 53 เศษ 4 · 779 ÷ 9 = 86 เศษ 5 · 649 ÷ 7 = 92 เศษ 5 · 379 ÷ 8 = 47 เศษ 3 จึงตอบ 379 ÷ 8",
+            "hint": "หารให้ได้ทั้งผลหารและเศษ แล้วเปรียบเทียบเศษ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 4,
+              "item": "ข้อ 2 เศษน้อยที่สุด"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "269 ÷ 5"
+              },
+              {
+                "id": "ข",
+                "text": "779 ÷ 9"
+              },
+              {
+                "id": "ค",
+                "text": "649 ÷ 7"
+              },
+              {
+                "id": "ง",
+                "text": "379 ÷ 8"
+              }
+            ],
+            "answer": "ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "หน้า 5 — โจทย์ปัญหาการหาร",
+      "items": [
+        {
+          "label": "1.1",
+          "question": {
+            "id": "ma-ws01-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "มีเก้าอี้ 4,980 ตัว จัดเป็นแถว แถวละ 4 ตัว จะได้เก้าอี้ทั้งหมดกี่แถว\nประโยคสัญลักษณ์: 4,980 ÷ 4 = □\nตอบ {{1}} แถว",
+            "explanation": "4,980 ÷ 4 = 1,245 จึงตอบ 1,245 แถว",
+            "hint": "ของทั้งหมด ÷ จำนวนต่อกลุ่ม = จำนวนกลุ่ม",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 5,
+              "item": "ข้อ 1.1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "1,245"
+              }
+            ]
+          }
+        },
+        {
+          "label": "1.2",
+          "question": {
+            "id": "ma-ws01-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "ต้นจ่ายเงินค่าข้าว 6 จาน เป็นเงิน 276 บาท ข้าวแต่ละจานราคาเท่ากัน ข้าวราคาจานละกี่บาท\nประโยคสัญลักษณ์: 276 ÷ 6 = □\nตอบ {{1}} บาท",
+            "explanation": "276 ÷ 6 = 46 จึงตอบ 46 บาท",
+            "hint": "ของทั้งหมด ÷ จำนวนต่อกลุ่ม = จำนวนกลุ่ม",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 5,
+              "item": "ข้อ 1.2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "46"
+              }
+            ]
+          }
+        },
+        {
+          "label": "1.3",
+          "question": {
+            "id": "ma-ws01-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "มีเก้าอี้ 4,000 ตัว จัดเป็นแถว แถวละ 8 ตัว จะได้ทั้งหมดกี่แถว\nประโยคสัญลักษณ์: 4,000 ÷ 8 = □\nตอบ {{1}} แถว",
+            "explanation": "4,000 ÷ 8 = 500 จึงตอบ 500 แถว",
+            "hint": "ของทั้งหมด ÷ จำนวนต่อกลุ่ม = จำนวนกลุ่ม",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 5,
+              "item": "ข้อ 1.3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "500"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "หน้า 6 — หารสั้น",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ma-ws01-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 9,837 ÷ 9 = {{1}}",
+            "explanation": "9,837 ÷ 9 = 1,093 (ตรวจ: 1,093 × 9 = 9,837)",
+            "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 6,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "1,093"
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ma-ws01-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 9,815 ÷ 5 = {{1}}",
+            "explanation": "9,815 ÷ 5 = 1,963 (ตรวจ: 1,963 × 5 = 9,815)",
+            "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 6,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "1,963"
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ma-ws01-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 1,198 ÷ 2 = {{1}}",
+            "explanation": "1,198 ÷ 2 = 599 (ตรวจ: 599 × 2 = 1,198)",
+            "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 6,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "599"
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ma-ws01-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 6,251 ÷ 7 = {{1}}",
+            "explanation": "6,251 ÷ 7 = 893 (ตรวจ: 893 × 7 = 6,251)",
+            "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 6,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "893"
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "ma-ws01-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 316 ÷ 2 = {{1}}",
+            "explanation": "316 ÷ 2 = 158 (ตรวจ: 158 × 2 = 316)",
+            "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 6,
+              "item": "ข้อ 5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "158"
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "ma-ws01-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 2,268 ÷ 3 = {{1}}",
+            "explanation": "2,268 ÷ 3 = 756 (ตรวจ: 756 × 3 = 2,268)",
+            "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 6,
+              "item": "ข้อ 6"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "756"
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "ma-ws01-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 8,412 ÷ 3 = {{1}}",
+            "explanation": "8,412 ÷ 3 = 2,804 (ตรวจ: 2,804 × 3 = 8,412)",
+            "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 6,
+              "item": "ข้อ 7"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "2,804"
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "ma-ws01-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.short",
+            "type": "fill_blank",
+            "prompt": "หารสั้น: 5,448 ÷ 8 = {{1}}",
+            "explanation": "5,448 ÷ 8 = 681 (ตรวจ: 681 × 8 = 5,448)",
+            "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-WB",
+              "page": 6,
+              "item": "ข้อ 8"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "681"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

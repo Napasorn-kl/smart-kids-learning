@@ -1,0 +1,348 @@
+{
+  "id": "thai.ws03",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "thai",
+  "title": "ภาษาพาที บทที่ 11 เรื่อง ส่งข่าว เล่าเรื่อง",
+  "subtitle": "ตอบคำถามจากเรื่อง",
+  "source": {
+    "sourceId": "SRC-TH-WB",
+    "pages": [6]
+  },
+  "sections": [
+    {
+      "title": "จงตอบคำถาม",
+      "items": [
+        {
+          "label": "๑",
+          "question": {
+            "id": "th-ws03-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch11",
+            "type": "short_answer",
+            "prompt": "จากเรื่องส่งข่าวเล่าเรื่อง ใครเขียนจดหมายถึงใคร",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 11 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 11",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 6,
+              "item": "ข้อ ๑"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 11",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "๒",
+          "question": {
+            "id": "th-ws03-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch11",
+            "type": "short_answer",
+            "prompt": "คนที่กรุงเทพฯ ไม่นิยมเขียนจดหมาย ที่นิยมคือใช้อะไรแทน",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 11 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 11",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 6,
+              "item": "ข้อ ๒"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 11",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "๓",
+          "question": {
+            "id": "th-ws03-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch11",
+            "type": "short_answer",
+            "prompt": "คุณย่าสอนว่าการใช้ช้อนกลางมีประโยชน์อย่างไร",
+            "explanation": "ช้อนกลางใช้ตักอาหารแบ่งใส่จานตนเอง ไม่ให้น้ำลายและเชื้อโรคปนในอาหารที่กินร่วมกัน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 11",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 6,
+              "item": "ข้อ ๓"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ช่วยให้ถูกสุขอนามัย ไม่แพร่เชื้อโรคถึงกัน",
+            "keyConcepts": ["ถูกสุขอนามัย", "ไม่แพร่เชื้อโรค"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "๔",
+          "question": {
+            "id": "th-ws03-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch11",
+            "type": "short_answer",
+            "prompt": "คุณย่าสอนภพบอกถึงการดูคนว่าได้รับการอบรมสั่งสอนดีหรือไม่ ให้ดูที่อะไร",
+            "explanation": "กิริยามารยาทบนโต๊ะอาหารบอกได้ว่าคนนั้นได้รับการอบรมมาดีหรือไม่",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 11",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 6,
+              "item": "ข้อ ๔"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ดูจากมารยาท โดยเฉพาะมารยาทในการรับประทานอาหาร",
+            "keyConcepts": ["มารยาท"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "๕",
+          "question": {
+            "id": "th-ws03-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch11",
+            "type": "short_answer",
+            "prompt": "งานค็อกเทลเราไม่ควรยืนกินที่โต๊ะวางอาหาร เพราะอะไร",
+            "explanation": "ควรตักอาหารแล้วถอยออกมา เพื่อให้คนอื่นตักอาหารได้สะดวก",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 11",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 6,
+              "item": "ข้อ ๕"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เพราะขวางทางคนอื่นที่จะมาตักอาหาร",
+            "keyConcepts": ["ขวางทางคนอื่น"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "๖",
+          "question": {
+            "id": "th-ws03-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch11",
+            "type": "short_answer",
+            "prompt": "การที่เขาไม่จัดที่นั่งสำหรับทุกคนเพื่ออะไร",
+            "explanation": "งานค็อกเทลเน้นการพบปะสังสรรค์ แขกจึงยืนและเดินคุยกับคนอื่นได้",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 11",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 6,
+              "item": "ข้อ ๖"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เพื่อให้แขกเดินพบปะพูดคุยกันได้ทั่วถึง",
+            "keyConcepts": ["พบปะพูดคุย"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "๗",
+          "question": {
+            "id": "th-ws03-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch11",
+            "type": "short_answer",
+            "prompt": "เมื่อเขาเสิร์ฟอาหารไม่มีช้อนกลางควรทำอย่างไร",
+            "explanation": "ไม่ควรใช้ช้อนที่เข้าปากแล้วตักอาหารที่กินร่วมกัน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 11",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 6,
+              "item": "ข้อ ๗"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ขอช้อนกลางจากผู้ให้บริการ หรือใช้ช้อนที่ยังไม่ได้ใช้ตักแบ่งอาหาร",
+            "keyConcepts": ["ขอช้อนกลาง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "๘",
+          "question": {
+            "id": "th-ws03-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch11",
+            "type": "short_answer",
+            "prompt": "เนื้อเรื่องในจดหมายเขียนเกี่ยวกับเรื่องอะไร",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 11 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 11",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 6,
+              "item": "ข้อ ๘"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 11",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "needs_review",
+  "publication": "draft"
+}

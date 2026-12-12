@@ -1,0 +1,619 @@
+{
+  "id": "health.ws03",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "health",
+  "title": "ฟันน้ำนมและฟันแท้ — กิจกรรมและเลือกคำตอบ",
+  "subtitle": "เรียงตามลำดับข้อในใบงาน (ถ้อยคำเขียนใหม่)",
+  "source": {
+    "sourceId": "SRC-HE-KEY",
+    "pages": [7, 8, 9]
+  },
+  "sections": [
+    {
+      "title": "ข้อความใดเป็นลักษณะของฟันน้ำนม ข้อความใดเป็นลักษณะของฟันแท้",
+      "items": [
+        {
+          "label": "2",
+          "question": {
+            "id": "he-ws03-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.teeth-sets",
+            "type": "classification",
+            "prompt": "ข้อความใดเป็นลักษณะของฟันน้ำนม และข้อความใดเป็นลักษณะของฟันแท้",
+            "explanation": "ฟันน้ำนม: ชุดแรก 20 ซี่ ขึ้นครบ 2–3 ขวบ เริ่มหลุด 6–7 ปี · ฟันแท้: ชุดที่ 2 มี 32 ซี่ ขึ้นมาแทนฟันน้ำนมที่หลุดในช่วงวัยเดียวกัน (ประมาณ 6–7 ปี) และอยู่ตลอดชีวิต",
+            "hint": "ฟันแท้ขึ้นมาแทนที่ฟันน้ำนมที่หลุด จึงเป็นช่วงอายุเดียวกัน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 7,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "categories": [
+              {
+                "id": "milk",
+                "label": "ฟันน้ำนม"
+              },
+              {
+                "id": "perm",
+                "label": "ฟันแท้"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "ฟันชุดแรก"
+              },
+              {
+                "id": "i2",
+                "text": "มี 20 ซี่"
+              },
+              {
+                "id": "i3",
+                "text": "เริ่มหลุดเมื่ออายุ 6–7 ปี"
+              },
+              {
+                "id": "i4",
+                "text": "ขึ้นครบเมื่ออายุ 2–3 ขวบ"
+              },
+              {
+                "id": "i5",
+                "text": "มี 32 ซี่"
+              },
+              {
+                "id": "i6",
+                "text": "อยู่กับเราไปตลอดชีวิต"
+              },
+              {
+                "id": "i7",
+                "text": "เริ่มขึ้นเมื่ออายุประมาณ 6–7 ปี"
+              },
+              {
+                "id": "i8",
+                "text": "ฟันชุดที่ 2"
+              }
+            ],
+            "answer": {
+              "i1": "milk",
+              "i2": "milk",
+              "i3": "milk",
+              "i4": "milk",
+              "i5": "perm",
+              "i6": "perm",
+              "i7": "perm",
+              "i8": "perm"
+            }
+          }
+        },
+        {
+          "label": "2 ค.",
+          "question": {
+            "id": "he-ws03-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.teeth-sets",
+            "type": "mcq",
+            "prompt": "ฟันน้ำนมมีทั้งหมดกี่ซี่",
+            "explanation": "ฟันน้ำนมมี 20 ซี่ ขึ้นครบเมื่ออายุประมาณ 2–3 ขวบ",
+            "hint": "น้อยกว่าฟันแท้",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 7,
+              "item": "ข้อ 2 ค."
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "20 ซี่"
+              },
+              {
+                "id": "ข",
+                "text": "24 ซี่"
+              },
+              {
+                "id": "ค",
+                "text": "28 ซี่"
+              },
+              {
+                "id": "ง",
+                "text": "32 ซี่"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "2 ฉ.",
+          "question": {
+            "id": "he-ws03-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.teeth-sets",
+            "type": "mcq",
+            "prompt": "ฟันแท้เริ่มขึ้นเมื่ออายุประมาณเท่าใด",
+            "explanation": "ฟันแท้เริ่มขึ้นเมื่ออายุประมาณ 6–7 ปี แทนที่ฟันน้ำนมที่หลุดไป (6–9 เดือนคือตอนฟันน้ำนมซี่แรกขึ้น)",
+            "hint": "ช่วงที่ฟันน้ำนมเริ่มหลุด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 7,
+              "item": "ข้อ 2 ฉ."
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "6–9 เดือน"
+              },
+              {
+                "id": "ข",
+                "text": "2–3 ขวบ"
+              },
+              {
+                "id": "ค",
+                "text": "6–7 ปี"
+              },
+              {
+                "id": "ง",
+                "text": "12–13 ปี"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    },
+    {
+      "title": "เลือกคำตอบที่ถูกต้องที่สุด",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "he-ws03-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.teeth-sets",
+            "type": "mcq",
+            "prompt": "ข้อใดถูกต้องเกี่ยวกับฟัน",
+            "explanation": "ฟันแท้ขึ้นมาแทนฟันน้ำนม และถ้าฟันแท้หลุดจะไม่งอกใหม่ จึงต้องดูแลให้ดี",
+            "hint": "ฟันแท้มีชุดเดียว",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ฟันน้ำนมเริ่มหลุดเมื่อเข้าสู่วัยรุ่น"
+              },
+              {
+                "id": "ข",
+                "text": "ฟันแท้หลุดแล้วจะงอกใหม่ได้อีก"
+              },
+              {
+                "id": "ค",
+                "text": "ฟันแท้ซี่แรกขึ้นหลังฟันน้ำนมซี่สุดท้ายหลุด"
+              },
+              {
+                "id": "ง",
+                "text": "ฟันแท้เป็นฟันชุดที่ขึ้นมาแทนฟันน้ำนม"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "he-ws03-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.importance",
+            "type": "mcq",
+            "prompt": "ฟันมีหน้าที่สำคัญอย่างไร",
+            "explanation": "หน้าที่หลักของฟันคือบดเคี้ยวอาหารให้ละเอียด (การรับรสเป็นหน้าที่ของลิ้น)",
+            "hint": "ลิ้นรับรส ฟันทำอะไร",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "รับรสอาหาร"
+              },
+              {
+                "id": "ข",
+                "text": "ใช้ฉีกของแข็ง"
+              },
+              {
+                "id": "ค",
+                "text": "บดเคี้ยวอาหาร"
+              },
+              {
+                "id": "ง",
+                "text": "ป้องกันเหงือก"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "he-ws03-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.brushing",
+            "type": "mcq",
+            "prompt": "การปฏิบัติใดทำให้ฟันมีสุขภาพดี",
+            "explanation": "ควรแปรงฟันอย่างน้อยวันละ 2 ครั้ง ตอนเช้าและก่อนนอน",
+            "hint": "วันละ 2 ครั้ง",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "บ้วนปากทุกวันอย่างเดียว"
+              },
+              {
+                "id": "ข",
+                "text": "ใช้ฟันกัดของแข็งเสมอ"
+              },
+              {
+                "id": "ค",
+                "text": "ใช้ทิชชูเช็ดฟัน"
+              },
+              {
+                "id": "ง",
+                "text": "แปรงฟันหลังตื่นนอนและก่อนเข้านอน"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "he-ws03-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.brushing",
+            "type": "mcq",
+            "prompt": "การแปรงฟันอย่างถูกวิธีมีประโยชน์อย่างไร",
+            "explanation": "แปรงฟันถูกวิธีช่วยกำจัดเศษอาหารและคราบ ฟันจึงสะอาดแข็งแรง",
+            "hint": "สะอาด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ฟันเรียงเป็นระเบียบ"
+              },
+              {
+                "id": "ข",
+                "text": "ฟันคมมาก"
+              },
+              {
+                "id": "ค",
+                "text": "ฟันสะอาดแข็งแรง"
+              },
+              {
+                "id": "ง",
+                "text": "ทำให้ยิ้มสวยทันที"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "he-ws03-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.brushing",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นวิธีดูแลรักษาฟันที่ดีที่สุด",
+            "explanation": "การแปรงฟันหลังกินอาหารช่วยไม่ให้เศษอาหารค้าง ซึ่งเป็นสาเหตุของฟันผุ",
+            "hint": "ทำหลังกินอาหาร",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ใช้ยาสีฟันราคาแพง"
+              },
+              {
+                "id": "ข",
+                "text": "แปรงฟันทุกครั้งหลังกินอาหาร"
+              },
+              {
+                "id": "ค",
+                "text": "กินผักผลไม้เป็นประจำ"
+              },
+              {
+                "id": "ง",
+                "text": "ใช้น้ำยาบ้วนปาก"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "he-ws03-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.brushing",
+            "type": "mcq",
+            "prompt": "ควรแปรงฟันอย่างไร",
+            "explanation": "ต้องแปรงทุกซี่ ทั้งด้านนอก ด้านใน และด้านบดเคี้ยว",
+            "hint": "ทุกซี่ ทุกด้าน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 6"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แปรงทุกซี่ทั้งด้านในและด้านนอก"
+              },
+              {
+                "id": "ข",
+                "text": "แปรงเฉพาะด้านนอกที่มองเห็นได้"
+              },
+              {
+                "id": "ค",
+                "text": "แปรงเฉพาะด้านในที่ติดกับลิ้น"
+              },
+              {
+                "id": "ง",
+                "text": "แปรงเฉพาะฟันหน้าซี่ที่ยิ้มแล้วเห็น"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "he-ws03-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.brushing",
+            "type": "mcq",
+            "prompt": "ฟันกรามควรแปรงอย่างไร",
+            "explanation": "ด้านบดเคี้ยวของฟันกราม วางแปรงบนหน้าฟันแล้วถูไปมาประมาณ 4–5 ครั้ง",
+            "hint": "ด้านที่ใช้เคี้ยว",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 7"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ปัดขนแปรงขึ้นจากเหงือกเพียงครั้งเดียว"
+              },
+              {
+                "id": "ข",
+                "text": "ปัดขนแปรงลงแรง ๆ จนเหงือกแดง"
+              },
+              {
+                "id": "ค",
+                "text": "วางขนแปรงบนด้านบดเคี้ยวแล้วถูไปมา"
+              },
+              {
+                "id": "ง",
+                "text": "ไม่ต้องแปรงเพราะฟันกรามอยู่ด้านใน"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "he-ws03-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.brushing",
+            "type": "mcq",
+            "prompt": "ข้อใดปฏิบัติถูกต้องตามหลักการแปรงฟัน",
+            "explanation": "การแปรงลิ้นช่วยกำจัดคราบและเชื้อโรค ลดกลิ่นปาก",
+            "hint": "ลิ้นก็มีคราบ",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 8"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แปรงลิ้นหลังแปรงฟันทุกครั้ง"
+              },
+              {
+                "id": "ข",
+                "text": "อมเกลือทุกครั้ง"
+              },
+              {
+                "id": "ค",
+                "text": "แปรงเหงือกแรง ๆ"
+              },
+              {
+                "id": "ง",
+                "text": "แปรงเพียงวันละครั้ง"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "he-ws03-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.brushing",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นการเก็บแปรงสีฟันที่ถูกวิธี",
+            "explanation": "เก็บแปรงโดยหงายขนแปรงขึ้น เพื่อให้แห้งเร็วและไม่อับชื้น",
+            "hint": "ให้ขนแปรงแห้ง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 9"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ตั้งให้ขนแปรงหงายขึ้น"
+              },
+              {
+                "id": "ข",
+                "text": "คว่ำขนแปรงลง"
+              },
+              {
+                "id": "ค",
+                "text": "ปิดในกล่องให้มิดชิด"
+              },
+              {
+                "id": "ง",
+                "text": "ตากแดดทุกครั้ง"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "he-ws03-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.dental",
+            "topicId": "health.dental.importance",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นประโยชน์ของฟันที่แข็งแรง",
+            "explanation": "ฟันแข็งแรงช่วยให้เคี้ยวอาหารได้ละเอียด ร่างกายย่อยอาหารได้ดี",
+            "hint": "ฟันกับการกิน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 8,
+              "item": "ข้อ 10"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "รับรสอาหารได้ดี"
+              },
+              {
+                "id": "ข",
+                "text": "พูดเสียงดัง"
+              },
+              {
+                "id": "ค",
+                "text": "เคี้ยวอาหารได้ละเอียด"
+              },
+              {
+                "id": "ง",
+                "text": "ไม่ต้องแปรงฟัน"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

@@ -67,4 +67,17 @@ describe('displayOrder / initialResponse', () => {
     expect(o.right).toHaveLength(3);
     expect(o.options).toBeUndefined();
   });
+  it('keep-order keeps matching / classification / ordering as on the sheet', () => {
+    const tag = (id: string) => ({ ...fx(id), tags: ['keep-order'] }) as Question;
+    const m = tag('fx-match-001');
+    if (m.type !== 'matching') throw new Error('fixture');
+    const c = tag('fx-class-001');
+    if (c.type !== 'classification') throw new Error('fixture');
+    for (const seed of ['a', 'b', 'c']) {
+      expect(displayOrder(m, seed).right).toEqual(m.right.map((r) => r.id));
+      expect(displayOrder(c, seed).items).toEqual(c.items.map((r) => r.id));
+    }
+    const o = tag('fx-order-001');
+    expect(displayOrder(o, 's').items).not.toEqual(['a', 'b', 'c', 'd']);
+  });
 });

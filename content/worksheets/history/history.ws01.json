@@ -1,0 +1,430 @@
+{
+  "id": "history.ws01",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "history",
+  "title": "การสถาปนาอาณาจักร — ตอบคำถามพร้อมบอกเหตุผล",
+  "subtitle": "ตอบคำถาม 10 ข้อ",
+  "source": {
+    "sourceId": "SRC-HI-KEY",
+    "pages": [2]
+  },
+  "sections": [
+    {
+      "title": "ให้นักเรียนตอบคำถาม พร้อมบอกเหตุผลประกอบในข้อที่กำหนด",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "hi-ws01-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.founding",
+            "topicId": "history.founding.factors",
+            "type": "short_answer",
+            "prompt": "การสถาปนาอาณาจักร หมายถึงอะไร อธิบายด้วยคำพูดของนักเรียน",
+            "explanation": "สถาปนา = ก่อตั้ง อาณาจักรต้องมีผู้ปกครองและผู้คน",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "การก่อตั้งอาณาจักรขึ้นมา โดยมีผู้นำปกครองบ้านเมือง",
+            "keyConcepts": ["ก่อตั้ง", "มีผู้นำปกครอง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "hi-ws01-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.founding",
+            "topicId": "history.founding.factors",
+            "type": "short_answer",
+            "prompt": "เพราะเหตุใดผู้คนในสมัยก่อนจึงเลือกสร้างบ้านเมืองบริเวณที่มีแหล่งน้ำ",
+            "explanation": "แม่น้ำให้ทั้งน้ำและทางเดินทาง",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เพราะมีน้ำสำหรับดื่ม และใช้ในการเกษตร และเป็นเส้นทางคมนาคม",
+            "keyConcepts": ["น้ำดื่ม", "เกษตร", "คมนาคม"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "hi-ws01-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.founding",
+            "topicId": "history.founding.factors",
+            "type": "short_answer",
+            "prompt": "แม่น้ำมีความสำคัญต่อการก่อตั้งอาณาจักรอย่างไร",
+            "explanation": "แม่น้ำให้ทั้งน้ำและทางเดินทาง",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "แม่น้ำช่วยให้มีน้ำในการเพาะปลูก และอุปโภคบริโภค",
+            "keyConcepts": ["เพาะปลูก", "อุปโภคบริโภค"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "hi-ws01-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "short_answer",
+            "prompt": "หากบริเวณหนึ่งไม่มีน้ำ ไม่มีอาหาร และเดินทางลำบาก นักเรียนคิดว่าเหมาะสมที่จะสร้างอาณาจักรหรือไม่ เพราะเหตุใด",
+            "explanation": "ผู้คนต้องมีน้ำและอาหารจึงจะอยู่ได้ บริเวณที่ขาดทั้งสองอย่างจึงไม่เหมาะสร้างอาณาจักร",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ไม่เหมาะสม เพราะประชาชนจะขาดแคลนน้ำและอาหาร",
+            "keyConcepts": ["ไม่เหมาะสม", "ขาดน้ำและอาหาร"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "hi-ws01-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "short_answer",
+            "prompt": "การมีเส้นทางคมนาคมที่สะดวก ช่วยให้อาณาจักรพัฒนาได้อย่างไร",
+            "explanation": "เมื่อเดินทางสะดวก การค้าขายก็ง่าย อาณาจักรจึงร่ำรวยและเจริญ",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "การเดินทางและขนส่งสินค้าได้สะดวก ทำให้อาณาจักรเจริญรุ่งเรือง",
+            "keyConcepts": ["ขนส่งสินค้าสะดวก", "เจริญรุ่งเรือง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "hi-ws01-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "short_answer",
+            "prompt": "เพราะเหตุใดพื้นที่ที่มีดินอุดมสมบูรณ์ จึงเหมาะแก่การตั้งถิ่นฐาน",
+            "explanation": "ดินดีปลูกพืชได้ผลดี ผู้คนจึงมีอาหารกินอย่างเพียงพอ",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ผลิตอาหารได้ดี ประชาชนมีอาหารเพียงพอ",
+            "keyConcepts": ["ผลิตอาหารได้ดี"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "hi-ws01-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.founding",
+            "topicId": "history.founding.factors",
+            "type": "short_answer",
+            "prompt": "ถ้านักเรียนเป็นผู้นำในสมัยโบราณ นักเรียนจะเลือกสถานที่ใดในการสร้างอาณาจักร เพราะเหตุใด",
+            "explanation": "ไม่มีคำตอบเดียว แต่ต้องบอกเหตุผลจากปัจจัยการตั้งถิ่นฐาน",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "บริเวณใกล้แม่น้ำ มีดินอุดมสมบูรณ์",
+            "keyConcepts": ["ใกล้แม่น้ำ", "ดินอุดมสมบูรณ์"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "hi-ws01-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.founding",
+            "topicId": "history.founding.factors",
+            "type": "short_answer",
+            "prompt": "เพราะเหตุใดผู้คนจึงรวมตัวกันเป็นชุมชนและพัฒนาเป็นบ้านเมืองหรืออาณาจักร",
+            "explanation": "อยู่รวมกันช่วยกันทำงานและป้องกันอันตรายได้ดีกว่าอยู่คนเดียว",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ผู้คนต้องช่วยเหลือกัน",
+            "keyConcepts": ["ช่วยเหลือกัน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "hi-ws01-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "short_answer",
+            "prompt": "ถ้าอาณาจักรมีทรัพยากรธรรมชาติมาก จะเกิดประโยชน์ต่อผู้คนอย่างไรบ้าง",
+            "explanation": "ทรัพยากรมาก ผู้คนก็มีของใช้และสินค้าค้าขาย",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "นำทรัพยากรธรรมชาติมาใช้ได้หลายด้าน เช่น ทำอาหาร สร้างบ้าน ค้าขาย",
+            "keyConcepts": ["ใช้ทรัพยากรได้หลายด้าน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "hi-ws01-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "short_answer",
+            "prompt": "นักเรียนคิดว่า ความปลอดภัย มีความสำคัญต่อการสร้างอาณาจักรหรือไม่ เพราะเหตุใด",
+            "explanation": "ความปลอดภัยทำให้ผู้คนมั่นใจอยู่อาศัยและทำงาน",
+            "hint": "นึกถึงสิ่งที่คนต้องใช้ในการดำรงชีวิต: น้ำ อาหาร การเดินทาง ความปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 2,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "มีความสำคัญ เพราะทำให้ผู้คนอยู่ดีกินดี",
+            "keyConcepts": ["สำคัญ", "อยู่ดีกินดี"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

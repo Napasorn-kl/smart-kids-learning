@@ -6,11 +6,13 @@ import {
   lessonSchema,
   questionFileSchema,
   subjectSchema,
+  worksheetSchema,
   type Curriculum,
   type Flashcard,
   type Lesson,
   type Question,
   type Subject,
+  type Worksheet,
 } from '../../src/schemas/content';
 import { CONTENT_DIR, listJson, readJson, rel } from './content-files';
 
@@ -25,6 +27,7 @@ export interface LoadedContent {
   lessons: Lesson[];
   questions: (Question & { __file: string })[];
   flashcards: (Flashcard & { __file: string })[];
+  worksheets: (Worksheet & { __file: string })[];
   errors: ContentError[];
 }
 
@@ -65,5 +68,6 @@ export function loadContent(dir = CONTENT_DIR): LoadedContent {
   const flashcards = pick('flashcards', flashcardFileSchema).flatMap((x) =>
     x.d.map((c) => ({ ...c, __file: rel(x.f) })),
   );
-  return { curricula, subjects, lessons, questions, flashcards, errors };
+  const worksheets = pick('worksheets', worksheetSchema).map((x) => ({ ...x.d, __file: rel(x.f) }));
+  return { curricula, subjects, lessons, questions, flashcards, worksheets, errors };
 }

@@ -1,0 +1,1009 @@
+{
+  "id": "history.ws04",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "history",
+  "title": "พระมหากษัตริย์ผู้สถาปนาอาณาจักร — เลือกคำตอบ (ข้อ 1–23)",
+  "subtitle": "กากบาททับข้อที่ถูกต้องที่สุด 23 ข้อ",
+  "source": {
+    "sourceId": "SRC-HI-KEY",
+    "pages": [7, 8, 9, 10]
+  },
+  "sections": [
+    {
+      "title": "จงกากบาททับข้อที่ถูกต้องที่สุด",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "hi-ws04-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "พ่อขุนศรีอินทราทิตย์มีความสำคัญอย่างไร",
+            "explanation": "พ่อขุนศรีอินทราทิตย์นำคนไทยขับไล่ขอม แล้วเป็นปฐมกษัตริย์ของสุโขทัย",
+            "hint": "ท่านต่อสู้กับใคร",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เป็นผู้ยึดครองอาณาจักรขอม"
+              },
+              {
+                "id": "ข",
+                "text": "เป็นผู้นำกลุ่มคนไทยที่ขับไล่ขอม"
+              },
+              {
+                "id": "ค",
+                "text": "เป็นกษัตริย์องค์แรกของอยุธยา"
+              },
+              {
+                "id": "ง",
+                "text": "เป็นกษัตริย์ที่นำหลักธรรมมาใช้ในการปกครอง"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "hi-ws04-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "พระมหากษัตริย์พระองค์ใดทรงสถาปนากรุงธนบุรีเป็นเมืองหลวง",
+            "explanation": "สมเด็จพระเจ้าตากสินมหาราชกอบกู้เอกราชแล้วสถาปนากรุงธนบุรี",
+            "hint": "ท่านมีพระบรมราชานุสาวรีย์ที่วงเวียนใหญ่",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ค",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช"
+              },
+              {
+                "id": "ง",
+                "text": "สมเด็จพระนเรศวรมหาราช"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "hi-ws04-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "วันจักรีเกี่ยวข้องกับกษัตริย์องค์ใด",
+            "explanation": "วันจักรี (6 เมษายน) ระลึกถึงรัชกาลที่ 1 ผู้สถาปนาราชวงศ์จักรีและกรุงรัตนโกสินทร์",
+            "hint": "ราชวงศ์จักรีเริ่มที่รัชกาลใด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระนเรศวรมหาราช"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ง",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "hi-ws04-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "สมเด็จพระบรมราชาที่ 4 เป็นผู้สถาปนาอาณาจักรใด",
+            "explanation": "“สมเด็จพระบรมราชาที่ 4” เป็นพระนามหนึ่งของสมเด็จพระเจ้าตากสินมหาราช ผู้สถาปนากรุงธนบุรี",
+            "hint": "พระนามนี้เป็นของพระเจ้าตากสิน",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สุโขทัย"
+              },
+              {
+                "id": "ข",
+                "text": "อยุธยา"
+              },
+              {
+                "id": "ค",
+                "text": "ธนบุรี"
+              },
+              {
+                "id": "ง",
+                "text": "รัตนโกสินทร์"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "hi-ws04-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "พระเจ้าอู่ทอง เป็นต้นราชวงศ์ใด",
+            "explanation": "พระเจ้าอู่ทอง (สมเด็จพระรามาธิบดีที่ 1) เป็นปฐมกษัตริย์ของราชวงศ์อู่ทอง",
+            "hint": "ชื่อราชวงศ์ตรงกับพระนาม",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พระร่วง"
+              },
+              {
+                "id": "ข",
+                "text": "อู่ทอง"
+              },
+              {
+                "id": "ค",
+                "text": "สุพรรณภูมิ"
+              },
+              {
+                "id": "ง",
+                "text": "สุโขทัย"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "hi-ws04-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "ใครคือปฐมกษัตริย์แห่งราชวงศ์อู่ทอง",
+            "explanation": "สมเด็จพระรามาธิบดีที่ 1 หรือพระเจ้าอู่ทอง เป็นปฐมกษัตริย์ราชวงศ์อู่ทองและผู้สถาปนาอยุธยา",
+            "hint": "พระเจ้าอู่ทองมีพระนามอีกอย่างว่าอะไร",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนรามคำแหงมหาราช"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระนเรศวรมหาราช"
+              },
+              {
+                "id": "ง",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "hi-ws04-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ข้อใดไม่ใช่พระราชกรณียกิจของรัชกาลที่ 1",
+            "explanation": "การจัดตั้ง 12 กระทรวงเป็นการปฏิรูปในสมัยรัชกาลที่ 5 ไม่ใช่รัชกาลที่ 1",
+            "hint": "ข้อใดเกิดในสมัยหลัง",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สร้างกรุงรัตนโกสินทร์"
+              },
+              {
+                "id": "ข",
+                "text": "สังคายนาพระไตรปิฎก"
+              },
+              {
+                "id": "ค",
+                "text": "ทรงนิพนธ์วรรณกรรมต่าง ๆ"
+              },
+              {
+                "id": "ง",
+                "text": "จัดตั้งกระทรวง 12 กระทรวง"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "hi-ws04-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "ผู้ใดสถาปนากรุงสุโขทัย",
+            "explanation": "พ่อขุนศรีอินทราทิตย์เป็นผู้สถาปนาและเป็นปฐมกษัตริย์ของสุโขทัย ส่วนพ่อขุนรามคำแหงเป็นพระราชโอรส",
+            "hint": "ไม่ใช่พระราชโอรสที่มีชื่อเสียง แต่เป็นพระราชบิดา",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              },
+              {
+                "id": "ค",
+                "text": "พ่อขุนรามคำแหงมหาราช"
+              },
+              {
+                "id": "ง",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "hi-ws04-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "พ่อขุนศรีอินทราทิตย์ทรงมีพระนามเดิมว่าอะไร",
+            "explanation": "พระนามเดิมคือ พ่อขุนบางกลางหาว ส่วนพ่อขุนผาเมืองเป็นผู้ร่วมมือขับไล่ขอม",
+            "hint": "มีคำว่า “กลางหาว”",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนเดช"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนสามชน"
+              },
+              {
+                "id": "ค",
+                "text": "พ่อขุนบานเมือง"
+              },
+              {
+                "id": "ง",
+                "text": "พ่อขุนบางกลางหาว"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "hi-ws04-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "รัชกาลที่ 1 ทรงย้ายเมืองหลวงเพราะเหตุใด",
+            "explanation": "ฝั่งตะวันออกมีแม่น้ำเป็นคูเมืองป้องกันข้าศึกได้ดีกว่า จึงเป็นเหตุผลทางยุทธศาสตร์",
+            "hint": "ยุทธศาสตร์ = การป้องกันบ้านเมืองจากข้าศึก",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เกิดโรคระบาดและภัยพิบัติ"
+              },
+              {
+                "id": "ข",
+                "text": "ไม่อยากอยู่ที่เมืองเดิม"
+              },
+              {
+                "id": "ค",
+                "text": "ความจำเป็นทางยุทธศาสตร์"
+              },
+              {
+                "id": "ง",
+                "text": "ต้องการสร้างเมืองที่มีความสวยงาม"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "hi-ws04-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "พระมหากษัตริย์พระองค์ใดเป็นผู้สถาปนาอาณาจักรสุโขทัย",
+            "explanation": "พ่อขุนศรีอินทราทิตย์เป็นผู้สถาปนาและเป็นปฐมกษัตริย์ของสุโขทัย ส่วนพ่อขุนรามคำแหงเป็นพระราชโอรส",
+            "hint": "ไม่ใช่พระราชโอรสที่มีชื่อเสียง แต่เป็นพระราชบิดา",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              },
+              {
+                "id": "ค",
+                "text": "พ่อขุนรามคำแหงมหาราช"
+              },
+              {
+                "id": "ง",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "hi-ws04-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "อาณาจักรใดมีพระมหากษัตริย์ปกครองเพียงหนึ่งพระองค์",
+            "explanation": "กรุงธนบุรีเป็นราชธานีประมาณ 15 ปี มีสมเด็จพระเจ้าตากสินมหาราชเพียงพระองค์เดียว",
+            "hint": "อาณาจักรที่อายุสั้นที่สุด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ธนบุรี"
+              },
+              {
+                "id": "ข",
+                "text": "สุโขทัย"
+              },
+              {
+                "id": "ค",
+                "text": "อยุธยา"
+              },
+              {
+                "id": "ง",
+                "text": "รัตนโกสินทร์"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "hi-ws04-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นพระราชกรณียกิจของสมเด็จพระเจ้าตากสินมหาราช",
+            "explanation": "พระเจ้าตากสินกอบกู้เอกราชหลังเสียกรุงศรีอยุธยาครั้งที่ 2 ส่วนสงคราม 9 ทัพเกิดในสมัยรัชกาลที่ 1",
+            "hint": "หลังเสียกรุงศรีอยุธยา ใครกู้ชาติ",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "รวมสุโขทัยเข้าเป็นส่วนหนึ่งของอาณาจักร"
+              },
+              {
+                "id": "ข",
+                "text": "ยกทัพไปปราบปรามขอมได้สำเร็จ"
+              },
+              {
+                "id": "ค",
+                "text": "ต่อสู้กับพม่าในสงครามเก้าทัพ"
+              },
+              {
+                "id": "ง",
+                "text": "กอบกู้เอกราชจากพม่า"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "hi-ws04-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "อาณาจักรใดเกิดขึ้นเป็นอาณาจักรแรกของชาติไทย",
+            "explanation": "สุโขทัยเป็นอาณาจักรแรก (พ.ศ. 1792) ต่อมาคืออยุธยา ธนบุรี และรัตนโกสินทร์",
+            "hint": "เก่าแก่ที่สุด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "รัตนโกสินทร์"
+              },
+              {
+                "id": "ข",
+                "text": "สุโขทัย"
+              },
+              {
+                "id": "ค",
+                "text": "อยุธยา"
+              },
+              {
+                "id": "ง",
+                "text": "ธนบุรี"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "hi-ws04-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "ทำเลที่ตั้งของกรุงศรีอยุธยามีลักษณะอย่างไร",
+            "explanation": "อยุธยาตั้งอยู่ที่แม่น้ำเจ้าพระยา ลพบุรี และป่าสักไหลมาบรรจบกัน จึงอุดมสมบูรณ์และมีแม่น้ำล้อมรอบเหมือนเกาะ",
+            "hint": "มีแม่น้ำ 3 สาย",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ข้าศึกโจมตีได้ง่าย"
+              },
+              {
+                "id": "ข",
+                "text": "เกิดภาวะแห้งแล้ง"
+              },
+              {
+                "id": "ค",
+                "text": "มีความอุดมสมบูรณ์"
+              },
+              {
+                "id": "ง",
+                "text": "อยู่ใกล้กับชายฝั่งทะเล"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "hi-ws04-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "พระเจ้าอู่ทองทรงประกอบพระราชกรณียกิจที่สำคัญต่อชาติไทยอย่างไร",
+            "explanation": "พระเจ้าอู่ทองสถาปนาอยุธยา ส่วนการกอบกู้เอกราชเป็นของพระเจ้าตากสิน การขับไล่ขอมเป็นของพ่อขุนสุโขทัย และวัดพระแก้วสร้างสมัยรัชกาลที่ 1",
+            "hint": "อาณาจักรที่ 2 ของไทย",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ทรงสถาปนาอาณาจักรอยุธยา"
+              },
+              {
+                "id": "ข",
+                "text": "ทรงกอบกู้เอกราชของชาติไทย"
+              },
+              {
+                "id": "ค",
+                "text": "ทรงขับไล่ขอมสบาดโขลญลำพง"
+              },
+              {
+                "id": "ง",
+                "text": "ทรงสร้างวัดพระศรีรัตนศาสดาราม"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "hi-ws04-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.events",
+            "topicId": "history.events.timeline",
+            "type": "mcq",
+            "prompt": "ข้อใดสัมพันธ์กัน",
+            "explanation": "รัชกาลที่ 1 สถาปนากรุงรัตนโกสินทร์ ส่วนข้ออื่นสลับอาณาจักรกัน",
+            "hint": "ตรวจทีละคู่",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พระเจ้าอู่ทอง กรุงธนบุรี"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนศรีอินทราทิตย์ กรุงศรีอยุธยา"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช กรุงสุโขทัย"
+              },
+              {
+                "id": "ง",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช กรุงรัตนโกสินทร์"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "hi-ws04-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.founding",
+            "topicId": "history.founding.factors",
+            "type": "mcq",
+            "prompt": "เพราะเหตุใดแคว้นโบราณของไทยจึงนิยมตั้งถิ่นฐานบริเวณที่ราบลุ่มน้ำ",
+            "explanation": "ที่ราบลุ่มแม่น้ำมีน้ำใช้ ดินอุดมสมบูรณ์ปลูกพืชได้ดี และใช้แม่น้ำเป็นเส้นทางเดินทางค้าขาย",
+            "hint": "นึกถึงประโยชน์ของแม่น้ำ",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เพราะอากาศดี สดชื่น"
+              },
+              {
+                "id": "ข",
+                "text": "เพราะเป็นที่เก็บซ่อนอาวุธได้ดี"
+              },
+              {
+                "id": "ค",
+                "text": "เพราะเป็นแหล่งอาหารและการคมนาคม"
+              },
+              {
+                "id": "ง",
+                "text": "เพราะมีดินที่แข็งแรงเหมาะเป็นฐานในการสร้างเมือง"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "hi-ws04-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "พระมหากษัตริย์พระองค์ใดทรงย้ายเมืองหลวงจากกรุงธนบุรีมาเป็นกรุงเทพมหานคร",
+            "explanation": "รัชกาลที่ 1 ทรงย้ายราชธานีมาฝั่งตะวันออกของแม่น้ำเจ้าพระยา สถาปนากรุงรัตนโกสินทร์ พ.ศ. 2325",
+            "hint": "ปฐมกษัตริย์ราชวงศ์จักรี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พระเจ้าอู่ทอง"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ง",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "hi-ws04-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นพระราชกรณียกิจของพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช",
+            "explanation": "รัชกาลที่ 1 สร้างวัดพระศรีรัตนศาสดารามเพื่อประดิษฐานพระแก้วมรกต",
+            "hint": "วัดพระแก้ว",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ทรงกอบกู้เอกราชจากพม่า"
+              },
+              {
+                "id": "ข",
+                "text": "ทำสงครามกับชาติตะวันตก"
+              },
+              {
+                "id": "ค",
+                "text": "ทรงสร้างวัดพระศรีรัตนศาสดาราม"
+              },
+              {
+                "id": "ง",
+                "text": "ทรงผนวกอยุธยาเข้าเป็นส่วนหนึ่งของกรุงเทพมหานคร"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "21",
+          "question": {
+            "id": "hi-ws04-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "อาณาจักรสุโขทัยตั้งขึ้นในปีใด",
+            "explanation": "สุโขทัยสถาปนาเมื่อ พ.ศ. 1792",
+            "hint": "จำเลข 92",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 21"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ.ศ. 1781"
+              },
+              {
+                "id": "ข",
+                "text": "พ.ศ. 1792"
+              },
+              {
+                "id": "ค",
+                "text": "พ.ศ. 1800"
+              },
+              {
+                "id": "ง",
+                "text": "พ.ศ. 1827"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "22",
+          "question": {
+            "id": "hi-ws04-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "พ่อขุนศรีอินทราทิตย์ทรงปกครองสุโขทัยด้วยวิธีใด",
+            "explanation": "ท่านปกครองด้วยความเป็นธรรมแบบพ่อปกครองลูก ประชาชนจึงอยู่ดีกินดี",
+            "hint": "ปกครองแบบพ่อดูแลลูก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 22"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ความโหดร้าย"
+              },
+              {
+                "id": "ข",
+                "text": "ความเป็นธรรม"
+              },
+              {
+                "id": "ค",
+                "text": "การเก็บภาษีสูง"
+              },
+              {
+                "id": "ง",
+                "text": "การขยายอาณาเขตด้วยกำลังทหาร"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "23",
+          "question": {
+            "id": "hi-ws04-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.analysis",
+            "topicId": "history.analysis.cause-effect",
+            "type": "mcq",
+            "prompt": "การก่อตั้งอาณาจักรสุโขทัยมีความสำคัญอย่างไร",
+            "explanation": "สุโขทัยทำให้คนไทยมีอิสระ ปกครองตนเอง ไม่ต้องอยู่ใต้อำนาจขอม",
+            "hint": "ก่อนหน้านั้นคนไทยอยู่ใต้อำนาจใคร",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 23"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ทำให้ไทยมีอาณาจักรเป็นของตนเอง"
+              },
+              {
+                "id": "ข",
+                "text": "ทำให้สุโขทัยตกเป็นเมืองขึ้นของพม่า"
+              },
+              {
+                "id": "ค",
+                "text": "ทำให้ประชาชนต้องอพยพไปอยู่ที่อื่น"
+              },
+              {
+                "id": "ง",
+                "text": "ทำให้เกิดสงครามกับอาณาจักรอื่น"
+              }
+            ],
+            "answer": "ก"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

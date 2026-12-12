@@ -1,0 +1,472 @@
+{
+  "id": "social.ws03",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "social",
+  "title": "ทรัพยากรธรรมชาติ",
+  "subtitle": "ตอบคำถาม 4 ข้อ · เลือกคำตอบ 7 ข้อ",
+  "source": {
+    "sourceId": "SRC-SO-KEY",
+    "pages": [11, 12]
+  },
+  "sections": [
+    {
+      "title": "ทรัพยากรธรรมชาติ — ตอบคำถาม",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "so-ws03-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.types",
+            "type": "fill_blank",
+            "prompt": "ทรัพยากรธรรมชาติ คือ สิ่งแวดล้อมทาง {{1}} ที่มนุษย์นำมาใช้ประโยชน์ เพื่อตอบสนองความต้องการพื้นฐานในการดำรงชีวิต เช่น ดิน น้ำ ป่าไม้",
+            "explanation": "ทรัพยากรธรรมชาติคือสิ่งที่เกิดขึ้นเองตามธรรมชาติและมนุษย์นำมาใช้",
+            "hint": "ดิน น้ำ ป่าไม้ เกิดขึ้นเองหรือคนสร้าง",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ธรรมชาติ",
+                "wordBank": ["ธรรมชาติ", "สังคม", "เทคโนโลยี"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "so-ws03-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.types",
+            "type": "short_answer",
+            "prompt": "การจำแนกประเภทของทรัพยากรธรรมชาติ มี 3 ประเภท อะไรบ้าง พร้อมยกตัวอย่าง",
+            "explanation": "ใช้แล้วไม่หมด: อากาศ แสงแดด น้ำ · ใช้แล้วหมดไป: น้ำมัน แร่ธาตุ ถ่านหิน · สร้างทดแทนได้: ดิน ป่าไม้ สัตว์ป่า",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) ทรัพยากรที่ใช้แล้วไม่หมดไป เช่น อากาศ (ลม) แสงแดด น้ำ 2) ทรัพยากรที่ใช้แล้วหมดไป เช่น น้ำมัน แร่ธาตุ ถ่านหิน 3) ทรัพยากรที่ใช้แล้วสร้างทดแทนได้ เช่น ดิน ป่าไม้ สัตว์ป่า",
+            "keyConcepts": ["ใช้แล้วไม่หมดไป", "ใช้แล้วหมดไป", "สร้างทดแทนได้"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "so-ws03-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.types",
+            "type": "fill_blank",
+            "prompt": "ประเทศไทยอุดมไปด้วยทรัพยากรธรรมชาติประเภทใด\nตอบ {{1}} และ {{2}}",
+            "explanation": "ประเทศไทยมีป่าไม้และแหล่งน้ำมาก ทำให้ทำการเกษตรได้ดี",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ป่าไม้",
+                "acceptedAnswers": ["แหล่งน้ำ", "น้ำ"]
+              },
+              {
+                "id": "2",
+                "answer": "แหล่งน้ำ",
+                "acceptedAnswers": ["ป่าไม้", "น้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "so-ws03-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.types",
+            "type": "short_answer",
+            "prompt": "การมีทรัพยากรธรรมชาติในประเทศส่งผลดีอย่างไร",
+            "explanation": "ทรัพยากรนำไปผลิตสินค้า ขายแล้วได้รายได้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "นำมาผลิตสินค้าส่งออกไปขายต่างประเทศ สร้างรายได้ให้กับประเทศ และคนในประเทศมีอาหารและวัตถุดิบเพียงพอ",
+            "keyConcepts": ["ผลิตสินค้าส่งออก", "สร้างรายได้ให้ประเทศ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    },
+    {
+      "title": "คำสั่ง จงเลือกคำตอบที่ถูกต้องที่สุดเพียงคำตอบเดียว",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "so-ws03-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.conservation",
+            "type": "mcq",
+            "prompt": "นักเรียนมีส่วนร่วมในการรักษาป่าไม้ได้ตามข้อใด",
+            "explanation": "นักเรียนช่วยได้โดยใช้วัสดุอื่นแทนไม้ และใช้กระดาษอย่างประหยัด ส่วนการจับกุมผู้กระทำผิดเป็นหน้าที่ของเจ้าหน้าที่ และอาจเป็นอันตราย",
+            "hint": "เลือกสิ่งที่เด็กทำได้อย่างปลอดภัย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "อาสาไปเฝ้าป่า"
+              },
+              {
+                "id": "ข",
+                "text": "สนับสนุนการใช้วัสดุอื่นแทนไม้"
+              },
+              {
+                "id": "ค",
+                "text": "นำตำรวจจับกุมผู้ลักลอบตัดไม้"
+              },
+              {
+                "id": "ง",
+                "text": "เข้าขัดขวางผู้ลักลอบตัดไม้"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "so-ws03-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.types",
+            "type": "mcq",
+            "prompt": "ทรัพยากรในข้อใดที่คนเราต้องใช้อย่างประหยัดและคุ้มค่าที่สุด",
+            "explanation": "น้ำมันเชื้อเพลิงเป็นทรัพยากรที่ใช้แล้วหมดไป สร้างทดแทนไม่ได้ทัน จึงต้องใช้อย่างประหยัด",
+            "hint": "ทรัพยากรใดใช้แล้วหมดไป",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "อากาศ"
+              },
+              {
+                "id": "ข",
+                "text": "น้ำทะเล"
+              },
+              {
+                "id": "ค",
+                "text": "น้ำมันเชื้อเพลิง"
+              },
+              {
+                "id": "ง",
+                "text": "แสงแดด"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "so-ws03-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.conservation",
+            "type": "mcq",
+            "prompt": "เมื่อเราไปเที่ยวป่าไม้ ไม่ควรทำสิ่งใด",
+            "explanation": "ไม่ควรตัดหรือเก็บพืชหายากออกจากป่า เพราะทำให้ทรัพยากรลดลง",
+            "hint": "คำถามหาสิ่งที่ “ไม่ควรทำ”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ศึกษาลักษณะของต้นไม้"
+              },
+              {
+                "id": "ข",
+                "text": "ชมความงามของธรรมชาติ"
+              },
+              {
+                "id": "ค",
+                "text": "สังเกตชีวิตความเป็นอยู่ของสัตว์"
+              },
+              {
+                "id": "ง",
+                "text": "ตัดไม้ป่าหายากมาไว้เป็นที่ระลึก"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "so-ws03-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.conservation",
+            "type": "mcq",
+            "prompt": "ข้อใดเป็นวิธีการดูแลรักษาแหล่งน้ำในชุมชน",
+            "explanation": "การบำบัดน้ำเสียก่อนปล่อยลงแหล่งน้ำช่วยให้แหล่งน้ำสะอาด",
+            "hint": "ข้อใดทำให้น้ำสะอาดขึ้น",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ไปนั่งพักผ่อนบริเวณแหล่งน้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "จับสัตว์น้ำในแหล่งน้ำไปขาย"
+              },
+              {
+                "id": "ค",
+                "text": "ปล่อยให้สัตว์เลี้ยงลงไปแหล่งน้ำ"
+              },
+              {
+                "id": "ง",
+                "text": "บำบัดน้ำเสียก่อนปล่อยลงสู่แหล่งน้ำ"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "so-ws03-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.conservation",
+            "type": "mcq",
+            "prompt": "ใครใช้ประโยชน์จากทรัพยากรธรรมชาติได้เหมาะสมที่สุด",
+            "explanation": "ไม้เป็นวัสดุสร้างบ้านที่เหมาะสมและปลูกทดแทนได้ ส่วนการล่าสัตว์ป่าทำให้สัตว์ลดลง และหินหรือเส้นใยป่านไม่เหมาะกับสิ่งที่จะสร้าง",
+            "hint": "ทรัพยากรใดเหมาะกับการใช้งานนั้นจริง",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ต้นกล้านำไม้มาสร้างที่อยู่อาศัย"
+              },
+              {
+                "id": "ข",
+                "text": "ใบเตยนำก้อนหินมาสร้างรถยนต์"
+              },
+              {
+                "id": "ค",
+                "text": "ภูผานำหนังสัตว์ป่ามาทำเสื้อผ้า"
+              },
+              {
+                "id": "ง",
+                "text": "ข้าวหอมนำเส้นใยต้นป่านมาทอเป็นหลังคาบ้าน"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "so-ws03-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.types",
+            "type": "mcq",
+            "prompt": "เกษตรกรใช้ประโยชน์จากทรัพยากรธรรมชาติในข้อใดเพื่อเพาะปลูกพืช",
+            "explanation": "ดินและน้ำเป็นทรัพยากรธรรมชาติที่จำเป็นต่อการปลูกพืช ส่วนปุ๋ยเคมี ยา และสารเคมีไม่ใช่ทรัพยากรธรรมชาติ",
+            "hint": "ต้องเป็นทรัพยากรธรรมชาติทั้งสองคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "แร่ธาตุและยาปราบศัตรูพืช"
+              },
+              {
+                "id": "ข",
+                "text": "อากาศและปุ๋ย"
+              },
+              {
+                "id": "ค",
+                "text": "ดินและสารเคมี"
+              },
+              {
+                "id": "ง",
+                "text": "ดินและน้ำ"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "so-ws03-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "social",
+            "chapterId": "social.resources",
+            "topicId": "social.resources.conservation",
+            "type": "mcq",
+            "prompt": "น้ำมีความสำคัญต่อชุมชนอย่างไร",
+            "explanation": "แหล่งน้ำมีปลาและสัตว์น้ำที่เป็นอาหาร และใช้ในการเกษตรและอุปโภคบริโภค",
+            "hint": "น้ำให้อะไรแก่เรา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SO-KEY",
+              "page": 11,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เป็นแหล่งสะสมมลพิษ"
+              },
+              {
+                "id": "ข",
+                "text": "เป็นแหล่งกำเนิดมลพิษ"
+              },
+              {
+                "id": "ค",
+                "text": "เป็นแหล่งอาหารของมนุษย์"
+              },
+              {
+                "id": "ง",
+                "text": "เป็นที่ให้แสวงหาผลประโยชน์"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

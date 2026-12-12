@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { loadContent } from '../../scripts/lib/load-content';
 import { checkRules } from '../../scripts/lib/rules';
 
-function fixture(questions: unknown[]) {
+function fixture(questions: unknown[], worksheets: unknown[] = []) {
   const dir = mkdtempSync(join(tmpdir(), 'skl-content-'));
   for (const d of ['curricula', 'subjects', 'questions/science'])
     mkdirSync(join(dir, d), { recursive: true });
@@ -43,6 +43,12 @@ function fixture(questions: unknown[]) {
     }),
   );
   writeFileSync(join(dir, 'questions/science/q.json'), JSON.stringify(questions));
+  if (worksheets.length) {
+    mkdirSync(join(dir, 'worksheets/science'), { recursive: true });
+    worksheets.forEach((w, i) =>
+      writeFileSync(join(dir, `worksheets/science/science.ws0${i + 1}.json`), JSON.stringify(w)),
+    );
+  }
   return dir;
 }
 
@@ -68,8 +74,8 @@ const q = (over: Record<string, unknown>) => ({
   ...over,
 });
 
-const run = (questions: unknown[]) => {
-  const c = loadContent(fixture(questions));
+const run = (questions: unknown[], worksheets: unknown[] = []) => {
+  const c = loadContent(fixture(questions, worksheets));
   return [...c.errors, ...checkRules(c)].map((e) => e.message);
 };
 
@@ -97,5 +103,52 @@ describe('content rules', () => {
   });
   it('detects unknown topic', () => {
     expect(run([q({ topicId: 'science.air.nope' })]).join()).toMatch(/ไม่มีอยู่/);
+  });
+});
+
+const ws = (over: Record<string, unknown>, items?: unknown[]) => ({
+  id: 'science.ws01',
+  curriculumId: 'p3-2569-t2-midterm',
+  subjectId: 'science',
+  title: 'ใบงานอากาศ',
+  source: { sourceId: 'SRC-SC-KEY', pages: [1] },
+  sections: [
+    {
+      title: 'ตอบคำถาม',
+      items: items ?? [
+        { label: '1', question: q({ id: 'sc-ws01-001', publication: 'draft' }) },
+        { label: '2', question: q({ id: 'sc-ws01-002', publication: 'draft' }) },
+      ],
+    },
+  ],
+  verification: 'verified',
+  publication: 'draft',
+  ...over,
+});
+
+describe('worksheet rules', () => {
+  it('passes a valid worksheet (same prompt as a topic question is allowed)', () => {
+    expect(run([q({})], [ws({})])).toEqual([]);
+  });
+  it('detects duplicate item labels in one section', () => {
+    const items = [
+      { label: '1', question: q({ id: 'sc-ws01-001', publication: 'draft' }) },
+      { label: '1', question: q({ id: 'sc-ws01-002', publication: 'draft' }) },
+    ];
+    expect(run([], [ws({}, items)]).join()).toMatch(/เลขข้อซ้ำ/);
+  });
+  it('rejects an approved item inside an unapproved worksheet', () => {
+    const items = [{ label: '1', question: q({ id: 'sc-ws01-001' }) }];
+    expect(run([], [ws({}, items)]).join()).toMatch(/ใบงานยังไม่อนุมัติ/);
+  });
+  it('detects a worksheet item with an unknown topic', () => {
+    const items = [
+      { label: '1', question: q({ id: 'sc-ws01-001', publication: 'draft', topicId: 'x.y' }) },
+    ];
+    expect(run([], [ws({}, items)]).join()).toMatch(/ไม่มีอยู่/);
+  });
+  it('detects duplicate ids between worksheet items and topic questions', () => {
+    const items = [{ label: '1', question: q({ publication: 'draft' }) }];
+    expect(run([q({})], [ws({}, items)]).join()).toMatch(/ID ซ้ำ/);
   });
 });

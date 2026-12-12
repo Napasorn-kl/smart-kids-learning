@@ -1,0 +1,2009 @@
+{
+  "id": "english.ws03",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "english",
+  "title": "Possessive Adjective",
+  "subtitle": "Fill in the blanks · Pictures",
+  "source": {
+    "sourceId": "SRC-EN-KEY",
+    "pages": [9, 10, 11]
+  },
+  "sections": [
+    {
+      "title": "Fill in the blanks with correct possessive adjectives. (my, your, his, her, its, our, their)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws03-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "I have a book. This is {{1}} book.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "my",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws03-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "She has a cat. This is {{1}} cat.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws03-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "He has a ball. That is {{1}} ball.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws03-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "We have a school. This is {{1}} school.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "our",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws03-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "You have a pencil. That is {{1}} pencil.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "your",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "en-ws03-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The dog has a tail. It is {{1}} tail.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "en-ws03-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "They have a car. That is {{1}} car.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "en-ws03-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "You have a ruler. This is {{1}} ruler.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "your",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "en-ws03-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "He has a kite. This is {{1}} kite.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "en-ws03-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The cat has milk. It is drinking {{1}} milk.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "en-ws03-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "I have a fish. {{1}} fish is fast.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "my",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "en-ws03-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Ted has a drum. {{1}} drum is fun.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "en-ws03-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Ann has a kite. {{1}} kite is red.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "en-ws03-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The frog has a leg. {{1}} leg is thin.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "en-ws03-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "I have a desk. {{1}} desk is neat.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "my",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "en-ws03-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Ted has a truck. {{1}} truck is old.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "en-ws03-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Ann has a bag. {{1}} bag is full.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "en-ws03-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The duck has a nest. {{1}} nest is soft.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "en-ws03-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "This is my uncle's dog. It is {{1}} dog.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "en-ws03-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "These are my sisters' dolls. These are {{1}} dolls.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "21",
+          "question": {
+            "id": "en-ws03-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "This is my father's wallet. It is {{1}} wallet.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 21"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "22",
+          "question": {
+            "id": "en-ws03-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "These are Mary's clothes. They are {{1}} clothes.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 22"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "23",
+          "question": {
+            "id": "en-ws03-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "That is the dog's bone. It is {{1}} bone.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 23"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "24",
+          "question": {
+            "id": "en-ws03-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "That is my horses' hay. That is {{1}} hay.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 24"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "25",
+          "question": {
+            "id": "en-ws03-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "That is my brothers' room. That is {{1}} room.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 25"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "26",
+          "question": {
+            "id": "en-ws03-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "This is Mary's purse. This is {{1}} purse.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 26"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "27",
+          "question": {
+            "id": "en-ws03-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The monster's cave is on the hill. {{1}} cave is on the hill.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 27"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "28",
+          "question": {
+            "id": "en-ws03-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "These are Cinderella's glass slippers. These are {{1}} glass slippers.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 28"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "29",
+          "question": {
+            "id": "en-ws03-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "You need to clean {{1}} room before you go out.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 29"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "your",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "30",
+          "question": {
+            "id": "en-ws03-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Be careful, Tom! Don't sit on this chair because {{1}} legs are broken.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 30"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "31",
+          "question": {
+            "id": "en-ws03-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Bangkok is a big city. It has many buildings. {{1}} buildings are very high.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 31"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "32",
+          "question": {
+            "id": "en-ws03-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "I see him a lot, but I forgot {{1}} name.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 32"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "33",
+          "question": {
+            "id": "en-ws03-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Mary and I like {{1}} new English teacher.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 33"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "our",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "34",
+          "question": {
+            "id": "en-ws03-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "My nephew is riding {{1}} bicycle to the park.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 34"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "35",
+          "question": {
+            "id": "en-ws03-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "It's {{1}} birthday today. I'm 9.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 35"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "my",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "36",
+          "question": {
+            "id": "en-ws03-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "I have a new bag. This is {{1}} bag.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 36"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "my",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "37",
+          "question": {
+            "id": "en-ws03-037",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Sarah has a doll. This is {{1}} doll.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 37"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "38",
+          "question": {
+            "id": "en-ws03-038",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Tom has a bicycle. This is {{1}} bicycle.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 38"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "39",
+          "question": {
+            "id": "en-ws03-039",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "We have a big house. This is {{1}} house.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 39"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "our",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "40",
+          "question": {
+            "id": "en-ws03-040",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The cat is eating {{1}} food.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 40"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "41",
+          "question": {
+            "id": "en-ws03-041",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "You have a nice pencil. This is {{1}} pencil.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 41"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "your",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "42",
+          "question": {
+            "id": "en-ws03-042",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The children are playing with {{1}} toys.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 42"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "43",
+          "question": {
+            "id": "en-ws03-043",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "My brother and I love {{1}} parents.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 43"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "our",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "44",
+          "question": {
+            "id": "en-ws03-044",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The girl is wearing {{1}} pink dress.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 44"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "45",
+          "question": {
+            "id": "en-ws03-045",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "The boys are cleaning {{1}} classroom.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 45"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "46",
+          "question": {
+            "id": "en-ws03-046",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "These horses are eating {{1}} hay.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 46"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "47",
+          "question": {
+            "id": "en-ws03-047",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "My niece is washing {{1}} dress.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 47"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "48",
+          "question": {
+            "id": "en-ws03-048",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Pattaya is famous for {{1}} beaches.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 48"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "49",
+          "question": {
+            "id": "en-ws03-049",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Don't use this table. {{1}} legs are broken.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 49"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "50",
+          "question": {
+            "id": "en-ws03-050",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "What is {{1}} name? My name is Anna.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 50"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "your",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "51",
+          "question": {
+            "id": "en-ws03-051",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "She is my cousin. {{1}} name is Kitty.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 51"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "52",
+          "question": {
+            "id": "en-ws03-052",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Nun and I have pets. {{1}} pets are cute.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 52"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "our",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "53",
+          "question": {
+            "id": "en-ws03-053",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Jay and Joy are feeding {{1}} puppies.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 53"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "54",
+          "question": {
+            "id": "en-ws03-054",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "It is {{1}} birthday party. I am 9 years old.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 54"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "my",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "55",
+          "question": {
+            "id": "en-ws03-055",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Her nephew is playing with {{1}} friends.",
+            "promptLang": "en",
+            "explanation": "เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม",
+            "hint": "ใครเป็นเจ้าของสิ่งนั้น? ผู้ชาย ผู้หญิง สิ่งของ หรือหลายคน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 9,
+              "item": "ข้อ 55"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Complete the sentences from the pictures by using possessive adjective. (my · its · his · her · their · your · our)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws03-056",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Anna says: “I have a small dog. {{1}} dog is small.”",
+            "promptLang": "en",
+            "explanation": "ผู้พูดเป็นเจ้าของสุนัขเอง ใช้ My",
+            "hint": "ดูว่าใครพูด และใครเป็นเจ้าของ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 11,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "my",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws03-057",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Anna says: “My dog has a house. {{1}} house is big.”",
+            "promptLang": "en",
+            "explanation": "บ้านเป็นของสุนัข (it) ใช้ Its",
+            "hint": "ดูว่าใครพูด และใครเป็นเจ้าของ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 11,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "its",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws03-058",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Look at the picture of a boy on a bike. He is riding {{1}} bike.",
+            "promptLang": "en",
+            "explanation": "เด็กผู้ชายเป็นเจ้าของจักรยาน ใช้ his",
+            "hint": "ดูว่าใครพูด และใครเป็นเจ้าของ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 11,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "his",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws03-059",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Look at the picture of a girl on a bike. She is riding {{1}} bike.",
+            "promptLang": "en",
+            "explanation": "เด็กผู้หญิงเป็นเจ้าของจักรยาน ใช้ her",
+            "hint": "ดูว่าใครพูด และใครเป็นเจ้าของ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 11,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "her",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws03-060",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "A boy and a girl are on their bikes. They are riding {{1}} bikes.",
+            "promptLang": "en",
+            "explanation": "มี 2 คน (they) ใช้ their",
+            "hint": "ดูว่าใครพูด และใครเป็นเจ้าของ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 11,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "their",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "en-ws03-061",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Nida talks to her friend, who is holding a puppy: “{{1}} dog is small.”",
+            "promptLang": "en",
+            "explanation": "สุนัขเป็นของเพื่อนที่เรากำลังพูดด้วย ใช้ Your",
+            "hint": "ดูว่าใครพูด และใครเป็นเจ้าของ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 11,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "your",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "en-ws03-062",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.grammar",
+            "topicId": "english.grammar.possessive-adj",
+            "type": "fill_blank",
+            "prompt": "Two friends hug their puppies and say: “We love {{1}} dogs.”",
+            "promptLang": "en",
+            "explanation": "ผู้พูดคือ We จึงใช้ our",
+            "hint": "ดูว่าใครพูด และใครเป็นเจ้าของ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 11,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "our",
+                "wordBank": ["my", "your", "his", "her", "its", "our", "their"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "draft"
+}

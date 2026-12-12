@@ -1,0 +1,1480 @@
+{
+  "id": "science.ws01",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "science",
+  "title": "ส่วนประกอบและความสำคัญของอากาศ",
+  "subtitle": "เติมคำ · สมบัติ · ส่วนประกอบ · อธิบายและตอบ",
+  "source": {
+    "sourceId": "SRC-SC-KEY",
+    "pages": [2, 3, 4, 5]
+  },
+  "sections": [
+    {
+      "title": "ส่วนประกอบและความสำคัญของอากาศ — เติมคำจากกล่องคำ (ประมาณร้อยละ 1 · แก๊สออกซิเจน · หายใจ · แก๊สไนโตรเจน · บรรยากาศ · อากาศ · ร่างกาย · สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "sc-ws01-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "short_answer",
+            "prompt": "อากาศ คือ ……",
+            "explanation": "อากาศเป็นแก๊ส (เฉลยในใบงานพิมพ์ว่า “ไม่มีสถานะก๊าซ” ซึ่งพิมพ์ผิด — ที่ถูกคือ “มีสถานะเป็นแก๊ส”)",
+            "hint": "อ่านประโยคทั้งหมดก่อน แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 2,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "สิ่งที่มีสถานะเป็นแก๊ส ไม่มีสี ไม่มีกลิ่น และไม่มีรส ห่อหุ้มโลกของเราไว้ด้วยแรงดึงดูดของโลก",
+            "keyConcepts": ["สถานะแก๊ส", "ไม่มีสี ไม่มีกลิ่น ไม่มีรส", "ห่อหุ้มโลก"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "sc-ws01-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "{{1}} ประกอบด้วย {{2}} ประมาณร้อยละ 78, {{3}} ประมาณร้อยละ 21, แก๊สคาร์บอนไดออกไซด์ แก๊สอื่น ๆ ไอน้ำ และฝุ่นละออง {{4}} โดยอากาศที่อยู่บนพื้นดินจนถึงท้องฟ้า เรียกว่า {{5}}",
+            "explanation": "อากาศมีแก๊สไนโตรเจนมากที่สุด (ประมาณร้อยละ 78) รองลงมาคือแก๊สออกซิเจน (ประมาณร้อยละ 21) ส่วนที่เหลือรวมกันประมาณร้อยละ 1 · อากาศที่ห่อหุ้มโลกเรียกว่าบรรยากาศ",
+            "hint": "อ่านประโยคทั้งหมดก่อน แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 2,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อากาศ",
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              },
+              {
+                "id": "2",
+                "answer": "แก๊สไนโตรเจน",
+                "acceptedAnswers": ["ไนโตรเจน"],
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              },
+              {
+                "id": "3",
+                "answer": "แก๊สออกซิเจน",
+                "acceptedAnswers": ["ออกซิเจน"],
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              },
+              {
+                "id": "4",
+                "answer": "ประมาณร้อยละ 1",
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              },
+              {
+                "id": "5",
+                "answer": "บรรยากาศ",
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "sc-ws01-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "อากาศมีความสำคัญต่อ {{1}} หากขาด {{2}} สิ่งมีชีวิตเหล่านี้จะไม่สามารถดำรงชีวิตอยู่ได้ … แก๊สไนโตรเจนที่มีอยู่ในอากาศในปริมาณมากจะช่วยเจือจางแก๊สออกซิเจนในอากาศให้เบาบาง จนสิ่งมีชีวิตสามารถ {{3}} เข้าเพื่อนำแก๊สออกซิเจนไปใช้ใน {{4}} ได้อย่างปลอดภัย",
+            "explanation": "อากาศสำคัญต่อสิ่งมีชีวิตทุกชนิด ถ้าขาดอากาศจะมีชีวิตอยู่ไม่ได้ · ไนโตรเจนช่วยเจือจางออกซิเจน ทำให้หายใจเข้าไปใช้ในร่างกายได้อย่างปลอดภัย",
+            "hint": "อ่านประโยคทั้งหมดก่อน แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 2,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช",
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              },
+              {
+                "id": "2",
+                "answer": "อากาศ",
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              },
+              {
+                "id": "3",
+                "answer": "หายใจ",
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              },
+              {
+                "id": "4",
+                "answer": "ร่างกาย",
+                "wordBank": [
+                  "ประมาณร้อยละ 1",
+                  "แก๊สออกซิเจน",
+                  "หายใจ",
+                  "แก๊สไนโตรเจน",
+                  "บรรยากาศ",
+                  "อากาศ",
+                  "ร่างกาย",
+                  "สิ่งมีชีวิตทั้งมนุษย์ สัตว์ และพืช"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "สมบัติของอากาศ (เขียน 6 ข้อ)",
+      "items": [
+        {
+          "label": "1–6",
+          "question": {
+            "id": "sc-ws01-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.properties",
+            "type": "short_answer",
+            "prompt": "สมบัติของอากาศ มีอะไรบ้าง (6 ข้อ)",
+            "explanation": "แนวคำตอบ: 1) ไม่มีสี ไม่มีกลิ่น และไม่มีรส 2) ต้องการที่อยู่และสัมผัสได้ 3) มีมวลและมีน้ำหนัก 4) มีแรงดันทุกทิศทาง 5) ขยายตัวเมื่อได้รับความร้อน และหดตัวเมื่อได้รับความเย็น 6) ไหลได้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 2,
+              "item": "ข้อ 1–6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) ไม่มีสี ไม่มีกลิ่น และไม่มีรส 2) ต้องการที่อยู่และสัมผัสได้ 3) มีมวลและมีน้ำหนัก 4) มีแรงดันทุกทิศทาง 5) ขยายตัวเมื่อได้รับความร้อน และหดตัวเมื่อได้รับความเย็น 6) ไหลได้",
+            "keyConcepts": [
+              "ไม่มีสี กลิ่น รส",
+              "ต้องการที่อยู่",
+              "มีน้ำหนัก",
+              "มีแรงดันทุกทิศทาง",
+              "ขยายตัว/หดตัว",
+              "ไหลได้"
+            ],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        }
+      ]
+    },
+    {
+      "title": "ความสำคัญของอากาศต่อสิ่งมีชีวิต (เขียน 5 ข้อ)",
+      "items": [
+        {
+          "label": "1–5",
+          "question": {
+            "id": "sc-ws01-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "short_answer",
+            "prompt": "ความสำคัญของอากาศต่อสิ่งมีชีวิต มีอะไรบ้าง (5 ข้อ)",
+            "explanation": "แนวคำตอบ: 1) ใช้ในการหายใจ 2) พืชใช้สังเคราะห์ด้วยแสง 3) กรองรังสีอัลตราไวโอเลต (UV) 4) ควบคุมอุณหภูมิโลก 5) ทำให้เกิดวัฏจักรธรรมชาติ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 2,
+              "item": "ข้อ 1–5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) ใช้ในการหายใจ 2) พืชใช้สังเคราะห์ด้วยแสง 3) กรองรังสีอัลตราไวโอเลต (UV) 4) ควบคุมอุณหภูมิโลก 5) ทำให้เกิดวัฏจักรธรรมชาติ",
+            "keyConcepts": ["หายใจ", "สังเคราะห์ด้วยแสง", "กรองรังสี UV", "ควบคุมอุณหภูมิ", "วัฏจักรธรรมชาติ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        }
+      ]
+    },
+    {
+      "title": "ส่วนประกอบของอากาศ — เติมชื่อแก๊สและสัดส่วนให้ตรงกับความสำคัญ",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "sc-ws01-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "ชื่อแก๊ส {{1}} สัดส่วน {{2}}\nความสำคัญ: ช่วยให้อากาศคงตัว",
+            "explanation": "แก๊สไนโตรเจน มีประมาณ 78% — ช่วยให้อากาศคงตัว",
+            "hint": "ไนโตรเจนมากที่สุด รองลงมาคือออกซิเจน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ไนโตรเจน",
+                "acceptedAnswers": ["แก๊สไนโตรเจน"],
+                "wordBank": ["ไนโตรเจน", "ออกซิเจน", "อาร์กอน", "คาร์บอนไดออกไซด์"]
+              },
+              {
+                "id": "2",
+                "answer": "78%",
+                "acceptedAnswers": ["78", "ร้อยละ 78"],
+                "wordBank": ["78%", "21%", "0.93%", "0.04%", "0.03%"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "sc-ws01-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "ชื่อแก๊ส {{1}} สัดส่วน {{2}}\nความสำคัญ: สิ่งมีชีวิตใช้หายใจ · ช่วยให้เกิดการเผาไหม้",
+            "explanation": "แก๊สออกซิเจน มีประมาณ 21% — สิ่งมีชีวิตใช้หายใจ · ช่วยให้เกิดการเผาไหม้",
+            "hint": "ไนโตรเจนมากที่สุด รองลงมาคือออกซิเจน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ออกซิเจน",
+                "acceptedAnswers": ["แก๊สออกซิเจน"],
+                "wordBank": ["ไนโตรเจน", "ออกซิเจน", "อาร์กอน", "คาร์บอนไดออกไซด์"]
+              },
+              {
+                "id": "2",
+                "answer": "21%",
+                "acceptedAnswers": ["21", "ร้อยละ 21"],
+                "wordBank": ["78%", "21%", "0.93%", "0.04%", "0.03%"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "sc-ws01-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "ชื่อแก๊ส {{1}} สัดส่วน {{2}}\nความสำคัญ: เป็นแก๊สเฉื่อย · ไม่ทำปฏิกิริยากับสารอื่น",
+            "explanation": "แก๊สอาร์กอน มีประมาณ 0.93% — เป็นแก๊สเฉื่อย · ไม่ทำปฏิกิริยากับสารอื่น",
+            "hint": "ไนโตรเจนมากที่สุด รองลงมาคือออกซิเจน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อาร์กอน",
+                "acceptedAnswers": ["แก๊สอาร์กอน"],
+                "wordBank": ["ไนโตรเจน", "ออกซิเจน", "อาร์กอน", "คาร์บอนไดออกไซด์"]
+              },
+              {
+                "id": "2",
+                "answer": "0.93%",
+                "acceptedAnswers": ["0.93", "ร้อยละ 0.93"],
+                "wordBank": ["78%", "21%", "0.93%", "0.04%", "0.03%"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "sc-ws01-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "ชื่อแก๊ส {{1}} สัดส่วน {{2}}\nความสำคัญ: พืชใช้ในการสังเคราะห์แสง · มีผลต่ออุณหภูมิของโลก",
+            "explanation": "แก๊สคาร์บอนไดออกไซด์ มีประมาณ 0.04% — พืชใช้ในการสังเคราะห์แสง · มีผลต่ออุณหภูมิของโลก",
+            "hint": "ไนโตรเจนมากที่สุด รองลงมาคือออกซิเจน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "คาร์บอนไดออกไซด์",
+                "acceptedAnswers": ["แก๊สคาร์บอนไดออกไซด์"],
+                "wordBank": ["ไนโตรเจน", "ออกซิเจน", "อาร์กอน", "คาร์บอนไดออกไซด์"]
+              },
+              {
+                "id": "2",
+                "answer": "0.04%",
+                "acceptedAnswers": ["0.04", "ร้อยละ 0.04"],
+                "wordBank": ["78%", "21%", "0.93%", "0.04%", "0.03%"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "sc-ws01-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "ก๊าซอื่น ๆ สัดส่วน {{1}} · มีปริมาณน้อยมาก เช่น {{2}}",
+            "explanation": "แก๊สอื่น ๆ มีน้อยมาก (ประมาณ 0.03%) เช่น นีออน (Ne) ฮีเลียม (He)",
+            "hint": "ไนโตรเจนมากที่สุด รองลงมาคือออกซิเจน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "0.03%",
+                "acceptedAnswers": ["0.03", "ร้อยละ 0.03"],
+                "wordBank": ["78%", "21%", "0.93%", "0.04%", "0.03%"]
+              },
+              {
+                "id": "2",
+                "answer": "นีออน",
+                "acceptedAnswers": ["ฮีเลียม", "นีออน ฮีเลียม", "Ne", "He", "แก๊สนีออน", "แก๊สฮีเลียม"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "ให้นักเรียนอธิบายและตอบข้อความให้ถูกต้อง",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "sc-ws01-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "short_answer",
+            "prompt": "บอกส่วนประกอบของอากาศและหน้าที่ (3 ข้อ)",
+            "explanation": "แนวคำตอบ: 1) ไนโตรเจน (78%) หน้าที่: ช่วยเจือจางแก๊สออกซิเจนในอากาศไม่ให้เข้มข้นเกินไป เหมาะกับการดำรงชีวิต 2) ออกซิเจน (21%) หน้าที่: ใช้ในการหายใจของสิ่งมีชีวิต และช่วยในการเผาไหม้ 3) คาร์บอนไดออกไซด์ (ประมาณ 0.04%) หน้าที่: พืชใช้ในการสังเคราะห์ด้วยแสง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) ไนโตรเจน (78%) หน้าที่: ช่วยเจือจางแก๊สออกซิเจนในอากาศไม่ให้เข้มข้นเกินไป เหมาะกับการดำรงชีวิต 2) ออกซิเจน (21%) หน้าที่: ใช้ในการหายใจของสิ่งมีชีวิต และช่วยในการเผาไหม้ 3) คาร์บอนไดออกไซด์ (ประมาณ 0.04%) หน้าที่: พืชใช้ในการสังเคราะห์ด้วยแสง",
+            "keyConcepts": ["ไนโตรเจน", "ออกซิเจน", "คาร์บอนไดออกไซด์"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "sc-ws01-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "short_answer",
+            "prompt": "ถ้าหากพืชผักสวนครัวและต้นไม้ไม่มี สิ่งมีชีวิตจะเป็นอย่างไร เพราะเหตุใด",
+            "explanation": "พืชเป็นทั้งแหล่งอาหาร และผู้เติมออกซิเจนให้อากาศ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "สิ่งมีชีวิตจะขาดอาหาร และแก๊สออกซิเจนในอากาศจะค่อย ๆ ลดลง เพราะพืชเป็นผู้สร้างอาหารและปล่อยออกซิเจนออกมาเมื่อสังเคราะห์ด้วยแสง",
+            "keyConcepts": ["ขาดอาหาร", "ออกซิเจนลดลง เพราะพืชสร้างออกซิเจน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "sc-ws01-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "ส่วนประกอบของอากาศชนิดใดที่ช่วยให้เชื้อเพลิงติดไฟได้\nตอบ {{1}}",
+            "explanation": "แก๊สออกซิเจนช่วยให้เกิดการเผาไหม้ ถ้าครอบเทียนไว้จนออกซิเจนหมด เปลวไฟจะดับ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สออกซิเจน",
+                "acceptedAnswers": ["ออกซิเจน"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "sc-ws01-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "short_answer",
+            "prompt": "ในบริเวณใดที่มีอากาศบริสุทธิ์ (3 แห่ง)",
+            "explanation": "แนวคำตอบ: 1) ชายป่า 2) ชายทะเล 3) สวนสาธารณะ (สวนหย่อม สวนไม้ผล ไม้ดอก)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) ชายป่า 2) ชายทะเล 3) สวนสาธารณะ (สวนหย่อม สวนไม้ผล ไม้ดอก)",
+            "keyConcepts": ["ที่มีต้นไม้มาก", "ไม่มีควันรถหรือโรงงาน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "sc-ws01-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.pollution",
+            "type": "short_answer",
+            "prompt": "บริเวณใดมักมีอากาศไม่บริสุทธิ์ (2 แห่ง)",
+            "explanation": "ใบงานพิมพ์ว่า “สถานที่ใดไม่มีสภาวะอากาศไม่บริสุทธิ์” (ปฏิเสธซ้อน) จึงเขียนให้อ่านง่ายขึ้น — คำตอบเหมือนเฉลย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) บริเวณใกล้โรงงานอุตสาหกรรม 2) บริเวณที่การจราจรหนาแน่นติดขัด",
+            "keyConcepts": ["โรงงาน", "รถติด"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "sc-ws01-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "แก๊สชนิดใดที่ใช้ในการสังเคราะห์แสง เขียนเป็นภาษาวิทยาศาสตร์ {{1}}",
+            "explanation": "แก๊สคาร์บอนไดออกไซด์ เขียนเป็นสัญลักษณ์ว่า CO₂ (O₂ คือออกซิเจน, N₂ คือไนโตรเจน)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "CO2",
+                "acceptedAnswers": ["CO₂", "co2", "Co2"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "sc-ws01-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "short_answer",
+            "prompt": "ถ้าหากเราเดินขึ้นเขาเอเวอเรสต์จะมีอากาศอย่างไร และควรพกสิ่งใดไป เพราะเหตุใด",
+            "explanation": "ยิ่งสูง อากาศยิ่งเบาบาง ออกซิเจนที่หายใจเข้าไปแต่ละครั้งจึงน้อยลง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "อากาศบนยอดเขาสูงเบาบาง มีแก๊สออกซิเจนน้อย และหนาวเย็น จึงควรพกถังออกซิเจนสำรองเพื่อช่วยหายใจ และเสื้อกันหนาว",
+            "keyConcepts": ["อากาศเบาบาง ออกซิเจนน้อย", "อากาศหนาวเย็น", "พกถังออกซิเจน เพื่อช่วยหายใจ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "sc-ws01-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "short_answer",
+            "prompt": "ใต้น้ำมหาสมุทรหรือใต้ท้องทะเลมีแก๊สออกซิเจนหรือไม่ เพราะเหตุใด",
+            "explanation": "ออกซิเจนละลายอยู่ในน้ำ ปลาใช้เหงือกดึงออกซิเจนนั้นมาใช้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "มี เพราะแก๊สออกซิเจนละลายปนอยู่ในน้ำได้ ปลาและสัตว์ใต้ทะเลจึงนำออกซิเจนไปใช้หายใจได้",
+            "keyConcepts": ["มีออกซิเจน", "ออกซิเจนละลายในน้ำได้", "สัตว์น้ำใช้หายใจ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "sc-ws01-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.properties",
+            "type": "short_answer",
+            "prompt": "จากสำนวนภาษาไทย “ยิ่งสูงยิ่งหนาว” จากข้อความนี้ ยิ่งสูงอากาศจะเป็นอย่างไร",
+            "explanation": "บนภูเขาสูง อากาศเบาบางและเย็นกว่าที่ราบ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ยิ่งขึ้นที่สูง อากาศยิ่งเบาบาง ความกดอากาศลดลง และอุณหภูมิต่ำลง อากาศจึงเย็นลง",
+            "keyConcepts": ["อุณหภูมิลดลง / อากาศเย็นลง", "อากาศเบาบาง ความกดอากาศลดลง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "sc-ws01-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "short_answer",
+            "prompt": "แก๊สคาร์บอนไดออกไซด์ในอากาศมีความสำคัญอย่างไร",
+            "explanation": "แนวคำตอบ: พืชใช้ในกระบวนการสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "พืชใช้ในกระบวนการสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร",
+            "keyConcepts": ["พืชสร้างอาหาร"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "sc-ws01-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.properties",
+            "type": "short_answer",
+            "prompt": "คุณสมบัติของอากาศ ได้แก่ (2 ข้อ)",
+            "explanation": "แนวคำตอบ: 1) มีตัวตนและต้องการที่อยู่ 2) มีน้ำหนักและมีแรงดัน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) มีตัวตนและต้องการที่อยู่ 2) มีน้ำหนักและมีแรงดัน",
+            "keyConcepts": ["ต้องการที่อยู่", "มีน้ำหนัก"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "sc-ws01-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.properties",
+            "type": "short_answer",
+            "prompt": "ลูกโป่งพองและลอยตัวได้ เพราะเหตุใด",
+            "explanation": "อากาศที่เป่าเข้าไปต้องการที่อยู่ จึงดันลูกโป่งให้ขยายออกทุกทิศทาง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 3,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "เพราะอากาศต้องการที่อยู่และมีแรงดันทุกทิศทาง เมื่อเป่าอากาศเข้าไป อากาศจึงดันผิวลูกโป่งให้ขยายพองออก",
+            "keyConcepts": ["อากาศต้องการที่อยู่", "อากาศมีแรงดันทุกทิศทาง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    },
+    {
+      "title": "จงเติมคำตอบจากข้อความที่กำหนดให้ถูกต้อง (แก๊สออกซิเจน · แก๊สไนโตรเจน · แก๊สคาร์บอนไดออกไซด์ · ไอน้ำ)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "sc-ws01-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "ในอากาศมี {{1}} 78 %",
+            "explanation": "แก๊สไนโตรเจนมีมากที่สุด (78%) ช่วยเจือจางแก๊สออกซิเจน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สไนโตรเจน",
+                "acceptedAnswers": ["ไนโตรเจน"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "sc-ws01-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "ในอากาศมี {{1}} 21 %",
+            "explanation": "แก๊สออกซิเจนใช้หายใจและช่วยให้ไฟติด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สออกซิเจน",
+                "acceptedAnswers": ["ออกซิเจน"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "sc-ws01-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "คนใช้ {{1}} ในการหายใจ",
+            "explanation": "แก๊สออกซิเจนใช้หายใจและช่วยให้ไฟติด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สออกซิเจน",
+                "acceptedAnswers": ["ออกซิเจน"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "sc-ws01-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "สัตว์ใช้ {{1}} ในการหายใจ",
+            "explanation": "แก๊สออกซิเจนใช้หายใจและช่วยให้ไฟติด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สออกซิเจน",
+                "acceptedAnswers": ["ออกซิเจน"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "sc-ws01-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "พืชใช้ {{1}} ในการหายใจ",
+            "explanation": "แก๊สออกซิเจนใช้หายใจและช่วยให้ไฟติด",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สออกซิเจน",
+                "acceptedAnswers": ["ออกซิเจน"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "sc-ws01-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "{{1}} ช่วยให้ไฟติด (ช่วยการเผาไหม้)",
+            "explanation": "แก๊สออกซิเจนใช้หายใจและช่วยให้ไฟติด (ใบงานเขียนว่า “ติดไฟได้” — ที่ถูกคือออกซิเจน “ช่วยให้ไฟติด” ตัวมันเองไม่ใช่เชื้อเพลิง, R-SC-06)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สออกซิเจน",
+                "acceptedAnswers": ["ออกซิเจน"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "sc-ws01-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "{{1}} ในอากาศช่วยเจือจางแก๊สออกซิเจน ไม่ให้ไฟลุกไหม้รุนแรง",
+            "explanation": "แก๊สไนโตรเจนมีมากที่สุด (78%) ช่วยเจือจางแก๊สออกซิเจน (ใบงานเขียนว่า “ไม่ให้ติดไฟ” — ปรับเป็น “ไม่ให้ไฟลุกไหม้รุนแรง”, R-SC-06)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สไนโตรเจน",
+                "acceptedAnswers": ["ไนโตรเจน"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "sc-ws01-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "fill_blank",
+            "prompt": "{{1}} ทำให้เกิดเมฆ หมอก และรวมตัวกลายเป็นฝน",
+            "explanation": "ไอน้ำรวมตัวเป็นเมฆ หมอก และฝน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ไอน้ำ",
+                "acceptedAnswers": ["ไอน้ำ"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "sc-ws01-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "{{1}} ช่วยเจือจางแก๊สออกซิเจนให้คนสามารถนำไปใช้หายใจได้",
+            "explanation": "แก๊สไนโตรเจนมีมากที่สุด (78%) ช่วยเจือจางแก๊สออกซิเจน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สไนโตรเจน",
+                "acceptedAnswers": ["ไนโตรเจน"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "sc-ws01-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "fill_blank",
+            "prompt": "พืชใช้แก๊ส {{1}} เป็นวัตถุดิบในการสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร",
+            "explanation": "พืชใช้แก๊สคาร์บอนไดออกไซด์สร้างอาหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แก๊สคาร์บอนไดออกไซด์",
+                "acceptedAnswers": ["คาร์บอนไดออกไซด์"],
+                "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "จงตอบคำถามต่อไปนี้",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "sc-ws01-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "ordering",
+            "prompt": "อากาศแห้งประกอบไปด้วยแก๊สอะไรบ้าง เรียงลำดับแก๊สจากมากไปหาน้อย",
+            "explanation": "ไนโตรเจนประมาณ 78% → ออกซิเจนประมาณ 21% → อาร์กอนประมาณ 0.93% → คาร์บอนไดออกไซด์ประมาณ 0.04%",
+            "hint": "จำตัวเลข 78, 21, 0.93, 0.04",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "items": [
+              {
+                "id": "s1",
+                "text": "แก๊สไนโตรเจน"
+              },
+              {
+                "id": "s2",
+                "text": "แก๊สออกซิเจน"
+              },
+              {
+                "id": "s3",
+                "text": "แก๊สอาร์กอน"
+              },
+              {
+                "id": "s4",
+                "text": "แก๊สคาร์บอนไดออกไซด์"
+              }
+            ],
+            "answer": ["s1", "s2", "s3", "s4"]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "sc-ws01-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.composition",
+            "type": "short_answer",
+            "prompt": "นอกจากแก๊สต่าง ๆ แล้ว ในอากาศยังมีส่วนประกอบอะไรอีกบ้าง",
+            "explanation": "อากาศไม่ได้มีแต่แก๊ส ยังมีไอน้ำและฝุ่นละอองขนาดเล็กลอยปนอยู่ด้วย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ไอน้ำ (ความชื้น) และฝุ่นละออง เช่น เขม่าควัน และฝุ่น PM 2.5",
+            "keyConcepts": ["ไอน้ำ หรือ ความชื้น", "ฝุ่นละออง / เขม่าควัน / PM 2.5"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "sc-ws01-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "short_answer",
+            "prompt": "อากาศมีประโยชน์ต่อสิ่งมีชีวิตอย่างไร (3 ข้อ)",
+            "explanation": "แนวคำตอบ: 1) ใช้หายใจ สร้างพลังงาน (O₂) 2) พืชใช้สร้างอาหาร (CO₂) 3) ให้ธาตุอาหารแก่พืช (N₂) 4) ช่วยปรับอุณหภูมิโลก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "1) ใช้หายใจ สร้างพลังงาน (O₂) 2) พืชใช้สร้างอาหาร (CO₂) 3) ให้ธาตุอาหารแก่พืช (N₂) 4) ช่วยปรับอุณหภูมิโลก",
+            "keyConcepts": ["หายใจ", "พืชสร้างอาหาร", "ปรับอุณหภูมิ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "sc-ws01-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "science",
+            "chapterId": "science.air",
+            "topicId": "science.air.importance",
+            "type": "short_answer",
+            "prompt": "แก๊สออกซิเจนมีโอกาสหมดไปจากโลกของเราหรือไม่ เพราะเหตุใด",
+            "explanation": "พืชสร้างออกซิเจนเพิ่มทุกวันขณะสร้างอาหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-SC-KEY",
+              "page": 5,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "draft",
+            "modelAnswer": "ไม่หมด เพราะพืชสังเคราะห์ด้วยแสงทุกวัน และปล่อยแก๊สออกซิเจนออกมาทดแทนที่สิ่งมีชีวิตใช้ไป (แต่เราต้องช่วยกันรักษาต้นไม้)",
+            "keyConcepts": ["ไม่หมด", "พืชสังเคราะห์ด้วยแสง ปล่อยออกซิเจนทดแทน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "needs_review",
+  "publication": "draft"
+}

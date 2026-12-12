@@ -33,16 +33,40 @@ const strip = <T extends { __file?: string }>(x: T) => {
   return rest;
 };
 
-const counts: Record<string, { questions: number; lessons: number; flashcards: number }> = {};
+const worksheetIndex: Record<
+  string,
+  { id: string; title: string; subtitle?: string; items: number }[]
+> = {};
+const counts: Record<
+  string,
+  { questions: number; lessons: number; flashcards: number; worksheets: number }
+> = {};
 for (const s of content.subjects) {
   const questions = content.questions.filter((q) => q.subjectId === s.id && ship(q)).map(strip);
   const lessons = content.lessons.filter((l) => l.subjectId === s.id && ship(l));
   const flashcards = content.flashcards.filter((f) => f.subjectId === s.id && ship(f)).map(strip);
+  // A worksheet ships with only its shippable items; empty sections / worksheets are dropped.
+  const worksheets = content.worksheets
+    .filter((w) => w.subjectId === s.id && w.curriculumId === s.curriculumId && ship(w))
+    .map((w) => ({
+      ...strip(w),
+      sections: w.sections
+        .map((sec) => ({ ...sec, items: sec.items.filter((it) => ship(it.question)) }))
+        .filter((sec) => sec.items.length > 0),
+    }))
+    .filter((w) => w.sections.length > 0);
   counts[`${s.curriculumId}/${s.id}`] = {
     questions: questions.length,
     lessons: lessons.length,
     flashcards: flashcards.length,
+    worksheets: worksheets.length,
   };
+  worksheetIndex[`${s.curriculumId}/${s.id}`] = worksheets.map((w) => ({
+    id: w.id,
+    title: w.title,
+    ...(w.subtitle ? { subtitle: w.subtitle } : {}),
+    items: w.sections.reduce((n, sec) => n + sec.items.length, 0),
+  }));
   writeFileSync(
     join(OUT, 'subjects', `${s.curriculumId}--${s.id}.json`),
     JSON.stringify({
@@ -51,13 +75,23 @@ for (const s of content.subjects) {
       questions,
       lessons,
       flashcards,
+      worksheets,
     }),
   );
 }
 
 writeFileSync(
   join(OUT, 'catalog.json'),
-  JSON.stringify({ curricula: content.curricula, subjects: content.subjects, counts }, null, 2),
+  JSON.stringify(
+    {
+      curricula: content.curricula,
+      subjects: content.subjects,
+      counts,
+      worksheets: worksheetIndex,
+    },
+    null,
+    2,
+  ),
 );
 writeFileSync(
   join(OUT, 'subject-bundles.ts'),
