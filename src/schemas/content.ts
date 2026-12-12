@@ -22,6 +22,7 @@ export const idSchema = z.string().regex(ID, 'ID ต้องเป็นตั�
 
 export const subjectIdSchema = z.enum([
   'thai',
+  'math',
   'english',
   'science',
   'social',

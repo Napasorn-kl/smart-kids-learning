@@ -6,6 +6,6 @@
   "term": 2,
   "exam": "midterm",
   "examLabel": "สอบกลางภาค",
-  "subjects": ["thai", "english", "science", "social", "history", "health", "chinese"],
+  "subjects": ["thai", "math", "english", "science", "social", "history", "health", "chinese"],
   "default": true
 }

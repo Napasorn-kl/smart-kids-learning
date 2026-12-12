@@ -56,6 +56,11 @@
   --subj-strong: #b45309;
   --subj-soft: #fef3c7;
 }
+[data-subject='math'] {
+  --subj: #06b6d4;
+  --subj-strong: #0e7490;
+  --subj-soft: #cffafe;
+}
 [data-subject='english'] {
   --subj: #8b5cf6;
   --subj-strong: #6d28d9;

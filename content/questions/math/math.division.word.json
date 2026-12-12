@@ -1,0 +1,516 @@
+[
+  {
+    "id": "math-dword-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "แม่ค้ามีเงาะ 500 กิโลกรัม จัดใส่กล่อง กล่องละ 9 กิโลกรัม จะได้เงาะกี่กล่อง และเหลือเงาะกี่กิโลกรัม\nประโยคสัญลักษณ์: 500 ÷ 9 = □\nตอบ ได้ {{1}} กล่อง เหลือ {{2}} กิโลกรัม",
+    "explanation": "500 ÷ 9 = 55 เศษ 5 จึงได้ 55 กล่อง เหลือ 5 กิโลกรัม (ตรวจ: 55 × 9 + 5 = 500)",
+    "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 2,
+      "item": "ข้อ 2.1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "55"
+      },
+      {
+        "id": "2",
+        "answer": "5"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "มีเสื้อ 300 ตัว จัดใส่ถุง ถุงละ 8 ตัว จะได้เสื้อกี่ถุง และเหลือเสื้อกี่ตัว\nประโยคสัญลักษณ์: 300 ÷ 8 = □\nตอบ ได้ {{1}} ถุง เหลือ {{2}} ตัว",
+    "explanation": "300 ÷ 8 = 37 เศษ 4 จึงได้ 37 ถุง เหลือ 4 ตัว (ตรวจ: 37 × 8 + 4 = 300)",
+    "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 2,
+      "item": "ข้อ 2.2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "37"
+      },
+      {
+        "id": "2",
+        "answer": "4"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "คุณครูมีดินสอ 70 แท่ง แบ่งให้เด็ก 6 คน คนละเท่า ๆ กัน จะได้คนละกี่แท่ง และคุณครูเหลือดินสอกี่แท่ง\nประโยคสัญลักษณ์: 70 ÷ 6 = □\nตอบ ได้ {{1}} แท่ง เหลือ {{2}} แท่ง",
+    "explanation": "70 ÷ 6 = 11 เศษ 4 จึงได้ 11 แท่ง เหลือ 4 แท่ง (ตรวจ: 11 × 6 + 4 = 70)",
+    "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 2,
+      "item": "ข้อ 2.3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "11"
+      },
+      {
+        "id": "2",
+        "answer": "4"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "ร้านค้ามีขนม 250 ห่อ จัดใส่กล่อง กล่องละ 7 ห่อ จะได้กี่กล่อง และเหลือขนมกี่ห่อ\nประโยคสัญลักษณ์: 250 ÷ 7 = □\nตอบ ได้ {{1}} กล่อง เหลือ {{2}} ห่อ",
+    "explanation": "250 ÷ 7 = 35 เศษ 5 จึงได้ 35 กล่อง เหลือ 5 ห่อ (ตรวจ: 35 × 7 + 5 = 250)",
+    "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 2,
+      "item": "ข้อ 2.4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "35"
+      },
+      {
+        "id": "2",
+        "answer": "5"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "มีน้ำอ้อย 310 ขวด แจกเด็ก 4 คน คนละเท่า ๆ กัน จะได้คนละกี่ขวด และเหลือน้ำอ้อยกี่ขวด\nประโยคสัญลักษณ์: 310 ÷ 4 = □\nตอบ ได้ {{1}} ขวด เหลือ {{2}} ขวด",
+    "explanation": "310 ÷ 4 = 77 เศษ 2 จึงได้ 77 ขวด เหลือ 2 ขวด (ตรวจ: 77 × 4 + 2 = 310)",
+    "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 2,
+      "item": "ข้อ 2.5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "77"
+      },
+      {
+        "id": "2",
+        "answer": "2"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "โรงเรียนมีนักเรียน 180 คน จัดเป็นแถว แถวละ 7 คน จะได้กี่แถว และเหลือนักเรียนที่ไม่มีแถวกี่คน\nประโยคสัญลักษณ์: 180 ÷ 7 = □\nตอบ ได้ {{1}} แถว เหลือ {{2}} คน",
+    "explanation": "180 ÷ 7 = 25 เศษ 5 จึงได้ 25 แถว เหลือ 5 คน (ตรวจ: 25 × 7 + 5 = 180)",
+    "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 2,
+      "item": "ข้อ 2.6"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "25"
+      },
+      {
+        "id": "2",
+        "answer": "5"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "ดาวมีส้ม 549 กิโลกรัม จัดใส่ตะกร้า ตะกร้าละ 5 กิโลกรัม จะได้กี่ตะกร้า และเหลือส้มกี่กิโลกรัม\nประโยคสัญลักษณ์: 549 ÷ 5 = □\nตอบ ได้ {{1}} ตะกร้า เหลือ {{2}} กิโลกรัม",
+    "explanation": "549 ÷ 5 = 109 เศษ 4 จึงได้ 109 ตะกร้า เหลือ 4 กิโลกรัม (ตรวจ: 109 × 5 + 4 = 549)",
+    "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 17,
+      "item": "ตอนที่ 2 ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "109"
+      },
+      {
+        "id": "2",
+        "answer": "4"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "มีเก้าอี้ 4,980 ตัว จัดเป็นแถว แถวละ 4 ตัว จะได้เก้าอี้ทั้งหมดกี่แถว\nประโยคสัญลักษณ์: 4,980 ÷ 4 = □\nตอบ {{1}} แถว",
+    "explanation": "4,980 ÷ 4 = 1,245 จึงตอบ 1,245 แถว",
+    "hint": "ของทั้งหมด ÷ จำนวนต่อกลุ่ม = จำนวนกลุ่ม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 5,
+      "item": "ข้อ 1.1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,245"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "ต้นจ่ายเงินค่าข้าว 6 จาน เป็นเงิน 276 บาท ข้าวแต่ละจานราคาเท่ากัน ข้าวราคาจานละกี่บาท\nประโยคสัญลักษณ์: 276 ÷ 6 = □\nตอบ {{1}} บาท",
+    "explanation": "276 ÷ 6 = 46 จึงตอบ 46 บาท",
+    "hint": "ของทั้งหมด ÷ จำนวนต่อกลุ่ม = จำนวนกลุ่ม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 5,
+      "item": "ข้อ 1.2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "46"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "มีเก้าอี้ 4,000 ตัว จัดเป็นแถว แถวละ 8 ตัว จะได้ทั้งหมดกี่แถว\nประโยคสัญลักษณ์: 4,000 ÷ 8 = □\nตอบ {{1}} แถว",
+    "explanation": "4,000 ÷ 8 = 500 จึงตอบ 500 แถว",
+    "hint": "ของทั้งหมด ÷ จำนวนต่อกลุ่ม = จำนวนกลุ่ม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 5,
+      "item": "ข้อ 1.3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "500"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "fill_blank",
+    "prompt": "มิวมีกระต่าย 3,995 ตัว จัดใส่กรง กรงละ 5 ตัว จะต้องมีกรงทั้งหมดกี่กรง\nประโยคสัญลักษณ์: 3,995 ÷ 5 = □\nตอบ {{1}} กรง",
+    "explanation": "3,995 ÷ 5 = 799 จึงตอบ 799 กรง",
+    "hint": "ของทั้งหมด ÷ จำนวนต่อกลุ่ม = จำนวนกลุ่ม",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 18,
+      "item": "ตอนที่ 2 ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "799"
+      }
+    ]
+  },
+  {
+    "id": "math-dword-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "mcq",
+    "prompt": "มีเชือก 26 เมตร ตัดเป็นเส้น เส้นละ 6 เมตร จะได้เชือกกี่เส้น และเหลือเชือกกี่เมตร",
+    "explanation": "26 ÷ 6 = 4 เศษ 2 (4 × 6 = 24 เหลืออีก 2) จึงได้ 4 เส้น เหลือ 2 เมตร",
+    "hint": "6 × 4 = 24",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 14,
+      "item": "ตอนที่ 1 ข้อ 6"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "3 เส้น เหลือ 2 เมตร"
+      },
+      {
+        "id": "ข",
+        "text": "4 เส้น เหลือ 2 เมตร"
+      },
+      {
+        "id": "ค",
+        "text": "4 เส้น เหลือ 3 เมตร"
+      },
+      {
+        "id": "ง",
+        "text": "5 เส้น เหลือ 2 เมตร"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-dword-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "mcq",
+    "prompt": "มีหนังสือ 300 เล่ม แบ่งเป็นกอง กองละ 9 เล่ม จะได้ทั้งหมดกี่กอง และเหลือหนังสือกี่เล่ม",
+    "explanation": "300 ÷ 9 = 33 เศษ 3 (33 × 9 = 297) · เศษ 9 เป็นไปไม่ได้ เพราะเศษต้องน้อยกว่าตัวหาร",
+    "hint": "เศษต้องน้อยกว่าตัวหาร (9) เสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 14,
+      "item": "ตอนที่ 1 ข้อ 7"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "13 กอง เหลือ 3 เล่ม"
+      },
+      {
+        "id": "ข",
+        "text": "33 กอง เหลือ 3 เล่ม"
+      },
+      {
+        "id": "ค",
+        "text": "33 กอง เหลือ 5 เล่ม"
+      },
+      {
+        "id": "ง",
+        "text": "33 กอง เหลือ 9 เล่ม"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-dword-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "mcq",
+    "prompt": "มีส้ม 145 ผล แบ่งให้น้อง 5 คน คนละเท่า ๆ กัน จะได้คนละกี่ผล",
+    "explanation": "145 ÷ 5 = 29 (ตรวจ: 29 × 5 = 145)",
+    "hint": "30 × 5 = 150 ซึ่งมากเกินไป 5",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 14,
+      "item": "ตอนที่ 1 ข้อ 8"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "26 ผล"
+      },
+      {
+        "id": "ข",
+        "text": "27 ผล"
+      },
+      {
+        "id": "ค",
+        "text": "28 ผล"
+      },
+      {
+        "id": "ง",
+        "text": "29 ผล"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "math-dword-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "mcq",
+    "prompt": "น้ำทิพย์ทำงาน 3 เดือน ได้เงินทั้งหมด 9,036 บาท ได้เงินเดือนละเท่า ๆ กัน น้ำทิพย์ได้เงินเดือนละกี่บาท",
+    "explanation": "9,036 ÷ 3 = 3,012 (ตรวจ: 3,012 × 3 = 9,036)",
+    "hint": "หารสั้นทีละหลัก: 9 ÷ 3, 0 ÷ 3, 3 ÷ 3, 6 ÷ 3",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 14,
+      "item": "ตอนที่ 1 ข้อ 9"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "3,002 บาท"
+      },
+      {
+        "id": "ข",
+        "text": "3,012 บาท"
+      },
+      {
+        "id": "ค",
+        "text": "3,120 บาท"
+      },
+      {
+        "id": "ง",
+        "text": "3,210 บาท"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-dword-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.word",
+    "type": "mcq",
+    "prompt": "ธาราเลี้ยงไก่ 770 ตัว จับใส่กรง กรงละ 5 ตัว จะต้องมีกรงทั้งหมดกี่กรง",
+    "explanation": "770 ÷ 5 = 154 (ตรวจ: 154 × 5 = 770)",
+    "hint": "ไก่ทั้งหมด ÷ ไก่ต่อกรง",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 14,
+      "item": "ตอนที่ 1 ข้อ 10"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "134 กรง"
+      },
+      {
+        "id": "ข",
+        "text": "144 กรง"
+      },
+      {
+        "id": "ค",
+        "text": "154 กรง"
+      },
+      {
+        "id": "ง",
+        "text": "164 กรง"
+      }
+    ],
+    "answer": "ค"
+  }
+]

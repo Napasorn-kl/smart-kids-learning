@@ -1,6 +1,6 @@
 # CLAUDE.md — Smart Kids Learning
 
-เว็บแอป PWA ทบทวนบทเรียน ป.3 (7 วิชา) — static SPA, ไม่มี backend/login, progress อยู่ใน IndexedDB
+เว็บแอป PWA ทบทวนบทเรียน ป.3 (8 วิชา) — static SPA, ไม่มี backend/login, progress อยู่ใน IndexedDB
 
 ## เริ่มทุก session
 1. อ่าน `TASKS.md` (สถานะเฟส + งานถัดไป) ก่อนทำอะไร

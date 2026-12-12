@@ -2,6 +2,7 @@ import { Fragment } from 'react';
 import type { FillBlankQuestion } from '../types';
 import { markClass, splitBlanks } from './helpers';
 import { MarkBadge, type RendererProps } from './shared';
+import { isNumericAnswer } from '../grading/normalize';
 import { cn } from '@/lib/cn';
 
 export function FillBlankRenderer({
@@ -61,7 +62,9 @@ export function FillBlankRenderer({
                   disabled={locked}
                   className={cn(box, 'focus-visible:border-(--subj-strong)')}
                   type="text"
-                  inputMode="text"
+                  inputMode={
+                    isNumericAnswer([b.answer, ...(b.acceptedAnswers ?? [])]) ? 'decimal' : 'text'
+                  }
                   autoComplete="off"
                   autoCapitalize="off"
                   spellCheck={false}

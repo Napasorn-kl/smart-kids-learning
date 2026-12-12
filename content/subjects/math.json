@@ -1,0 +1,45 @@
+{
+  "id": "math",
+  "curriculumId": "p3-2569-t2-midterm",
+  "title": "คณิตศาสตร์",
+  "shortTitle": "คณิต",
+  "lang": "th",
+  "icon": "calculator",
+  "scope": [
+    "การหาร: ความสัมพันธ์ของการคูณและการหาร หารสั้น หารยาว การหารที่มีเศษ โจทย์ปัญหา",
+    "การวัดความยาว: หน่วยและเครื่องมือวัด การเปลี่ยนหน่วย การเปรียบเทียบ การบวก ลบ คูณ หารความยาว โจทย์ปัญหา",
+    "เงินและบันทึกรายรับรายจ่าย: บวก ลบ คูณ หารเงิน (บาท สตางค์) โจทย์ปัญหา บันทึกรายรับรายจ่าย"
+  ],
+  "chapters": [
+    {
+      "id": "math.division",
+      "title": "การหาร",
+      "topics": [
+        { "id": "math.division.relation", "title": "การคูณกับการหาร และหาตัวไม่ทราบค่า" },
+        { "id": "math.division.short", "title": "การหารสั้น" },
+        { "id": "math.division.long", "title": "การหารยาว" },
+        { "id": "math.division.word", "title": "โจทย์ปัญหาการหาร" }
+      ]
+    },
+    {
+      "id": "math.length",
+      "title": "การวัดความยาว",
+      "topics": [
+        { "id": "math.length.units", "title": "หน่วยและเครื่องมือวัดความยาว" },
+        { "id": "math.length.convert", "title": "การเปลี่ยนหน่วยความยาว" },
+        { "id": "math.length.compare", "title": "การเปรียบเทียบความยาว" },
+        { "id": "math.length.calc", "title": "การบวก ลบ คูณ หารความยาว" },
+        { "id": "math.length.word", "title": "โจทย์ปัญหาความยาว" }
+      ]
+    },
+    {
+      "id": "math.money",
+      "title": "เงินและบันทึกรายรับรายจ่าย",
+      "topics": [
+        { "id": "math.money.calc", "title": "การบวก ลบเงิน" },
+        { "id": "math.money.word", "title": "โจทย์ปัญหาเงิน" },
+        { "id": "math.money.record", "title": "บันทึกรายรับรายจ่าย" }
+      ]
+    }
+  ]
+}

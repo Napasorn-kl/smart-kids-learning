@@ -64,7 +64,7 @@ feature/claude branch → CI (GitHub Actions) → PR → develop
 ## 5. Smoke test หลัง deploy (5 นาที)
 > UAT เต็มรูปแบบบนเครื่องจริง: ดู [UAT.md](UAT.md)
 
-1. เปิด `https://napasorn-kl.github.io/smart-kids-learning/` บน iPhone/iPad และ Android → การ์ด 7 วิชาแสดง
+1. เปิด `https://napasorn-kl.github.io/smart-kids-learning/` บน iPhone/iPad และ Android → การ์ด 8 วิชาแสดง
 2. เปิด `…/smart-kids-learning/subjects/science` ตรง ๆ แล้ว refresh → แสดงหน้าวิชา (ไม่ขึ้นหน้า 404 ของ GitHub)
 3. ทำแบบฝึก 3 ข้อ → คะแนนถูก
 4. เริ่มข้อสอบ → reload → ทำต่อได้

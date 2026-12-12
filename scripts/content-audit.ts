@@ -2,6 +2,10 @@
  * npm run content:audit — automated quality checks over PUBLISHED content (verified + approved).
  * Writes docs/QA_REPORT.md. Exits 1 on a blocking problem (missing explanation, duplicate question,
  * duplicate option, answer not among options). Advisory findings are listed but do not fail.
+ *
+ * `--drafts` (npm run content:audit -- --drafts): also audit draft / needs_review content so the
+ * owner sees problems BEFORE approving it. Writes docs/QA_REPORT_DRAFTS.md instead (gitignored);
+ * never changes any status and never touches QA_REPORT.md.
  */
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -17,7 +21,10 @@ if (content.errors.length) {
 const subjects = content.subjects.filter(
   (s) => s.curriculumId === content.curricula.find((c) => c.default)?.id,
 );
-const qs = content.questions.filter(isPublishable);
+const drafts = process.argv.includes('--drafts');
+const audited = (x: { verification: string; publication: string }) =>
+  drafts ? x.verification !== 'rejected' : isPublishable(x);
+const qs = content.questions.filter(audited);
 
 const CJK = /[一-鿿]/;
 const norm = (s: string) => s.replace(/[\s.,!?'"“”‘’()（）_…:;·\-–—]/g, '').toLowerCase();
@@ -134,7 +141,7 @@ const fmt = (r: Record<string, number>) =>
     .map(([k, v]) => `${k} ${v}`)
     .join(', ');
 const total = qs.length;
-const lessons = content.lessons.filter(isPublishable);
+const lessons = content.lessons.filter(audited);
 
 const lines = [
   '# QA_REPORT — ตรวจเนื้อหาอัตโนมัติ',
@@ -178,8 +185,11 @@ const lines = [
   })(),
   '',
 ];
-writeFileSync(join(ROOT, 'docs/QA_REPORT.md'), lines.join('\n'));
+writeFileSync(
+  join(ROOT, drafts ? 'docs/QA_REPORT_DRAFTS.md' : 'docs/QA_REPORT.md'),
+  lines.join('\n'),
+);
 console.log(
-  `content:audit — ${total} ข้อ · ต้องแก้ ${blocking.length} · ข้อสังเกต ${advisory.length} · หัวข้อ < 3 ข้อ ${coverage.length} → docs/QA_REPORT.md`,
+  `content:audit — ${total} ข้อ · ต้องแก้ ${blocking.length} · ข้อสังเกต ${advisory.length} · หัวข้อ < 3 ข้อ ${coverage.length} → docs/${drafts ? 'QA_REPORT_DRAFTS' : 'QA_REPORT'}.md`,
 );
 process.exit(blocking.length ? 1 : 0);
