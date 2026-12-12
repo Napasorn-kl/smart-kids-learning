@@ -39,7 +39,7 @@ export function McqRenderer({
             />
             <span
               aria-hidden="true"
-              className="grid size-10 shrink-0 place-items-center rounded-full border-2 border-(--subj-strong)/40 font-display text-lg font-bold text-(--subj-strong) group-has-checked:border-(--subj-strong) group-has-checked:bg-(--subj-strong) group-has-checked:text-white"
+              className="grid size-9 shrink-0 place-items-center rounded-full border-2 border-(--subj-strong)/40 min-[400px]:size-10 font-display text-lg font-bold text-(--subj-strong) group-has-checked:border-(--subj-strong) group-has-checked:bg-(--subj-strong) group-has-checked:text-white"
             >
               {LETTERS[i] ?? i + 1}
             </span>
@@ -108,7 +108,10 @@ export function TrueFalseRenderer({
         return (
           <label
             key={c.label}
-            className={cn(choiceClass(locked, mark), 'min-h-20 justify-center text-2xl')}
+            className={cn(
+              choiceClass(locked, mark),
+              'min-h-20 flex-wrap justify-center gap-x-2 text-xl min-[400px]:text-2xl',
+            )}
           >
             <input
               type="radio"
@@ -118,7 +121,7 @@ export function TrueFalseRenderer({
               onChange={() => onChange(c.value)}
               className={inputClass}
             />
-            <span aria-hidden="true" className="text-3xl">
+            <span aria-hidden="true" className="text-2xl min-[400px]:text-3xl">
               {c.emoji}
             </span>
             <span className="font-display font-semibold">{c.label}</span>

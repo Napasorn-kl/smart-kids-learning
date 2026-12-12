@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><clipPath id="c"><circle cx="60" cy="60" r="58"/></clipPath></defs><g clip-path="url(#c)"><circle cx="60" cy="60" r="58" fill="#fce7f3"/><circle cx="42" cy="38" r="12" fill="#fcd9b6" stroke="#243047" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 96 V70 a20 20 0 0 1 40 0 V96 Z" fill="#3b82f6" stroke="#243047" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="78" cy="38" r="12" fill="#fcd9b6" stroke="#243047" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M66 34 q12 -16 24 0 q0 -10 -12 -12 q-12 2 -12 12Z" fill="#7c2d12"/><path d="M58 96 L64 62 a14 14 0 0 1 28 0 L98 96 Z" fill="#ec4899" stroke="#243047" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="60" cy="74" r="9" fill="#fcd9b6" stroke="#243047" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 100 V90 a10 10 0 0 1 20 0 V100 Z" fill="#facc15" stroke="#243047" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><defs><radialGradient id="parents-bg" cx="0.4" cy="0.25" r="0.9"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#fde4f1"/><stop offset="1" stop-color="#f9c6e1"/></radialGradient></defs><circle cx="60" cy="60" r="58" fill="url(#parents-bg)"/><defs><radialGradient id="parents-sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="rgba(30,41,59,0.32)"/><stop offset="1" stop-color="rgba(30,41,59,0)"/></radialGradient></defs><ellipse cx="60" cy="102" rx="44" ry="7.92" fill="url(#parents-sh)"/><defs><linearGradient id="parents-d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c9ded"/><stop offset="1" stop-color="#1e63c7"/></linearGradient><linearGradient id="parents-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f48fb1"/><stop offset="1" stop-color="#c2185b"/></linearGradient><linearGradient id="parents-k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe082"/><stop offset="1" stop-color="#f9a825"/></linearGradient></defs><g transform="translate(36 40) scale(1.5)">
+  <path d="M-16 44 C-16 26 -10 18 0 18 C10 18 16 26 16 44Z" fill="url(#parents-d)" stroke="rgba(0,0,0,0.25)" stroke-width="1.2"/>
+  
+  <circle cx="0" cy="0" r="12" fill="#f2c29b" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+  <path d="M-12 -2 C-12 -14 12 -14 12 -2 C8 -8 -6 -10 -12 -2Z" fill="#3e2a1e"/>
+  <g fill="#2a1a0e"><circle cx="-4.5" cy="1" r="1.5"/><circle cx="4.5" cy="1" r="1.5"/></g>
+  <path d="M-4 6 C-2 8.5 2 8.5 4 6" stroke="#8d4a3a" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+  <g fill="#f8a5a5" opacity="0.6"><circle cx="-7.5" cy="5" r="2"/><circle cx="7.5" cy="5" r="2"/></g></g><g transform="translate(84 42) scale(1.45)">
+  <path d="M-16 44 C-16 26 -10 18 0 18 C10 18 16 26 16 44Z" fill="url(#parents-m)" stroke="rgba(0,0,0,0.25)" stroke-width="1.2"/>
+  <path d="M-13 2 C-14 -14 14 -14 13 2 L14 20 H-14Z" fill="#5d3a1e"/>
+  <circle cx="0" cy="0" r="12" fill="#f6cda8" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+  <path d="M-12 -2 C-12 -14 12 -14 12 -2 C8 -8 -6 -10 -12 -2Z" fill="#5d3a1e"/>
+  <g fill="#2a1a0e"><circle cx="-4.5" cy="1" r="1.5"/><circle cx="4.5" cy="1" r="1.5"/></g>
+  <path d="M-4 6 C-2 8.5 2 8.5 4 6" stroke="#8d4a3a" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+  <g fill="#f8a5a5" opacity="0.6"><circle cx="-7.5" cy="5" r="2"/><circle cx="7.5" cy="5" r="2"/></g></g><g transform="translate(60 70) scale(0.95)">
+  <path d="M-16 44 C-16 26 -10 18 0 18 C10 18 16 26 16 44Z" fill="url(#parents-k)" stroke="rgba(0,0,0,0.25)" stroke-width="1.2"/>
+  
+  <circle cx="0" cy="0" r="12" fill="#f6cda8" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+  <path d="M-12 -2 C-12 -14 12 -14 12 -2 C8 -8 -6 -10 -12 -2Z" fill="#3e2a1e"/>
+  <g fill="#2a1a0e"><circle cx="-4.5" cy="1" r="1.5"/><circle cx="4.5" cy="1" r="1.5"/></g>
+  <path d="M-4 6 C-2 8.5 2 8.5 4 6" stroke="#8d4a3a" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+  <g fill="#f8a5a5" opacity="0.6"><circle cx="-7.5" cy="5" r="2"/><circle cx="7.5" cy="5" r="2"/></g></g></svg>

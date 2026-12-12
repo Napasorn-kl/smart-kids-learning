@@ -23,7 +23,7 @@ export const markClass = (mark: Mark, fallback = 'border-line bg-surface') =>
 /** Large selectable card wrapping a native radio/checkbox (keyboard + screen reader friendly). */
 export const choiceClass = (locked: boolean, mark: Mark) =>
   cn(
-    'flex min-h-14 w-full items-center gap-3 rounded-(--radius-control) border-2 px-4 py-3 text-left',
+    'flex min-h-14 w-full min-w-0 items-center gap-3 rounded-(--radius-control) border-2 px-3 py-3 text-left min-[400px]:px-4',
     'has-focus-visible:outline-3 has-focus-visible:outline-focus',
     !mark && 'has-checked:border-(--subj-strong) has-checked:bg-(--subj-soft)',
     !locked && 'cursor-pointer hover:border-(--subj-strong)/60 active:translate-y-0.5',

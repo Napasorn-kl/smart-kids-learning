@@ -7,8 +7,8 @@ import { QuestionPlayer } from '@/features/question-engine';
 import { useSession } from '@/features/session/context';
 import type { Lesson } from '@/schemas/content';
 import { InfoCards, InfoSteps } from './Infographics';
+import { LessonImage } from './LessonImage';
 import { lessonWidgets } from './widgets';
-import { withBase } from '@/lib/base-url';
 
 type Block = Lesson['blocks'][number];
 
@@ -124,30 +124,7 @@ export function LessonBlocks({ lesson, bundle }: { lesson: Lesson; bundle: Subje
           </div>
         );
       case 'image':
-        // On narrow phones the picture keeps a readable size and scrolls sideways.
-        return (
-          <figure key={i} className="mx-auto w-full max-w-3xl min-w-0">
-            <div
-              className="overflow-x-auto rounded-(--radius-card)"
-              // A scrollable region must be keyboard-focusable (axe: scrollable-region-focusable).
-              // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex
-              tabIndex={0}
-              role="group"
-              aria-label="ภาพประกอบ (เลื่อนซ้าย-ขวาได้)"
-            >
-              <img
-                src={withBase(b.src)}
-                alt={b.alt}
-                className="h-auto w-full min-w-[600px] sm:min-w-0"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <figcaption className="mt-1 text-center text-sm text-muted sm:hidden">
-              ↔ ปัดซ้าย-ขวาเพื่อดูภาพเต็ม
-            </figcaption>
-          </figure>
-        );
+        return <LessonImage key={i} src={b.src} alt={b.alt} />;
       case 'cards':
         return <InfoCards key={i} block={b} />;
       case 'steps':

@@ -25,6 +25,8 @@ export function MatchingRenderer({
   const leftIndex = new Map(q.left.map((l, i) => [l.id, i]));
   const ownerOf = (rightId: string) => Object.keys(pairs).find((l) => pairs[l] === rightId);
   const textOf = (items: typeof q.left, id: string) => items.find((i) => i.id === id)?.text ?? '';
+  // Narrow screens: each word tile is as wide as its word (flex-basis = content) and
+  // tiles flow onto the next row when there is no room — words never break inside.
 
   const pickRight = (rightId: string) => {
     if (!active) return;
@@ -46,26 +48,38 @@ export function MatchingRenderer({
     i === undefined ? null : (
       <span
         aria-hidden="true"
-        className="grid size-8 shrink-0 place-items-center rounded-full text-sm font-bold text-white"
+        className={cn(corner, 'grid place-items-center text-sm font-bold text-white')}
         style={{ backgroundColor: PAIR_COLOURS[i % PAIR_COLOURS.length] }}
       >
         {i + 1}
       </span>
     );
 
+  // The pair circle sits in the tile's corner, so the words get the whole tile width.
+  const corner = 'absolute top-1.5 left-1.5 size-7 rounded-full';
   const tile =
-    'flex min-h-14 w-full items-center gap-3 rounded-(--radius-control) border-2 px-3 py-2 text-left';
+    'relative flex min-h-14 w-full min-w-0 flex-wrap items-center gap-y-1 rounded-(--radius-control) border-2 py-2 pr-3 pl-10 text-left leading-snug';
+  // Picture tiles in the narrow grid: circle in the corner, picture and word centred.
+  const wordTile = 'justify-center px-2 pt-8 @xl:justify-start @xl:pt-2 @xl:pr-3 @xl:pl-10';
 
+  // Layout follows the space the question really has (container query, in rem so the
+  // "large text" setting counts too): narrow → words in a grid on top, meanings below
+  // at full width; wide → the classic two columns side by side. Nothing overflows.
   return (
-    <div>
-      {!locked && <p className="mb-3 text-sm text-muted">แตะคำทางซ้าย แล้วแตะคำที่เป็นคู่กันทางขวา</p>}
-      <div className="grid grid-cols-2 gap-3 sm:gap-6">
-        <ul className="grid content-start gap-3" aria-label="ด้านซ้าย">
+    <div className="@container">
+      {!locked && (
+        <p className="mb-3 text-sm text-muted">
+          <span className="@xl:hidden">แตะคำด้านบน แล้วแตะความหมายที่เป็นคู่กันด้านล่าง</span>
+          <span className="hidden @xl:inline">แตะคำทางซ้าย แล้วแตะคำที่เป็นคู่กันทางขวา</span>
+        </p>
+      )}
+      <div className="grid gap-4 @xl:grid-cols-2 @xl:gap-6">
+        <ul className="flex flex-wrap content-start gap-2 @xl:grid @xl:gap-3" aria-label="คำ">
           {q.left.map((l, i) => {
             const paired = pairs[l.id];
             const mark = result ? (result.parts?.[l.id] ? 'correct' : 'wrong') : undefined;
             return (
-              <li key={l.id}>
+              <li key={l.id} className="flex max-w-full min-w-28 flex-[1_1_auto] @xl:min-w-0">
                 <button
                   type="button"
                   disabled={locked}
@@ -74,6 +88,7 @@ export function MatchingRenderer({
                   onClick={() => setActive(active === l.id ? null : l.id)}
                   className={cn(
                     tile,
+                    l.media && wordTile,
                     active === l.id && 'ring-2 ring-(--subj-strong)',
                     !locked && 'hover:border-(--subj-strong)/60',
                     markClass(
@@ -87,16 +102,16 @@ export function MatchingRenderer({
                   {paired ? (
                     badge(i)
                   ) : (
-                    <span className="size-8 shrink-0 rounded-full border-2 border-dashed border-line" />
+                    <span className={cn(corner, 'border-2 border-dashed border-line')} />
                   )}
-                  <ItemContent item={l} />
+                  <ItemContent item={l} stack className="w-full" />
                   <MarkBadge mark={mark} />
                 </button>
               </li>
             );
           })}
         </ul>
-        <ul className="grid content-start gap-3" aria-label="ด้านขวา">
+        <ul className="grid content-start gap-2 @xl:gap-3" aria-label="ความหมาย">
           {right.map((r) => {
             const owner = ownerOf(r.id);
             return (
@@ -114,8 +129,8 @@ export function MatchingRenderer({
                     'disabled:cursor-default',
                   )}
                 >
-                  {owner ? badge(leftIndex.get(owner)) : <span className="size-8 shrink-0" />}
-                  <ItemContent item={r} />
+                  {owner && badge(leftIndex.get(owner))}
+                  <ItemContent item={r} className="w-full" />
                 </button>
               </li>
             );

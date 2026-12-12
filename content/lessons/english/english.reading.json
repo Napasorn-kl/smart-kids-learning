@@ -1,0 +1,92 @@
+{
+  "id": "english.reading",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "english",
+  "title": "Unseen Passage — อ่านเรื่องที่ไม่เคยเห็น",
+  "topicIds": ["english.reading.unseen", "english.reading.comprehension"],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "ข้อสอบจะมีเรื่องสั้นภาษาอังกฤษที่ไม่เคยอ่านมาก่อน ให้อ่านแล้วเติมคำหรือตอบคำถาม ในใบงานมี 5 เรื่อง: The Funny Pony · My Family · The Lost Puppy · The Secret Waterfall Adventure · King of the Beasts"
+    },
+    {
+      "type": "steps",
+      "title": "อ่านแล้วตอบให้ถูก",
+      "items": [
+        {
+          "emoji": "👀",
+          "title": "อ่านคำถามก่อน",
+          "text": "รู้ก่อนว่าต้องหาอะไรในเรื่อง"
+        },
+        {
+          "emoji": "📖",
+          "title": "อ่านเรื่องทั้งหมด 1 รอบ",
+          "text": "เรื่องนี้เกี่ยวกับใคร ทำอะไร ที่ไหน"
+        },
+        {
+          "emoji": "🔎",
+          "title": "หาคำสำคัญในเรื่อง",
+          "text": "มองหาคำเดียวกับในคำถาม แล้วอ่านประโยคนั้นให้ละเอียด"
+        },
+        {
+          "emoji": "✏️",
+          "title": "ตอบเป็นประโยค",
+          "text": "How old is the sister? → She is two years old."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": ["คำถาม", "ถามเรื่อง", "ตัวอย่างคำตอบ"],
+      "rows": [
+        ["Who …?", "ใคร", "Leo and Mia."],
+        ["What …?", "อะไร", "They like to play games together."],
+        ["What color …?", "สีอะไร", "brown"],
+        ["Where …?", "ที่ไหน", "behind a bushy tree"],
+        ["When …?", "เมื่อไร", "on Friday afternoon"],
+        ["Why …?", "ทำไม", "so it would feel safe"],
+        ["How many …?", "กี่ (จำนวน)", "There are five people in my family."],
+        ["How old …?", "อายุเท่าไร", "She is two years old."],
+        ["How …?", "อย่างไร", "with their paws and teeth"]
+      ]
+    },
+    {
+      "type": "table",
+      "columns": ["คำจากเรื่องอ่าน", "ความหมาย"],
+      "rows": [
+        ["pony", "ม้าตัวเล็ก"],
+        ["tail", "หาง"],
+        ["farm", "ฟาร์ม"],
+        ["puppy", "ลูกสุนัข"],
+        ["bark", "เห่า"],
+        ["shivering", "ตัวสั่น"],
+        ["owner", "เจ้าของ"],
+        ["village", "หมู่บ้าน"],
+        ["forest", "ป่า"],
+        ["river", "แม่น้ำ"],
+        ["canoe", "เรือแคนู"],
+        ["donkey", "ลา"],
+        ["waterfall", "น้ำตก"],
+        ["first / second / third", "ที่หนึ่ง / ที่สอง / ที่สาม"],
+        ["hungry", "หิว"],
+        ["prey", "เหยื่อ / ล่าเป็นอาหาร"],
+        ["paws", "อุ้งเท้า"],
+        ["cubs", "ลูกสิงโต"],
+        ["meat-eaters", "สัตว์กินเนื้อ"],
+        ["roar", "คำราม"]
+      ]
+    },
+    {
+      "type": "miniQuiz",
+      "questionIds": ["en-unseen-001", "en-unseen-002"]
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "SRC-EN-KEY",
+      "pages": [12, 13, 14, 15, 16]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}
