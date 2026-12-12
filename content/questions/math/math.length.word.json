@@ -1,0 +1,754 @@
+[
+  {
+    "id": "math-lword-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "นาวินซื้อผ้ามาให้แม่ 12 เมตร แม่นำไปทำผ้าม่าน 6 เมตร 45 เซนติเมตร จะเหลือผ้ายาวเท่าใด",
+    "explanation": "1,200 − 645 = 555 เซนติเมตร = 5 เมตร 55 เซนติเมตร",
+    "hint": "12 เมตร = 11 เมตร 100 เซนติเมตร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 11,
+      "item": "ข้อ 4"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "5 เมตร 50 เซนติเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "5 เมตร 25 เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "5 เมตร 55 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "6 เมตร 55 เซนติเมตร"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-lword-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "เสาสูง 13 เมตร 47 เซนติเมตร ปักลงไปในดิน 1 เมตร 69 เซนติเมตร เสาส่วนที่พ้นพื้นดินสูงเท่าไร",
+    "explanation": "1,347 − 169 = 1,178 เซนติเมตร = 11 เมตร 78 เซนติเมตร",
+    "hint": "เสาทั้งต้น − ส่วนที่อยู่ในดิน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 11,
+      "item": "ข้อ 5"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "15 เมตร 16 เซนติเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "11 เมตร 22 เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "12 เมตร 78 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "11 เมตร 78 เซนติเมตร"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "math-lword-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "เชือกเส้นที่หนึ่งยาว 40 เมตร เส้นที่สองยาว 25 เมตร นำมารวมกันแล้วตัดเป็นเส้นละ 5 เมตร จะได้เชือกทั้งหมดกี่เส้น",
+    "explanation": "(40 + 25) ÷ 5 = 65 ÷ 5 = 13 เส้น",
+    "hint": "รวมความยาวก่อน แล้วค่อยหาร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 11,
+      "item": "ข้อ 6"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "11 เส้น"
+      },
+      {
+        "id": "ข",
+        "text": "12 เส้น"
+      },
+      {
+        "id": "ค",
+        "text": "13 เส้น"
+      },
+      {
+        "id": "ง",
+        "text": "14 เส้น"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-lword-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "แม่ซื้อผ้ายาว 300 เซนติเมตร คนขายขายผ้าเมตรละ 7 บาท แม่ต้องจ่ายเงิน {{1}} บาท",
+    "explanation": "300 เซนติเมตร = 3 เมตร · 3 × 7 = 21 บาท",
+    "hint": "ราคาคิดต่อเมตร ต้องเปลี่ยนเซนติเมตรเป็นเมตรก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 12,
+      "item": "ข้อ 9"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "21"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "ผ้าราคาเมตรละ 7 บาท แม่ซื้อผ้ายาว 3 เมตร ถ้าป้าซื้อผ้าเป็นเงิน 49 บาท ป้าได้ผ้ายาวกว่าแม่ {{1}} เมตร",
+    "explanation": "ป้าได้ผ้า 49 ÷ 7 = 7 เมตร · 7 − 3 = 4 เมตร ป้าจึงได้ยาวกว่าแม่ 4 เมตร",
+    "hint": "หาความยาวผ้าของป้าก่อน: เงิน ÷ ราคาต่อเมตร",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 12,
+      "item": "ข้อ 10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "4"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "แม่ซื้อผ้า 95 เมตร 6 เซนติเมตร ตัดเป็น 7 ผืน ผืนละเท่า ๆ กัน แม่จะได้ผ้าผืนละ {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "95 เมตร 6 เซนติเมตร = 9,506 เซนติเมตร ÷ 7 = 1,358 เซนติเมตร = 13 เมตร 58 เซนติเมตร",
+    "hint": "เปลี่ยนเป็นเซนติเมตรก่อนหาร",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 12,
+      "item": "ข้อ 11"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "13"
+      },
+      {
+        "id": "2",
+        "answer": "58"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "ห้องเรียนยาว 4 เมตร ต้องการติดเทปตลอดความยาว เทป 1 ม้วนยาว 50 เซนติเมตร ต้องใช้เทป {{1}} ม้วน",
+    "explanation": "4 เมตร = 400 เซนติเมตร · 400 ÷ 50 = 8 ม้วน",
+    "hint": "เปลี่ยนเมตรเป็นเซนติเมตรก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 12,
+      "item": "ข้อ 12"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "8"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "แสนดีคาดคะเนว่าต้นมะพร้าวสูง 1 เมตร 62 เซนติเมตร แต่วัดจริงสูง 98 เซนติเมตร แสนดีคาดคะเนคลาดเคลื่อนเท่าไร",
+    "explanation": "1 เมตร 62 เซนติเมตร = 162 เซนติเมตร · 162 − 98 = 64 เซนติเมตร",
+    "hint": "คลาดเคลื่อน = ผลต่างระหว่างที่คาดกับที่วัดจริง",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 15,
+      "item": "ตอนที่ 1 ข้อ 18"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "64 เมตร"
+      },
+      {
+        "id": "ข",
+        "text": "64 เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "74 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "2 เมตร 60 เซนติเมตร"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lword-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "หนูเล็กคาดคะเนว่าสนามหญ้ายาว 60 เมตร แต่วัดจริงยาว 490 เซนติเมตร หนูเล็กคาดคะเนคลาดเคลื่อนกี่เมตร กี่เซนติเมตร",
+    "explanation": "490 เซนติเมตร = 4 เมตร 90 เซนติเมตร · 60 เมตร − 4 เมตร 90 เซนติเมตร = 55 เมตร 10 เซนติเมตร",
+    "hint": "60 เมตร = 59 เมตร 100 เซนติเมตร",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 15,
+      "item": "ตอนที่ 1 ข้อ 19"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "55 เมตร 10 เซนติเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "550 เมตร"
+      },
+      {
+        "id": "ค",
+        "text": "64 เมตร 90 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "65 เมตร 10 เซนติเมตร"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "math-lword-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "ม้านั่งตัวแรกยาว 1 เมตร 25 เซนติเมตร ตัวที่สองยาวกว่าตัวแรก 115 เซนติเมตร ถ้านำม้านั่งทั้งสองตัวมาต่อกันจะยาวเท่าไร",
+    "explanation": "ตัวที่สอง = 125 + 115 = 240 เซนติเมตร · รวม 125 + 240 = 365 เซนติเมตร = 3 เมตร 65 เซนติเมตร",
+    "hint": "หาความยาวตัวที่สองก่อน แล้วค่อยรวม 2 ตัว",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 16,
+      "item": "ตอนที่ 1 ข้อ 22"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "10 เซนติเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "2 เมตร 40 เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "3 เมตร 40 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "3 เมตร 65 เซนติเมตร"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "math-lword-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "อิงดาวสูง 160 เซนติเมตร และสูงกว่าน้ำอบ 20 เซนติเมตร ต้นว่านเตี้ยกว่าน้ำอบ 15 เซนติเมตร ต้นว่านสูงเท่าไร",
+    "explanation": "น้ำอบสูง 160 − 20 = 140 เซนติเมตร · ต้นว่านสูง 140 − 15 = 125 เซนติเมตร = 1 เมตร 25 เซนติเมตร",
+    "hint": "หาความสูงของน้ำอบก่อน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 16,
+      "item": "ตอนที่ 1 ข้อ 23"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "1 เมตร 15 เซนติเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "1 เมตร 25 เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "1 เมตร 35 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "1 เมตร 45 เซนติเมตร"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lword-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "ท่อเส้นหนึ่งยาว 15 เมตร เส้นสองยาว 8 เมตร 26 เซนติเมตร ถ้านำท่อทั้งสองมาต่อกันจะยาวเท่าไร",
+    "explanation": "15 เมตร + 8 เมตร 26 เซนติเมตร = 23 เมตร 26 เซนติเมตร",
+    "hint": "ต่อกัน = บวก",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 16,
+      "item": "ตอนที่ 1 ข้อ 24"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "23 เมตร 26 เซนติเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "23 เมตร 74 เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "24 เมตร 26 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "24 เมตร 74 เซนติเมตร"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "math-lword-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "mcq",
+    "prompt": "เสาต้นหนึ่งอยู่เหนือพื้นดิน 5 เมตร 94 เซนติเมตร อยู่ในดิน 3 เมตร 26 เซนติเมตร เสาต้นนี้ยาวเท่าไร",
+    "explanation": "94 + 26 = 120 เซนติเมตร = 1 เมตร 20 เซนติเมตร ทด 1 เมตร: 5 + 3 + 1 = 9 เมตร จึงได้ 9 เมตร 20 เซนติเมตร",
+    "hint": "เซนติเมตรรวมกันได้เกิน 100 ต้องทดเป็นเมตร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 16,
+      "item": "ตอนที่ 1 ข้อ 25"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "2 เมตร 68 เซนติเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "9 เมตร 2 เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "9 เมตร 20 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "10 เมตร 20 เซนติเมตร"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-lword-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "ออมทองต้องการวิ่งให้ได้ 9 เมตร วันแรกวิ่งได้ 2 รอบ รอบละ 150 เซนติเมตร เมื่อถึงวันที่สามเหลืออีกเพียง 280 เซนติเมตรจึงจะครบ วันที่สองออมทองวิ่งได้ {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "9 เมตร = 900 เซนติเมตร · วันแรก 2 × 150 = 300 · วันที่สอง = 900 − 300 − 280 = 320 เซนติเมตร = 3 เมตร 20 เซนติเมตร",
+    "hint": "ระยะทั้งหมด − วันแรก − ส่วนที่เหลือ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 18,
+      "item": "ตอนที่ 2 ข้อ 13"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "3"
+      },
+      {
+        "id": "2",
+        "answer": "20"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "กล่องใบที่หนึ่งสูง 300 มิลลิเมตร กล่องใบที่สองสูง 17 เซนติเมตร นำมาวางซ้อนกัน จะสูง {{1}} เซนติเมตร",
+    "explanation": "300 มิลลิเมตร = 30 เซนติเมตร · 30 + 17 = 47 เซนติเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเดียวกันก่อนบวก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 18,
+      "item": "ตอนที่ 2 ข้อ 14"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "47"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "เชือกเส้นที่หนึ่งยาว 20 เมตร 25 เซนติเมตร เส้นที่สองยาว 16 เมตร 29 เซนติเมตร นำมารวมกันแล้วตัดเป็นเส้นละ 9 เซนติเมตร จะได้เชือก {{1}} เส้น",
+    "explanation": "2,025 + 1,629 = 3,654 เซนติเมตร · 3,654 ÷ 9 = 406 เส้น",
+    "hint": "รวมความยาวเป็นเซนติเมตรก่อน แล้วหารด้วย 9",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 20,
+      "item": "ตอนที่ 3 ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "406"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "เอรินสูง 1 เมตร 52 เซนติเมตร เอรินสูงกว่าเอวา 35 เซนติเมตร เอรินและเอวาสูงรวมกัน {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "เอวาสูง 152 − 35 = 117 เซนติเมตร · รวม 152 + 117 = 269 เซนติเมตร = 2 เมตร 69 เซนติเมตร",
+    "hint": "หาความสูงของเอวาก่อน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 20,
+      "item": "ตอนที่ 3 ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "2"
+      },
+      {
+        "id": "2",
+        "answer": "69"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "น้ำหอมมีผ้าไหมยาว 20 เมตร นำไปตัดชุดทำงาน 14 เมตร 30 เซนติเมตร และแบ่งให้มะลิ 3 เมตร 80 เซนติเมตร น้ำหอมเหลือผ้าไหม {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "2,000 − 1,430 − 380 = 190 เซนติเมตร = 1 เมตร 90 เซนติเมตร",
+    "hint": "ลบทีละครั้ง หรือรวมส่วนที่ใช้ไปก่อนแล้วค่อยลบ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 8,
+      "item": "ตอนที่ 3 ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1"
+      },
+      {
+        "id": "2",
+        "answer": "90"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "เชือกเส้นที่หนึ่งยาว 30 เมตร 25 เซนติเมตร เส้นที่สองยาว 26 เมตร 5 เซนติเมตร นำมารวมกันแล้วตัดเป็นเส้นละ 5 เซนติเมตร จะได้เชือก {{1}} เส้น",
+    "explanation": "3,025 + 2,605 = 5,630 เซนติเมตร · 5,630 ÷ 5 = 1,126 เส้น",
+    "hint": "26 เมตร 5 เซนติเมตร = 2,605 เซนติเมตร (ไม่ใช่ 2,650)",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 8,
+      "item": "ตอนที่ 3 ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,126"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-020",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "โต๊ะตัวหนึ่งยาว 1 เมตร 20 เซนติเมตร นำโต๊ะขนาดเดียวกัน 2 ตัวมาต่อกันจะยาว {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "1 เมตร 20 เซนติเมตร × 2 = 2 เมตร 40 เซนติเมตร",
+    "hint": "ต่อกัน 2 ตัว = คูณ 2",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "หาคำตอบ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "2"
+      },
+      {
+        "id": "2",
+        "answer": "40"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-021",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "ผ้าผืนหนึ่งยาว 9 เมตร 60 เซนติเมตร ตัดไปทำปลอกหมอน 1 เมตร 80 เซนติเมตร จะเหลือผ้า {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "960 − 180 = 780 เซนติเมตร = 7 เมตร 80 เซนติเมตร",
+    "hint": "60 ลบ 80 ไม่พอ กระจาย 1 เมตร = 100 เซนติเมตร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "หาคำตอบ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "7"
+      },
+      {
+        "id": "2",
+        "answer": "80"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-022",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "ไม้ท่อนหนึ่งยาว 5 เมตร 65 เซนติเมตร เลื่อยไปใช้ 2 เมตร 30 เซนติเมตร เหลือไม้ยาว {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "5 เมตร 65 เซนติเมตร − 2 เมตร 30 เซนติเมตร = 3 เมตร 35 เซนติเมตร",
+    "hint": "ลบเซนติเมตรกับเซนติเมตร เมตรกับเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "หาคำตอบ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "3"
+      },
+      {
+        "id": "2",
+        "answer": "35"
+      }
+    ]
+  },
+  {
+    "id": "math-lword-023",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.word",
+    "type": "fill_blank",
+    "prompt": "ถนนรอบสวนสัตว์ยาว 9 เมตร 50 เซนติเมตร เจ้าหน้าที่เดินตรวจวันละ 2 รอบ เดินตรวจเป็นระยะทาง {{1}} เมตร",
+    "explanation": "9 เมตร 50 เซนติเมตร × 2 = 18 เมตร 100 เซนติเมตร = 19 เมตร",
+    "hint": "100 เซนติเมตร = 1 เมตร ต้องทด",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "หาคำตอบ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "19"
+      }
+    ]
+  }
+]

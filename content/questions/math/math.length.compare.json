@@ -1,0 +1,456 @@
+[
+  {
+    "id": "math-lcmp-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "classification",
+    "prompt": "ความยาวแรกยาวกว่า สั้นกว่า หรือเท่ากับความยาวที่สอง (ชุดที่ 1)",
+    "explanation": "เปลี่ยนให้เป็นหน่วยเดียวกันก่อน: 1 เมตร 60 เซนติเมตร = 160 · 3 เมตร 75 = 375 · 3 เมตร 50 = 350 · 4 เมตร 90 = 490 · 2 เมตร 30 = 230 และ 1 เมตร 90 = 190 (เซนติเมตร)",
+    "hint": "เปลี่ยนเมตรเป็นเซนติเมตร (× 100) ก่อนเทียบ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 11,
+      "item": "เปรียบเทียบความยาว ข้อ 1–5"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "gt",
+        "label": "ยาวกว่า"
+      },
+      {
+        "id": "lt",
+        "label": "สั้นกว่า"
+      },
+      {
+        "id": "eq",
+        "label": "เท่ากับ"
+      }
+    ],
+    "items": [
+      {
+        "id": "c1",
+        "text": "120 เซนติเมตร เทียบกับ 1 เมตร 60 เซนติเมตร"
+      },
+      {
+        "id": "c2",
+        "text": "3 เมตร 75 เซนติเมตร เทียบกับ 357 เซนติเมตร"
+      },
+      {
+        "id": "c3",
+        "text": "550 เซนติเมตร เทียบกับ 3 เมตร 50 เซนติเมตร"
+      },
+      {
+        "id": "c4",
+        "text": "4 เมตร 90 เซนติเมตร เทียบกับ 940 เซนติเมตร"
+      },
+      {
+        "id": "c5",
+        "text": "2 เมตร 30 เซนติเมตร เทียบกับ 1 เมตร 90 เซนติเมตร"
+      }
+    ],
+    "answer": {
+      "c1": "lt",
+      "c2": "gt",
+      "c3": "gt",
+      "c4": "lt",
+      "c5": "gt"
+    }
+  },
+  {
+    "id": "math-lcmp-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "classification",
+    "prompt": "ความยาวแรกยาวกว่า สั้นกว่า หรือเท่ากับความยาวที่สอง (ชุดที่ 2)",
+    "explanation": "เปลี่ยนให้เป็นหน่วยเดียวกัน: 6 เมตร 40 = 640 เซนติเมตร · 7 เมตร 30 = 730 เซนติเมตร · 80 มิลลิเมตร = 8 เซนติเมตร จึง 5 เมตร 80 มิลลิเมตร = 5 เมตร 8 เซนติเมตร · 7 เมตร 50 = 750 เซนติเมตร · 8 กิโลเมตร = 8,000 เมตร",
+    "hint": "เปลี่ยนเมตรเป็นเซนติเมตร (× 100) ก่อนเทียบ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 11,
+      "item": "เปรียบเทียบความยาว ข้อ 6–10"
+    },
+    "origin": "adapted",
+    "verification": "verified",
+    "publication": "approved",
+    "categories": [
+      {
+        "id": "gt",
+        "label": "ยาวกว่า"
+      },
+      {
+        "id": "lt",
+        "label": "สั้นกว่า"
+      },
+      {
+        "id": "eq",
+        "label": "เท่ากับ"
+      }
+    ],
+    "items": [
+      {
+        "id": "c1",
+        "text": "6 เมตร 40 เซนติเมตร เทียบกับ 985 เซนติเมตร"
+      },
+      {
+        "id": "c2",
+        "text": "730 เซนติเมตร เทียบกับ 7 เมตร 30 เซนติเมตร"
+      },
+      {
+        "id": "c3",
+        "text": "5 เมตร 8 เซนติเมตร เทียบกับ 5 เมตร 80 มิลลิเมตร"
+      },
+      {
+        "id": "c4",
+        "text": "375 เซนติเมตร เทียบกับ 7 เมตร 50 เซนติเมตร"
+      },
+      {
+        "id": "c5",
+        "text": "890 เมตร เทียบกับ 8 กิโลเมตร"
+      }
+    ],
+    "answer": {
+      "c1": "lt",
+      "c2": "eq",
+      "c3": "eq",
+      "c4": "lt",
+      "c5": "lt"
+    }
+  },
+  {
+    "id": "math-lcmp-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "กรอบรูปสูง 45 เซนติเมตร กระปุกออมสินสูง 32 เซนติเมตร สิ่งใดสั้นกว่า",
+    "explanation": "32 น้อยกว่า 45 กระปุกออมสินจึงสั้นกว่า",
+    "hint": "หน่วยเดียวกันแล้ว เทียบตัวเลขได้เลย",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 9,
+      "item": "ข้อ 1.1"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "กรอบรูป"
+      },
+      {
+        "id": "ข",
+        "text": "กระปุกออมสิน"
+      },
+      {
+        "id": "ค",
+        "text": "ยาวเท่ากัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lcmp-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "เชือกเส้นแรกยาว 1 เมตร 25 เซนติเมตร เส้นที่สองยาว 136 เซนติเมตร เส้นใดยาวกว่า",
+    "explanation": "1 เมตร 25 เซนติเมตร = 125 เซนติเมตร ซึ่งน้อยกว่า 136 เซนติเมตร",
+    "hint": "1 เมตร = 100 เซนติเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 9,
+      "item": "ข้อ 1.2"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เส้นแรก"
+      },
+      {
+        "id": "ข",
+        "text": "เส้นที่สอง"
+      },
+      {
+        "id": "ค",
+        "text": "ยาวเท่ากัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lcmp-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "ปากกาสีแดงยาว 140 มิลลิเมตร ปากกาเมจิกยาว 16 เซนติเมตร 5 มิลลิเมตร สิ่งใดยาวกว่า",
+    "explanation": "16 เซนติเมตร 5 มิลลิเมตร = 165 มิลลิเมตร ซึ่งมากกว่า 140 มิลลิเมตร",
+    "hint": "1 เซนติเมตร = 10 มิลลิเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 9,
+      "item": "ข้อ 1.3"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ปากกาสีแดง"
+      },
+      {
+        "id": "ข",
+        "text": "ปากกาเมจิก"
+      },
+      {
+        "id": "ค",
+        "text": "ยาวเท่ากัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lcmp-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "กระจกบานแรกหนา 14 มิลลิเมตร บานที่สองหนา 1 เซนติเมตร บานใดหนาน้อยกว่า",
+    "explanation": "1 เซนติเมตร = 10 มิลลิเมตร ซึ่งน้อยกว่า 14 มิลลิเมตร",
+    "hint": "เปลี่ยน 1 เซนติเมตรเป็นมิลลิเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 9,
+      "item": "ข้อ 1.4"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บานแรก"
+      },
+      {
+        "id": "ข",
+        "text": "บานที่สอง"
+      },
+      {
+        "id": "ค",
+        "text": "หนาเท่ากัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lcmp-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "นัทสูง 167 เซนติเมตร น้อยสูง 1 เมตร 74 เซนติเมตร ใครสูงกว่า",
+    "explanation": "1 เมตร 74 เซนติเมตร = 174 เซนติเมตร ซึ่งมากกว่า 167 เซนติเมตร",
+    "hint": "เปลี่ยนเป็นเซนติเมตรทั้งคู่",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 9,
+      "item": "ข้อ 1.5"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "นัท"
+      },
+      {
+        "id": "ข",
+        "text": "น้อย"
+      },
+      {
+        "id": "ค",
+        "text": "สูงเท่ากัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lcmp-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "รั้วบ้านแดงสูง 126 เซนติเมตร รั้วบ้านดำสูง 1 เมตร 35 เซนติเมตร รั้วบ้านใครเตี้ยกว่า",
+    "explanation": "1 เมตร 35 เซนติเมตร = 135 เซนติเมตร รั้วบ้านแดง 126 เซนติเมตรจึงเตี้ยกว่า",
+    "hint": "เตี้ยกว่า = สูงน้อยกว่า",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 9,
+      "item": "ข้อ 1.7"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บ้านแดง"
+      },
+      {
+        "id": "ข",
+        "text": "บ้านดำ"
+      },
+      {
+        "id": "ค",
+        "text": "สูงเท่ากัน"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "math-lcmp-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "ถนนเข้าบ้านพลอยยาว 4 เมตร 20 เซนติเมตร ถนนเข้าบ้านพายยาว 535 เซนติเมตร ถนนเข้าบ้านใครยาวกว่า",
+    "explanation": "4 เมตร 20 เซนติเมตร = 420 เซนติเมตร ซึ่งน้อยกว่า 535 เซนติเมตร",
+    "hint": "4 เมตร = 400 เซนติเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 9,
+      "item": "ข้อ 1.8"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "บ้านพลอย"
+      },
+      {
+        "id": "ข",
+        "text": "บ้านพาย"
+      },
+      {
+        "id": "ค",
+        "text": "ยาวเท่ากัน"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lcmp-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "\"ยางลบยาว 80 มิลลิเมตร ปากกายาว 15 เซนติเมตร ไม้บรรทัดยาว 50 เซนติเมตร\" เรียงจากสั้นไปยาวได้อย่างไร",
+    "explanation": "80 มิลลิเมตร = 8 เซนติเมตร จึงเรียงได้ 8 (ยางลบ) → 15 (ปากกา) → 50 (ไม้บรรทัด) เซนติเมตร",
+    "hint": "เปลี่ยน 80 มิลลิเมตรเป็นเซนติเมตรก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 16,
+      "item": "ตอนที่ 1 ข้อ 21"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ปากกา ยางลบ ไม้บรรทัด"
+      },
+      {
+        "id": "ข",
+        "text": "ยางลบ ปากกา ไม้บรรทัด"
+      },
+      {
+        "id": "ค",
+        "text": "ไม้บรรทัด ปากกา ยางลบ"
+      },
+      {
+        "id": "ง",
+        "text": "ยางลบ ไม้บรรทัด ปากกา"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lcmp-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.compare",
+    "type": "mcq",
+    "prompt": "ห้องครัวกว้าง 4 เมตร 35 เซนติเมตร ห้องน้ำกว้าง 396 เซนติเมตร ห้องนอนกว้าง 4,500 มิลลิเมตร ห้องใดกว้างที่สุด",
+    "explanation": "เปลี่ยนเป็นเซนติเมตร: ห้องครัว 435 · ห้องน้ำ 396 · ห้องนอน 4,500 มิลลิเมตร = 450 เซนติเมตร จึงกว้างที่สุด",
+    "hint": "มิลลิเมตร → เซนติเมตร หารด้วย 10",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 18,
+      "item": "ตอนที่ 2 ข้อ 12"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "verified",
+    "publication": "approved",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ห้องครัว"
+      },
+      {
+        "id": "ข",
+        "text": "ห้องน้ำ"
+      },
+      {
+        "id": "ค",
+        "text": "ห้องนอน"
+      }
+    ],
+    "answer": "ค"
+  }
+]

@@ -181,7 +181,7 @@ SPA fallback: GitHub Pages → `404.html` (สำเนาของ `index.html`
 ## 9. PWA
 
 - `vite-plugin-pwa` 2 + Workbox `generateSW` (ปิดใน build `playground`)
-- Precache (~1.6 MB, 43 ไฟล์): app shell, JS/CSS, content bundle ทั้ง 7 วิชา, ไอคอน, ฟอนต์ไทย/ละติน (Prompt, Sarabun, Nunito: thai, latin, latin-ext) และฟอนต์จีน subset
+- Precache (~1.6 MB, 43 ไฟล์): app shell, JS/CSS, content bundle ทุกวิชา, ไอคอน, ฟอนต์ไทย/ละติน (Prompt, Sarabun, Nunito: thai, latin, latin-ext) และฟอนต์จีน subset
 - ฟอนต์จีน (Phase 9): Noto Sans SC 500 ตัดเหลือเฉพาะอักษรที่ใช้ในเนื้อหา + ละติน/พินอิน → ไฟล์เดียว ~28 KB (เดิม ~100 ไฟล์ 5.7 MB) — unit test `zh-font` ตรวจว่าอักษรจีนทุกตัวในเนื้อหามีในฟอนต์ ถ้าเพิ่มเนื้อหาจีนต้องรัน `python3 scripts/subset-zh-font.py` ใหม่ (ต้องการ fonttools, เฉพาะเครื่องผู้ดูแล)
 - `navigateFallbackDenylist` ไม่รวมไฟล์ (`*.txt` ฯลฯ) เพื่อให้ `/third-party-notices.txt`, `/robots.txt` เปิดได้จริง
 - `navigateFallback: <base>index.html` → ทุก route เปิดได้ออฟไลน์ (ยกเว้น `<base>dev/*`)

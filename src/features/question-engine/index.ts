@@ -1,6 +1,6 @@
 export * from './types';
 export { grade, isAnswered, maxScore } from './grading/grade';
-export { normalizeAnswer, matchesAny } from './grading/normalize';
+export { normalizeAnswer, matchesAny, isNumericAnswer } from './grading/normalize';
 export { correctAnswerText } from './grading/answer-text';
 export {
   displayOrder,
