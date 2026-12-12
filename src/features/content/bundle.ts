@@ -1,13 +1,15 @@
 import { subjectBundles } from '@/generated/subject-bundles';
 import type { Question } from '@/features/question-engine';
 import { defaultCurriculum } from '@/lib/catalog';
-import type { Flashcard, Lesson, SubjectId } from '@/schemas/content';
+import type { Flashcard, Lesson, SubjectId, Worksheet } from '@/schemas/content';
 
 /** One subject's published content (built by scripts/build-content.ts). */
 export interface SubjectBundle {
   questions: Question[];
   lessons: Lesson[];
   flashcards: Flashcard[];
+  /** Optional so bundles built before worksheets existed (cached by the service worker) still load. */
+  worksheets?: Worksheet[];
 }
 
 export const emptyBundle = (): SubjectBundle => ({ questions: [], lessons: [], flashcards: [] });
@@ -22,7 +24,7 @@ async function load(subjectId: SubjectId): Promise<SubjectBundle> {
   if (import.meta.env.MODE === 'playground') {
     const { fixtureBundle } = await import('@/dev/fixtures');
     const fx = fixtureBundle(subjectId);
-    return { questions: fx.questions, lessons: fx.lessons, flashcards: [] };
+    return { questions: fx.questions, lessons: fx.lessons, flashcards: [], worksheets: [] };
   }
   return bundle;
 }

@@ -118,6 +118,19 @@ for (const q of qs) {
   for (const u of units(q)) checkUnit(u, q.id);
 }
 
+// Worksheets ("แบบฝึกตามใบงาน"): copied from the sheet on purpose, so no duplicate check against
+// topic questions — but every item must have an explanation and valid options/answers.
+let worksheetItems = 0;
+for (const w of content.worksheets.filter(audited))
+  for (const sec of w.sections)
+    for (const { question: q } of sec.items) {
+      if (!audited(q)) continue;
+      worksheetItems++;
+      if (!q.explanation && q.type !== 'short_answer' && q.type !== 'reading')
+        blocking.push({ id: q.id, msg: 'ไม่มีคำอธิบายเฉลย (ใบงาน)' });
+      for (const u of units(q)) checkUnit(u, q.id);
+    }
+
 // Same prompt text with different answers/options is allowed (e.g. "ข้อใดถูกต้อง"), but very common prompts are listed.
 const promptCount = new Map<string, string[]>();
 for (const q of qs) {
@@ -190,6 +203,6 @@ writeFileSync(
   lines.join('\n'),
 );
 console.log(
-  `content:audit — ${total} ข้อ · ต้องแก้ ${blocking.length} · ข้อสังเกต ${advisory.length} · หัวข้อ < 3 ข้อ ${coverage.length} → docs/${drafts ? 'QA_REPORT_DRAFTS' : 'QA_REPORT'}.md`,
+  `content:audit — ${total} ข้อ + ใบงาน ${worksheetItems} ข้อ · ต้องแก้ ${blocking.length} · ข้อสังเกต ${advisory.length} · หัวข้อ < 3 ข้อ ${coverage.length} → docs/${drafts ? 'QA_REPORT_DRAFTS' : 'QA_REPORT'}.md`,
 );
 process.exit(blocking.length ? 1 : 0);

@@ -1,0 +1,2340 @@
+{
+  "id": "thai.ws06",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "thai",
+  "title": "คำไทยที่มาจากภาษาต่างประเทศ",
+  "subtitle": "คำจากภาษาจีนและภาษาอังกฤษ · คำศัพท์ · คำอ่าน",
+  "source": {
+    "sourceId": "SRC-TH-WB",
+    "pages": [11, 12, 13, 14]
+  },
+  "sections": [
+    {
+      "title": "ให้นักเรียนบอกว่าคำศัพท์ต่อไปนี้มาจากภาษาอะไร (ภาษาจีนหรือภาษาอังกฤษ)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws06-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "จัดคำลงตาราง ภาษาอังกฤษ / ภาษาจีน (ชุดที่ 1 จาก 3)",
+            "explanation": "คำยืมภาษาจีนส่วนใหญ่เป็นชื่ออาหารและเครื่องใช้ มักมีไม้ตรีหรือจัตวา · คำยืมภาษาอังกฤษเป็นการทับศัพท์ ใช้ในชีวิตประจำวัน เช่น เรื่องคอมพิวเตอร์และกีฬา",
+            "hint": "คำจากภาษาจีนมักเป็นชื่ออาหารและของใช้ในครัว ส่วนคำจากภาษาอังกฤษมักเกี่ยวกับเทคโนโลยี ขนม และกีฬา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 11,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "ปาท่องโก๋"
+              },
+              {
+                "id": "i2",
+                "text": "แฮนดิไดร์ฟ"
+              },
+              {
+                "id": "i3",
+                "text": "ช็อกโกแลต"
+              },
+              {
+                "id": "i4",
+                "text": "ก๋วยเตี๋ยว"
+              },
+              {
+                "id": "i5",
+                "text": "ซาลาเปา"
+              },
+              {
+                "id": "i6",
+                "text": "คุกกี้"
+              },
+              {
+                "id": "i7",
+                "text": "แคร์รอต"
+              },
+              {
+                "id": "i8",
+                "text": "เกี๊ยว"
+              },
+              {
+                "id": "i9",
+                "text": "แท็กซี่มิเตอร์"
+              },
+              {
+                "id": "i10",
+                "text": "สลัด"
+              }
+            ],
+            "answer": {
+              "i1": "c2",
+              "i2": "c1",
+              "i3": "c1",
+              "i4": "c2",
+              "i5": "c2",
+              "i6": "c1",
+              "i7": "c1",
+              "i8": "c2",
+              "i9": "c1",
+              "i10": "c1"
+            }
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws06-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "จัดคำลงตาราง ภาษาอังกฤษ / ภาษาจีน (ชุดที่ 2 จาก 3)",
+            "explanation": "คำยืมภาษาจีนส่วนใหญ่เป็นชื่ออาหารและเครื่องใช้ มักมีไม้ตรีหรือจัตวา · คำยืมภาษาอังกฤษเป็นการทับศัพท์ ใช้ในชีวิตประจำวัน เช่น เรื่องคอมพิวเตอร์และกีฬา",
+            "hint": "คำจากภาษาจีนมักเป็นชื่ออาหารและของใช้ในครัว ส่วนคำจากภาษาอังกฤษมักเกี่ยวกับเทคโนโลยี ขนม และกีฬา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 11,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "เฟรนช์ฟราย"
+              },
+              {
+                "id": "i2",
+                "text": "อีเมล"
+              },
+              {
+                "id": "i3",
+                "text": "อินเทอร์เน็ต"
+              },
+              {
+                "id": "i4",
+                "text": "ทาวน์เฮาส์"
+              },
+              {
+                "id": "i5",
+                "text": "เว็บไซต์"
+              },
+              {
+                "id": "i6",
+                "text": "เกาลัด"
+              },
+              {
+                "id": "i7",
+                "text": "โจ๊ก"
+              },
+              {
+                "id": "i8",
+                "text": "เต้าหู้"
+              },
+              {
+                "id": "i9",
+                "text": "เฉาก๊วย"
+              },
+              {
+                "id": "i10",
+                "text": "กอล์ฟ"
+              }
+            ],
+            "answer": {
+              "i1": "c1",
+              "i2": "c1",
+              "i3": "c1",
+              "i4": "c1",
+              "i5": "c1",
+              "i6": "c2",
+              "i7": "c2",
+              "i8": "c2",
+              "i9": "c2",
+              "i10": "c1"
+            }
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws06-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "จัดคำลงตาราง ภาษาอังกฤษ / ภาษาจีน (ชุดที่ 3 จาก 3)",
+            "explanation": "คำยืมภาษาจีนส่วนใหญ่เป็นชื่ออาหารและเครื่องใช้ มักมีไม้ตรีหรือจัตวา · คำยืมภาษาอังกฤษเป็นการทับศัพท์ ใช้ในชีวิตประจำวัน เช่น เรื่องคอมพิวเตอร์และกีฬา",
+            "hint": "คำจากภาษาจีนมักเป็นชื่ออาหารและของใช้ในครัว ส่วนคำจากภาษาอังกฤษมักเกี่ยวกับเทคโนโลยี ขนม และกีฬา",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 11,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "เย็นตาโฟ"
+              },
+              {
+                "id": "i2",
+                "text": "แป๊ะซะ"
+              },
+              {
+                "id": "i3",
+                "text": "ตะหลิว"
+              },
+              {
+                "id": "i4",
+                "text": "ซาเล้ง"
+              },
+              {
+                "id": "i5",
+                "text": "โต๊ะ"
+              },
+              {
+                "id": "i6",
+                "text": "โอเลี้ยง"
+              },
+              {
+                "id": "i7",
+                "text": "บ๊วย"
+              },
+              {
+                "id": "i8",
+                "text": "ฟุตบอล"
+              },
+              {
+                "id": "i9",
+                "text": "ซีอิ๊ว"
+              },
+              {
+                "id": "i10",
+                "text": "ไอศกรีม"
+              },
+              {
+                "id": "i11",
+                "text": "พรินต์"
+              },
+              {
+                "id": "i12",
+                "text": "พะโล้"
+              }
+            ],
+            "answer": {
+              "i1": "c2",
+              "i2": "c2",
+              "i3": "c2",
+              "i4": "c2",
+              "i5": "c2",
+              "i6": "c2",
+              "i7": "c2",
+              "i8": "c1",
+              "i9": "c2",
+              "i10": "c1",
+              "i11": "c1",
+              "i12": "c2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "บอกว่าคำต่อไปนี้มาจากภาษาอะไร",
+      "items": [
+        {
+          "label": "๑",
+          "question": {
+            "id": "th-ws06-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ทาวน์เฮาส์ ภาษา {{1}}",
+            "explanation": "ทาวน์เฮาส์ มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๑"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อังกฤษ",
+                "acceptedAnswers": ["ภาษาอังกฤษ"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๒",
+          "question": {
+            "id": "th-ws06-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ซีอิ๊ว ภาษา {{1}}",
+            "explanation": "ซีอิ๊ว มาจากภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๒"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "จีน",
+                "acceptedAnswers": ["ภาษาจีน"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๓",
+          "question": {
+            "id": "th-ws06-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "เฟรนช์ฟราย ภาษา {{1}}",
+            "explanation": "เฟรนช์ฟราย มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๓"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อังกฤษ",
+                "acceptedAnswers": ["ภาษาอังกฤษ"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๔",
+          "question": {
+            "id": "th-ws06-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "พะโล้ ภาษา {{1}}",
+            "explanation": "พะโล้ มาจากภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๔"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "จีน",
+                "acceptedAnswers": ["ภาษาจีน"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๕",
+          "question": {
+            "id": "th-ws06-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "เก้าอี้ ภาษา {{1}}",
+            "explanation": "เก้าอี้ มาจากภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๕"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "จีน",
+                "acceptedAnswers": ["ภาษาจีน"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๖",
+          "question": {
+            "id": "th-ws06-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "โต๊ะ ภาษา {{1}}",
+            "explanation": "โต๊ะ มาจากภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๖"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "จีน",
+                "acceptedAnswers": ["ภาษาจีน"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๗",
+          "question": {
+            "id": "th-ws06-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ช็อกโกแลต ภาษา {{1}}",
+            "explanation": "ช็อกโกแลต มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๗"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อังกฤษ",
+                "acceptedAnswers": ["ภาษาอังกฤษ"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๘",
+          "question": {
+            "id": "th-ws06-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "อั้งโล่ ภาษา {{1}}",
+            "explanation": "อั้งโล่ มาจากภาษาจีน (อั้งโล่ = เตาดินเผา)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๘"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "จีน",
+                "acceptedAnswers": ["ภาษาจีน"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๙",
+          "question": {
+            "id": "th-ws06-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "แฮนดิไดรฟ์ ภาษา {{1}}",
+            "explanation": "แฮนดีไดรฟ์ มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๙"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อังกฤษ",
+                "acceptedAnswers": ["ภาษาอังกฤษ"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "๑๐",
+          "question": {
+            "id": "th-ws06-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "พรินต์ ภาษา {{1}}",
+            "explanation": "พรินต์ มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๑๐"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อังกฤษ",
+                "acceptedAnswers": ["ภาษาอังกฤษ"],
+                "wordBank": ["อังกฤษ", "จีน"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำไทยที่มาจากภาษาต่างประเทศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "ให้นักเรียนวงกลมคำไทยที่มาจากภาษาต่างประเทศในประโยค พร้อมบอกภาษา",
+      "items": [
+        {
+          "label": "๑",
+          "question": {
+            "id": "th-ws06-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“คุณแม่สอนป๊อกให้ส่งอีเมลให้คุยกับพี่สาวที่อยู่ต่างประเทศ”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: อีเมล (ภาษาอังกฤษ)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๑"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "คุณแม่"
+              },
+              {
+                "id": "i2",
+                "text": "สอน"
+              },
+              {
+                "id": "i3",
+                "text": "อีเมล"
+              },
+              {
+                "id": "i4",
+                "text": "พี่สาว"
+              },
+              {
+                "id": "i5",
+                "text": "ต่างประเทศ"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c3",
+              "i3": "c1",
+              "i4": "c3",
+              "i5": "c3"
+            }
+          }
+        },
+        {
+          "label": "๒",
+          "question": {
+            "id": "th-ws06-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“เสียงรถมอเตอร์ไซค์มาจอดหน้าบ้านของแม่น”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: มอเตอร์ไซค์ (ภาษาอังกฤษ)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๒"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "เสียง"
+              },
+              {
+                "id": "i2",
+                "text": "มอเตอร์ไซค์"
+              },
+              {
+                "id": "i3",
+                "text": "จอด"
+              },
+              {
+                "id": "i4",
+                "text": "บ้าน"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c1",
+              "i3": "c3",
+              "i4": "c3"
+            }
+          }
+        },
+        {
+          "label": "๓",
+          "question": {
+            "id": "th-ws06-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“ป๊อกกับแม่นชอบกินเฉาก๊วยมาก”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: เฉาก๊วย (ภาษาจีน)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๓"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "ชอบ"
+              },
+              {
+                "id": "i2",
+                "text": "กิน"
+              },
+              {
+                "id": "i3",
+                "text": "เฉาก๊วย"
+              },
+              {
+                "id": "i4",
+                "text": "มาก"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c3",
+              "i3": "c2",
+              "i4": "c3"
+            }
+          }
+        },
+        {
+          "label": "๔",
+          "question": {
+            "id": "th-ws06-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“ฉันเรียนการใช้คอมพิวเตอร์ที่โรงเรียน”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: คอมพิวเตอร์ (ภาษาอังกฤษ)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๔"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "เรียน"
+              },
+              {
+                "id": "i2",
+                "text": "คอมพิวเตอร์"
+              },
+              {
+                "id": "i3",
+                "text": "โรงเรียน"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c1",
+              "i3": "c3"
+            }
+          }
+        },
+        {
+          "label": "๕",
+          "question": {
+            "id": "th-ws06-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“แม่เตรียมแซนด์วิชและน้ำให้เด็ก ๆ ไว้รับประทาน”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: แซนด์วิช (ภาษาอังกฤษ)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๕"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "เตรียม"
+              },
+              {
+                "id": "i2",
+                "text": "แซนด์วิช"
+              },
+              {
+                "id": "i3",
+                "text": "น้ำ"
+              },
+              {
+                "id": "i4",
+                "text": "เด็ก"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c1",
+              "i3": "c3",
+              "i4": "c3"
+            }
+          }
+        },
+        {
+          "label": "๖",
+          "question": {
+            "id": "th-ws06-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“แม่บอกแฮนดิไดรฟ์เซฟข้อมูล”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: แฮนดิไดรฟ์ เซฟ (ภาษาอังกฤษ)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๖"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "บอก"
+              },
+              {
+                "id": "i2",
+                "text": "แฮนดิไดรฟ์"
+              },
+              {
+                "id": "i3",
+                "text": "เซฟ"
+              },
+              {
+                "id": "i4",
+                "text": "ข้อมูล"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c1",
+              "i3": "c1",
+              "i4": "c3"
+            }
+          }
+        },
+        {
+          "label": "๗",
+          "question": {
+            "id": "th-ws06-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“ป๊อกอยู่ที่ทาวน์เฮาส์ไม่ไกลจากบ้านของแม่น”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: ทาวน์เฮาส์ (ภาษาอังกฤษ)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๗"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "อยู่"
+              },
+              {
+                "id": "i2",
+                "text": "ทาวน์เฮาส์"
+              },
+              {
+                "id": "i3",
+                "text": "ไกล"
+              },
+              {
+                "id": "i4",
+                "text": "บ้าน"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c1",
+              "i3": "c3",
+              "i4": "c3"
+            }
+          }
+        },
+        {
+          "label": "๘",
+          "question": {
+            "id": "th-ws06-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“ฉันและคุณพ่อช่วยกันจัดโต๊ะและเก้าอี้ในห้องทำงานของคุณแม่”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: โต๊ะ เก้าอี้ (ภาษาจีน)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๘"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "ช่วยกัน"
+              },
+              {
+                "id": "i2",
+                "text": "โต๊ะ"
+              },
+              {
+                "id": "i3",
+                "text": "เก้าอี้"
+              },
+              {
+                "id": "i4",
+                "text": "ห้องทำงาน"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c2",
+              "i3": "c2",
+              "i4": "c3"
+            }
+          }
+        },
+        {
+          "label": "๙",
+          "question": {
+            "id": "th-ws06-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“วันนี้มีเมนูของโปรด ทั้งสลัด เย็นตาโฟ ไอศกรีม และซาลาเปา”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: สลัด ไอศกรีม (ภาษาอังกฤษ) · เย็นตาโฟ ซาลาเปา (ภาษาจีน)",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๙"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "ของโปรด"
+              },
+              {
+                "id": "i2",
+                "text": "สลัด"
+              },
+              {
+                "id": "i3",
+                "text": "เย็นตาโฟ"
+              },
+              {
+                "id": "i4",
+                "text": "ไอศกรีม"
+              },
+              {
+                "id": "i5",
+                "text": "ซาลาเปา"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c1",
+              "i3": "c2",
+              "i4": "c1",
+              "i5": "c2"
+            }
+          }
+        },
+        {
+          "label": "๑๐",
+          "question": {
+            "id": "th-ws06-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "classification",
+            "prompt": "“คุณแม่ทำมะกะโรนีผัดใส่แคร์รอต และเหยาะซีอิ๊ว”\nจัดคำจากประโยคว่ามาจากภาษาใด",
+            "explanation": "คำจากต่างประเทศ: แคร์รอต (ภาษาอังกฤษ) · ซีอิ๊ว (ภาษาจีน) · มะกะโรนีก็เป็นคำที่มาจากภาษาต่างประเทศ",
+            "hint": "จัดแต่ละคำว่าเป็นคำไทยแท้ หรือมาจากภาษาอังกฤษ / ภาษาจีน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 12,
+              "item": "ข้อ ๑๐"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "categories": [
+              {
+                "id": "c1",
+                "label": "ภาษาอังกฤษ"
+              },
+              {
+                "id": "c2",
+                "label": "ภาษาจีน"
+              },
+              {
+                "id": "c3",
+                "label": "คำไทย"
+              }
+            ],
+            "items": [
+              {
+                "id": "i1",
+                "text": "ผัด"
+              },
+              {
+                "id": "i2",
+                "text": "แคร์รอต"
+              },
+              {
+                "id": "i3",
+                "text": "เหยาะ"
+              },
+              {
+                "id": "i4",
+                "text": "ซีอิ๊ว"
+              }
+            ],
+            "answer": {
+              "i1": "c3",
+              "i2": "c1",
+              "i3": "c3",
+              "i4": "c2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "คำสั่ง วิเคราะห์ภาษาต่างประเทศที่ใช้ในภาษาไทยให้ตรงกับภาพ",
+      "items": [
+        {
+          "label": "ภาพ 1",
+          "question": {
+            "id": "th-ws06-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 1: 🎂 เค้กวันเกิดมีเทียน\nเขียนคำ: {{1}}",
+            "explanation": "เค้ก เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เค้ก",
+                "acceptedAnswers": ["เค้ก"],
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 2",
+          "question": {
+            "id": "th-ws06-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 2: 🍦 ของหวานเย็นในโคน\nเขียนคำ: {{1}}",
+            "explanation": "ไอศกรีม เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ไอศกรีม",
+                "acceptedAnswers": ["ไอติม"],
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 3",
+          "question": {
+            "id": "th-ws06-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 3: 🍪 ขนมอบกรอบ ๆ มีช็อกโกแลตชิป\nเขียนคำ: {{1}}",
+            "explanation": "คุกกี้ เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "คุกกี้",
+                "acceptedAnswers": ["คุ้กกี้"],
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 4",
+          "question": {
+            "id": "th-ws06-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 4: 🏓 ไม้ตีกับลูกบอลเล็กสีขาว\nเขียนคำ: {{1}}",
+            "explanation": "ปิงปอง เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ปิงปอง",
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 5",
+          "question": {
+            "id": "th-ws06-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 5: 🚕 รถรับจ้างสีเหลือง\nเขียนคำ: {{1}}",
+            "explanation": "แท็กซี่ เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แท็กซี่",
+                "acceptedAnswers": ["รถแท็กซี่"],
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 6",
+          "question": {
+            "id": "th-ws06-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 6: 🍝 เส้นยาวราดซอสมะเขือเทศ\nเขียนคำ: {{1}}",
+            "explanation": "สปาเกตตี เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "สปาเกตตี",
+                "acceptedAnswers": ["สปาเก็ตตี้", "สปาเกตตี้"],
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 7",
+          "question": {
+            "id": "th-ws06-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 7: 🖼️ กระดาษเล็ก ๆ ติดมุมซองจดหมาย\nเขียนคำ: {{1}}",
+            "explanation": "แสตมป์ เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แสตมป์",
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 8",
+          "question": {
+            "id": "th-ws06-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 8: 🏍️ รถสองล้อมีเครื่องยนต์\nเขียนคำ: {{1}}",
+            "explanation": "มอเตอร์ไซค์ เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "มอเตอร์ไซค์",
+                "acceptedAnswers": ["รถมอเตอร์ไซค์"],
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 9",
+          "question": {
+            "id": "th-ws06-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 9: 🧻 กระดาษนุ่มในกล่องไว้เช็ดหน้า\nเขียนคำ: {{1}}",
+            "explanation": "ทิชชู เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ทิชชู",
+                "acceptedAnswers": ["ทิชชู่", "กระดาษทิชชู"],
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "ภาพ 10",
+          "question": {
+            "id": "th-ws06-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.loanwords",
+            "type": "fill_blank",
+            "prompt": "ภาพที่ 10: 🍟 มันฝรั่งทอดเป็นแท่ง\nเขียนคำ: {{1}}",
+            "explanation": "เฟรนช์ฟราย เป็นคำที่มาจากภาษาอังกฤษ",
+            "hint": "ทุกภาพเป็นคำที่มาจากภาษาอังกฤษ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 13,
+              "item": "ข้อ ภาพ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เฟรนช์ฟราย",
+                "acceptedAnswers": ["เฟรนช์ฟรายส์"],
+                "wordBank": [
+                  "เค้ก",
+                  "ไอศกรีม",
+                  "คุกกี้",
+                  "ปิงปอง",
+                  "แท็กซี่",
+                  "สปาเกตตี",
+                  "แสตมป์",
+                  "มอเตอร์ไซค์",
+                  "ทิชชู",
+                  "เฟรนช์ฟราย"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "คำสั่ง วิเคราะห์คำศัพท์และนำไปเติมให้ตรงกับความหมายของประโยคที่กำหนด",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws06-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} เวลา สถานที่ ความควรไม่ควร",
+            "explanation": "กาลเทศะ หมายถึง เวลา สถานที่ ความควรหรือไม่ควร",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "กาลเทศะ",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws06-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} ผู้ให้บริการแก่ลูกค้า",
+            "explanation": "บริกร หมายถึง ผู้ให้บริการแก่ลูกค้า",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "บริกร",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws06-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} หวน กลับ เช่น คำผวน",
+            "explanation": "ผวน หมายถึง หวนกลับ เช่น คำผวน",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ผวน",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws06-037",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} ศัพท์ทางกีฬา หมายถึงชัยชนะ",
+            "explanation": "ขึ้นแท่น หมายถึง ศัพท์ทางกีฬา หมายถึง ชัยชนะ",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ขึ้นแท่น",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws06-038",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} งานเลี้ยงแบบหนึ่งที่ไม่นั่งโต๊ะกินอาหาร มีเฉพาะเครื่องดื่มและอาหารว่างจัดไว้ให้บริการตนเอง",
+            "explanation": "ค็อกเทล หมายถึง งานเลี้ยงที่ไม่นั่งโต๊ะ มีเครื่องดื่มและอาหารว่างให้บริการตนเอง",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ค็อกเทล",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "th-ws06-039",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} อาหารมีรสหวาน ทำโดยเคี่ยวผลไม้กับน้ำตาลจนข้น",
+            "explanation": "แยม หมายถึง อาหารรสหวาน ทำจากผลไม้เคี่ยวกับน้ำตาลจนข้น",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แยม",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "th-ws06-040",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} ระมัดระวังให้มาก",
+            "explanation": "สังวร หมายถึง ระมัดระวังให้มาก",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "สังวร",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "th-ws06-041",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} ยกอาหารหรือเครื่องดื่มมาบริการ",
+            "explanation": "เสิร์ฟ หมายถึง ยกอาหารหรือเครื่องดื่มมาบริการ",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เสิร์ฟ",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "th-ws06-042",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} งานพิธีตามธรรมเนียมประเพณี",
+            "explanation": "พิธีรีตอง หมายถึง งานพิธีตามธรรมเนียมประเพณี",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พิธีรีตอง",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "th-ws06-043",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "fill_blank",
+            "prompt": "{{1}} อาหารและเครื่องดื่มที่จัดไว้ให้บริการตนเองในงานเลี้ยงหรือสถานที่จำหน่ายอาหารบางแห่ง",
+            "explanation": "อาหารบุฟเฟต์ หมายถึง อาหารและเครื่องดื่มที่จัดไว้ให้บริการตนเอง",
+            "hint": "อ่านความหมายให้ครบ แล้วเลือกคำจากกล่องคำ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อาหารบุฟเฟต์",
+                "wordBank": [
+                  "บริกร",
+                  "พิธีรีตอง",
+                  "อาหารบุฟเฟต์",
+                  "สังวร",
+                  "แยม",
+                  "เสิร์ฟ",
+                  "กาลเทศะ",
+                  "ขึ้นแท่น",
+                  "ค็อกเทล",
+                  "ผวน"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "คำสั่ง จงเขียนคำอ่านของคำต่อไปนี้",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws06-044",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.reading-aloud",
+            "type": "fill_blank",
+            "prompt": "กราฟ อ่านว่า {{1}}",
+            "explanation": "กราฟ อ่านว่า กราบ",
+            "hint": "คำที่มาจากภาษาอังกฤษ มักอ่านออกเสียงตัวสะกดตามมาตราไทย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "กราบ",
+                "wordBank": [
+                  "กราบ",
+                  "คอม-พิว-เต้อ",
+                  "ซู-เป้อ-มา-เก็ด",
+                  "อี-เมว",
+                  "อิน-เทอ-เน็ด",
+                  "เฮ-ลิ-คอบ-เต้อ"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws06-045",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.reading-aloud",
+            "type": "fill_blank",
+            "prompt": "คอมพิวเตอร์ อ่านว่า {{1}}",
+            "explanation": "คอมพิวเตอร์ อ่านว่า คอม-พิว-เต้อ",
+            "hint": "คำที่มาจากภาษาอังกฤษ มักอ่านออกเสียงตัวสะกดตามมาตราไทย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "คอม-พิว-เต้อ",
+                "wordBank": [
+                  "กราบ",
+                  "คอม-พิว-เต้อ",
+                  "ซู-เป้อ-มา-เก็ด",
+                  "อี-เมว",
+                  "อิน-เทอ-เน็ด",
+                  "เฮ-ลิ-คอบ-เต้อ"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws06-046",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.reading-aloud",
+            "type": "fill_blank",
+            "prompt": "ซุปเปอร์มาร์เก็ต อ่านว่า {{1}}",
+            "explanation": "ซูเปอร์มาร์เก็ต อ่านว่า ซู-เป้อ-มา-เก็ด",
+            "hint": "คำที่มาจากภาษาอังกฤษ มักอ่านออกเสียงตัวสะกดตามมาตราไทย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ซู-เป้อ-มา-เก็ด",
+                "wordBank": [
+                  "กราบ",
+                  "คอม-พิว-เต้อ",
+                  "ซู-เป้อ-มา-เก็ด",
+                  "อี-เมว",
+                  "อิน-เทอ-เน็ด",
+                  "เฮ-ลิ-คอบ-เต้อ"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws06-047",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.reading-aloud",
+            "type": "fill_blank",
+            "prompt": "อีเมล อ่านว่า {{1}}",
+            "explanation": "อีเมล อ่านว่า อี-เมว",
+            "hint": "คำที่มาจากภาษาอังกฤษ มักอ่านออกเสียงตัวสะกดตามมาตราไทย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อี-เมว",
+                "wordBank": [
+                  "กราบ",
+                  "คอม-พิว-เต้อ",
+                  "ซู-เป้อ-มา-เก็ด",
+                  "อี-เมว",
+                  "อิน-เทอ-เน็ด",
+                  "เฮ-ลิ-คอบ-เต้อ"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws06-048",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.reading-aloud",
+            "type": "fill_blank",
+            "prompt": "อินเทอร์เน็ต อ่านว่า {{1}}",
+            "explanation": "อินเทอร์เน็ต อ่านว่า อิน-เทอ-เน็ด",
+            "hint": "คำที่มาจากภาษาอังกฤษ มักอ่านออกเสียงตัวสะกดตามมาตราไทย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อิน-เทอ-เน็ด",
+                "wordBank": [
+                  "กราบ",
+                  "คอม-พิว-เต้อ",
+                  "ซู-เป้อ-มา-เก็ด",
+                  "อี-เมว",
+                  "อิน-เทอ-เน็ด",
+                  "เฮ-ลิ-คอบ-เต้อ"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "th-ws06-049",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.reading-aloud",
+            "type": "fill_blank",
+            "prompt": "เฮลิคอปเตอร์ อ่านว่า {{1}}",
+            "explanation": "เฮลิคอปเตอร์ อ่านว่า เฮ-ลิ-คอบ-เต้อ",
+            "hint": "คำที่มาจากภาษาอังกฤษ มักอ่านออกเสียงตัวสะกดตามมาตราไทย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 14,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เฮ-ลิ-คอบ-เต้อ",
+                "wordBank": [
+                  "กราบ",
+                  "คอม-พิว-เต้อ",
+                  "ซู-เป้อ-มา-เก็ด",
+                  "อี-เมว",
+                  "อิน-เทอ-เน็ด",
+                  "เฮ-ลิ-คอบ-เต้อ"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

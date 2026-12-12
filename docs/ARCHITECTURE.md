@@ -169,6 +169,7 @@ State management: React context + reducer (`SessionProvider`), profile API ผ�
 /subjects/:subjectId      หน้าวิชา
 /learn/:subjectId/:lessonId
 /practice/:subjectId/:topicId   (topicId = "all" ได้)
+/worksheet/:subjectId/:worksheetId   แบบฝึกตามใบงาน (เลขข้อ/ลำดับ/รูปแบบตามแผ่นงาน)
 /exam/:subjectId          ตั้งค่า → ทำข้อสอบ → /exam/:subjectId/result/:attemptId
 /review/:subjectId        (subjectId = "all" ได้)
 /progress  /settings  /offline  *(404)

@@ -1,0 +1,517 @@
+{
+  "id": "thai.ws02",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "thai",
+  "title": "ภาษาพาที บทที่ 10 เรื่อง นอกเมือง ในกรุง",
+  "subtitle": "ตอบคำถามจากเรื่อง · ความหมายคำศัพท์",
+  "source": {
+    "sourceId": "SRC-TH-WB",
+    "pages": [4, 5]
+  },
+  "sections": [
+    {
+      "title": "จงตอบคำถามจากเรื่อง นอกเมือง ในกรุง",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws02-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch10",
+            "type": "short_answer",
+            "prompt": "บ้านไก่แจ้มีลักษณะอย่างไร",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 10 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 10",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 4,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 10",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws02-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch10",
+            "type": "short_answer",
+            "prompt": "อาหารมิตรภาพ หมายถึงอะไร",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 10 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 10",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 4,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 10",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws02-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch10",
+            "type": "short_answer",
+            "prompt": "ไก่แจ้เป็นเด็กหัวแข็ง หมายความว่าอย่างไร",
+            "explanation": "หัวแข็ง = ดื้อรั้น ไม่ยอมทำตามคำแนะนำ",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 10",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 4,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ไก่แจ้เป็นเด็กดื้อ ไม่ค่อยยอมเชื่อฟังใคร",
+            "keyConcepts": ["ดื้อ", "ไม่เชื่อฟัง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws02-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch10",
+            "type": "short_answer",
+            "prompt": "สาเหตุใดที่ไก่แจ้มาอยู่ในกรุงเทพฯ",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 10 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 10",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 4,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 10",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws02-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch10",
+            "type": "short_answer",
+            "prompt": "การเรียนพิเศษเสริมจากในเรื่องได้ผลดีอย่างไร",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 10 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 10",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 4,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 10",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "th-ws02-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch10",
+            "type": "short_answer",
+            "prompt": "สิ่งใดบ้างจากเรื่องนอกเมืองในกรุงที่นักเรียนสามารถนำไปปรับใช้ในชีวิตประจำวันของตนเองได้ (ตอบ 3 ข้อ)",
+            "explanation": "คำตอบอยู่ในเนื้อเรื่องภาษาพาที บทที่ 10 ลองเปิดหนังสืออ่านทบทวน",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 10",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 4,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 10",
+            "keyConcepts": ["ตอบตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "th-ws02-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.reading",
+            "topicId": "thai.reading.ch10",
+            "type": "short_answer",
+            "prompt": "นักเรียนสังเกตเห็นความแตกต่างด้านสภาพแวดล้อมระหว่างในเมืองและต่างจังหวัดอย่างไร และส่งผลต่อวิถีชีวิตประจำวันของเด็กทั้งสองกลุ่มอย่างไรบ้าง (ในเมือง 3 ข้อ · ต่างจังหวัด 3 ข้อ)",
+            "explanation": "ไม่มีคำตอบเดียว ต้องเปรียบเทียบและบอกผลได้",
+            "hint": "นึกถึงเนื้อเรื่องในบทที่ 10",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 5,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ในเมือง: บ้านเรือนหนาแน่น รถติด มีห้างและที่เรียนพิเศษ เด็กใช้เวลาเดินทางนาน · ต่างจังหวัด: มีธรรมชาติ ทุ่งนา ที่กว้าง อากาศดี เด็กได้เล่นกลางแจ้งและช่วยงานบ้าน",
+            "keyConcepts": ["สภาพแวดล้อมในเมือง", "สภาพแวดล้อมต่างจังหวัด", "ผลต่อชีวิตเด็ก"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        }
+      ]
+    },
+    {
+      "title": "จงหาความหมายของคำศัพท์ต่อไปนี้",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws02-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "หัวแข็ง หมายถึง ……",
+            "explanation": "หัวแข็ง เป็นสำนวน หมายถึง ดื้อรั้น ไม่ยอมเชื่อฟัง",
+            "hint": "นึกว่าคำนี้อยู่ในประโยคไหนของเรื่อง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 5,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ดื้อ ไม่ยอมเชื่อฟัง",
+            "keyConcepts": ["ดื้อ"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws02-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "มูน หมายถึง ……",
+            "explanation": "มูน คือการนำกะทิผสมน้ำตาลและเกลือมาคลุกกับข้าวเหนียวสุกให้ซึมเข้าเนื้อข้าว",
+            "hint": "นึกว่าคำนี้อยู่ในประโยคไหนของเรื่อง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 5,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "นำกะทิมาคลุกเคล้ากับข้าวเหนียวสุก",
+            "keyConcepts": ["กะทิ", "ข้าวเหนียว"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws02-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "กองกลาง หมายถึง ……",
+            "explanation": "กองกลาง คือ สิ่งของหรือเงินที่รวมไว้เพื่อใช้ร่วมกัน",
+            "hint": "นึกว่าคำนี้อยู่ในประโยคไหนของเรื่อง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 5,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ส่วนที่รวมไว้ใช้ร่วมกัน",
+            "keyConcepts": ["ใช้ร่วมกัน"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws02-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "ทุ่ม หมายถึง ……",
+            "explanation": "คำว่า ทุ่ม มีหลายความหมาย ต้องดูว่าในเรื่องใช้ในความหมายใด",
+            "hint": "นึกว่าคำนี้อยู่ในประโยคไหนของเรื่อง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 5,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "needs_review",
+            "publication": "draft",
+            "modelAnswer": "ยังไม่มีเฉลยในไฟล์ — ให้ผู้ปกครองตรวจกับเนื้อเรื่องในหนังสือภาษาพาที ป.3 บทที่ 10",
+            "keyConcepts": ["ความหมายตามเนื้อเรื่อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws02-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.vocab",
+            "topicId": "thai.vocab.ch09-12",
+            "type": "short_answer",
+            "prompt": "รสชาติ หมายถึง ……",
+            "explanation": "รสชาติ คือรสที่ลิ้นรับรู้ เช่น หวาน เปรี้ยว เค็ม ขม",
+            "hint": "นึกว่าคำนี้อยู่ในประโยคไหนของเรื่อง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 5,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "รสของอาหารที่รู้ได้ด้วยลิ้น เช่น หวาน เค็ม เปรี้ยว",
+            "keyConcepts": ["รสของอาหาร"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

@@ -271,6 +271,51 @@ export type QuestionType = Question['type'];
 
 export const questionFileSchema = z.array(questionSchema);
 
+/* ---------- Worksheets ---------- */
+
+/**
+ * "แบบฝึกตามใบงาน": one worksheet page set copied as on the sheet — same item numbers, wording,
+ * order and question format. Its questions live here (not in content/questions) so they never
+ * enter the topic pools and never count as duplicates of the rewritten topic questions.
+ */
+export const worksheetSchema = z
+  .strictObject({
+    id: idSchema,
+    curriculumId: idSchema,
+    subjectId: subjectIdSchema,
+    title: safeText(120),
+    /** Short line under the title, e.g. "ใบงานหน้า 3–4 · 12 ข้อ". */
+    subtitle: safeText(120).optional(),
+    source: z.object({
+      sourceId: z.string().regex(/^SRC-[A-Z]{2}-[A-Z]+$/),
+      pages: z.array(z.number().int().positive()).min(1),
+    }),
+    sections: z
+      .array(
+        z.strictObject({
+          /** The sheet's instruction for this part (คำชี้แจง / ตอนที่ …). */
+          title: safeText(600),
+          items: z
+            .array(
+              z.strictObject({
+                /** Item number as printed on the sheet, e.g. "1", "2.3", "ก". */
+                label: z.string().min(1).max(20),
+                question: questionSchema,
+              }),
+            )
+            .min(1),
+        }),
+      )
+      .min(1),
+    ...statusFields,
+  })
+  .refine((w) => w.id.startsWith(`${w.subjectId}.ws`), {
+    message: 'id ใบงานต้องขึ้นต้นด้วย <วิชา>.ws เช่น thai.ws01',
+    path: ['id'],
+  });
+export type Worksheet = z.infer<typeof worksheetSchema>;
+export type WorksheetItem = Worksheet['sections'][number]['items'][number];
+
 /* ---------- Flashcards ---------- */
 
 export const flashcardSchema = z.strictObject({

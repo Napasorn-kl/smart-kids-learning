@@ -2,6 +2,7 @@ import {
   BookOpen,
   ChevronDown,
   ClipboardList,
+  FileText,
   Pencil,
   RotateCcw,
   Sparkles,
@@ -15,7 +16,7 @@ import { ShareButton } from '@/components/ui/ShareButton';
 import { SubjectIcon } from '@/components/ui/SubjectIcon';
 import { subjectStats } from '@/features/progress/stats';
 import { useSession } from '@/features/session/context';
-import { getSubject, subjectCounts, thaiDigits } from '@/lib/catalog';
+import { getSubject, subjectCounts, subjectWorksheets, thaiDigits } from '@/lib/catalog';
 import { cn } from '@/lib/cn';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 
@@ -35,6 +36,7 @@ export function SubjectPage() {
   const st = subjectStats(state, subject.id);
   const hasQuestions = counts.questions > 0;
   const first = subject.chapters[0];
+  const worksheets = subjectWorksheets(subject.id);
 
   return (
     <div data-subject={subject.id} className="flex flex-col gap-6">
@@ -109,6 +111,36 @@ export function SubjectPage() {
             <span className="font-normal text-muted">({thaiDigits(st.wrong)} ข้อรอให้ลองใหม่)</span>
           </span>
         </Link>
+      )}
+
+      {worksheets.length > 0 && (
+        <section aria-labelledby="worksheets-heading" className="flex flex-col gap-3">
+          <h2 id="worksheets-heading" className="text-xl font-semibold">
+            แบบฝึกตามใบงาน
+          </h2>
+          <p className="-mt-2 text-muted">ข้อ คำสั่ง และลำดับเหมือนใบงานที่ได้รับจากโรงเรียน</p>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {worksheets.map((w) => (
+              <li key={w.id} className="grid">
+                <Link
+                  to={`/worksheet/${subject.id}/${w.id}`}
+                  className="flex min-h-16 items-center gap-3 rounded-(--radius-card) border-2 border-line bg-surface p-4 shadow-(--shadow-card) transition-transform duration-200 ease-(--ease-playful) hover:-translate-y-0.5 hover:border-(--subj-strong) focus-visible:outline-3 focus-visible:outline-focus"
+                >
+                  <FileText className="size-7 shrink-0 text-(--subj-strong)" aria-hidden="true" />
+                  <span className="grid">
+                    <span className="font-semibold" lang={zh(w.title)}>
+                      {w.title}
+                    </span>
+                    <span className="text-sm text-muted">
+                      {w.subtitle ? `${w.subtitle} · ` : ''}
+                      {thaiDigits(w.items)} ข้อ
+                    </span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       <section aria-labelledby="chapters-heading" className="flex flex-col gap-4">

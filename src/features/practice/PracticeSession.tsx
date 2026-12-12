@@ -14,6 +14,10 @@ interface Props {
   /** Actions on the results screen (ฝึกอีกครั้ง, ทบทวนข้อผิด …). */
   resultActions: ReactNode;
   topicId?: string;
+  /** Shown above each question (worksheet mode: the sheet's instruction for that part). */
+  itemContext?: (index: number) => ReactNode;
+  /** Question label (default "ข้อ n"); worksheet mode uses the sheet's own item number. */
+  itemLabel?: (index: number) => string;
 }
 
 /** One practice set: one question at a time, check → feedback → next; results at the end. */
@@ -23,6 +27,8 @@ export function PracticeSession({
   resultTitle = 'ผลการฝึก',
   resultActions,
   topicId,
+  itemContext,
+  itemLabel = (i) => `ข้อ ${i + 1}`,
 }: Props) {
   const { dispatch } = useSession();
   const [index, setIndex] = useState(0);
@@ -106,11 +112,12 @@ export function PracticeSession({
         </div>
         <ProgressBar value={index} max={questions.length} label="ความคืบหน้าของชุดฝึก" />
       </div>
+      {itemContext?.(index)}
       <QuestionPlayer
         key={q.id}
         question={q}
         seed={seed}
-        label={`ข้อ ${index + 1}`}
+        label={itemLabel(index)}
         onChecked={(a) => {
           dispatch({ type: 'answered', question: q, result: a.result, at: Date.now() });
           setItems((it) => [...it, { question: q, response: a.response, result: a.result }]);

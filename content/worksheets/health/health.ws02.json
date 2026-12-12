@@ -1,0 +1,450 @@
+{
+  "id": "health.ws02",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "health",
+  "title": "อาหารและโภชนาการ — เลือกคำตอบ 10 ข้อ",
+  "subtitle": "เรียงตามลำดับข้อในใบงาน (ถ้อยคำเขียนใหม่)",
+  "source": {
+    "sourceId": "SRC-HE-KEY",
+    "pages": [5, 6]
+  },
+  "sections": [
+    {
+      "title": "เลือกคำตอบที่ถูกต้องที่สุด",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "he-ws02-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "mcq",
+            "prompt": "อาหารชุดใดน่าจะมีครบทั้ง 5 หมู่มากที่สุด",
+            "explanation": "ก๋วยเตี๋ยว (หมู่ 2) ไก่ (หมู่ 1) ผัก (หมู่ 3) มะละกอ (หมู่ 4) น้ำมันในน้ำซุป (หมู่ 5)",
+            "hint": "หาชุดที่มีผลไม้ด้วย",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ก๋วยเตี๋ยวไก่ใส่ผัก และมะละกอสุก"
+              },
+              {
+                "id": "ข",
+                "text": "ขนมจีนกับผักสด"
+              },
+              {
+                "id": "ค",
+                "text": "เกาเหลาลูกชิ้นกับนม"
+              },
+              {
+                "id": "ง",
+                "text": "ข้าวเปล่ากับไข่ต้ม"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "he-ws02-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "mcq",
+            "prompt": "อาหารใดเหมาะกับคนที่ต้องใช้แรงงานมาก",
+            "explanation": "ข้าวให้พลังงาน เนื้อสัตว์ให้โปรตีนซ่อมแซมกล้ามเนื้อ เหมาะกับคนทำงานหนัก",
+            "hint": "ต้องการพลังงานและซ่อมแซม",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ข้าว และเนื้อสัตว์"
+              },
+              {
+                "id": "ข",
+                "text": "ผักและผลไม้"
+              },
+              {
+                "id": "ค",
+                "text": "น้ำมันพืช เนย"
+              },
+              {
+                "id": "ง",
+                "text": "นมไขมันต่ำ ผักต้ม"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "he-ws02-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "mcq",
+            "prompt": "ถ้าท้องผูก ควรกินอาหารใด",
+            "explanation": "ผักและผลไม้มีเส้นใยอาหารมาก ช่วยให้ขับถ่ายสะดวก",
+            "hint": "อะไรมีใยอาหารมาก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ไก่ทอดและน้ำอัดลม"
+              },
+              {
+                "id": "ข",
+                "text": "ไข่ดาวและไส้กรอก"
+              },
+              {
+                "id": "ค",
+                "text": "ขนมปังขาวทาเนย"
+              },
+              {
+                "id": "ง",
+                "text": "ผัดผักรวมและผลไม้รวม"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "he-ws02-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "mcq",
+            "prompt": "เมื่ออากาศหนาว ควรกินอาหารหมู่ใดเพิ่มขึ้นเพื่อให้ร่างกายอบอุ่น",
+            "explanation": "หมู่ 5 (ไขมัน) ให้พลังงานและความอบอุ่นแก่ร่างกาย",
+            "hint": "ไขมันให้ความอบอุ่น",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "หมู่ที่ 1"
+              },
+              {
+                "id": "ข",
+                "text": "หมู่ที่ 3"
+              },
+              {
+                "id": "ค",
+                "text": "หมู่ที่ 4"
+              },
+              {
+                "id": "ง",
+                "text": "หมู่ที่ 5"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "he-ws02-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.food-groups",
+            "type": "mcq",
+            "prompt": "การกินอาหารครบ 5 หมู่ ส่งผลต่อร่างกายอย่างไร",
+            "explanation": "อาหารครบ 5 หมู่ช่วยให้ร่างกายเติบโตเหมาะสมกับวัย",
+            "hint": "สมวัย = เหมาะกับอายุ",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "อ่อนเพลีย เหนื่อยง่าย"
+              },
+              {
+                "id": "ข",
+                "text": "มีพลังมากกว่าคนอื่น"
+              },
+              {
+                "id": "ค",
+                "text": "ร่างกายเจริญเติบโตสมวัย"
+              },
+              {
+                "id": "ง",
+                "text": "ตัวใหญ่กว่าเพื่อนวัยเดียวกัน"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "he-ws02-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.flag",
+            "type": "mcq",
+            "prompt": "ข้อใดถูกต้องตามหลักธงโภชนาการ",
+            "explanation": "ข้าว แป้ง อยู่ชั้นที่ 1 เป็นอาหารหลัก ส่วนผักผลไม้ควรกินมากกว่าเนื้อสัตว์",
+            "hint": "ชั้นบนสุดของธง",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 6"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "กินน้ำตาล เกลือ ทุกมื้อ"
+              },
+              {
+                "id": "ข",
+                "text": "กินผัก ผลไม้ น้อยกว่าเนื้อสัตว์"
+              },
+              {
+                "id": "ค",
+                "text": "กินข้าว แป้ง เป็นอาหารหลัก"
+              },
+              {
+                "id": "ง",
+                "text": "กินเนื้อสัตว์เป็นอาหารหลัก"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "he-ws02-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.choosing",
+            "type": "mcq",
+            "prompt": "ข้อใดไม่ใช่หลักการกินอาหารตามโภชนบัญญัติ 9 ประการ",
+            "explanation": "โภชนบัญญัติให้กินครบ 5 หมู่ หลากหลาย ไม่ใช่เลือกกินเฉพาะบางอย่าง",
+            "hint": "มองหาคำว่า “เท่านั้น”",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 7"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "กินผัก ผลไม้เป็นประจำ"
+              },
+              {
+                "id": "ข",
+                "text": "กินเฉพาะอาหารที่ร่างกายขาดเท่านั้น"
+              },
+              {
+                "id": "ค",
+                "text": "กินปลา เนื้อสัตว์ไม่ติดมัน"
+              },
+              {
+                "id": "ง",
+                "text": "กินอาหารหลากหลายไม่ซ้ำกัน"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "he-ws02-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.flag",
+            "type": "mcq",
+            "prompt": "อาหารใดควรกินในปริมาณน้อยตามธงโภชนาการ",
+            "explanation": "น้ำตาลและเกลืออยู่ปลายธง ควรกินน้อยเท่าที่จำเป็น",
+            "hint": "ปลายธง",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 8"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พืช ผัก ผลไม้"
+              },
+              {
+                "id": "ข",
+                "text": "น้ำตาล เกลือ"
+              },
+              {
+                "id": "ค",
+                "text": "เนื้อสัตว์ นม"
+              },
+              {
+                "id": "ง",
+                "text": "ข้าว ขนมปัง"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "he-ws02-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.nutrients",
+            "type": "mcq",
+            "prompt": "ใครต้องการอาหารที่ให้พลังงานมากที่สุด",
+            "explanation": "นักกีฬาใช้พลังงานมากในการฝึกซ้อม จึงต้องได้รับพลังงานมากที่สุด",
+            "hint": "ใครออกแรงมากที่สุด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 9"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "นักกีฬา"
+              },
+              {
+                "id": "ข",
+                "text": "ผู้สูงอายุ"
+              },
+              {
+                "id": "ค",
+                "text": "ผู้หญิงวัยทำงาน"
+              },
+              {
+                "id": "ง",
+                "text": "เด็กอายุ 6–13 ปี"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "he-ws02-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "health",
+            "chapterId": "health.nutrition",
+            "topicId": "health.nutrition.choosing",
+            "type": "mcq",
+            "prompt": "การกินอาหารในสัดส่วนที่ไม่เหมาะสมจะส่งผลอย่างไร",
+            "explanation": "กินมากหรือผิดสัดส่วน ทำให้น้ำหนักเกินและเสี่ยงต่อโรค",
+            "hint": "ผลที่ไม่ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-HE-KEY",
+              "page": 5,
+              "item": "ข้อ 10"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "รูปร่างสมส่วน"
+              },
+              {
+                "id": "ข",
+                "text": "หน้าตาสวยงาม"
+              },
+              {
+                "id": "ค",
+                "text": "น้ำหนักตัวมากกว่าปกติ"
+              },
+              {
+                "id": "ง",
+                "text": "ระบบในร่างกายทำงานได้ดี"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

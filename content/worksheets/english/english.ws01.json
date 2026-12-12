@@ -1,0 +1,261 @@
+{
+  "id": "english.ws01",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "english",
+  "title": "Vocabulary Unit 5–6",
+  "subtitle": "Match the words · Word bank",
+  "source": {
+    "sourceId": "SRC-EN-KEY",
+    "pages": [2]
+  },
+  "sections": [
+    {
+      "title": "Match each word with its meaning. Write the letter on the line.",
+      "items": [
+        {
+          "label": "1–5",
+          "question": {
+            "id": "en-ws01-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.vocab",
+            "topicId": "english.vocab.unit05-06",
+            "type": "matching",
+            "prompt": "Match each word with its meaning.",
+            "promptLang": "en",
+            "explanation": "parents = พ่อแม่ · vegetable = ผัก · animals = สัตว์ · travel = เดินทาง · amazing = น่าทึ่ง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 2,
+              "item": "ข้อ 1–5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "left": [
+              {
+                "id": "l1",
+                "text": "parents"
+              },
+              {
+                "id": "l2",
+                "text": "vegetable"
+              },
+              {
+                "id": "l3",
+                "text": "animals"
+              },
+              {
+                "id": "l4",
+                "text": "travel"
+              },
+              {
+                "id": "l5",
+                "text": "amazing"
+              }
+            ],
+            "right": [
+              {
+                "id": "r1",
+                "text": "to go from one place to another"
+              },
+              {
+                "id": "r2",
+                "text": "people who take care of their children"
+              },
+              {
+                "id": "r3",
+                "text": "wonderful or surprising"
+              },
+              {
+                "id": "r4",
+                "text": "living things such as dogs, cats and birds"
+              },
+              {
+                "id": "r5",
+                "text": "a plant food such as carrots or broccoli"
+              }
+            ],
+            "answer": [
+              ["l1", "r2"],
+              ["l2", "r5"],
+              ["l3", "r4"],
+              ["l4", "r1"],
+              ["l5", "r3"]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “Vocabulary Unit 5–6” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Choose the correct word from the word bank. (children · play · paint · ride · country)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "en-ws01-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.vocab",
+            "topicId": "english.vocab.unit05-06",
+            "type": "fill_blank",
+            "prompt": "The {{1}} are playing in the park.",
+            "promptLang": "en",
+            "explanation": "children = เด็ก ๆ (พหูพจน์ของ child) ใช้กับ are",
+            "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 2,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "children",
+                "wordBank": ["children", "play", "paint", "ride", "country"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "en-ws01-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.vocab",
+            "topicId": "english.vocab.unit05-06",
+            "type": "fill_blank",
+            "prompt": "We like to {{1}} with our friends.",
+            "promptLang": "en",
+            "explanation": "play with friends = เล่นกับเพื่อน",
+            "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 2,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "play",
+                "wordBank": ["children", "play", "paint", "ride", "country"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "en-ws01-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.vocab",
+            "topicId": "english.vocab.unit05-06",
+            "type": "fill_blank",
+            "prompt": "I can {{1}} a picture of a beautiful flower.",
+            "promptLang": "en",
+            "explanation": "paint a picture = วาด/ระบายสีรูปภาพ",
+            "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 2,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "paint",
+                "wordBank": ["children", "play", "paint", "ride", "country"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "en-ws01-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.vocab",
+            "topicId": "english.vocab.unit05-06",
+            "type": "fill_blank",
+            "prompt": "Ben likes to {{1}} his bicycle.",
+            "promptLang": "en",
+            "explanation": "ride a bicycle = ขี่จักรยาน",
+            "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 2,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ride",
+                "wordBank": ["children", "play", "paint", "ride", "country"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "en-ws01-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "english",
+            "chapterId": "english.vocab",
+            "topicId": "english.vocab.unit05-06",
+            "type": "fill_blank",
+            "prompt": "Thailand is a beautiful {{1}}.",
+            "promptLang": "en",
+            "explanation": "country = ประเทศ ประเทศไทยเป็นประเทศที่สวยงาม",
+            "hint": "อ่านคำรอบ ๆ ช่องว่าง แล้วเลือกคำที่เข้าความหมาย",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-EN-KEY",
+              "page": 2,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "country",
+                "wordBank": ["children", "play", "paint", "ride", "country"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

@@ -125,6 +125,32 @@ for (const ch of subject.chapters)
     }
   }
 
+// Worksheets: every item with its sheet number, in sheet order
+const sheets = content.worksheets.filter((w) => w.subjectId === subject.id);
+if (sheets.length) out.push('---', '', '# แบบฝึกตามใบงาน', '');
+for (const w of sheets) {
+  const n = w.sections.reduce((a, sec) => a + sec.items.length, 0);
+  out.push(
+    `## ${w.title} (${n} ข้อ) · ${w.source.sourceId} หน้า ${w.source.pages.join(', ')} · ${STATUS[w.verification]} / ${w.publication}`,
+    '',
+  );
+  for (const sec of w.sections) {
+    out.push(`**คำสั่ง:** ${sec.title}`, '');
+    for (const { label, question: q } of sec.items)
+      out.push(
+        `### ข้อ ${label} · ${q.id} · ${TYPE[q.type]}`,
+        '',
+        quote(q.prompt),
+        '',
+        ...answerLines(q),
+        '',
+        `- อธิบาย: ${q.explanation ?? '—'}`,
+        `- ที่มา: ${q.origin} · สถานะ: ${STATUS[q.verification]} / ${q.publication}`,
+        '',
+      );
+  }
+}
+
 const dir = join(ROOT, 'docs/review');
 mkdirSync(dir, { recursive: true });
 writeFileSync(join(dir, `${subject.id}.md`), out.join('\n'));

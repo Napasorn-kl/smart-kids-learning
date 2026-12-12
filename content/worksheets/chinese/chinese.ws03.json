@@ -1,0 +1,1650 @@
+{
+  "id": "chinese.ws03",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "chinese",
+  "title": "ทบทวนสอบเก็บคะแนน บทที่ 12–13",
+  "subtitle": "พินอิน 14 ข้อ · แปลคำ 11 ข้อ · แปลประโยค · เติมคำ",
+  "source": {
+    "sourceId": "SRC-CN-KEY",
+    "pages": [7]
+  },
+  "sections": [
+    {
+      "title": "一、เขียนคำศัพท์เป็นพินอิน (เลือกพินอินที่ถูกต้อง)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ch-ws03-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “吃”",
+            "explanation": "chī (เสียง 1) แปลว่า กิน",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "chì"
+              },
+              {
+                "id": "ข",
+                "text": "chí"
+              },
+              {
+                "id": "ค",
+                "text": "chī"
+              },
+              {
+                "id": "ง",
+                "text": "chǐ"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ch-ws03-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “水”",
+            "explanation": "shuǐ (เสียง 3) แปลว่า น้ำ — ใช้ sh ไม่ใช่ s หรือ zh",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "zhuǐ"
+              },
+              {
+                "id": "ข",
+                "text": "suǐ"
+              },
+              {
+                "id": "ค",
+                "text": "cuǐ"
+              },
+              {
+                "id": "ง",
+                "text": "shuǐ"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ch-ws03-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “喝”",
+            "explanation": "喝 อ่านว่า hē แปลว่า ดื่ม",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "hē"
+              },
+              {
+                "id": "ข",
+                "text": "hé"
+              },
+              {
+                "id": "ค",
+                "text": "hě"
+              },
+              {
+                "id": "ง",
+                "text": "hè"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ch-ws03-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “都”",
+            "explanation": "dōu (เสียง 1) แปลว่า ล้วน / ทั้งหมด",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "dōu"
+              },
+              {
+                "id": "ข",
+                "text": "yá"
+              },
+              {
+                "id": "ค",
+                "text": "dū"
+              },
+              {
+                "id": "ง",
+                "text": "dà"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "ch-ws03-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “水果”",
+            "explanation": "shuǐ guǒ แปลว่า ผลไม้ (guǒ zhī = น้ำผลไม้)",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "shuǐ guǒ"
+              },
+              {
+                "id": "ข",
+                "text": "guǒ shí"
+              },
+              {
+                "id": "ค",
+                "text": "guǒ zhī"
+              },
+              {
+                "id": "ง",
+                "text": "zhuǐ guǒ"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "ch-ws03-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “蔬菜”",
+            "explanation": "shū cài แปลว่า ผัก",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "shī cài"
+              },
+              {
+                "id": "ข",
+                "text": "shū cài"
+              },
+              {
+                "id": "ค",
+                "text": "shū chài"
+              },
+              {
+                "id": "ง",
+                "text": "chū cǎi"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "ch-ws03-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “黄瓜”",
+            "explanation": "huáng guā แปลว่า แตงกวา (xī guā = แตงโม)",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "huáng guā"
+              },
+              {
+                "id": "ข",
+                "text": "xī guā"
+              },
+              {
+                "id": "ค",
+                "text": "cǎo méi"
+              },
+              {
+                "id": "ง",
+                "text": "huǎng guā"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "ch-ws03-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “快餐”",
+            "explanation": "快餐 อ่านว่า kuài cān แปลว่า อาหารจานด่วน",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "kuài chān"
+              },
+              {
+                "id": "ข",
+                "text": "kuài cān"
+              },
+              {
+                "id": "ค",
+                "text": "kuǎi cān"
+              },
+              {
+                "id": "ง",
+                "text": "guài cān"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "ch-ws03-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “零食”",
+            "explanation": "零食 อ่านว่า líng shí แปลว่า ขนม (ของว่าง)",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "líng sí"
+              },
+              {
+                "id": "ข",
+                "text": "lín shí"
+              },
+              {
+                "id": "ค",
+                "text": "líng shí"
+              },
+              {
+                "id": "ง",
+                "text": "lǐng shí"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "ch-ws03-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “糖果”",
+            "explanation": "糖果 อ่านว่า táng guǒ แปลว่า ลูกอม",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "tǎng gǒu"
+              },
+              {
+                "id": "ข",
+                "text": "dáng guǒ"
+              },
+              {
+                "id": "ค",
+                "text": "táng guǒ"
+              },
+              {
+                "id": "ง",
+                "text": "tāng guǒ"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "ch-ws03-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “可乐”",
+            "explanation": "可乐 อ่านว่า kě lè แปลว่า โคล่า",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "kè lě"
+              },
+              {
+                "id": "ข",
+                "text": "gě lè"
+              },
+              {
+                "id": "ค",
+                "text": "kē lè"
+              },
+              {
+                "id": "ง",
+                "text": "kě lè"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "ch-ws03-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “果汁”",
+            "explanation": "果汁 อ่านว่า guǒ zhī แปลว่า น้ำผลไม้",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "guǒ zhì"
+              },
+              {
+                "id": "ข",
+                "text": "gǔo zhī"
+              },
+              {
+                "id": "ค",
+                "text": "guō zhǐ"
+              },
+              {
+                "id": "ง",
+                "text": "guǒ zhī"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "ch-ws03-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “汉堡包”",
+            "explanation": "汉堡包 อ่านว่า hàn bǎo bāo แปลว่า แฮมเบอร์เกอร์",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "hàng bǎo bāo"
+              },
+              {
+                "id": "ข",
+                "text": "hàn bǎo bāo"
+              },
+              {
+                "id": "ค",
+                "text": "hǎn bāo bào"
+              },
+              {
+                "id": "ง",
+                "text": "hàn pǎo bāo"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "ch-ws03-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "เลือกพินอินที่ถูกต้องของ “胡萝卜”",
+            "explanation": "hú luó bo แปลว่า แครอท (bo อ่านเสียงเบา)",
+            "hint": "ดูพยัญชนะต้นและเครื่องหมายวรรณยุกต์ให้ดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "xī hóng shì"
+              },
+              {
+                "id": "ข",
+                "text": "píng guǒ zhī"
+              },
+              {
+                "id": "ค",
+                "text": "hú luó bo"
+              },
+              {
+                "id": "ง",
+                "text": "hàn bǎo bāo"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    },
+    {
+      "title": "二、แปลคำศัพท์ต่อไปนี้เป็นภาษาไทย",
+      "items": [
+        {
+          "label": "15",
+          "question": {
+            "id": "ch-ws03-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "“吃” (chī) แปลว่าอะไร",
+            "explanation": "吃 อ่านว่า chī แปลว่า กิน",
+            "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ผลไม้",
+                "media": {
+                  "src": "/illustrations/icons/fruits.svg",
+                  "alt": "ภาพผลไม้หลายชนิด"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "แอปเปิล",
+                "media": {
+                  "src": "/illustrations/icons/apple.svg",
+                  "alt": "ภาพแอปเปิล"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "กล้วยหอม",
+                "media": {
+                  "src": "/illustrations/icons/banana.svg",
+                  "alt": "ภาพกล้วย"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "กิน",
+                "media": {
+                  "src": "/illustrations/icons/eat.svg",
+                  "alt": "ภาพชามข้าวกับช้อน"
+                }
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "ch-ws03-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "“喝” (hē) แปลว่าอะไร",
+            "explanation": "喝 อ่านว่า hē แปลว่า ดื่ม",
+            "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "โคล่า",
+                "media": {
+                  "src": "/illustrations/icons/cola.svg",
+                  "alt": "ภาพกระป๋องน้ำอัดลม"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "ขนม (ของว่าง)",
+                "media": {
+                  "src": "/illustrations/icons/snack.svg",
+                  "alt": "ภาพถุงขนม"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "ดื่ม",
+                "media": {
+                  "src": "/illustrations/icons/drink.svg",
+                  "alt": "ภาพแก้วน้ำกับหลอด"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "ฮอตดอก",
+                "media": {
+                  "src": "/illustrations/icons/hotdog.svg",
+                  "alt": "ภาพฮอตดอก"
+                }
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "ch-ws03-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "“水果” (shuǐ guǒ) แปลว่าอะไร",
+            "explanation": "水果 อ่านว่า shuǐ guǒ แปลว่า ผลไม้",
+            "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ผลไม้",
+                "media": {
+                  "src": "/illustrations/icons/fruits.svg",
+                  "alt": "ภาพผลไม้หลายชนิด"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "กิน",
+                "media": {
+                  "src": "/illustrations/icons/eat.svg",
+                  "alt": "ภาพชามข้าวกับช้อน"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "น้ำ",
+                "media": {
+                  "src": "/illustrations/icons/water.svg",
+                  "alt": "ภาพหยดน้ำ"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "ทุกวัน",
+                "media": {
+                  "src": "/illustrations/icons/everyday.svg",
+                  "alt": "ภาพปฏิทิน"
+                }
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "ch-ws03-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "“香蕉” (xiāng jiāo) แปลว่าอะไร",
+            "explanation": "香蕉 อ่านว่า xiāng jiāo แปลว่า กล้วยหอม",
+            "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ผัก",
+                "media": {
+                  "src": "/illustrations/icons/vegetables.svg",
+                  "alt": "ภาพผัก (แครอท บรอกโคลี)"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "แตงกวา",
+                "media": {
+                  "src": "/illustrations/icons/cucumber.svg",
+                  "alt": "ภาพแตงกวา"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "กล้วยหอม",
+                "media": {
+                  "src": "/illustrations/icons/banana.svg",
+                  "alt": "ภาพกล้วย"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "แอปเปิล",
+                "media": {
+                  "src": "/illustrations/icons/apple.svg",
+                  "alt": "ภาพแอปเปิล"
+                }
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "ch-ws03-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "“苹果” (píng guǒ) แปลว่าอะไร",
+            "explanation": "苹果 อ่านว่า píng guǒ แปลว่า แอปเปิล",
+            "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ทุกวัน",
+                "media": {
+                  "src": "/illustrations/icons/everyday.svg",
+                  "alt": "ภาพปฏิทิน"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "ผลไม้",
+                "media": {
+                  "src": "/illustrations/icons/fruits.svg",
+                  "alt": "ภาพผลไม้หลายชนิด"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "กล้วยหอม",
+                "media": {
+                  "src": "/illustrations/icons/banana.svg",
+                  "alt": "ภาพกล้วย"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "แอปเปิล",
+                "media": {
+                  "src": "/illustrations/icons/apple.svg",
+                  "alt": "ภาพแอปเปิล"
+                }
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "ch-ws03-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "“快餐” (kuài cān) แปลว่าอะไร",
+            "explanation": "快餐 อ่านว่า kuài cān แปลว่า อาหารจานด่วน",
+            "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ลูกอม",
+                "media": {
+                  "src": "/illustrations/icons/candy.svg",
+                  "alt": "ภาพลูกอม"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "อาหารจานด่วน",
+                "media": {
+                  "src": "/illustrations/icons/fastfood.svg",
+                  "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "แฮมเบอร์เกอร์",
+                "media": {
+                  "src": "/illustrations/icons/hamburger.svg",
+                  "alt": "ภาพแฮมเบอร์เกอร์"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "น้ำผลไม้",
+                "media": {
+                  "src": "/illustrations/icons/juice.svg",
+                  "alt": "ภาพแก้วน้ำส้ม"
+                }
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "21",
+          "question": {
+            "id": "ch-ws03-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "“热狗” (rè gǒu) แปลว่าอะไร",
+            "explanation": "热狗 อ่านว่า rè gǒu แปลว่า ฮอตดอก",
+            "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 21"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ฮอตดอก",
+                "media": {
+                  "src": "/illustrations/icons/hotdog.svg",
+                  "alt": "ภาพฮอตดอก"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "โคล่า",
+                "media": {
+                  "src": "/illustrations/icons/cola.svg",
+                  "alt": "ภาพกระป๋องน้ำอัดลม"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "ขนม (ของว่าง)",
+                "media": {
+                  "src": "/illustrations/icons/snack.svg",
+                  "alt": "ภาพถุงขนม"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "ร้อน",
+                "media": {
+                  "src": "/illustrations/icons/hot.svg",
+                  "alt": "ภาพชามอาหารมีไอร้อน"
+                }
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "22",
+          "question": {
+            "id": "ch-ws03-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "“可乐” (kě lè) แปลว่าอะไร",
+            "explanation": "可乐 อ่านว่า kě lè แปลว่า โคล่า",
+            "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 22"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ร้อน",
+                "media": {
+                  "src": "/illustrations/icons/hot.svg",
+                  "alt": "ภาพชามอาหารมีไอร้อน"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "อาหารจานด่วน",
+                "media": {
+                  "src": "/illustrations/icons/fastfood.svg",
+                  "alt": "ภาพเฟรนช์ฟรายส์ในกล่อง"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "โคล่า",
+                "media": {
+                  "src": "/illustrations/icons/cola.svg",
+                  "alt": "ภาพกระป๋องน้ำอัดลม"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "ขนม (ของว่าง)",
+                "media": {
+                  "src": "/illustrations/icons/snack.svg",
+                  "alt": "ภาพถุงขนม"
+                }
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "23",
+          "question": {
+            "id": "ch-ws03-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "“果汁” (guǒ zhī) แปลว่าอะไร",
+            "explanation": "果汁 อ่านว่า guǒ zhī แปลว่า น้ำผลไม้",
+            "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 23"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ฮอตดอก",
+                "media": {
+                  "src": "/illustrations/icons/hotdog.svg",
+                  "alt": "ภาพฮอตดอก"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "น้ำผลไม้",
+                "media": {
+                  "src": "/illustrations/icons/juice.svg",
+                  "alt": "ภาพแก้วน้ำส้ม"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "ลูกอม",
+                "media": {
+                  "src": "/illustrations/icons/candy.svg",
+                  "alt": "ภาพลูกอม"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "ดื่ม",
+                "media": {
+                  "src": "/illustrations/icons/drink.svg",
+                  "alt": "ภาพแก้วน้ำกับหลอด"
+                }
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "24",
+          "question": {
+            "id": "ch-ws03-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "mcq",
+            "prompt": "“糖果” (táng guǒ) แปลว่าอะไร",
+            "explanation": "糖果 อ่านว่า táng guǒ แปลว่า ลูกอม",
+            "hint": "นึกถึงบทที่ 13 ฉันชอบอาหารจานด่วน",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 24"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ดื่ม",
+                "media": {
+                  "src": "/illustrations/icons/drink.svg",
+                  "alt": "ภาพแก้วน้ำกับหลอด"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "ฮอตดอก",
+                "media": {
+                  "src": "/illustrations/icons/hotdog.svg",
+                  "alt": "ภาพฮอตดอก"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "โคล่า",
+                "media": {
+                  "src": "/illustrations/icons/cola.svg",
+                  "alt": "ภาพกระป๋องน้ำอัดลม"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "ลูกอม",
+                "media": {
+                  "src": "/illustrations/icons/candy.svg",
+                  "alt": "ภาพลูกอม"
+                }
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "25",
+          "question": {
+            "id": "ch-ws03-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "mcq",
+            "prompt": "“胡萝卜” (hú luó bo) แปลว่าอะไร",
+            "explanation": "胡萝卜 อ่านว่า hú luó bo แปลว่า แครอท",
+            "hint": "นึกถึงบทที่ 12 ผลไม้และผัก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 25"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ทุกวัน",
+                "media": {
+                  "src": "/illustrations/icons/everyday.svg",
+                  "alt": "ภาพปฏิทิน"
+                }
+              },
+              {
+                "id": "ข",
+                "text": "ผลไม้",
+                "media": {
+                  "src": "/illustrations/icons/fruits.svg",
+                  "alt": "ภาพผลไม้หลายชนิด"
+                }
+              },
+              {
+                "id": "ค",
+                "text": "แอปเปิล",
+                "media": {
+                  "src": "/illustrations/icons/apple.svg",
+                  "alt": "ภาพแอปเปิล"
+                }
+              },
+              {
+                "id": "ง",
+                "text": "แครอท",
+                "media": {
+                  "src": "/illustrations/icons/carrot.svg",
+                  "alt": "ภาพแครอท"
+                }
+              }
+            ],
+            "answer": "ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "三、แปลภาษาจีนต่อไปนี้เป็นภาษาไทย",
+      "items": [
+        {
+          "label": "26",
+          "question": {
+            "id": "ch-ws03-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "mcq",
+            "prompt": "“你每天都吃水果吗？” แปลว่าอะไร",
+            "explanation": "你每天都吃水果吗？ = เธอกินผลไม้ทุกวันไหม",
+            "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 26"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เธอกินผักทุกวันไหม"
+              },
+              {
+                "id": "ข",
+                "text": "เธอชอบผลไม้อะไร"
+              },
+              {
+                "id": "ค",
+                "text": "ฉันกินผลไม้ทุกวัน"
+              },
+              {
+                "id": "ง",
+                "text": "เธอกินผลไม้ทุกวันไหม"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "27",
+          "question": {
+            "id": "ch-ws03-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "mcq",
+            "prompt": "“我喜欢吃胡萝卜和黄瓜。” แปลว่าอะไร",
+            "explanation": "我喜欢吃胡萝卜和黄瓜。 = ฉันชอบกินแครอทและแตงกวา",
+            "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 27"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "เธอชอบกินผักอะไร"
+              },
+              {
+                "id": "ข",
+                "text": "ฉันไม่ชอบกินแครอท"
+              },
+              {
+                "id": "ค",
+                "text": "ฉันชอบกินแครอทและแตงกวา"
+              },
+              {
+                "id": "ง",
+                "text": "ฉันชอบกินแอปเปิลและกล้วยหอม"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "28",
+          "question": {
+            "id": "ch-ws03-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "mcq",
+            "prompt": "“你喜欢吃什么蔬菜？” แปลว่าอะไร",
+            "explanation": "你喜欢吃什么蔬菜？ = เธอชอบกินผักอะไร",
+            "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 28"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ฉันชอบกินผัก"
+              },
+              {
+                "id": "ข",
+                "text": "เธอชอบกินผักอะไร"
+              },
+              {
+                "id": "ค",
+                "text": "เธอชอบกินผลไม้อะไร"
+              },
+              {
+                "id": "ง",
+                "text": "เธอกินผักทุกวันไหม"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "29",
+          "question": {
+            "id": "ch-ws03-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "mcq",
+            "prompt": "“我喜欢吃快餐。” แปลว่าอะไร",
+            "explanation": "我喜欢吃快餐。 = ฉันชอบกินอาหารจานด่วน",
+            "hint": "吗 = ไหม · 什么 = อะไร · 喜欢 = ชอบ · 吃 = กิน · 喝 = ดื่ม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 29"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ฉันชอบกินอาหารจานด่วน"
+              },
+              {
+                "id": "ข",
+                "text": "ฉันชอบดื่มน้ำผลไม้"
+              },
+              {
+                "id": "ค",
+                "text": "เธอชอบกินอะไร"
+              },
+              {
+                "id": "ง",
+                "text": "ฉันกินเร็วมาก"
+              }
+            ],
+            "answer": "ก"
+          }
+        }
+      ]
+    },
+    {
+      "title": "四、เลือกคำเติมให้ประโยคสมบูรณ์",
+      "items": [
+        {
+          "label": "30",
+          "question": {
+            "id": "ch-ws03-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "mcq",
+            "prompt": "我喜欢喝（ ）。",
+            "promptLang": "zh",
+            "explanation": "喝 (ดื่ม) ต้องตามด้วยเครื่องดื่ม → 果汁 (น้ำผลไม้)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 30"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "汉堡包",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "果汁",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "胡萝卜",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "零食",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ข",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "31",
+          "question": {
+            "id": "ch-ws03-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "mcq",
+            "prompt": "你（ ）都吃水果吗？",
+            "promptLang": "zh",
+            "explanation": "你每天都吃水果吗？ = เธอกินผลไม้ทุกวันไหม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 31"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "每天",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "喜欢",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "蔬菜",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "糖果",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ก",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "32",
+          "question": {
+            "id": "ch-ws03-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "mcq",
+            "prompt": "我喜欢（ ）果汁。",
+            "promptLang": "zh",
+            "explanation": "我喜欢喝果汁。 = ฉันชอบดื่มน้ำผลไม้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 32"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "和",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "都",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "喝",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "吃",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "33",
+          "question": {
+            "id": "ch-ws03-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "mcq",
+            "prompt": "你（ ）吃什么零食？",
+            "promptLang": "zh",
+            "explanation": "你喜欢吃什么零食？ = เธอชอบกินขนมอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 7,
+              "item": "ข้อ 33"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "热狗",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "可乐",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "喜欢",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "黄瓜",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

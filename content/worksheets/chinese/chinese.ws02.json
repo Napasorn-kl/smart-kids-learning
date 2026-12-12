@@ -1,0 +1,1388 @@
+{
+  "id": "chinese.ws02",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "chinese",
+  "title": "บทที่ 13 — ขนมและอาหารจานด่วน",
+  "subtitle": "พินอิน · ลำดับขีด · ความหมาย · ประกอบอักษร · แปล · เติมคำ",
+  "source": {
+    "sourceId": "SRC-CN-KEY",
+    "pages": [5, 6]
+  },
+  "sections": [
+    {
+      "title": "一、ดูตัวอักษรจีนแล้วเขียนเป็นพินอิน (เลือกพินอินจากกล่องคำ)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ch-ws02-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "果汁 = {{1}}",
+            "explanation": "果汁 อ่านว่า guǒ zhī แปลว่า น้ำผลไม้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "guǒ zhī",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ch-ws02-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "糖果 = {{1}}",
+            "explanation": "糖果 อ่านว่า táng guǒ แปลว่า ลูกอม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "táng guǒ",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ch-ws02-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "快餐 = {{1}}",
+            "explanation": "快餐 อ่านว่า kuài cān แปลว่า อาหารจานด่วน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "kuài cān",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ch-ws02-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "热狗 = {{1}}",
+            "explanation": "热狗 อ่านว่า rè gǒu แปลว่า ฮอตดอก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "rè gǒu",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "ch-ws02-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "可乐 = {{1}}",
+            "explanation": "可乐 อ่านว่า kě lè แปลว่า โคล่า",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "kě lè",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "ch-ws02-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "零食 = {{1}}",
+            "explanation": "零食 อ่านว่า líng shí แปลว่า ขนม (ของว่าง)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "líng shí",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "ch-ws02-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "汉堡包 = {{1}}",
+            "explanation": "汉堡包 อ่านว่า hàn bǎo bāo แปลว่า แฮมเบอร์เกอร์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "hàn bǎo bāo",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "ch-ws02-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "喝 = {{1}}",
+            "explanation": "喝 อ่านว่า hē แปลว่า ดื่ม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "hē",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "ch-ws02-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l12",
+            "topicId": "chinese.l12.vocab",
+            "type": "fill_blank",
+            "prompt": "吃 = {{1}}",
+            "explanation": "chī (เสียง 1) แปลว่า กิน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "chī",
+                "wordBank": [
+                  "guǒ zhī",
+                  "táng guǒ",
+                  "kuài cān",
+                  "rè gǒu",
+                  "kě lè",
+                  "líng shí",
+                  "hàn bǎo bāo",
+                  "hē",
+                  "chī"
+                ]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 12” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "二、จงเขียนลำดับขีดตัวอักษรจีนให้ถูกต้อง",
+      "items": [
+        {
+          "label": "10",
+          "question": {
+            "id": "ch-ws02-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “可” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“可” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ตัวอักษร “可” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "ch-ws02-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “乐” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“乐” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ตัวอักษร “乐” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "ch-ws02-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “汁” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“汁” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ตัวอักษร “汁” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "ch-ws02-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “包” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“包” เขียน 5 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ตัวอักษร “包” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "ch-ws02-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.strokes",
+            "type": "short_answer",
+            "prompt": "จงเขียนลำดับขีดตัวอักษร “快” ทีละขีดลงในสมุด แล้วให้ผู้ปกครองตรวจ",
+            "explanation": "“快” เขียน 7 ขีด ตามลำดับขีดในใบงาน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ตัวอักษร “快” มีทั้งหมด 7 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
+            "keyConcepts": ["ครบ 7 ขีด", "ลำดับขีดถูกต้อง"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "三、เลือกคำแปลภาษาไทยที่ตรงกับภาษาจีน (快餐 · 零食 · 喝 · 汉堡包 · 可乐 · 热狗 · 糖果 · 果汁)",
+      "items": [
+        {
+          "label": "15",
+          "question": {
+            "id": "ch-ws02-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "ของว่าง = {{1}}",
+            "explanation": "ของว่าง = 零食 (líng shí)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "零食",
+                "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "ch-ws02-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "แฮมเบอร์เกอร์ = {{1}}",
+            "explanation": "แฮมเบอร์เกอร์ = 汉堡包 (hàn bǎo bāo)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "汉堡包",
+                "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "ch-ws02-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "น้ำผลไม้ = {{1}}",
+            "explanation": "น้ำผลไม้ = 果汁 (guǒ zhī)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "果汁",
+                "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "ch-ws02-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "ดื่ม = {{1}}",
+            "explanation": "ดื่ม = 喝 (hē)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "喝",
+                "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "ch-ws02-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "โค้ก = {{1}}",
+            "explanation": "โค้ก = 可乐 (kě lè)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "可乐",
+                "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "ch-ws02-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "อาหารจานด่วน = {{1}}",
+            "explanation": "อาหารจานด่วน = 快餐 (kuài cān)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "快餐",
+                "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "21",
+          "question": {
+            "id": "ch-ws02-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "ฮอตดอก = {{1}}",
+            "explanation": "ฮอตดอก = 热狗 (rè gǒu)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 21"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "热狗",
+                "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "22",
+          "question": {
+            "id": "ch-ws02-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.l13",
+            "topicId": "chinese.l13.vocab",
+            "type": "fill_blank",
+            "prompt": "ลูกอม = {{1}}",
+            "explanation": "ลูกอม = 糖果 (táng guǒ)",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 5,
+              "item": "ข้อ 22"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "糖果",
+                "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
+              }
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "四、ลากเส้นจับคู่ แล้วเขียนออกมาเป็นตัวอักษรจีนที่สมบูรณ์",
+      "items": [
+        {
+          "label": "23",
+          "question": {
+            "id": "ch-ws02-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“执” ประกอบกับ “灬” ได้เป็นตัวอักษรใด",
+            "explanation": "执 + 灬 = 热 อ่านว่า rè ร้อน",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 23"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "胡",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "热",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "快",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "苹",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "24",
+          "question": {
+            "id": "ch-ws02-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“口” ประกอบกับ “曷” ได้เป็นตัวอักษรใด",
+            "explanation": "口 + 曷 = 喝 อ่านว่า hē ดื่ม",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 24"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "喝",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "零",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "香",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "果",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "25",
+          "question": {
+            "id": "ch-ws02-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“忄” ประกอบกับ “夬” ได้เป็นตัวอักษรใด",
+            "explanation": "忄 + 夬 = 快 อ่านว่า kuài เร็ว (快餐)",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 25"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "汉",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "吃",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "每",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "快",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "26",
+          "question": {
+            "id": "ch-ws02-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.hanzi.components",
+            "type": "mcq",
+            "prompt": "“雨” ประกอบกับ “令” ได้เป็นตัวอักษรใด",
+            "explanation": "雨 + 令 = 零 อ่านว่า líng (零食 ของว่าง)",
+            "hint": "นึกถึงคำศัพท์ที่มีส่วนประกอบนี้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 26"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "胡",
+                "lang": "zh"
+              },
+              {
+                "id": "ข",
+                "text": "热",
+                "lang": "zh"
+              },
+              {
+                "id": "ค",
+                "text": "零",
+                "lang": "zh"
+              },
+              {
+                "id": "ง",
+                "text": "苹",
+                "lang": "zh"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    },
+    {
+      "title": "五、โปรดแปลภาษาจีนต่อไปนี้เป็นภาษาไทย",
+      "items": [
+        {
+          "label": "27",
+          "question": {
+            "id": "ch-ws02-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "你喜欢吃什么？\nแปลเป็นภาษาไทย",
+            "explanation": "你喜欢吃什么？ = เธอชอบกินอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 27"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "เธอชอบกินอะไร",
+            "keyConcepts": ["เธอชอบกินอะไร"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "28",
+          "question": {
+            "id": "ch-ws02-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "我喜欢吃热狗和汉堡包。\nแปลเป็นภาษาไทย",
+            "explanation": "我喜欢吃热狗和汉堡包。 = ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 28"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์",
+            "keyConcepts": ["ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "29",
+          "question": {
+            "id": "ch-ws02-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "你喜欢喝什么？\nแปลเป็นภาษาไทย",
+            "explanation": "你喜欢喝什么？ = เธอชอบดื่มอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 29"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "เธอชอบดื่มอะไร",
+            "keyConcepts": ["เธอชอบดื่มอะไร"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "30",
+          "question": {
+            "id": "ch-ws02-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "我喜欢喝可乐和果汁。\nแปลเป็นภาษาไทย",
+            "explanation": "我喜欢喝可乐和果汁。 = ฉันชอบดื่มโคล่าและน้ำผลไม้",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 30"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "ฉันชอบดื่มโคล่าและน้ำผลไม้",
+            "keyConcepts": ["ฉันชอบดื่มโคล่าและน้ำผลไม้"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        },
+        {
+          "label": "31",
+          "question": {
+            "id": "ch-ws02-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "short_answer",
+            "prompt": "你喜欢吃什么零食？\nแปลเป็นภาษาไทย",
+            "explanation": "你喜欢吃什么零食？ = เธอชอบกินขนมอะไร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 31"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "modelAnswer": "เธอชอบกินขนมอะไร",
+            "keyConcepts": ["เธอชอบกินขนมอะไร"],
+            "rubric": [
+              {
+                "score": 2,
+                "description": "ตอบได้ครบตามแนวคำตอบ"
+              },
+              {
+                "score": 1,
+                "description": "ตอบถูกบางส่วน"
+              },
+              {
+                "score": 0,
+                "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
+              }
+            ],
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "六、เลือกคำเติมในช่องว่าง",
+      "items": [
+        {
+          "label": "32",
+          "question": {
+            "id": "ch-ws02-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "fill_blank",
+            "prompt": "你喜欢吃 {{1}} 零食？",
+            "promptLang": "zh",
+            "explanation": "你喜欢吃什么零食？ = เธอชอบกินขนมอะไร",
+            "hint": "คำถาม “อะไร”",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 32"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "什么",
+                "wordBank": ["什么", "每天", "喜欢"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "33",
+          "question": {
+            "id": "ch-ws02-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "fill_blank",
+            "prompt": "我喜欢吃 {{1}}。",
+            "promptLang": "zh",
+            "explanation": "我喜欢吃快餐。 = ฉันชอบกินอาหารจานด่วน — ใช้ 吃 กับอาหาร ส่วนเครื่องดื่มใช้ 喝",
+            "hint": "吃 ใช้กับสิ่งที่กิน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 33"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "快餐",
+                "wordBank": ["可乐", "果汁", "快餐"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "34",
+          "question": {
+            "id": "ch-ws02-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "fill_blank",
+            "prompt": "我喜欢吃热狗 {{1}} 汉堡包。",
+            "promptLang": "zh",
+            "explanation": "我喜欢吃热狗和汉堡包。 = ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์",
+            "hint": "คำเชื่อม “และ”",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 34"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "和",
+                "wordBank": ["都", "喝", "和"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "35",
+          "question": {
+            "id": "ch-ws02-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "chinese",
+            "chapterId": "chinese.skills",
+            "topicId": "chinese.dialogue",
+            "type": "fill_blank",
+            "prompt": "我喜欢 {{1}} 可乐和果汁。",
+            "promptLang": "zh",
+            "explanation": "我喜欢喝可乐和果汁。 = ฉันชอบดื่มโคล่าและน้ำผลไม้",
+            "hint": "โคล่าและน้ำผลไม้ต้องดื่ม",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-CN-KEY",
+              "page": 6,
+              "item": "ข้อ 35"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "喝",
+                "wordBank": ["喝", "和", "吃"]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

@@ -1,0 +1,1481 @@
+{
+  "id": "history.ws03",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "history",
+  "title": "พระมหากษัตริย์ผู้สถาปนาอาณาจักร — เลือกข้อความ ขีดเส้นใต้ และสรุป",
+  "subtitle": "เลือกพระนาม 20 ข้อ · ขีดเส้นใต้ · สรุปข้อมูล",
+  "source": {
+    "sourceId": "SRC-HI-KEY",
+    "pages": [5, 6, 7]
+  },
+  "sections": [
+    {
+      "title": "จงเลือกข้อความไปตอบคำถามให้ถูกต้อง (ก. พ่อขุนศรีอินทราทิตย์ · ข. สมเด็จพระรามาธิบดีที่ 1 · ค. สมเด็จพระเจ้าตากสินมหาราช · ง. รัชกาลที่ 1)",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "hi-ws03-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "สถาปนาอาณาจักรแรกของไทย ลุ่มแม่น้ำยม",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "hi-ws03-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "ร่วมกันกับพ่อขุนผาเมืองขับไล่ขอมได้สำเร็จ",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "hi-ws03-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "อยู่ในราชวงศ์อู่ทอง",
+            "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "hi-ws03-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "สถาปนากรุงธนบุรี",
+            "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "hi-ws03-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "กอบกู้เอกราชที่ค่ายโพธิ์สามต้น",
+            "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "hi-ws03-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ราชวงศ์จักรี สร้างวัดพระศรีรัตนศาสดาราม",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "hi-ws03-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "บิดาเป็นชาวจีนชื่อไหฮอง มารดาชื่อนางนกเอี้ยง",
+            "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "hi-ws03-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "มีพระนามเดิม “พ่อขุนบางกลางหาว”",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "hi-ws03-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "นำการปกครองแบบจตุสดมภ์มาใช้ในการปกครอง",
+            "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "hi-ws03-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "รับราชการในสมัยอยุธยา ตำแหน่งหลวงยกกระบัตร",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "hi-ws03-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "เป็นราชธานี 15 ปี มีพระมหากษัตริย์พระองค์เดียว",
+            "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "hi-ws03-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ย้ายเมืองหลวงจากกรุงธนบุรีมาเป็นกรุงรัตนโกสินทร์",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "hi-ws03-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "เลือกทำเลที่ตั้งแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก",
+            "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "hi-ws03-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ทำสงคราม 9 ทัพกับพม่า",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "hi-ws03-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "อนุสาวรีย์อยู่วงเวียนใหญ่",
+            "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "hi-ws03-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "อนุสาวรีย์อยู่เชิงสะพานพุทธ",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "hi-ws03-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "มีพระราชโอรสที่สร้างชื่อเสียงคือ พ่อขุนรามคำแหงมหาราช",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "hi-ws03-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "เกิดวีรสตรี คือท้าวเทพกระษัตรี ท้าวศรีสุนทร",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "hi-ws03-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "สมเด็จเจ้าพระยามหากษัตริย์ศึก แม่ทัพใหญ่สมัยกรุงธนบุรี",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "hi-ws03-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ปราบดาภิเษกเป็นพระมหากษัตริย์ในวันที่ 6 เมษายน พ.ศ. 2325",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 5,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์ (สุโขทัย)"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (อยุธยา)"
+              },
+              {
+                "id": "ค",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช (ธนบุรี)"
+              },
+              {
+                "id": "ง",
+                "text": "รัชกาลที่ 1 (กรุงรัตนโกสินทร์)"
+              }
+            ],
+            "answer": "ง"
+          }
+        }
+      ]
+    },
+    {
+      "title": "เลือกขีดเส้นใต้ข้อความที่ถูกต้อง",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "hi-ws03-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "ทรงสถาปนาอาณาจักรสุโขทัย",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรในข้อความ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "hi-ws03-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "ร่วมกับพ่อขุนผาเมืองขับไล่ขอม",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "hi-ws03-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "ปฐมกษัตริย์แห่งกรุงศรีอยุธยา",
+            "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+            "hint": "นึกถึงอาณาจักรในข้อความ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "hi-ws03-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "เลือกทำเลที่ตั้งเมืองบริเวณลุ่มแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก",
+            "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "hi-ws03-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "มีพระนามเดิมว่า “พ่อขุนบางกลางหาว”",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              },
+              {
+                "id": "ข",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "hi-ws03-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "เลือกทำเลที่ตั้งเมืองบริเวณลุ่มแม่น้ำยม (ลุ่มแม่น้ำเจ้าพระยาตอนบน)",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรในข้อความ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "hi-ws03-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.ayutthaya",
+            "type": "mcq",
+            "prompt": "ทรงสถาปนาอาณาจักรอยุธยา",
+            "explanation": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง) สถาปนาอยุธยา พ.ศ. 1893 ริมแม่น้ำเจ้าพระยา ลพบุรี ป่าสัก ใช้การปกครองแบบจตุสดมภ์",
+            "hint": "นึกถึงอาณาจักรในข้อความ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "hi-ws03-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.sukhothai",
+            "type": "mcq",
+            "prompt": "ทำสงครามครั้งแรกกับขอมได้รับชัยชนะ",
+            "explanation": "พ่อขุนศรีอินทราทิตย์ (เดิมชื่อพ่อขุนบางกลางหาว) ร่วมกับพ่อขุนผาเมืองขับไล่ขอม แล้วสถาปนาสุโขทัย พ.ศ. 1792",
+            "hint": "นึกถึงอาณาจักรในข้อความ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระรามาธิบดีที่ 1"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "hi-ws03-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "มีบิดาเป็นชาวจีน ชื่อ นายไหฮอง มารดา ชื่อ นางนกเอี้ยง",
+            "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลก"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "hi-ws03-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ปฐมกษัตริย์แห่งกรุงรัตนโกสินทร์",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรในข้อความ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลก"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "hi-ws03-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ได้รับราชการครั้งแรกสมัยอยุธยาในตำแหน่งหลวงยกกระบัตร",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลก"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "hi-ws03-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ทรงย้ายเมืองหลวงจากกรุงธนบุรีมาเป็นกรุงเทพฯ",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลก"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "hi-ws03-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.thonburi",
+            "type": "mcq",
+            "prompt": "เป็นราชธานีที่มีพระมหากษัตริย์พระองค์เดียว",
+            "explanation": "สมเด็จพระเจ้าตากสินมหาราช กอบกู้เอกราชจากพม่า สถาปนากรุงธนบุรี ซึ่งมีพระมหากษัตริย์พระองค์เดียว (15 ปี)",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "hi-ws03-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "ทรงสร้างวัดพระศรีรัตนศาสดาราม",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลก"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "hi-ws03-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.kings",
+            "topicId": "history.kings.rattanakosin",
+            "type": "mcq",
+            "prompt": "สงครามไทยกับพม่าเรียกว่า “สงคราม 9 ทัพ”",
+            "explanation": "รัชกาลที่ 1 ปฐมกษัตริย์ราชวงศ์จักรี ย้ายราชธานีมากรุงเทพฯ (พ.ศ. 2325) สร้างวัดพระศรีรัตนศาสดาราม และทำสงคราม 9 ทัพกับพม่า",
+            "hint": "นึกถึงอาณาจักรที่เกี่ยวข้องกับข้อความนี้ก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 6,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "ข",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลก"
+              }
+            ],
+            "answer": "ข"
+          }
+        }
+      ]
+    },
+    {
+      "title": "สรุปข้อมูลการสถาปนาอาณาจักรไทย",
+      "items": [
+        {
+          "label": "1–4",
+          "question": {
+            "id": "hi-ws03-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "history",
+            "chapterId": "history.events",
+            "topicId": "history.events.timeline",
+            "type": "matching",
+            "prompt": "จับคู่อาณาจักรกับพระมหากษัตริย์ผู้สถาปนา",
+            "explanation": "สุโขทัย–พ่อขุนศรีอินทราทิตย์ · อยุธยา–พระเจ้าอู่ทอง · ธนบุรี–พระเจ้าตากสิน · รัตนโกสินทร์–รัชกาลที่ 1",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-HI-KEY",
+              "page": 7,
+              "item": "ข้อ 1–4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "left": [
+              {
+                "id": "l1",
+                "text": "สุโขทัย"
+              },
+              {
+                "id": "l2",
+                "text": "อยุธยา"
+              },
+              {
+                "id": "l3",
+                "text": "ธนบุรี"
+              },
+              {
+                "id": "l4",
+                "text": "รัตนโกสินทร์"
+              }
+            ],
+            "right": [
+              {
+                "id": "r1",
+                "text": "พ่อขุนศรีอินทราทิตย์"
+              },
+              {
+                "id": "r2",
+                "text": "สมเด็จพระรามาธิบดีที่ 1 (พระเจ้าอู่ทอง)"
+              },
+              {
+                "id": "r3",
+                "text": "สมเด็จพระเจ้าตากสินมหาราช"
+              },
+              {
+                "id": "r4",
+                "text": "พระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช (รัชกาลที่ 1)"
+              }
+            ],
+            "answer": [
+              ["l1", "r1"],
+              ["l2", "r2"],
+              ["l3", "r3"],
+              ["l4", "r4"]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับเหตุการณ์” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

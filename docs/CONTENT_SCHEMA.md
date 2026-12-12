@@ -133,6 +133,14 @@ subjectCode: `th` `en` `sci` `soc` `hist` `hlth` `cn`
 }
 ```
 
+## 5b. Worksheet (`content/worksheets/<subjectId>/<worksheetId>.json`)
+
+แบบฝึกตามใบงาน: ใบงาน 1 แผ่น (หรือชุดหน้า) เล่นตามลำดับในไฟล์ ไม่สุ่ม
+- `id` ขึ้นต้นด้วย `<subjectId>.ws` · `title`, `subtitle?`, `source: { sourceId, pages[] }`
+- `sections[]`: `{ title (คำสั่งของตอน ≤600 ตัวอักษร), items[]: { label (เลขข้อตามแผ่นงาน ≤20), question } }`
+- `question` เป็น Question ปกติ (หัวข้อ 5) ใส่ tag `keep-order` เพื่อไม่สลับตัวเลือก/คอลัมน์ขวา/รายการ · prompt ซ้ำกับคำถามตามหัวข้อได้ (ตั้งใจ) แต่ id ต้องไม่ซ้ำ
+- ใบงานและแต่ละข้อมี `verification` + `publication` ของตัวเอง: ขึ้นเว็บเฉพาะใบงานที่ verified+approved และเฉพาะข้อที่ verified+approved ข้างใน
+
 ## 6. กฎการตรวจ (`npm run validate:content`)
 
 1. ทุกไฟล์ผ่าน Zod schema

@@ -111,6 +111,12 @@ export function checkRules(c: LoadedContent): ContentError[] {
     ...c.questions.map((q) => ({ id: q.id, file: q.__file })),
     ...c.flashcards.map((f) => ({ id: f.id, file: f.__file })),
     ...c.lessons.map((l) => ({ id: l.id, file: `lesson ${l.id}` })),
+    ...c.worksheets.flatMap((w) => [
+      { id: w.id, file: w.__file },
+      ...w.sections.flatMap((sec) =>
+        sec.items.map((it) => ({ id: it.question.id, file: w.__file })),
+      ),
+    ]),
   ];
   for (const it of allItems) {
     const prev = ids.get(it.id);
@@ -143,6 +149,34 @@ export function checkRules(c: LoadedContent): ContentError[] {
     if (p) f(`${q.id}: คำถามซ้ำกับ ${p}`);
     else prompts.set(key, q.id);
     checkQuestion(q, q.__file, f);
+  }
+  // Worksheets: copied as on the sheet, so their prompts may repeat topic questions on purpose
+  // (no duplicate-prompt check), but every other question rule applies.
+  const subjectIds = new Set(c.subjects.map((x) => `${x.curriculumId}/${x.id}`));
+  for (const w of c.worksheets) {
+    const f = add(w.__file);
+    if (!subjectIds.has(`${w.curriculumId}/${w.subjectId}`))
+      f(`${w.id}: ไม่มีวิชา ${w.subjectId} ในหลักสูตร ${w.curriculumId}`);
+    const labels = new Set<string>();
+    for (const sec of w.sections)
+      for (const { label, question: q } of sec.items) {
+        const key = `${sec.title}|${label}`;
+        if (labels.has(key)) f(`${w.id}: เลขข้อซ้ำ "${label}" ในตอนเดียวกัน`);
+        labels.add(key);
+        if (q.subjectId !== w.subjectId || q.curriculumId !== w.curriculumId)
+          f(`${q.id}: subjectId/curriculumId ไม่ตรงกับใบงาน`);
+        const topic = topics.get(q.topicId);
+        if (!topic) f(`${q.id}: topicId "${q.topicId}" ไม่มีอยู่`);
+        else if (topic.subjectId !== q.subjectId || topic.chapterId !== q.chapterId)
+          f(`${q.id}: topic/chapter ไม่ตรงกับวิชา`);
+        if (isPublishable(q) && (!q.explanation || !q.hint))
+          f(`${q.id}: ข้อที่ approved/published ต้องมี explanation และ hint`);
+        if (q.publication !== 'draft' && q.verification !== 'verified')
+          f(`${q.id}: publication "${q.publication}" ต้อง verification = verified`);
+        if (isPublishable(q) && !isPublishable(w)) f(`${q.id}: ข้อเผยแพร่ได้ แต่ใบงานยังไม่อนุมัติ`);
+        if (q.origin !== 'generated' && !q.source) f(`${q.id}: origin "${q.origin}" ต้องมี source`);
+        checkQuestion(q, w.__file, f);
+      }
   }
   for (const fc of c.flashcards) {
     const f = add(fc.__file);

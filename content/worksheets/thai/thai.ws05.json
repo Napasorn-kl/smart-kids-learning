@@ -1,0 +1,1710 @@
+{
+  "id": "thai.ws05",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "thai",
+  "title": "คำที่ใช้การันต์",
+  "subtitle": "เติมตัวการันต์ · เขียนคำให้ถูกต้อง",
+  "source": {
+    "sourceId": "SRC-TH-WB",
+    "pages": [9, 10]
+  },
+  "sections": [
+    {
+      "title": "เติมตัวการันต์ในคำแต่ละคำต่อไปนี้",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "th-ws05-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พระสง{{1}}",
+            "explanation": "เขียนว่า “พระสงฆ์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 1"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ฆ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "th-ws05-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ประสง{{1}}",
+            "explanation": "เขียนว่า “ประสงค์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 2"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ค์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "th-ws05-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "นิพน{{1}}",
+            "explanation": "เขียนว่า “นิพนธ์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 3"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ธ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "th-ws05-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พระอง{{1}}",
+            "explanation": "เขียนว่า “พระองค์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 4"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ค์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "th-ws05-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "วง{{1}}ตระกูล",
+            "explanation": "เขียนว่า “วงศ์ตระกูล” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 5"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ศ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "th-ws05-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ไปรษณี{{1}}",
+            "explanation": "เขียนว่า “ไปรษณีย์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 6"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ย์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "th-ws05-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ธำมรง{{1}}",
+            "explanation": "เขียนว่า “ธำมรงค์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 7"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ค์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "th-ws05-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พระพัก{{1}}",
+            "explanation": "เขียนว่า “พระพักตร์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 8"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ตร์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "th-ws05-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "เวทมน{{1}}",
+            "explanation": "เขียนว่า “เวทมนตร์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 9"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ตร์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "th-ws05-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ยัก{{1}}",
+            "explanation": "เขียนว่า “ยักษ์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 10"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ษ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "th-ws05-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พิทัก{{1}}",
+            "explanation": "เขียนว่า “พิทักษ์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 11"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ษ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "th-ws05-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "เมืองกาญ{{1}}",
+            "explanation": "เขียนว่า “เมืองกาญจน์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 12"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "จน์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "th-ws05-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "นายแพท{{1}}",
+            "explanation": "เขียนว่า “นายแพทย์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 13"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ย์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "th-ws05-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "อารม{{1}}",
+            "explanation": "เขียนว่า “อารมณ์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 14"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ณ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "th-ws05-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "สัปดา{{1}}",
+            "explanation": "เขียนว่า “สัปดาห์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 15"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ห์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "16",
+          "question": {
+            "id": "th-ws05-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พระโอษ{{1}}",
+            "explanation": "เขียนว่า “พระโอษฐ์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 16"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ฐ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "th-ws05-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "อาจาร{{1}}",
+            "explanation": "เขียนว่า “อาจารย์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 17"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ย์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "th-ws05-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ฤท{{1}}",
+            "explanation": "เขียนว่า “ฤทธิ์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 18"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ธิ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "th-ws05-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "หฤหรร{{1}}",
+            "explanation": "เขียนว่า “หฤหรรษ์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 19"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ษ์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "th-ws05-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "คฤหาส{{1}}",
+            "explanation": "เขียนว่า “คฤหาสน์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 20"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "น์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "21",
+          "question": {
+            "id": "th-ws05-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ชอ{{1}}ก",
+            "explanation": "เขียนว่า “ชอล์ก” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 21"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ล์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "22",
+          "question": {
+            "id": "th-ws05-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "เต็น{{1}}",
+            "explanation": "เขียนว่า “เต็นท์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 22"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ท์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "23",
+          "question": {
+            "id": "th-ws05-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พิสูจ{{1}}",
+            "explanation": "เขียนว่า “พิสูจน์” — ตัวการันต์ไม่ออกเสียง",
+            "hint": "ตัวการันต์คือพยัญชนะที่มีไม้ทัณฑฆาต (์) กำกับ ไม่ออกเสียง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 9,
+              "item": "ข้อ 23"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "น์",
+                "wordBank": [
+                  "ค์",
+                  "ฆ์",
+                  "จน์",
+                  "ฐ์",
+                  "ณ์",
+                  "ตร์",
+                  "ท์",
+                  "ธิ์",
+                  "ธ์",
+                  "น์",
+                  "ย์",
+                  "ล์",
+                  "ศ์",
+                  "ษ์",
+                  "ห์"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "จงเขียนเป็นคำเขียนให้ถูกต้อง",
+      "items": [
+        {
+          "label": "๑",
+          "question": {
+            "id": "th-ws05-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ผน-ลับ เขียนว่า {{1}}",
+            "explanation": "ผน-ลับ เขียนว่า “ผลลัพธ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ผลลัพธ์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๒",
+          "question": {
+            "id": "th-ws05-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ประ-ดิด เขียนว่า {{1}}",
+            "explanation": "ประ-ดิด เขียนว่า “ประดิษฐ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๒"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ประดิษฐ์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๓",
+          "question": {
+            "id": "th-ws05-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "มัด-ทะ-ยัด เขียนว่า {{1}}",
+            "explanation": "มัด-ทะ-ยัด เขียนว่า “มัธยัสถ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๓"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "มัธยัสถ์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๔",
+          "question": {
+            "id": "th-ws05-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ดึก-ดำ-บัน เขียนว่า {{1}}",
+            "explanation": "ดึก-ดำ-บัน เขียนว่า “ดึกดำบรรพ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๔"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ดึกดำบรรพ์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๕",
+          "question": {
+            "id": "th-ws05-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พิ-พิด-ทะ-พัน เขียนว่า {{1}}",
+            "explanation": "พิ-พิด-ทะ-พัน เขียนว่า “พิพิธภัณฑ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๕"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พิพิธภัณฑ์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๖",
+          "question": {
+            "id": "th-ws05-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "อัด-สะ-จัน เขียนว่า {{1}}",
+            "explanation": "อัด-สะ-จัน เขียนว่า “อัศจรรย์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๖"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "อัศจรรย์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๗",
+          "question": {
+            "id": "th-ws05-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ส้าง-สัน เขียนว่า {{1}}",
+            "explanation": "ส้าง-สัน เขียนว่า “สร้างสรรค์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๗"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "สร้างสรรค์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๘",
+          "question": {
+            "id": "th-ws05-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ตั้ง-คัน เขียนว่า {{1}}",
+            "explanation": "ตั้ง-คัน เขียนว่า “ตั้งครรภ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๘"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ตั้งครรภ์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๙",
+          "question": {
+            "id": "th-ws05-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "มัก-คุ-เทด เขียนว่า {{1}}",
+            "explanation": "มัก-คุ-เทด เขียนว่า “มัคคุเทศก์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๙"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "มัคคุเทศก์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๐",
+          "question": {
+            "id": "th-ws05-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พราม เขียนว่า {{1}}",
+            "explanation": "พราม เขียนว่า “พราหมณ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๐"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พราหมณ์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๑",
+          "question": {
+            "id": "th-ws05-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ทาว-เฮ้า เขียนว่า {{1}}",
+            "explanation": "ทาว-เฮ้า เขียนว่า “ทาวน์เฮาส์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๑"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ทาวน์เฮาส์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๒",
+          "question": {
+            "id": "th-ws05-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "เวด-มน เขียนว่า {{1}}",
+            "explanation": "เวด-มน เขียนว่า “เวทมนตร์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๒"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เวทมนตร์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๓",
+          "question": {
+            "id": "th-ws05-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พริ้น เขียนว่า {{1}}",
+            "explanation": "พริ้น เขียนว่า “พรินต์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๓"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พรินต์",
+                "acceptedAnswers": ["ปริ้นท์"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๔",
+          "question": {
+            "id": "th-ws05-037",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "เฟรน-ฟราย เขียนว่า {{1}}",
+            "explanation": "เฟรน-ฟราย เขียนว่า “เฟรนช์ฟราย”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๔"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "เฟรนช์ฟราย",
+                "acceptedAnswers": ["เฟรนช์ฟรายส์"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๕",
+          "question": {
+            "id": "th-ws05-038",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "พา-รา-ลิม-ปิก-เกม เขียนว่า {{1}}",
+            "explanation": "พา-รา-ลิม-ปิก-เกม เขียนว่า “พาราลิมปิกเกมส์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๕"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "พาราลิมปิกเกมส์",
+                "acceptedAnswers": ["พาราลิมปิคเกมส์"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๖",
+          "question": {
+            "id": "th-ws05-039",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "บอ-ริ-สุด เขียนว่า {{1}}",
+            "explanation": "บอ-ริ-สุด เขียนว่า “บริสุทธิ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๖"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "บริสุทธิ์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๗",
+          "question": {
+            "id": "th-ws05-040",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "แฮน-ดิ-ไดรฟ์ เขียนว่า {{1}}",
+            "explanation": "แฮน-ดิ-ไดรฟ์ เขียนว่า “แฮนดีไดรฟ์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๗"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "แฮนดีไดรฟ์",
+                "acceptedAnswers": ["แฮนดี้ไดรฟ์", "แฮนดิไดรฟ์"]
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๘",
+          "question": {
+            "id": "th-ws05-041",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "มัก-คุ-เทด เขียนว่า {{1}}",
+            "explanation": "มัก-คุ-เทด เขียนว่า “มัคคุเทศก์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๘"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "มัคคุเทศก์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๑๙",
+          "question": {
+            "id": "th-ws05-042",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "ไปร-สะ-นี เขียนว่า {{1}}",
+            "explanation": "ไปร-สะ-นี เขียนว่า “ไปรษณีย์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๑๙"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "ไปรษณีย์"
+              }
+            ]
+          }
+        },
+        {
+          "label": "๒๐",
+          "question": {
+            "id": "th-ws05-043",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "thai",
+            "chapterId": "thai.grammar",
+            "topicId": "thai.grammar.karan",
+            "type": "fill_blank",
+            "prompt": "สวด-มน เขียนว่า {{1}}",
+            "explanation": "สวด-มน เขียนว่า “สวดมนต์”",
+            "hint": "คำอ่านกับคำเขียนอาจไม่เหมือนกัน ระวังตัวการันต์",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-TH-WB",
+              "page": 10,
+              "item": "ข้อ ๒๐"
+            },
+            "origin": "original",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "สวดมนต์"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}

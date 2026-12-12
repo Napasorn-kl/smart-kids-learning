@@ -43,11 +43,15 @@ describe('routes', () => {
     expect(await screen.findByRole('heading', { level: 1, name: heading })).toBeInTheDocument();
   });
 
-  it.each(['/subjects/art', '/practice/science/nope', '/learn/thai/x', '/no-such-page'])(
-    'shows not found for %s',
-    async (path) => {
-      renderAt(path);
-      expect(await screen.findByText('ไม่พบหน้าที่ต้องการ')).toBeInTheDocument();
-    },
-  );
+  it.each([
+    '/subjects/art',
+    '/practice/science/nope',
+    '/learn/thai/x',
+    '/worksheet/thai/thai.ws99',
+    '/worksheet/art/x',
+    '/no-such-page',
+  ])('shows not found for %s', async (path) => {
+    renderAt(path);
+    expect(await screen.findByText('ไม่พบหน้าที่ต้องการ')).toBeInTheDocument();
+  });
 });

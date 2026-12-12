@@ -1,0 +1,1507 @@
+{
+  "id": "math.ws03",
+  "curriculumId": "p3-2569-t2-midterm",
+  "subjectId": "math",
+  "title": "แบบฝึกทบทวน ตอนที่ 1–2 (หน้า 13–18)",
+  "subtitle": "ตอนที่ 1 ปรนัย 24 ข้อ · ตอนที่ 2 เติมคำ 14 ข้อ",
+  "source": {
+    "sourceId": "SRC-MA-REV",
+    "pages": [13, 14, 15, 16, 17, 18]
+  },
+  "sections": [
+    {
+      "title": "ตอนที่ 1 — เลือกคำตอบที่ถูกต้อง",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ma-ws03-001",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.long",
+            "type": "mcq",
+            "prompt": "ผลหารข้อใดมีค่ามากที่สุด",
+            "explanation": "205 ÷ 3 = 68 เศษ 1 · 200 ÷ 4 = 50 · 360 ÷ 6 = 60 · 205 ÷ 5 = 41 จึงตอบ 205 ÷ 3",
+            "hint": "ตัวตั้งเท่ากัน ตัวหารยิ่งน้อย ผลหารยิ่งมาก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "205 ÷ 3"
+              },
+              {
+                "id": "ข",
+                "text": "200 ÷ 4"
+              },
+              {
+                "id": "ค",
+                "text": "360 ÷ 6"
+              },
+              {
+                "id": "ง",
+                "text": "205 ÷ 5"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ma-ws03-002",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.relation",
+            "type": "mcq",
+            "prompt": "ข้อใดถูกต้อง",
+            "explanation": "ตรวจด้วยการคูณกลับ: 50 × 5 = 250 ถูก · ข้ออื่น 540 ÷ 5 = 108, 630 ÷ 9 = 70, 400 ÷ 5 = 80",
+            "hint": "นำผลหารคูณตัวหาร ต้องได้ตัวตั้งพอดี",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "540 ÷ 5 = 102"
+              },
+              {
+                "id": "ข",
+                "text": "250 ÷ 5 = 50"
+              },
+              {
+                "id": "ค",
+                "text": "630 ÷ 9 = 7"
+              },
+              {
+                "id": "ง",
+                "text": "400 ÷ 5 = 90"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ma-ws03-003",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.relation",
+            "type": "mcq",
+            "prompt": "□ ÷ 7 = 856  จำนวนใน □ คือข้อใด",
+            "explanation": "ตัวตั้ง = ผลหาร × ตัวหาร จึงได้ □ = 856 × 7 = 5,992",
+            "hint": "หาตัวตั้งที่หายไป ให้นำผลหารคูณกับตัวหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "2,992"
+              },
+              {
+                "id": "ข",
+                "text": "3,992"
+              },
+              {
+                "id": "ค",
+                "text": "4,992"
+              },
+              {
+                "id": "ง",
+                "text": "5,992"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ma-ws03-004",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.relation",
+            "type": "mcq",
+            "prompt": "576 ÷ □ = 8  จำนวนใน □ คือข้อใด",
+            "explanation": "ตัวหาร = ตัวตั้ง ÷ ผลหาร จึงได้ □ = 576 ÷ 8 = 72 (ตรวจ: 72 × 8 = 576)",
+            "hint": "หาตัวหารที่หายไป ให้นำตัวตั้งหารด้วยผลหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "70"
+              },
+              {
+                "id": "ข",
+                "text": "71"
+              },
+              {
+                "id": "ค",
+                "text": "72"
+              },
+              {
+                "id": "ง",
+                "text": "73"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "ma-ws03-005",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.relation",
+            "type": "mcq",
+            "prompt": "64 ÷ 8 มีผลหารเท่ากับจำนวนใน □ ของข้อใด",
+            "explanation": "64 ÷ 8 = 8 · หา □ ของแต่ละข้อ: 54 ÷ 9 = 6, 32 ÷ 4 = 8, 35 ÷ 5 = 7, 9 ÷ 3 = 3 จึงตอบ 32 ÷ □ = 4",
+            "hint": "หาผลหารของ 64 ÷ 8 ก่อน แล้วหา □ ทีละข้อ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "54 ÷ □ = 9"
+              },
+              {
+                "id": "ข",
+                "text": "32 ÷ □ = 4"
+              },
+              {
+                "id": "ค",
+                "text": "35 ÷ □ = 5"
+              },
+              {
+                "id": "ง",
+                "text": "9 ÷ □ = 3"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "ma-ws03-006",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "mcq",
+            "prompt": "มีเชือก 26 เมตร ตัดเป็นเส้น เส้นละ 6 เมตร จะได้เชือกกี่เส้น และเหลือเชือกกี่เมตร",
+            "explanation": "26 ÷ 6 = 4 เศษ 2 (4 × 6 = 24 เหลืออีก 2) จึงได้ 4 เส้น เหลือ 2 เมตร",
+            "hint": "6 × 4 = 24",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 6"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "3 เส้น เหลือ 2 เมตร"
+              },
+              {
+                "id": "ข",
+                "text": "4 เส้น เหลือ 2 เมตร"
+              },
+              {
+                "id": "ค",
+                "text": "4 เส้น เหลือ 3 เมตร"
+              },
+              {
+                "id": "ง",
+                "text": "5 เส้น เหลือ 2 เมตร"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "ma-ws03-007",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "mcq",
+            "prompt": "มีหนังสือ 300 เล่ม แบ่งเป็นกอง กองละ 9 เล่ม จะได้ทั้งหมดกี่กอง และเหลือหนังสือกี่เล่ม",
+            "explanation": "300 ÷ 9 = 33 เศษ 3 (33 × 9 = 297) · เศษ 9 เป็นไปไม่ได้ เพราะเศษต้องน้อยกว่าตัวหาร",
+            "hint": "เศษต้องน้อยกว่าตัวหาร (9) เสมอ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 7"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "13 กอง เหลือ 3 เล่ม"
+              },
+              {
+                "id": "ข",
+                "text": "33 กอง เหลือ 3 เล่ม"
+              },
+              {
+                "id": "ค",
+                "text": "33 กอง เหลือ 5 เล่ม"
+              },
+              {
+                "id": "ง",
+                "text": "33 กอง เหลือ 9 เล่ม"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "ma-ws03-008",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "mcq",
+            "prompt": "มีส้ม 145 ผล แบ่งให้น้อง 5 คน คนละเท่า ๆ กัน จะได้คนละกี่ผล",
+            "explanation": "145 ÷ 5 = 29 (ตรวจ: 29 × 5 = 145)",
+            "hint": "30 × 5 = 150 ซึ่งมากเกินไป 5",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 8"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "26 ผล"
+              },
+              {
+                "id": "ข",
+                "text": "27 ผล"
+              },
+              {
+                "id": "ค",
+                "text": "28 ผล"
+              },
+              {
+                "id": "ง",
+                "text": "29 ผล"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "ma-ws03-009",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "mcq",
+            "prompt": "น้ำทิพย์ทำงาน 3 เดือน ได้เงินทั้งหมด 9,036 บาท ได้เงินเดือนละเท่า ๆ กัน น้ำทิพย์ได้เงินเดือนละกี่บาท",
+            "explanation": "9,036 ÷ 3 = 3,012 (ตรวจ: 3,012 × 3 = 9,036)",
+            "hint": "หารสั้นทีละหลัก: 9 ÷ 3, 0 ÷ 3, 3 ÷ 3, 6 ÷ 3",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 9"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "3,002 บาท"
+              },
+              {
+                "id": "ข",
+                "text": "3,012 บาท"
+              },
+              {
+                "id": "ค",
+                "text": "3,120 บาท"
+              },
+              {
+                "id": "ง",
+                "text": "3,210 บาท"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "ma-ws03-010",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "mcq",
+            "prompt": "ธาราเลี้ยงไก่ 770 ตัว จับใส่กรง กรงละ 5 ตัว จะต้องมีกรงทั้งหมดกี่กรง",
+            "explanation": "770 ÷ 5 = 154 (ตรวจ: 154 × 5 = 770)",
+            "hint": "ไก่ทั้งหมด ÷ ไก่ต่อกรง",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 10"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "134 กรง"
+              },
+              {
+                "id": "ข",
+                "text": "144 กรง"
+              },
+              {
+                "id": "ค",
+                "text": "154 กรง"
+              },
+              {
+                "id": "ง",
+                "text": "164 กรง"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "ma-ws03-011",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "mcq",
+            "prompt": "พี่มีเงินน้อยกว่าน้อง 456 บาท 75 สตางค์ น้องมีเงิน 1,346 บาท 25 สตางค์ พี่มีเงินกี่บาท",
+            "explanation": "1,346.25 − 456.75 = 889.50 บาท",
+            "hint": "พี่มีน้อยกว่า จึงนำเงินของน้องลบออก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 11"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "859.25 บาท"
+              },
+              {
+                "id": "ข",
+                "text": "895.50 บาท"
+              },
+              {
+                "id": "ค",
+                "text": "889.50 บาท"
+              },
+              {
+                "id": "ง",
+                "text": "825.50 บาท"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "ma-ws03-012",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "mcq",
+            "prompt": "ออมพลอยซื้อน้ำปลาลังละ 307.50 บาท น้ำปลา 1 ลังมี 6 ขวด น้ำปลาราคาขวดละกี่บาท",
+            "explanation": "307.50 ÷ 6 = 51.25 บาท (ตรวจ: 51.25 × 6 = 307.50)",
+            "hint": "ราคาทั้งลัง ÷ จำนวนขวด",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 12"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "51.25 บาท"
+              },
+              {
+                "id": "ข",
+                "text": "1,845 บาท"
+              },
+              {
+                "id": "ค",
+                "text": "50.25 บาท"
+              },
+              {
+                "id": "ง",
+                "text": "1,855 บาท"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "ma-ws03-013",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "mcq",
+            "prompt": "ตู้เย็นติดราคา 4,659 บาท ถ้าจ่ายด้วยเงินสดได้ลด 299.50 บาท ทิชาซื้อด้วยเงินสด ต้องจ่ายเงินกี่บาท",
+            "explanation": "4,659.00 − 299.50 = 4,359.50 บาท",
+            "hint": "ได้ลดราคา จึงใช้การลบ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 13"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "4,958.50 บาท"
+              },
+              {
+                "id": "ข",
+                "text": "4,359.25 บาท"
+              },
+              {
+                "id": "ค",
+                "text": "4,359.50 บาท"
+              },
+              {
+                "id": "ง",
+                "text": "4,395.50 บาท"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "ma-ws03-014",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "mcq",
+            "prompt": "อลินซื้อเตาอบ จ่ายด้วยธนบัตร 500 บาท 2 ฉบับ และธนบัตร 100 บาท 6 ฉบับ ได้เงินทอน 271.75 บาท เตาอบราคากี่บาท",
+            "explanation": "จ่ายไป 500 × 2 + 100 × 6 = 1,600 บาท · 1,600.00 − 271.75 = 1,328.25 บาท",
+            "hint": "ราคาของ = เงินที่จ่าย − เงินทอน",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 14"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "1,358.75 บาท"
+              },
+              {
+                "id": "ข",
+                "text": "1,328.25 บาท"
+              },
+              {
+                "id": "ค",
+                "text": "1,326.50 บาท"
+              },
+              {
+                "id": "ง",
+                "text": "1,340.75 บาท"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "15",
+          "question": {
+            "id": "ma-ws03-015",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "mcq",
+            "prompt": "แนนมีเงิน 564.75 บาท ต้องการซื้อกระเป๋าราคา 799.25 บาท แนนต้องหาเงินอีกกี่บาท",
+            "explanation": "799.25 − 564.75 = 234.50 บาท",
+            "hint": "หาเงินที่ยังขาด = ราคาของ − เงินที่มี",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 15"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "1,374 บาท"
+              },
+              {
+                "id": "ข",
+                "text": "1,364 บาท"
+              },
+              {
+                "id": "ค",
+                "text": "244.50 บาท"
+              },
+              {
+                "id": "ง",
+                "text": "234.50 บาท"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "17",
+          "question": {
+            "id": "ma-ws03-016",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.units",
+            "type": "mcq",
+            "prompt": "ข้อใดควรใช้หน่วยวัดเป็นเมตร",
+            "explanation": "ตึกสูงมาก จึงวัดเป็นเมตร · ขวดน้ำ สมุด และจอโทรทัศน์ วัดเป็นเซนติเมตร",
+            "hint": "ของชิ้นไหนใหญ่ที่สุด",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 17"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ความสูงของขวดน้ำ"
+              },
+              {
+                "id": "ข",
+                "text": "ความกว้างของสมุด"
+              },
+              {
+                "id": "ค",
+                "text": "ความสูงของตึก"
+              },
+              {
+                "id": "ง",
+                "text": "ความสูงของจอโทรทัศน์"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "18",
+          "question": {
+            "id": "ma-ws03-017",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.word",
+            "type": "mcq",
+            "prompt": "แสนดีคาดคะเนว่าต้นมะพร้าวสูง 1 เมตร 62 เซนติเมตร แต่วัดจริงสูง 98 เซนติเมตร แสนดีคาดคะเนคลาดเคลื่อนเท่าไร",
+            "explanation": "1 เมตร 62 เซนติเมตร = 162 เซนติเมตร · 162 − 98 = 64 เซนติเมตร",
+            "hint": "คลาดเคลื่อน = ผลต่างระหว่างที่คาดกับที่วัดจริง",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 18"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "64 เมตร"
+              },
+              {
+                "id": "ข",
+                "text": "64 เซนติเมตร"
+              },
+              {
+                "id": "ค",
+                "text": "74 เซนติเมตร"
+              },
+              {
+                "id": "ง",
+                "text": "2 เมตร 60 เซนติเมตร"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "19",
+          "question": {
+            "id": "ma-ws03-018",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.word",
+            "type": "mcq",
+            "prompt": "หนูเล็กคาดคะเนว่าสนามหญ้ายาว 60 เมตร แต่วัดจริงยาว 490 เซนติเมตร หนูเล็กคาดคะเนคลาดเคลื่อนกี่เมตร กี่เซนติเมตร",
+            "explanation": "490 เซนติเมตร = 4 เมตร 90 เซนติเมตร · 60 เมตร − 4 เมตร 90 เซนติเมตร = 55 เมตร 10 เซนติเมตร",
+            "hint": "60 เมตร = 59 เมตร 100 เซนติเมตร",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 19"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "55 เมตร 10 เซนติเมตร"
+              },
+              {
+                "id": "ข",
+                "text": "550 เมตร"
+              },
+              {
+                "id": "ค",
+                "text": "64 เมตร 90 เซนติเมตร"
+              },
+              {
+                "id": "ง",
+                "text": "65 เมตร 10 เซนติเมตร"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "20",
+          "question": {
+            "id": "ma-ws03-019",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.convert",
+            "type": "mcq",
+            "prompt": "ข้อใดเปรียบเทียบถูกต้อง",
+            "explanation": "80 × 10 = 800 มิลลิเมตร ถูก · ข้ออื่นที่ถูกต้องคือ 6,000 เมตร = 6 กิโลเมตร, 3,000 เมตร = 3 กิโลเมตร, 5 เมตร = 500 เซนติเมตร",
+            "hint": "จำ 10, 100, 1,000 ให้แม่น",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 20"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "80 เซนติเมตร เท่ากับ 800 มิลลิเมตร"
+              },
+              {
+                "id": "ข",
+                "text": "6,000 กิโลเมตร เท่ากับ 6 เมตร"
+              },
+              {
+                "id": "ค",
+                "text": "300 เมตร เท่ากับ 3 กิโลเมตร"
+              },
+              {
+                "id": "ง",
+                "text": "5 เมตร เท่ากับ 50 เซนติเมตร"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "21",
+          "question": {
+            "id": "ma-ws03-020",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.compare",
+            "type": "mcq",
+            "prompt": "\"ยางลบยาว 80 มิลลิเมตร ปากกายาว 15 เซนติเมตร ไม้บรรทัดยาว 50 เซนติเมตร\" เรียงจากสั้นไปยาวได้อย่างไร",
+            "explanation": "80 มิลลิเมตร = 8 เซนติเมตร จึงเรียงได้ 8 (ยางลบ) → 15 (ปากกา) → 50 (ไม้บรรทัด) เซนติเมตร",
+            "hint": "เปลี่ยน 80 มิลลิเมตรเป็นเซนติเมตรก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 21"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ปากกา ยางลบ ไม้บรรทัด"
+              },
+              {
+                "id": "ข",
+                "text": "ยางลบ ปากกา ไม้บรรทัด"
+              },
+              {
+                "id": "ค",
+                "text": "ไม้บรรทัด ปากกา ยางลบ"
+              },
+              {
+                "id": "ง",
+                "text": "ยางลบ ไม้บรรทัด ปากกา"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "22",
+          "question": {
+            "id": "ma-ws03-021",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.word",
+            "type": "mcq",
+            "prompt": "ม้านั่งตัวแรกยาว 1 เมตร 25 เซนติเมตร ตัวที่สองยาวกว่าตัวแรก 115 เซนติเมตร ถ้านำม้านั่งทั้งสองตัวมาต่อกันจะยาวเท่าไร",
+            "explanation": "ตัวที่สอง = 125 + 115 = 240 เซนติเมตร · รวม 125 + 240 = 365 เซนติเมตร = 3 เมตร 65 เซนติเมตร",
+            "hint": "หาความยาวตัวที่สองก่อน แล้วค่อยรวม 2 ตัว",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 22"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "10 เซนติเมตร"
+              },
+              {
+                "id": "ข",
+                "text": "2 เมตร 40 เซนติเมตร"
+              },
+              {
+                "id": "ค",
+                "text": "3 เมตร 40 เซนติเมตร"
+              },
+              {
+                "id": "ง",
+                "text": "3 เมตร 65 เซนติเมตร"
+              }
+            ],
+            "answer": "ง"
+          }
+        },
+        {
+          "label": "23",
+          "question": {
+            "id": "ma-ws03-022",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.word",
+            "type": "mcq",
+            "prompt": "อิงดาวสูง 160 เซนติเมตร และสูงกว่าน้ำอบ 20 เซนติเมตร ต้นว่านเตี้ยกว่าน้ำอบ 15 เซนติเมตร ต้นว่านสูงเท่าไร",
+            "explanation": "น้ำอบสูง 160 − 20 = 140 เซนติเมตร · ต้นว่านสูง 140 − 15 = 125 เซนติเมตร = 1 เมตร 25 เซนติเมตร",
+            "hint": "หาความสูงของน้ำอบก่อน",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 23"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "1 เมตร 15 เซนติเมตร"
+              },
+              {
+                "id": "ข",
+                "text": "1 เมตร 25 เซนติเมตร"
+              },
+              {
+                "id": "ค",
+                "text": "1 เมตร 35 เซนติเมตร"
+              },
+              {
+                "id": "ง",
+                "text": "1 เมตร 45 เซนติเมตร"
+              }
+            ],
+            "answer": "ข"
+          }
+        },
+        {
+          "label": "24",
+          "question": {
+            "id": "ma-ws03-023",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.word",
+            "type": "mcq",
+            "prompt": "ท่อเส้นหนึ่งยาว 15 เมตร เส้นสองยาว 8 เมตร 26 เซนติเมตร ถ้านำท่อทั้งสองมาต่อกันจะยาวเท่าไร",
+            "explanation": "15 เมตร + 8 เมตร 26 เซนติเมตร = 23 เมตร 26 เซนติเมตร",
+            "hint": "ต่อกัน = บวก",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 24"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "23 เมตร 26 เซนติเมตร"
+              },
+              {
+                "id": "ข",
+                "text": "23 เมตร 74 เซนติเมตร"
+              },
+              {
+                "id": "ค",
+                "text": "24 เมตร 26 เซนติเมตร"
+              },
+              {
+                "id": "ง",
+                "text": "24 เมตร 74 เซนติเมตร"
+              }
+            ],
+            "answer": "ก"
+          }
+        },
+        {
+          "label": "25",
+          "question": {
+            "id": "ma-ws03-024",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.word",
+            "type": "mcq",
+            "prompt": "เสาต้นหนึ่งอยู่เหนือพื้นดิน 5 เมตร 94 เซนติเมตร อยู่ในดิน 3 เมตร 26 เซนติเมตร เสาต้นนี้ยาวเท่าไร",
+            "explanation": "94 + 26 = 120 เซนติเมตร = 1 เมตร 20 เซนติเมตร ทด 1 เมตร: 5 + 3 + 1 = 9 เมตร จึงได้ 9 เมตร 20 เซนติเมตร",
+            "hint": "เซนติเมตรรวมกันได้เกิน 100 ต้องทดเป็นเมตร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 13,
+              "item": "ข้อ 25"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "2 เมตร 68 เซนติเมตร"
+              },
+              {
+                "id": "ข",
+                "text": "9 เมตร 2 เซนติเมตร"
+              },
+              {
+                "id": "ค",
+                "text": "9 เมตร 20 เซนติเมตร"
+              },
+              {
+                "id": "ง",
+                "text": "10 เมตร 20 เซนติเมตร"
+              }
+            ],
+            "answer": "ค"
+          }
+        }
+      ]
+    },
+    {
+      "title": "ตอนที่ 2 — เติมคำตอบ",
+      "items": [
+        {
+          "label": "1",
+          "question": {
+            "id": "ma-ws03-025",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.relation",
+            "type": "fill_blank",
+            "prompt": "540 ÷ □ = 4   □ = {{1}}",
+            "explanation": "□ = 540 ÷ 4 = 135 (ตรวจ: 135 × 4 = 540)",
+            "hint": "ตัวหาร = ตัวตั้ง ÷ ผลหาร",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 1"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "135"
+              }
+            ]
+          }
+        },
+        {
+          "label": "2",
+          "question": {
+            "id": "ma-ws03-026",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.relation",
+            "type": "fill_blank",
+            "prompt": "875 ÷ □ = 125   □ = {{1}}",
+            "explanation": "□ = 875 ÷ 125 = 7 (ตรวจ: 125 × 7 = 875)",
+            "hint": "ลองคูณ 125 ไปเรื่อย ๆ จนได้ 875",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 2"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "7"
+              }
+            ]
+          }
+        },
+        {
+          "label": "3",
+          "question": {
+            "id": "ma-ws03-027",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "fill_blank",
+            "prompt": "สร้อยสนฝากเงิน 8 เดือน เดือนละเท่า ๆ กัน ตอนนี้มีเงินในบัญชี 6,288 บาท สร้อยสนฝากเงินเดือนละ {{1}} บาท",
+            "explanation": "6,288 ÷ 8 = 786 บาท (ตรวจ: 786 × 8 = 6,288)",
+            "hint": "เงินทั้งหมด ÷ จำนวนเดือน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 3"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "786"
+              }
+            ]
+          }
+        },
+        {
+          "label": "4",
+          "question": {
+            "id": "ma-ws03-028",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "fill_blank",
+            "prompt": "แก้วมีเงิน 500 บาท แม่ให้เพิ่มอีก 600.75 บาท แก้วให้เพื่อนยืม 250 บาท แก้วจะเหลือเงิน {{1}} บาท",
+            "explanation": "500 + 600.75 = 1,100.75 · 1,100.75 − 250 = 850.75 บาท",
+            "hint": "ได้เพิ่ม → บวก · ให้ยืม → ลบ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 4"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "850.75"
+              }
+            ]
+          }
+        },
+        {
+          "label": "5",
+          "question": {
+            "id": "ma-ws03-029",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "fill_blank",
+            "prompt": "ถุงเท้าคู่ละ 25.75 บาท ซื้อมา 5 คู่ จ่ายเงินไป 500 บาท จะได้เงินทอน {{1}} บาท",
+            "explanation": "ค่าถุงเท้า 25.75 × 5 = 128.75 บาท · 500.00 − 128.75 = 371.25 บาท",
+            "hint": "หาราคาถุงเท้าทั้งหมดก่อน แล้วนำไปลบจากเงินที่จ่าย",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 5"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "371.25"
+              }
+            ]
+          }
+        },
+        {
+          "label": "6",
+          "question": {
+            "id": "ma-ws03-030",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "fill_blank",
+            "prompt": "แม่ซื้อทีวี 15,290.75 บาท และเครื่องซักผ้า 5,990.50 บาท แม่จ่ายเงิน 30,000 บาท จะได้เงินทอน {{1}} บาท",
+            "explanation": "ราคารวม 15,290.75 + 5,990.50 = 21,281.25 บาท · 30,000.00 − 21,281.25 = 8,718.75 บาท",
+            "hint": "รวมราคาของก่อน แล้วลบจากเงินที่จ่าย",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 6"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "8,718.75"
+              }
+            ]
+          }
+        },
+        {
+          "label": "7",
+          "question": {
+            "id": "ma-ws03-031",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "fill_blank",
+            "prompt": "แม่ซื้อหมู 2 กิโลกรัม ราคากิโลกรัมละ 100.50 บาท และซื้อไก่ 150 บาท แม่ต้องจ่ายเงินทั้งหมด {{1}} บาท",
+            "explanation": "ค่าหมู 100.50 × 2 = 201 บาท · 201 + 150 = 351 บาท",
+            "hint": "คูณหาค่าหมูก่อน แล้วบวกค่าไก่",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 7"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "351.00"
+              }
+            ]
+          }
+        },
+        {
+          "label": "8",
+          "question": {
+            "id": "ma-ws03-032",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.money",
+            "topicId": "math.money.word",
+            "type": "fill_blank",
+            "prompt": "ซื้อมังคุด 4 กิโลกรัม ราคากิโลกรัมละ 25.50 บาท ให้เงินไป 500 บาท จะได้เงินทอน {{1}} บาท",
+            "explanation": "ค่ามังคุด 25.50 × 4 = 102 บาท · 500 − 102 = 398 บาท",
+            "hint": "หาค่ามังคุดก่อน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 8"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "398.00"
+              }
+            ]
+          }
+        },
+        {
+          "label": "9",
+          "question": {
+            "id": "ma-ws03-033",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "ดาวมีส้ม 549 กิโลกรัม จัดใส่ตะกร้า ตะกร้าละ 5 กิโลกรัม จะได้กี่ตะกร้า และเหลือส้มกี่กิโลกรัม\nประโยคสัญลักษณ์: 549 ÷ 5 = □\nตอบ ได้ {{1}} ตะกร้า เหลือ {{2}} กิโลกรัม",
+            "explanation": "549 ÷ 5 = 109 เศษ 4 จึงได้ 109 ตะกร้า เหลือ 4 กิโลกรัม (ตรวจ: 109 × 5 + 4 = 549)",
+            "hint": "\"แบ่งเท่า ๆ กัน\" หรือ \"จัดเป็นกลุ่มละเท่า ๆ กัน\" ใช้การหาร · เศษคือส่วนที่เหลือ",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 9"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "109"
+              },
+              {
+                "id": "2",
+                "answer": "4"
+              }
+            ]
+          }
+        },
+        {
+          "label": "10",
+          "question": {
+            "id": "ma-ws03-034",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.division",
+            "topicId": "math.division.word",
+            "type": "fill_blank",
+            "prompt": "มิวมีกระต่าย 3,995 ตัว จัดใส่กรง กรงละ 5 ตัว จะต้องมีกรงทั้งหมดกี่กรง\nประโยคสัญลักษณ์: 3,995 ÷ 5 = □\nตอบ {{1}} กรง",
+            "explanation": "3,995 ÷ 5 = 799 จึงตอบ 799 กรง",
+            "hint": "ของทั้งหมด ÷ จำนวนต่อกลุ่ม = จำนวนกลุ่ม",
+            "difficulty": "easy",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 10"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "799"
+              }
+            ]
+          }
+        },
+        {
+          "label": "11",
+          "question": {
+            "id": "ma-ws03-035",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.units",
+            "type": "mcq",
+            "prompt": "ตึกระฟ้าแห่งหนึ่งสูง 314 ___ ควรเติมหน่วยใด",
+            "explanation": "ความสูงของตึกวัดเป็นเมตร · 314 เซนติเมตรเท่ากับ 3 เมตรกว่า ๆ เตี้ยกว่าบ้าน 2 ชั้น · 314 กิโลเมตรสูงเกินจริงมาก",
+            "hint": "314 เซนติเมตร = 3 เมตร 14 เซนติเมตร สูงแค่ประตูบ้าน",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 11"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "มิลลิเมตร"
+              },
+              {
+                "id": "ข",
+                "text": "เซนติเมตร"
+              },
+              {
+                "id": "ค",
+                "text": "เมตร"
+              },
+              {
+                "id": "ง",
+                "text": "กิโลเมตร"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "12",
+          "question": {
+            "id": "ma-ws03-036",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.compare",
+            "type": "mcq",
+            "prompt": "ห้องครัวกว้าง 4 เมตร 35 เซนติเมตร ห้องน้ำกว้าง 396 เซนติเมตร ห้องนอนกว้าง 4,500 มิลลิเมตร ห้องใดกว้างที่สุด",
+            "explanation": "เปลี่ยนเป็นเซนติเมตร: ห้องครัว 435 · ห้องน้ำ 396 · ห้องนอน 4,500 มิลลิเมตร = 450 เซนติเมตร จึงกว้างที่สุด",
+            "hint": "มิลลิเมตร → เซนติเมตร หารด้วย 10",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 12"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "options": [
+              {
+                "id": "ก",
+                "text": "ห้องครัว"
+              },
+              {
+                "id": "ข",
+                "text": "ห้องน้ำ"
+              },
+              {
+                "id": "ค",
+                "text": "ห้องนอน"
+              }
+            ],
+            "answer": "ค"
+          }
+        },
+        {
+          "label": "13",
+          "question": {
+            "id": "ma-ws03-037",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.word",
+            "type": "fill_blank",
+            "prompt": "ออมทองต้องการวิ่งให้ได้ 9 เมตร วันแรกวิ่งได้ 2 รอบ รอบละ 150 เซนติเมตร เมื่อถึงวันที่สามเหลืออีกเพียง 280 เซนติเมตรจึงจะครบ วันที่สองออมทองวิ่งได้ {{1}} เมตร {{2}} เซนติเมตร",
+            "explanation": "9 เมตร = 900 เซนติเมตร · วันแรก 2 × 150 = 300 · วันที่สอง = 900 − 300 − 280 = 320 เซนติเมตร = 3 เมตร 20 เซนติเมตร",
+            "hint": "ระยะทั้งหมด − วันแรก − ส่วนที่เหลือ",
+            "difficulty": "challenging",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 13"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "3"
+              },
+              {
+                "id": "2",
+                "answer": "20"
+              }
+            ]
+          }
+        },
+        {
+          "label": "14",
+          "question": {
+            "id": "ma-ws03-038",
+            "curriculumId": "p3-2569-t2-midterm",
+            "subjectId": "math",
+            "chapterId": "math.length",
+            "topicId": "math.length.word",
+            "type": "fill_blank",
+            "prompt": "กล่องใบที่หนึ่งสูง 300 มิลลิเมตร กล่องใบที่สองสูง 17 เซนติเมตร นำมาวางซ้อนกัน จะสูง {{1}} เซนติเมตร",
+            "explanation": "300 มิลลิเมตร = 30 เซนติเมตร · 30 + 17 = 47 เซนติเมตร",
+            "hint": "เปลี่ยนเป็นหน่วยเดียวกันก่อนบวก",
+            "difficulty": "medium",
+            "source": {
+              "sourceId": "SRC-MA-REV",
+              "page": 16,
+              "item": "ข้อ 14"
+            },
+            "origin": "adapted",
+            "tags": ["keep-order", "worksheet"],
+            "verification": "verified",
+            "publication": "approved",
+            "blanks": [
+              {
+                "id": "1",
+                "answer": "47"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "verification": "verified",
+  "publication": "approved"
+}
