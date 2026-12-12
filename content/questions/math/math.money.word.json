@@ -1,0 +1,618 @@
+[
+  {
+    "id": "math-mword-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "mcq",
+    "prompt": "พี่มีเงินน้อยกว่าน้อง 456 บาท 75 สตางค์ น้องมีเงิน 1,346 บาท 25 สตางค์ พี่มีเงินกี่บาท",
+    "explanation": "1,346.25 − 456.75 = 889.50 บาท",
+    "hint": "พี่มีน้อยกว่า จึงนำเงินของน้องลบออก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 14,
+      "item": "ตอนที่ 1 ข้อ 11"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "859.25 บาท"
+      },
+      {
+        "id": "ข",
+        "text": "895.50 บาท"
+      },
+      {
+        "id": "ค",
+        "text": "889.50 บาท"
+      },
+      {
+        "id": "ง",
+        "text": "825.50 บาท"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-mword-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "mcq",
+    "prompt": "ออมพลอยซื้อน้ำปลาลังละ 307.50 บาท น้ำปลา 1 ลังมี 6 ขวด น้ำปลาราคาขวดละกี่บาท",
+    "explanation": "307.50 ÷ 6 = 51.25 บาท (ตรวจ: 51.25 × 6 = 307.50)",
+    "hint": "ราคาทั้งลัง ÷ จำนวนขวด",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 14,
+      "item": "ตอนที่ 1 ข้อ 12"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "51.25 บาท"
+      },
+      {
+        "id": "ข",
+        "text": "1,845 บาท"
+      },
+      {
+        "id": "ค",
+        "text": "50.25 บาท"
+      },
+      {
+        "id": "ง",
+        "text": "1,855 บาท"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "math-mword-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "mcq",
+    "prompt": "ตู้เย็นติดราคา 4,659 บาท ถ้าจ่ายด้วยเงินสดได้ลด 299.50 บาท ทิชาซื้อด้วยเงินสด ต้องจ่ายเงินกี่บาท",
+    "explanation": "4,659.00 − 299.50 = 4,359.50 บาท",
+    "hint": "ได้ลดราคา จึงใช้การลบ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 14,
+      "item": "ตอนที่ 1 ข้อ 13"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "4,958.50 บาท"
+      },
+      {
+        "id": "ข",
+        "text": "4,359.25 บาท"
+      },
+      {
+        "id": "ค",
+        "text": "4,359.50 บาท"
+      },
+      {
+        "id": "ง",
+        "text": "4,395.50 บาท"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-mword-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "mcq",
+    "prompt": "อลินซื้อเตาอบ จ่ายด้วยธนบัตร 500 บาท 2 ฉบับ และธนบัตร 100 บาท 6 ฉบับ ได้เงินทอน 271.75 บาท เตาอบราคากี่บาท",
+    "explanation": "จ่ายไป 500 × 2 + 100 × 6 = 1,600 บาท · 1,600.00 − 271.75 = 1,328.25 บาท",
+    "hint": "ราคาของ = เงินที่จ่าย − เงินทอน",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 15,
+      "item": "ตอนที่ 1 ข้อ 14"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "1,358.75 บาท"
+      },
+      {
+        "id": "ข",
+        "text": "1,328.25 บาท"
+      },
+      {
+        "id": "ค",
+        "text": "1,326.50 บาท"
+      },
+      {
+        "id": "ง",
+        "text": "1,340.75 บาท"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-mword-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "mcq",
+    "prompt": "แนนมีเงิน 564.75 บาท ต้องการซื้อกระเป๋าราคา 799.25 บาท แนนต้องหาเงินอีกกี่บาท",
+    "explanation": "799.25 − 564.75 = 234.50 บาท",
+    "hint": "หาเงินที่ยังขาด = ราคาของ − เงินที่มี",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 15,
+      "item": "ตอนที่ 1 ข้อ 15"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "1,374 บาท"
+      },
+      {
+        "id": "ข",
+        "text": "1,364 บาท"
+      },
+      {
+        "id": "ค",
+        "text": "244.50 บาท"
+      },
+      {
+        "id": "ง",
+        "text": "234.50 บาท"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "math-mword-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "สร้อยสนฝากเงิน 8 เดือน เดือนละเท่า ๆ กัน ตอนนี้มีเงินในบัญชี 6,288 บาท สร้อยสนฝากเงินเดือนละ {{1}} บาท",
+    "explanation": "6,288 ÷ 8 = 786 บาท (ตรวจ: 786 × 8 = 6,288)",
+    "hint": "เงินทั้งหมด ÷ จำนวนเดือน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 17,
+      "item": "ตอนที่ 2 ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "786"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "แก้วมีเงิน 500 บาท แม่ให้เพิ่มอีก 600.75 บาท แก้วให้เพื่อนยืม 250 บาท แก้วจะเหลือเงิน {{1}} บาท",
+    "explanation": "500 + 600.75 = 1,100.75 · 1,100.75 − 250 = 850.75 บาท",
+    "hint": "ได้เพิ่ม → บวก · ให้ยืม → ลบ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 17,
+      "item": "ตอนที่ 2 ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "850.75"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "ถุงเท้าคู่ละ 25.75 บาท ซื้อมา 5 คู่ จ่ายเงินไป 500 บาท จะได้เงินทอน {{1}} บาท",
+    "explanation": "ค่าถุงเท้า 25.75 × 5 = 128.75 บาท · 500.00 − 128.75 = 371.25 บาท",
+    "hint": "หาราคาถุงเท้าทั้งหมดก่อน แล้วนำไปลบจากเงินที่จ่าย",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 17,
+      "item": "ตอนที่ 2 ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "371.25"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "แม่ซื้อทีวี 15,290.75 บาท และเครื่องซักผ้า 5,990.50 บาท แม่จ่ายเงิน 30,000 บาท จะได้เงินทอน {{1}} บาท",
+    "explanation": "ราคารวม 15,290.75 + 5,990.50 = 21,281.25 บาท · 30,000.00 − 21,281.25 = 8,718.75 บาท",
+    "hint": "รวมราคาของก่อน แล้วลบจากเงินที่จ่าย",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 17,
+      "item": "ตอนที่ 2 ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "8,718.75"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "แม่ซื้อหมู 2 กิโลกรัม ราคากิโลกรัมละ 100.50 บาท และซื้อไก่ 150 บาท แม่ต้องจ่ายเงินทั้งหมด {{1}} บาท",
+    "explanation": "ค่าหมู 100.50 × 2 = 201 บาท · 201 + 150 = 351 บาท",
+    "hint": "คูณหาค่าหมูก่อน แล้วบวกค่าไก่",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 17,
+      "item": "ตอนที่ 2 ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "351.00"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "ซื้อมังคุด 4 กิโลกรัม ราคากิโลกรัมละ 25.50 บาท ให้เงินไป 500 บาท จะได้เงินทอน {{1}} บาท",
+    "explanation": "ค่ามังคุด 25.50 × 4 = 102 บาท · 500 − 102 = 398 บาท",
+    "hint": "หาค่ามังคุดก่อน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 17,
+      "item": "ตอนที่ 2 ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "398.00"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "แอริซื้อเสื้อราคา 816 บาท ซื้อรองเท้าแพงกว่าเสื้อ 645.50 บาท แอริซื้อเสื้อและรองเท้าเป็นเงิน {{1}} บาท",
+    "explanation": "รองเท้า = 816 + 645.50 = 1,461.50 บาท · รวม 816 + 1,461.50 = 2,277.50 บาท",
+    "hint": "หาราคารองเท้าก่อน (\"แพงกว่า\" → บวก) แล้วรวมกับราคาเสื้อ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 19,
+      "item": "ตอนที่ 3 ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "2,277.50"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "ฟ้ารุ่งซื้อคอมพิวเตอร์ราคา 19,250 บาท ซื้อลำโพงถูกกว่าคอมพิวเตอร์ 13,990.75 บาท ฟ้ารุ่งต้องจ่ายเงินทั้งหมด {{1}} บาท",
+    "explanation": "ลำโพง = 19,250.00 − 13,990.75 = 5,259.25 บาท · รวม 19,250 + 5,259.25 = 24,509.25 บาท",
+    "hint": "หาราคาลำโพงก่อน (\"ถูกกว่า\" → ลบ) แล้วรวมกับราคาคอมพิวเตอร์",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 19,
+      "item": "ตอนที่ 3 ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "24,509.25"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "แพรวาเก็บเงินวันละ 45 บาท เป็นเวลา 30 วัน แล้วนำเงินทั้งหมดไปแลกเป็นเหรียญห้าบาท จะแลกได้ {{1}} เหรียญ",
+    "explanation": "เก็บเงินได้ 45 × 30 = 1,350 บาท · 1,350 ÷ 5 = 270 เหรียญ",
+    "hint": "หาเงินทั้งหมดก่อน แล้วหารด้วย 5",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 7,
+      "item": "ตอนที่ 3 ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "270"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "น้ำอิงซื้อเสื้อราคา 985.25 บาท ซื้อรองเท้าราคา 750 บาท ยังเหลือเงินอีก 265.75 บาท เดิมน้ำอิงมีเงิน {{1}} บาท",
+    "explanation": "เงินเดิม = เงินที่ใช้ไป + เงินที่เหลือ = 985.25 + 750 + 265.75 = 2,001 บาท",
+    "hint": "เงินที่มีตอนแรก = ทุกอย่างที่ใช้ไปรวมกับที่เหลือ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 7,
+      "item": "ตอนที่ 3 ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "2,001.00"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "นิดหน่อยมีเงิน 580.50 บาท กุ๊กกิ๊กมีเงิน 859.25 บาท สองคนมีเงินรวมกันเท่าไร\nประโยคสัญลักษณ์: 580.50 + 859.25 = □\nตอบ {{1}} บาท",
+    "explanation": "580.50 + 859.25 = 1,439.75 บาท",
+    "hint": "รวมกัน → บวก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 22,
+      "item": "เขียนประโยคสัญลักษณ์ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,439.75"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "ต้นกล้ามีเงิน 955.50 บาท ต้องการซื้อปากกาด้ามละ 1,200 บาท ต้นกล้าต้องหาเงินเพิ่มอีกเท่าไร\nประโยคสัญลักษณ์: 1,200 − 955.50 = □\nตอบ {{1}} บาท",
+    "explanation": "1,200 − 955.50 = 244.50 บาท",
+    "hint": "เงินที่ขาด = ราคา − เงินที่มี",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 22,
+      "item": "เขียนประโยคสัญลักษณ์ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "244.50"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "ส้มราคากิโลกรัมละ 75.50 บาท คุณแม่ซื้อส้ม 9 กิโลกรัม คุณแม่ต้องจ่ายเงินเท่าไร\nประโยคสัญลักษณ์: 75.50 × 9 = □\nตอบ {{1}} บาท",
+    "explanation": "75.50 × 9 = 679.50 บาท",
+    "hint": "ราคาต่อกิโลกรัม × จำนวนกิโลกรัม",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 22,
+      "item": "เขียนประโยคสัญลักษณ์ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "679.50"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "คุณยายมีเงิน 1,575.75 บาท แบ่งให้หลาน 3 คน คนละเท่า ๆ กัน หลานจะได้เงินคนละเท่าไร\nประโยคสัญลักษณ์: 1,575.75 ÷ 3 = □\nตอบ {{1}} บาท",
+    "explanation": "1,575.75 ÷ 3 = 525.25 บาท",
+    "hint": "แบ่งเท่า ๆ กัน → หาร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 22,
+      "item": "เขียนประโยคสัญลักษณ์ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "525.25"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-020",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "น้องแพรมีเงิน 856.25 บาท ซื้อของใช้ 479.50 บาท คุณแม่ให้เงินมาอีก 700 บาท ขณะนี้น้องแพรมีเงินเท่าไร\nประโยคสัญลักษณ์: 856.25 − 479.50 + 700 = □\nตอบ {{1}} บาท",
+    "explanation": "856.25 − 479.50 + 700 = 1,076.75 บาท",
+    "hint": "ใช้ไป → ลบ · ได้เพิ่ม → บวก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 22,
+      "item": "เขียนประโยคสัญลักษณ์ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,076.75"
+      }
+    ]
+  },
+  {
+    "id": "math-mword-021",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.word",
+    "type": "fill_blank",
+    "prompt": "พี่พราวต้องการซื้อหนังสือคณิตศาสตร์ 526.25 บาท และหนังสือวิทยาศาสตร์ 549.25 บาท พี่พราวมีเงินอยู่ 921.75 บาท ต้องหาเงินเพิ่มอีก {{1}} บาท",
+    "explanation": "ราคาหนังสือรวม 526.25 + 549.25 = 1,075.50 บาท · 1,075.50 − 921.75 = 153.75 บาท",
+    "hint": "รวมราคาหนังสือทั้งสองเล่มก่อน แล้วลบเงินที่มี",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 22,
+      "item": "แสดงวิธีทำ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "153.75"
+      }
+    ]
+  }
+]

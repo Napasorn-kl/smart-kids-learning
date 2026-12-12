@@ -1,0 +1,210 @@
+[
+  {
+    "id": "math-mcalc-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.calc",
+    "type": "fill_blank",
+    "prompt": "850.50 บาท รวมกับ 785.25 บาท เท่ากับ {{1}} บาท",
+    "explanation": "850.50 + 785.25 = 1,635.75 บาท",
+    "hint": "ตั้งหลักให้จุดทศนิยมตรงกัน บวกสตางค์ก่อน ถ้าเกิน 100 สตางค์ให้ทด 1 บาท",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 21,
+      "item": "หาคำตอบ ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,635.75"
+      }
+    ]
+  },
+  {
+    "id": "math-mcalc-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.calc",
+    "type": "fill_blank",
+    "prompt": "1,520.25 บาท รวมกับ 2,478.25 บาท เท่ากับ {{1}} บาท",
+    "explanation": "1,520.25 + 2,478.25 = 3,998.50 บาท",
+    "hint": "ตั้งหลักให้จุดทศนิยมตรงกัน บวกสตางค์ก่อน ถ้าเกิน 100 สตางค์ให้ทด 1 บาท",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 21,
+      "item": "หาคำตอบ ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "3,998.50"
+      }
+    ]
+  },
+  {
+    "id": "math-mcalc-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.calc",
+    "type": "fill_blank",
+    "prompt": "3,421.50 บาท มากกว่า 2,859.25 บาท อยู่ {{1}} บาท",
+    "explanation": "3,421.50 − 2,859.25 = 562.25 บาท",
+    "hint": "\"มากกว่า/น้อยกว่าอยู่เท่าไร\" หาผลต่าง: จำนวนมาก − จำนวนน้อย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 21,
+      "item": "หาคำตอบ ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "562.25"
+      }
+    ]
+  },
+  {
+    "id": "math-mcalc-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.calc",
+    "type": "fill_blank",
+    "prompt": "8,257.25 บาท มากกว่า 3,461.25 บาท อยู่ {{1}} บาท",
+    "explanation": "8,257.25 − 3,461.25 = 4,796.00 บาท",
+    "hint": "\"มากกว่า/น้อยกว่าอยู่เท่าไร\" หาผลต่าง: จำนวนมาก − จำนวนน้อย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 21,
+      "item": "หาคำตอบ ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "4,796.00"
+      }
+    ]
+  },
+  {
+    "id": "math-mcalc-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.calc",
+    "type": "fill_blank",
+    "prompt": "8,543.50 บาท น้อยกว่า 9,547.25 บาท อยู่ {{1}} บาท",
+    "explanation": "9,547.25 − 8,543.50 = 1,003.75 บาท",
+    "hint": "\"มากกว่า/น้อยกว่าอยู่เท่าไร\" หาผลต่าง: จำนวนมาก − จำนวนน้อย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 21,
+      "item": "หาคำตอบ ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,003.75"
+      }
+    ]
+  },
+  {
+    "id": "math-mcalc-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.calc",
+    "type": "fill_blank",
+    "prompt": "5,600.50 บาท น้อยกว่า 7,920.25 บาท อยู่ {{1}} บาท",
+    "explanation": "7,920.25 − 5,600.50 = 2,319.75 บาท",
+    "hint": "\"มากกว่า/น้อยกว่าอยู่เท่าไร\" หาผลต่าง: จำนวนมาก − จำนวนน้อย",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 21,
+      "item": "หาคำตอบ ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "2,319.75"
+      }
+    ]
+  },
+  {
+    "id": "math-mcalc-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.calc",
+    "type": "fill_blank",
+    "prompt": "4,599.25 บาท รวมกับ 6,305.75 บาท เท่ากับ {{1}} บาท",
+    "explanation": "4,599.25 + 6,305.75 = 10,905.00 บาท",
+    "hint": "ตั้งหลักให้จุดทศนิยมตรงกัน บวกสตางค์ก่อน ถ้าเกิน 100 สตางค์ให้ทด 1 บาท",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 21,
+      "item": "หาคำตอบ ข้อ 7"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "10,905.00"
+      }
+    ]
+  },
+  {
+    "id": "math-mcalc-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.calc",
+    "type": "fill_blank",
+    "prompt": "3,690.75 บาท รวมกับ 3,798.75 บาท เท่ากับ {{1}} บาท",
+    "explanation": "3,690.75 + 3,798.75 = 7,489.50 บาท",
+    "hint": "ตั้งหลักให้จุดทศนิยมตรงกัน บวกสตางค์ก่อน ถ้าเกิน 100 สตางค์ให้ทด 1 บาท",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 21,
+      "item": "หาคำตอบ ข้อ 8"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "7,489.50"
+      }
+    ]
+  }
+]

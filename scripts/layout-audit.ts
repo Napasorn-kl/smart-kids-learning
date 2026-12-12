@@ -16,7 +16,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const BASE = process.env.BASE_URL ?? 'http://localhost:5173';
 const widths = (process.env.WIDTHS ?? '320,360,390,430,768,1024,1366').split(',').map(Number);
 const scales = (process.env.SCALES ?? '1,1.125,1.25').split(',');
-const subjects = ['thai', 'english', 'science', 'social', 'history', 'health', 'chinese'];
+const subjects = ['thai', 'math', 'english', 'science', 'social', 'history', 'health', 'chinese'];
 const only = process.env.ONLY;
 
 const lessons: [string, string][] = [];

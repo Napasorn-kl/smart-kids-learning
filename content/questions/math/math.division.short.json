@@ -1,0 +1,502 @@
+[
+  {
+    "id": "math-sdiv-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 9,491 ÷ 9 = {{1}} เศษ {{2}}",
+    "explanation": "9,491 ÷ 9 = 1,054 เศษ 5 (ตรวจ: 1,054 × 9 + 5 = 9,491)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,054"
+      },
+      {
+        "id": "2",
+        "answer": "5"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 6,885 ÷ 9 = {{1}}",
+    "explanation": "6,885 ÷ 9 = 765 ลงตัว (ตรวจ: 765 × 9 = 6,885)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "765"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 7,367 ÷ 4 = {{1}} เศษ {{2}}",
+    "explanation": "7,367 ÷ 4 = 1,841 เศษ 3 (ตรวจ: 1,841 × 4 + 3 = 7,367)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,841"
+      },
+      {
+        "id": "2",
+        "answer": "3"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 4,453 ÷ 3 = {{1}} เศษ {{2}}",
+    "explanation": "4,453 ÷ 3 = 1,484 เศษ 1 (ตรวจ: 1,484 × 3 + 1 = 4,453)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,484"
+      },
+      {
+        "id": "2",
+        "answer": "1"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 1,580 ÷ 8 = {{1}} เศษ {{2}}",
+    "explanation": "1,580 ÷ 8 = 197 เศษ 4 (ตรวจ: 197 × 8 + 4 = 1,580)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "197"
+      },
+      {
+        "id": "2",
+        "answer": "4"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 6,098 ÷ 4 = {{1}} เศษ {{2}}",
+    "explanation": "6,098 ÷ 4 = 1,524 เศษ 2 (ตรวจ: 1,524 × 4 + 2 = 6,098)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,524"
+      },
+      {
+        "id": "2",
+        "answer": "2"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 5,596 ÷ 9 = {{1}} เศษ {{2}}",
+    "explanation": "5,596 ÷ 9 = 621 เศษ 7 (ตรวจ: 621 × 9 + 7 = 5,596)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "621"
+      },
+      {
+        "id": "2",
+        "answer": "7"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 2,898 ÷ 6 = {{1}}",
+    "explanation": "2,898 ÷ 6 = 483 ลงตัว (ตรวจ: 483 × 6 = 2,898)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "483"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 3,604 ÷ 7 = {{1}} เศษ {{2}}",
+    "explanation": "3,604 ÷ 7 = 514 เศษ 6 (ตรวจ: 514 × 7 + 6 = 3,604)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "514"
+      },
+      {
+        "id": "2",
+        "answer": "6"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 4,271 ÷ 9 = {{1}} เศษ {{2}}",
+    "explanation": "4,271 ÷ 9 = 474 เศษ 5 (ตรวจ: 474 × 9 + 5 = 4,271)",
+    "hint": "หารทีละหลักจากซ้ายไปขวา เศษต้องน้อยกว่าตัวหารเสมอ",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 1,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "474"
+      },
+      {
+        "id": "2",
+        "answer": "5"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 9,837 ÷ 9 = {{1}}",
+    "explanation": "9,837 ÷ 9 = 1,093 (ตรวจ: 1,093 × 9 = 9,837)",
+    "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 6,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,093"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 9,815 ÷ 5 = {{1}}",
+    "explanation": "9,815 ÷ 5 = 1,963 (ตรวจ: 1,963 × 5 = 9,815)",
+    "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 6,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,963"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 1,198 ÷ 2 = {{1}}",
+    "explanation": "1,198 ÷ 2 = 599 (ตรวจ: 599 × 2 = 1,198)",
+    "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 6,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "599"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 6,251 ÷ 7 = {{1}}",
+    "explanation": "6,251 ÷ 7 = 893 (ตรวจ: 893 × 7 = 6,251)",
+    "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 6,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "893"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 316 ÷ 2 = {{1}}",
+    "explanation": "316 ÷ 2 = 158 (ตรวจ: 158 × 2 = 316)",
+    "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 6,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "158"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 2,268 ÷ 3 = {{1}}",
+    "explanation": "2,268 ÷ 3 = 756 (ตรวจ: 756 × 3 = 2,268)",
+    "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 6,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "756"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 8,412 ÷ 3 = {{1}}",
+    "explanation": "8,412 ÷ 3 = 2,804 (ตรวจ: 2,804 × 3 = 8,412)",
+    "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 6,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "2,804"
+      }
+    ]
+  },
+  {
+    "id": "math-sdiv-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.short",
+    "type": "fill_blank",
+    "prompt": "หารสั้น: 5,448 ÷ 8 = {{1}}",
+    "explanation": "5,448 ÷ 8 = 681 (ตรวจ: 681 × 8 = 5,448)",
+    "hint": "ถ้าหลักแรกน้อยกว่าตัวหาร ให้รวมกับหลักถัดไปก่อน หลักไหนหารไม่ได้ให้ใส่ 0",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 6,
+      "item": "ข้อ 1 หารสั้น"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "681"
+      }
+    ]
+  }
+]

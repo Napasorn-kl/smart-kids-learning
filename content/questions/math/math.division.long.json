@@ -1,0 +1,306 @@
+[
+  {
+    "id": "math-ldiv-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "fill_blank",
+    "prompt": "หารยาว: 405 ÷ 3 = {{1}}",
+    "explanation": "405 ÷ 3 = 135 (ตรวจ: 135 × 3 = 405)",
+    "hint": "หารยาวทำซ้ำ 4 ขั้น: หาร → คูณ → ลบ → ดึงหลักถัดไปลงมา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 3,
+      "item": "ข้อ 1 หารยาว"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "135"
+      }
+    ]
+  },
+  {
+    "id": "math-ldiv-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "fill_blank",
+    "prompt": "หารยาว: 710 ÷ 2 = {{1}}",
+    "explanation": "710 ÷ 2 = 355 (ตรวจ: 355 × 2 = 710)",
+    "hint": "หารยาวทำซ้ำ 4 ขั้น: หาร → คูณ → ลบ → ดึงหลักถัดไปลงมา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 3,
+      "item": "ข้อ 1 หารยาว"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "355"
+      }
+    ]
+  },
+  {
+    "id": "math-ldiv-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "fill_blank",
+    "prompt": "หารยาว: 668 ÷ 4 = {{1}}",
+    "explanation": "668 ÷ 4 = 167 (ตรวจ: 167 × 4 = 668)",
+    "hint": "หารยาวทำซ้ำ 4 ขั้น: หาร → คูณ → ลบ → ดึงหลักถัดไปลงมา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 3,
+      "item": "ข้อ 1 หารยาว"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "167"
+      }
+    ]
+  },
+  {
+    "id": "math-ldiv-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "fill_blank",
+    "prompt": "หารยาว: 215 ÷ 5 = {{1}}",
+    "explanation": "215 ÷ 5 = 43 (ตรวจ: 43 × 5 = 215)",
+    "hint": "หารยาวทำซ้ำ 4 ขั้น: หาร → คูณ → ลบ → ดึงหลักถัดไปลงมา",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 3,
+      "item": "ข้อ 1 หารยาว"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "43"
+      }
+    ]
+  },
+  {
+    "id": "math-ldiv-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "mcq",
+    "prompt": "ข้อใดมีผลหารมากที่สุด",
+    "explanation": "481 ÷ 9 = 53 เศษ 4 · 319 ÷ 2 = 159 เศษ 1 · 556 ÷ 2 = 278 · 679 ÷ 9 = 75 เศษ 4 จึงตอบ 556 ÷ 2",
+    "hint": "หารทุกข้อ แล้วเปรียบเทียบผลหาร",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 4,
+      "item": "ข้อ 2 ลูกโป่ง (ผลหารมากที่สุด)"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "481 ÷ 9"
+      },
+      {
+        "id": "ข",
+        "text": "319 ÷ 2"
+      },
+      {
+        "id": "ค",
+        "text": "556 ÷ 2"
+      },
+      {
+        "id": "ง",
+        "text": "679 ÷ 9"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-ldiv-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "mcq",
+    "prompt": "ข้อใดมีผลหารน้อยที่สุด",
+    "explanation": "502 ÷ 5 = 100 เศษ 2 · 683 ÷ 5 = 136 เศษ 3 · 911 ÷ 8 = 113 เศษ 7 · 560 ÷ 4 = 140 จึงตอบ 502 ÷ 5",
+    "hint": "หารทุกข้อ แล้วเปรียบเทียบผลหาร",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 4,
+      "item": "ข้อ 2 ลูกโป่ง (ผลหารน้อยที่สุด)"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "502 ÷ 5"
+      },
+      {
+        "id": "ข",
+        "text": "683 ÷ 5"
+      },
+      {
+        "id": "ค",
+        "text": "911 ÷ 8"
+      },
+      {
+        "id": "ง",
+        "text": "560 ÷ 4"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "math-ldiv-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "mcq",
+    "prompt": "ข้อใดมีเศษมากที่สุด",
+    "explanation": "187 ÷ 2 = 93 เศษ 1 · 609 ÷ 9 = 67 เศษ 6 · 824 ÷ 6 = 137 เศษ 2 · 726 ÷ 2 = 363 จึงตอบ 609 ÷ 9",
+    "hint": "หารให้ได้ทั้งผลหารและเศษ แล้วเปรียบเทียบเศษ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 4,
+      "item": "ข้อ 2 ลูกโป่ง (เศษมากที่สุด)"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "187 ÷ 2"
+      },
+      {
+        "id": "ข",
+        "text": "609 ÷ 9"
+      },
+      {
+        "id": "ค",
+        "text": "824 ÷ 6"
+      },
+      {
+        "id": "ง",
+        "text": "726 ÷ 2"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-ldiv-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "mcq",
+    "prompt": "ข้อใดมีเศษน้อยที่สุด",
+    "explanation": "269 ÷ 5 = 53 เศษ 4 · 779 ÷ 9 = 86 เศษ 5 · 649 ÷ 7 = 92 เศษ 5 · 379 ÷ 8 = 47 เศษ 3 จึงตอบ 379 ÷ 8",
+    "hint": "หารให้ได้ทั้งผลหารและเศษ แล้วเปรียบเทียบเศษ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 4,
+      "item": "ข้อ 2 ลูกโป่ง (เศษน้อยที่สุด)"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "269 ÷ 5"
+      },
+      {
+        "id": "ข",
+        "text": "779 ÷ 9"
+      },
+      {
+        "id": "ค",
+        "text": "649 ÷ 7"
+      },
+      {
+        "id": "ง",
+        "text": "379 ÷ 8"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "math-ldiv-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.long",
+    "type": "mcq",
+    "prompt": "ผลหารข้อใดมีค่ามากที่สุด",
+    "explanation": "205 ÷ 3 = 68 เศษ 1 · 200 ÷ 4 = 50 · 360 ÷ 6 = 60 · 205 ÷ 5 = 41 จึงตอบ 205 ÷ 3",
+    "hint": "ตัวตั้งเท่ากัน ตัวหารยิ่งน้อย ผลหารยิ่งมาก",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 13,
+      "item": "ตอนที่ 1 ข้อ 1"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "205 ÷ 3"
+      },
+      {
+        "id": "ข",
+        "text": "200 ÷ 4"
+      },
+      {
+        "id": "ค",
+        "text": "360 ÷ 6"
+      },
+      {
+        "id": "ง",
+        "text": "205 ÷ 5"
+      }
+    ],
+    "answer": "ก"
+  }
+]

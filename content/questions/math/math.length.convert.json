@@ -1,0 +1,330 @@
+[
+  {
+    "id": "math-lconv-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "matching",
+    "prompt": "จับคู่ความยาวที่เท่ากัน",
+    "explanation": "1 เซนติเมตร = 10 มิลลิเมตร · 1 เมตร = 100 เซนติเมตร · 1 กิโลเมตร = 1,000 เมตร เช่น 3 เมตร 50 เซนติเมตร = 300 + 50 = 350 เซนติเมตร",
+    "hint": "ระวัง 7 เมตร กับ 7 เซนติเมตร และ 2 ซม. 5 มม. กับ 3 ซม. 5 มม.",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "ตอนที่ 1 โยงเส้นจับคู่"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "left": [
+      {
+        "id": "l1",
+        "text": "2 เซนติเมตร 5 มิลลิเมตร"
+      },
+      {
+        "id": "l2",
+        "text": "7 เมตร"
+      },
+      {
+        "id": "l3",
+        "text": "7 กิโลเมตร"
+      },
+      {
+        "id": "l4",
+        "text": "3 เมตร 50 เซนติเมตร"
+      },
+      {
+        "id": "l5",
+        "text": "7 เซนติเมตร"
+      },
+      {
+        "id": "l6",
+        "text": "3 เซนติเมตร 5 มิลลิเมตร"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "25 มิลลิเมตร"
+      },
+      {
+        "id": "r2",
+        "text": "700 เซนติเมตร"
+      },
+      {
+        "id": "r3",
+        "text": "7,000 เมตร"
+      },
+      {
+        "id": "r4",
+        "text": "350 เซนติเมตร"
+      },
+      {
+        "id": "r5",
+        "text": "70 มิลลิเมตร"
+      },
+      {
+        "id": "r6",
+        "text": "35 มิลลิเมตร"
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"],
+      ["l5", "r5"],
+      ["l6", "r6"]
+    ]
+  },
+  {
+    "id": "math-lconv-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "fill_blank",
+    "prompt": "2 เมตร 35 เซนติเมตร เท่ากับ {{1}} เซนติเมตร",
+    "explanation": "2 × 100 + 35 = 235",
+    "hint": "1 เมตร = 100 เซนติเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "ตอนที่ 2 ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "235"
+      }
+    ]
+  },
+  {
+    "id": "math-lconv-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "fill_blank",
+    "prompt": "530 เซนติเมตร เท่ากับ {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "530 = 500 + 30 และ 500 เซนติเมตร = 5 เมตร",
+    "hint": "ทุก 100 เซนติเมตร คือ 1 เมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "ตอนที่ 2 ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "5"
+      },
+      {
+        "id": "2",
+        "answer": "30"
+      }
+    ]
+  },
+  {
+    "id": "math-lconv-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "fill_blank",
+    "prompt": "56 มิลลิเมตร เท่ากับ {{1}} เซนติเมตร {{2}} มิลลิเมตร",
+    "explanation": "56 = 50 + 6 และ 50 มิลลิเมตร = 5 เซนติเมตร",
+    "hint": "ทุก 10 มิลลิเมตร คือ 1 เซนติเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "ตอนที่ 2 ข้อ 3"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "5"
+      },
+      {
+        "id": "2",
+        "answer": "6"
+      }
+    ]
+  },
+  {
+    "id": "math-lconv-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "fill_blank",
+    "prompt": "18 เซนติเมตร เท่ากับ {{1}} มิลลิเมตร",
+    "explanation": "18 × 10 = 180",
+    "hint": "1 เซนติเมตร = 10 มิลลิเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "ตอนที่ 2 ข้อ 4"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "180"
+      }
+    ]
+  },
+  {
+    "id": "math-lconv-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "fill_blank",
+    "prompt": "12 กิโลเมตร เท่ากับ {{1}} เมตร",
+    "explanation": "12 × 1,000 = 12,000",
+    "hint": "1 กิโลเมตร = 1,000 เมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "ตอนที่ 2 ข้อ 5"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "12,000"
+      }
+    ]
+  },
+  {
+    "id": "math-lconv-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "fill_blank",
+    "prompt": "2,352 เมตร เท่ากับ {{1}} กิโลเมตร {{2}} เมตร",
+    "explanation": "2,352 = 2,000 + 352 และ 2,000 เมตร = 2 กิโลเมตร",
+    "hint": "ทุก 1,000 เมตร คือ 1 กิโลเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 12,
+      "item": "ตอนที่ 2 ข้อ 6"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "2"
+      },
+      {
+        "id": "2",
+        "answer": "352"
+      }
+    ]
+  },
+  {
+    "id": "math-lconv-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "mcq",
+    "prompt": "ขับรถเป็นระยะทาง 900,000 เมตร คิดเป็นกี่กิโลเมตร",
+    "explanation": "1,000 เมตร = 1 กิโลเมตร จึงได้ 900,000 ÷ 1,000 = 900 กิโลเมตร (ตัด 0 ออก 3 ตัว)",
+    "hint": "เมตร → กิโลเมตร หารด้วย 1,000",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 11,
+      "item": "ข้อ 3"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "90 กิโลเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "900 กิโลเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "9,000 กิโลเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "9 กิโลเมตร"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-lconv-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.convert",
+    "type": "mcq",
+    "prompt": "ข้อใดเปรียบเทียบถูกต้อง",
+    "explanation": "80 × 10 = 800 มิลลิเมตร ถูก · ข้ออื่นที่ถูกต้องคือ 6,000 เมตร = 6 กิโลเมตร, 3,000 เมตร = 3 กิโลเมตร, 5 เมตร = 500 เซนติเมตร",
+    "hint": "จำ 10, 100, 1,000 ให้แม่น",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 15,
+      "item": "ตอนที่ 1 ข้อ 20"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "80 เซนติเมตร เท่ากับ 800 มิลลิเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "6,000 กิโลเมตร เท่ากับ 6 เมตร"
+      },
+      {
+        "id": "ค",
+        "text": "300 เมตร เท่ากับ 3 กิโลเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "5 เมตร เท่ากับ 50 เซนติเมตร"
+      }
+    ],
+    "answer": "ก"
+  }
+]

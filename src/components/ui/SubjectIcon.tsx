@@ -3,7 +3,7 @@ import type { SubjectId } from '@/schemas/content';
 
 /**
  * Hand-drawn subject icons (48×48) that say what the subject is at a glance, even for a child
- * who cannot read yet: a Thai book marked "ก", an "ABC" speech bubble, a bubbling flask,
+ * who cannot read yet: a Thai book marked "ก", a maths tile with + − × ÷, an "ABC" speech bubble, a bubbling flask,
  * a home and tree in a community, a Sukhothai lotus-bud chedi, a tooth with an apple, and
  * a Chinese practice grid with "中". Drawn in `currentColor` so each tile keeps its subject colour.
  */
@@ -32,6 +32,18 @@ const icons: Record<SubjectId, ReactNode> = {
       >
         ก
       </text>
+    </>
+  ),
+  math: (
+    <>
+      <rect x="4" y="4" width="40" height="40" rx="9" fill="currentColor" />
+      <path d="M24 9v30M9 24h30" fill="none" stroke={W} strokeOpacity="0.35" strokeWidth="1.5" />
+      <path d="M15 10.5v9M10.5 15h9" fill="none" {...S} stroke={W} strokeWidth={3.2} />
+      <path d="M28.5 15h9" fill="none" {...S} stroke={W} strokeWidth={3.2} />
+      <path d="M11.5 29.5l7 7M18.5 29.5l-7 7" fill="none" {...S} stroke={W} strokeWidth={3.2} />
+      <path d="M28.5 33h9" fill="none" {...S} stroke={W} strokeWidth={3.2} />
+      <circle cx="33" cy="28.5" r="1.9" fill={W} />
+      <circle cx="33" cy="37.5" r="1.9" fill={W} />
     </>
   ),
   english: (

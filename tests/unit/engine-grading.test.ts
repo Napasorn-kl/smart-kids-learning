@@ -4,6 +4,7 @@ import {
   correctAnswerText,
   grade,
   isAnswered,
+  isNumericAnswer,
   matchesAny,
   maxScore,
   normalizeAnswer,
@@ -58,6 +59,23 @@ describe('normalizeAnswer', () => {
   it('accepted alternatives match', () => {
     expect(matchesAny('แฮนดิไดรฟ์', ['แฮนดีไดรฟ์', 'แฮนดิไดรฟ์'])).toBe(true);
     expect(matchesAny('ไดรฟ์', ['แฮนดีไดรฟ์'])).toBe(false);
+  });
+  it('numbers match with or without thousands separators and trailing zeros', () => {
+    expect(matchesAny('1054', ['1,054'])).toBe(true);
+    expect(matchesAny('12,000', ['12000'])).toBe(true);
+    expect(matchesAny('๑,๐๕๔', ['1,054'])).toBe(true);
+    expect(matchesAny('244.5', ['244.50'])).toBe(true);
+    expect(matchesAny('351.00', ['351'])).toBe(true);
+    expect(matchesAny('8,718.75', ['8718.75'])).toBe(true);
+    expect(matchesAny('105', ['1,054'])).toBe(false);
+    expect(matchesAny('24.45', ['244.5'])).toBe(false);
+    expect(matchesAny('1,05,4', ['1054'])).toBe(false);
+  });
+  it('isNumericAnswer picks the number keypad only for numbers', () => {
+    expect(isNumericAnswer(['1,054', '1054'])).toBe(true);
+    expect(isNumericAnswer(['244.50'])).toBe(true);
+    expect(isNumericAnswer(['เมตร'])).toBe(false);
+    expect(isNumericAnswer(['5', 'ห้า'])).toBe(false);
   });
 });
 

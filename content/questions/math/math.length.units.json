@@ -1,0 +1,202 @@
+[
+  {
+    "id": "math-lunit-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.units",
+    "type": "mcq",
+    "prompt": "ถ้าต้องการวัดความยาวรอบศีรษะ ควรใช้เครื่องวัดใดจึงจะเหมาะสม",
+    "explanation": "สายวัดตัวนิ่มและโค้งงอได้ จึงพันรอบศีรษะ รอบเอว หรือรอบแขนได้ · ไม้บรรทัดและไม้เมตรแข็ง งอไม่ได้ · สายวัดชนิดตลับเหมาะกับวัดระยะยาว ๆ เช่น ห้อง",
+    "hint": "ของที่ต้องวัดเป็นรูปโค้ง เครื่องวัดต้องงอได้",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 11,
+      "item": "ข้อ 1"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "สายวัดชนิดตลับ"
+      },
+      {
+        "id": "ข",
+        "text": "ไม้บรรทัด"
+      },
+      {
+        "id": "ค",
+        "text": "สายวัดตัว"
+      },
+      {
+        "id": "ง",
+        "text": "ไม้เมตร"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-lunit-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.units",
+    "type": "mcq",
+    "prompt": "ระยะทางจากบ้านไปโรงเรียนของนักเรียนคนหนึ่งวัดได้ 23 ___",
+    "explanation": "ระยะทางไกล ๆ ระหว่างสถานที่ใช้หน่วยกิโลเมตร · 23 มิลลิเมตรหรือ 23 เซนติเมตรสั้นกว่าดินสอแท่งเดียว",
+    "hint": "23 เซนติเมตรยาวประมาณไม้บรรทัดอันเดียว",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 11,
+      "item": "ข้อ 2"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "มิลลิเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "กิโลเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "ไม่มีข้อถูก"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-lunit-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.units",
+    "type": "mcq",
+    "prompt": "ข้อใดควรใช้หน่วยวัดเป็นเมตร",
+    "explanation": "ตึกสูงมาก จึงวัดเป็นเมตร · ขวดน้ำ สมุด และจอโทรทัศน์ วัดเป็นเซนติเมตร",
+    "hint": "ของชิ้นไหนใหญ่ที่สุด",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 15,
+      "item": "ตอนที่ 1 ข้อ 17"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ความสูงของขวดน้ำ"
+      },
+      {
+        "id": "ข",
+        "text": "ความกว้างของสมุด"
+      },
+      {
+        "id": "ค",
+        "text": "ความสูงของตึก"
+      },
+      {
+        "id": "ง",
+        "text": "ความสูงของจอโทรทัศน์"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-lunit-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.units",
+    "type": "mcq",
+    "prompt": "ตึกระฟ้าแห่งหนึ่งสูง 314 ___ ควรเติมหน่วยใด",
+    "explanation": "ความสูงของตึกวัดเป็นเมตร · 314 เซนติเมตรเท่ากับ 3 เมตรกว่า ๆ เตี้ยกว่าบ้าน 2 ชั้น · 314 กิโลเมตรสูงเกินจริงมาก",
+    "hint": "314 เซนติเมตร = 3 เมตร 14 เซนติเมตร สูงแค่ประตูบ้าน",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 18,
+      "item": "ตอนที่ 2 ข้อ 11"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "มิลลิเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "เซนติเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "เมตร"
+      },
+      {
+        "id": "ง",
+        "text": "กิโลเมตร"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-lunit-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.units",
+    "type": "mcq",
+    "prompt": "แม่ซื้อผ้ายาว 300 เซนติเมตร คนขายควรใช้เครื่องมือใดวัดผ้าเพื่อขาย",
+    "explanation": "ร้านขายผ้าใช้ไม้เมตรวัดผ้าทีละ 1 เมตร (100 เซนติเมตร) · ตาชั่งใช้ชั่งน้ำหนัก นาฬิกาใช้ดูเวลา",
+    "hint": "ผ้าขายเป็นเมตร",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 12,
+      "item": "ข้อ 8"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "ไม้เมตร"
+      },
+      {
+        "id": "ข",
+        "text": "ไม้บรรทัดสั้น ๆ"
+      },
+      {
+        "id": "ค",
+        "text": "ตาชั่ง"
+      },
+      {
+        "id": "ง",
+        "text": "นาฬิกา"
+      }
+    ],
+    "answer": "ก"
+  }
+]

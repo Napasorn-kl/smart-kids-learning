@@ -1,0 +1,559 @@
+[
+  {
+    "id": "math-lcalc-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n230 เซนติเมตร 4 มิลลิเมตร × 5 = 1,057 เซนติเมตร",
+    "explanation": "ไม่ถูก 230 ซม. 4 มม. = 2,304 มม. × 5 = 11,520 มม. = 1,152 เซนติเมตร จึงไม่ใช่ 1,057 เซนติเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 1"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": false
+  },
+  {
+    "id": "math-lcalc-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n559 กิโลเมตร 800 เมตร ÷ 9 = 62 กิโลเมตร 200 เมตร",
+    "explanation": "ถูก 559,800 เมตร ÷ 9 = 62,200 เมตร = 62 กิโลเมตร 200 เมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 2"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": true
+  },
+  {
+    "id": "math-lcalc-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n484 เซนติเมตร ÷ 5 = 96 เซนติเมตร 8 มิลลิเมตร",
+    "explanation": "ถูก 484 ซม. = 4,840 มม. ÷ 5 = 968 มม. = 96 เซนติเมตร 8 มิลลิเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 3"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": true
+  },
+  {
+    "id": "math-lcalc-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n53 กิโลเมตร 86 เมตร × 12 = 637 กิโลเมตร 22 เมตร",
+    "explanation": "ไม่ถูก 53,086 เมตร × 12 = 637,032 เมตร = 637 กิโลเมตร 32 เมตร ไม่ใช่ 22 เมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 4"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": false
+  },
+  {
+    "id": "math-lcalc-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n795 เมตร 50 เซนติเมตร × 9 = 7,159 เมตร 50 เซนติเมตร",
+    "explanation": "ถูก 79,550 ซม. × 9 = 715,950 ซม. = 7,159 เมตร 50 เซนติเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 5"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": true
+  },
+  {
+    "id": "math-lcalc-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n195 เซนติเมตร 8 มิลลิเมตร × 9 = 1,762 เซนติเมตร 4 มิลลิเมตร",
+    "explanation": "ไม่ถูก 1,958 มม. × 9 = 17,622 มม. = 1,762 เซนติเมตร 2 มิลลิเมตร ไม่ใช่ 4 มิลลิเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 6"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": false
+  },
+  {
+    "id": "math-lcalc-007",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n2,643 เมตร ÷ 4 = 660 เมตร 65 เซนติเมตร",
+    "explanation": "ไม่ถูก 264,300 ซม. ÷ 4 = 66,075 ซม. = 660 เมตร 75 เซนติเมตร ไม่ใช่ 65 เซนติเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 7"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": false
+  },
+  {
+    "id": "math-lcalc-008",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n899 กิโลเมตร 600 เมตร ÷ 8 = 112 กิโลเมตร 450 เมตร",
+    "explanation": "ถูก 899,600 เมตร ÷ 8 = 112,450 เมตร = 112 กิโลเมตร 450 เมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 8"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": true
+  },
+  {
+    "id": "math-lcalc-009",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n79 เซนติเมตร 7 มิลลิเมตร × 3 = 239 เซนติเมตร 1 มิลลิเมตร",
+    "explanation": "ถูก 797 มม. × 3 = 2,391 มม. = 239 เซนติเมตร 1 มิลลิเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 9"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": true
+  },
+  {
+    "id": "math-lcalc-010",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n190 กิโลเมตร 266 เมตร × 8 = 1,522 กิโลเมตร 118 เมตร",
+    "explanation": "ไม่ถูก 190,266 เมตร × 8 = 1,522,128 เมตร = 1,522 กิโลเมตร 128 เมตร ไม่ใช่ 118 เมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 10"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": false
+  },
+  {
+    "id": "math-lcalc-011",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n1,510 เมตร 60 เซนติเมตร ÷ 5 = 302 เมตร 6 เซนติเมตร",
+    "explanation": "ไม่ถูก 151,060 ซม. ÷ 5 = 30,212 ซม. = 302 เมตร 12 เซนติเมตร ไม่ใช่ 6 เซนติเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 11"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": false
+  },
+  {
+    "id": "math-lcalc-012",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "true_false",
+    "prompt": "ผลลัพธ์นี้ถูกต้องหรือไม่\n541 เซนติเมตร 2 มิลลิเมตร ÷ 6 = 90 เซนติเมตร 2 มิลลิเมตร",
+    "explanation": "ถูก 5,412 มม. ÷ 6 = 902 มม. = 90 เซนติเมตร 2 มิลลิเมตร",
+    "hint": "เปลี่ยนเป็นหน่วยเล็กก่อน แล้วคูณหรือหาร จากนั้นเปลี่ยนกลับ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 7,
+      "item": "ข้อ 1 ก้อนเมฆที่ 12"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "answer": true
+  },
+  {
+    "id": "math-lcalc-013",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "matching",
+    "prompt": "จับคู่โจทย์กับผลลัพธ์ที่ถูกต้อง (ชุดที่ 1)",
+    "explanation": "51 ซม. 2 มม. ÷ 4 = 12 ซม. 8 มม. · 18 ม. 55 ซม. × 5 = 92 ม. 75 ซม. · 536 กม. 850 ม. ÷ 3 = 178 กม. 950 ม. · 92 ม. 76 ซม. ÷ 6 = 15 ม. 46 ซม.",
+    "hint": "ซม. = เซนติเมตร · มม. = มิลลิเมตร · ม. = เมตร · กม. = กิโลเมตร — เปลี่ยนเป็นหน่วยเล็กก่อนคำนวณ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 8,
+      "item": "ข้อ 2 โยงเส้นจับคู่"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "left": [
+      {
+        "id": "l1",
+        "text": "51 ซม. 2 มม. ÷ 4"
+      },
+      {
+        "id": "l2",
+        "text": "18 ม. 55 ซม. × 5"
+      },
+      {
+        "id": "l3",
+        "text": "536 กม. 850 ม. ÷ 3"
+      },
+      {
+        "id": "l4",
+        "text": "92 ม. 76 ซม. ÷ 6"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "12 ซม. 8 มม."
+      },
+      {
+        "id": "r2",
+        "text": "92 ม. 75 ซม."
+      },
+      {
+        "id": "r3",
+        "text": "178 กม. 950 ม."
+      },
+      {
+        "id": "r4",
+        "text": "15 ม. 46 ซม."
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"],
+      ["l4", "r4"]
+    ]
+  },
+  {
+    "id": "math-lcalc-014",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "matching",
+    "prompt": "จับคู่โจทย์กับผลลัพธ์ที่ถูกต้อง (ชุดที่ 2)",
+    "explanation": "3 ซม. 6 มม. × 4 = 14 ซม. 4 มม. · 22 กม. 354 ม. × 8 = 178 กม. 832 ม. · 648 ม. 90 ซม. ÷ 7 = 92 ม. 70 ซม.",
+    "hint": "ซม. = เซนติเมตร · มม. = มิลลิเมตร · ม. = เมตร · กม. = กิโลเมตร — เปลี่ยนเป็นหน่วยเล็กก่อนคำนวณ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 8,
+      "item": "ข้อ 2 โยงเส้นจับคู่"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "left": [
+      {
+        "id": "l1",
+        "text": "3 ซม. 6 มม. × 4"
+      },
+      {
+        "id": "l2",
+        "text": "22 กม. 354 ม. × 8"
+      },
+      {
+        "id": "l3",
+        "text": "648 ม. 90 ซม. ÷ 7"
+      }
+    ],
+    "right": [
+      {
+        "id": "r1",
+        "text": "14 ซม. 4 มม."
+      },
+      {
+        "id": "r2",
+        "text": "178 กม. 832 ม."
+      },
+      {
+        "id": "r3",
+        "text": "92 ม. 70 ซม."
+      }
+    ],
+    "answer": [
+      ["l1", "r1"],
+      ["l2", "r2"],
+      ["l3", "r3"]
+    ]
+  },
+  {
+    "id": "math-lcalc-015",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "fill_blank",
+    "prompt": "540 เมตร 48 เซนติเมตร + 91 เมตร 94 เซนติเมตร = {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "48 + 94 = 142 ซม. = 1 ม. 42 ซม. ทดไปหลักเมตร: 540 + 91 + 1 = 632 ม.",
+    "hint": "เซนติเมตรรวมกันเกิน 100 ให้ทด 1 เมตร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 10,
+      "item": "ข้อ 1 เลือกเค้ก"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "632"
+      },
+      {
+        "id": "2",
+        "answer": "42"
+      }
+    ]
+  },
+  {
+    "id": "math-lcalc-016",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "fill_blank",
+    "prompt": "90 เซนติเมตร 6 มิลลิเมตร − 5 เซนติเมตร 9 มิลลิเมตร = {{1}} เซนติเมตร {{2}} มิลลิเมตร",
+    "explanation": "6 มม. ลบ 9 มม. ไม่พอ ต้องกระจาย 1 ซม. = 10 มม.: 16 − 9 = 7 มม. และ 89 − 5 = 84 ซม.",
+    "hint": "มิลลิเมตรไม่พอลบ ให้ขอยืม 1 เซนติเมตร = 10 มิลลิเมตร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 10,
+      "item": "ข้อ 2 เลือกเค้ก"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "84"
+      },
+      {
+        "id": "2",
+        "answer": "7"
+      }
+    ]
+  },
+  {
+    "id": "math-lcalc-017",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "fill_blank",
+    "prompt": "290 กิโลเมตร 35 เมตร + 80 กิโลเมตร 476 เมตร = {{1}} กิโลเมตร {{2}} เมตร",
+    "explanation": "35 + 476 = 511 ม. (ไม่ถึง 1,000 ไม่ต้องทด) · 290 + 80 = 370 กม.",
+    "hint": "บวกเมตรกับเมตร กิโลเมตรกับกิโลเมตร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 10,
+      "item": "ข้อ 3 เลือกเค้ก"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "370"
+      },
+      {
+        "id": "2",
+        "answer": "511"
+      }
+    ]
+  },
+  {
+    "id": "math-lcalc-018",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "fill_blank",
+    "prompt": "5,900 เมตร 51 เซนติเมตร − 4,230 เมตร 95 เซนติเมตร = {{1}} เมตร {{2}} เซนติเมตร",
+    "explanation": "51 − 95 ไม่พอ กระจาย 1 ม.: 151 − 95 = 56 ซม. · 5,899 − 4,230 = 1,669 ม.",
+    "hint": "เซนติเมตรไม่พอลบ ให้ขอยืม 1 เมตร = 100 เซนติเมตร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 10,
+      "item": "ข้อ 4 เลือกเค้ก"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "1,669"
+      },
+      {
+        "id": "2",
+        "answer": "56"
+      }
+    ]
+  },
+  {
+    "id": "math-lcalc-019",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "fill_blank",
+    "prompt": "654 กิโลเมตร − 547 กิโลเมตร 853 เมตร = {{1}} กิโลเมตร {{2}} เมตร",
+    "explanation": "654 กม. = 653 กม. 1,000 ม. · 1,000 − 853 = 147 ม. · 653 − 547 = 106 กม.",
+    "hint": "กระจาย 1 กิโลเมตร = 1,000 เมตร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 10,
+      "item": "ข้อ 5 เลือกเค้ก"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "106"
+      },
+      {
+        "id": "2",
+        "answer": "147"
+      }
+    ]
+  },
+  {
+    "id": "math-lcalc-020",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.length",
+    "topicId": "math.length.calc",
+    "type": "mcq",
+    "prompt": "ดินสอแท่งหนึ่งยาว 12 เซนติเมตร 8 มิลลิเมตร ถ้านำมาวางเรียงต่อกัน 35 แท่ง จะยาวทั้งหมดเท่าไร",
+    "explanation": "12 ซม. 8 มม. = 128 มม. × 35 = 4,480 มม. = 448 เซนติเมตร",
+    "hint": "เปลี่ยนเป็นมิลลิเมตรก่อนคูณ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-WB",
+      "page": 11,
+      "item": "ข้อ 7"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "47 เซนติเมตร 8 มิลลิเมตร"
+      },
+      {
+        "id": "ข",
+        "text": "448 เซนติเมตร 5 มิลลิเมตร"
+      },
+      {
+        "id": "ค",
+        "text": "448 เซนติเมตร"
+      },
+      {
+        "id": "ง",
+        "text": "447 เซนติเมตร"
+      }
+    ],
+    "answer": "ค"
+  }
+]

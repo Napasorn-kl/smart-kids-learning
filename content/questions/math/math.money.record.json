@@ -1,0 +1,180 @@
+[
+  {
+    "id": "math-mrec-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.record",
+    "type": "fill_blank",
+    "prompt": "บันทึกรายรับรายจ่ายของน้องฝน\n1) แม่ให้เงินค่าขนม — รายรับ 100.00 บาท\n2) ซื้อสมุด — รายจ่าย 35.50 บาท\n3) ซื้อนม — รายจ่าย 12.25 บาท\n4) ยายให้เงิน — รายรับ 50.00 บาท\nน้องฝนมีรายรับรวม {{1}} บาท",
+    "explanation": "รายรับคือเงินที่ได้มา: 100.00 + 50.00 = 150.00 บาท",
+    "hint": "รายรับ = เงินที่ได้รับ (แม่ให้ ยายให้)",
+    "difficulty": "easy",
+    "origin": "generated",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "150.00"
+      }
+    ]
+  },
+  {
+    "id": "math-mrec-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.record",
+    "type": "fill_blank",
+    "prompt": "บันทึกรายรับรายจ่ายของน้องฝน\n1) แม่ให้เงินค่าขนม — รายรับ 100.00 บาท\n2) ซื้อสมุด — รายจ่าย 35.50 บาท\n3) ซื้อนม — รายจ่าย 12.25 บาท\n4) ยายให้เงิน — รายรับ 50.00 บาท\nน้องฝนมีรายจ่ายรวม {{1}} บาท",
+    "explanation": "รายจ่ายคือเงินที่ใช้ไป: 35.50 + 12.25 = 47.75 บาท",
+    "hint": "รายจ่าย = เงินที่ใช้ซื้อของ",
+    "difficulty": "easy",
+    "origin": "generated",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "47.75"
+      }
+    ]
+  },
+  {
+    "id": "math-mrec-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.record",
+    "type": "fill_blank",
+    "prompt": "บันทึกรายรับรายจ่ายของน้องฝน\n1) แม่ให้เงินค่าขนม — รายรับ 100.00 บาท\n2) ซื้อสมุด — รายจ่าย 35.50 บาท\n3) ซื้อนม — รายจ่าย 12.25 บาท\n4) ยายให้เงิน — รายรับ 50.00 บาท\nเมื่อจบทั้ง 4 รายการ น้องฝนมีเงินคงเหลือ {{1}} บาท",
+    "explanation": "เงินคงเหลือ = รายรับ − รายจ่าย = 150.00 − 47.75 = 102.25 บาท",
+    "hint": "หารายรับรวมและรายจ่ายรวมก่อน",
+    "difficulty": "medium",
+    "origin": "generated",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "102.25"
+      }
+    ]
+  },
+  {
+    "id": "math-mrec-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.record",
+    "type": "classification",
+    "prompt": "รายการต่อไปนี้เป็นรายรับหรือรายจ่ายของเรา",
+    "explanation": "รายรับคือเงินที่เราได้รับเข้ามา · รายจ่ายคือเงินที่เราจ่ายออกไป",
+    "hint": "เงินเข้ากระเป๋า = รายรับ · เงินออกจากกระเป๋า = รายจ่าย",
+    "difficulty": "easy",
+    "origin": "generated",
+    "verification": "needs_review",
+    "publication": "draft",
+    "categories": [
+      {
+        "id": "in",
+        "label": "รายรับ"
+      },
+      {
+        "id": "out",
+        "label": "รายจ่าย"
+      }
+    ],
+    "items": [
+      {
+        "id": "i1",
+        "text": "แม่ให้เงินไปโรงเรียน"
+      },
+      {
+        "id": "i2",
+        "text": "ซื้อดินสอ"
+      },
+      {
+        "id": "i3",
+        "text": "ได้เงินจากการขายของเล่นเก่า"
+      },
+      {
+        "id": "i4",
+        "text": "จ่ายค่ารถโดยสาร"
+      },
+      {
+        "id": "i5",
+        "text": "ได้รางวัลจากการประกวดวาดภาพ"
+      },
+      {
+        "id": "i6",
+        "text": "ซื้อขนม"
+      }
+    ],
+    "answer": {
+      "i1": "in",
+      "i2": "out",
+      "i3": "in",
+      "i4": "out",
+      "i5": "in",
+      "i6": "out"
+    }
+  },
+  {
+    "id": "math-mrec-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.record",
+    "type": "mcq",
+    "prompt": "ทำไมจึงควรจดบันทึกรายรับรายจ่าย",
+    "explanation": "การบันทึกรายรับรายจ่ายช่วยให้รู้ที่มาและที่ไปของเงิน วางแผนการใช้เงิน ลดรายจ่ายที่ไม่จำเป็น และเก็บออมได้",
+    "hint": "นึกถึงประโยชน์ของการวางแผนใช้เงิน",
+    "difficulty": "easy",
+    "origin": "generated",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "เพื่อให้รู้ว่าได้เงินมาเท่าไร ใช้ไปเท่าไร และเหลือเท่าไร"
+      },
+      {
+        "id": "ข",
+        "text": "เพื่อให้ใช้เงินได้มากขึ้นทุกวัน"
+      },
+      {
+        "id": "ค",
+        "text": "เพื่อไม่ต้องเก็บออมเงิน"
+      },
+      {
+        "id": "ง",
+        "text": "เพื่อให้ซื้อของได้ทุกอย่างที่อยากได้"
+      }
+    ],
+    "answer": "ก"
+  },
+  {
+    "id": "math-mrec-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.money",
+    "topicId": "math.money.record",
+    "type": "fill_blank",
+    "prompt": "วันจันทร์ภูมิมีเงิน 80 บาท ซื้อข้าวกลางวัน 15.50 บาท ซื้อน้ำ 20 บาท แล้วพ่อให้เงินเพิ่ม 40 บาท ภูมิมีเงินคงเหลือ {{1}} บาท",
+    "explanation": "80.00 − 15.50 − 20.00 + 40.00 = 84.50 บาท",
+    "hint": "จ่ายออก → ลบ · ได้รับ → บวก",
+    "difficulty": "medium",
+    "origin": "generated",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "84.50"
+      }
+    ]
+  }
+]

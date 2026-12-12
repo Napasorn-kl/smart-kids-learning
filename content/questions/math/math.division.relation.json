@@ -1,0 +1,214 @@
+[
+  {
+    "id": "math-rel-001",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.relation",
+    "type": "mcq",
+    "prompt": "ข้อใดถูกต้อง",
+    "explanation": "ตรวจด้วยการคูณกลับ: 50 × 5 = 250 ถูก · ข้ออื่น 540 ÷ 5 = 108, 630 ÷ 9 = 70, 400 ÷ 5 = 80",
+    "hint": "นำผลหารคูณตัวหาร ต้องได้ตัวตั้งพอดี",
+    "difficulty": "easy",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 13,
+      "item": "ตอนที่ 1 ข้อ 2"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "540 ÷ 5 = 102"
+      },
+      {
+        "id": "ข",
+        "text": "250 ÷ 5 = 50"
+      },
+      {
+        "id": "ค",
+        "text": "630 ÷ 9 = 7"
+      },
+      {
+        "id": "ง",
+        "text": "400 ÷ 5 = 90"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-rel-002",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.relation",
+    "type": "mcq",
+    "prompt": "□ ÷ 7 = 856  จำนวนใน □ คือข้อใด",
+    "explanation": "ตัวตั้ง = ผลหาร × ตัวหาร จึงได้ □ = 856 × 7 = 5,992",
+    "hint": "หาตัวตั้งที่หายไป ให้นำผลหารคูณกับตัวหาร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 13,
+      "item": "ตอนที่ 1 ข้อ 3"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "2,992"
+      },
+      {
+        "id": "ข",
+        "text": "3,992"
+      },
+      {
+        "id": "ค",
+        "text": "4,992"
+      },
+      {
+        "id": "ง",
+        "text": "5,992"
+      }
+    ],
+    "answer": "ง"
+  },
+  {
+    "id": "math-rel-003",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.relation",
+    "type": "mcq",
+    "prompt": "576 ÷ □ = 8  จำนวนใน □ คือข้อใด",
+    "explanation": "ตัวหาร = ตัวตั้ง ÷ ผลหาร จึงได้ □ = 576 ÷ 8 = 72 (ตรวจ: 72 × 8 = 576)",
+    "hint": "หาตัวหารที่หายไป ให้นำตัวตั้งหารด้วยผลหาร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 13,
+      "item": "ตอนที่ 1 ข้อ 4"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "70"
+      },
+      {
+        "id": "ข",
+        "text": "71"
+      },
+      {
+        "id": "ค",
+        "text": "72"
+      },
+      {
+        "id": "ง",
+        "text": "73"
+      }
+    ],
+    "answer": "ค"
+  },
+  {
+    "id": "math-rel-004",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.relation",
+    "type": "mcq",
+    "prompt": "64 ÷ 8 มีผลหารเท่ากับจำนวนใน □ ของข้อใด",
+    "explanation": "64 ÷ 8 = 8 · หา □ ของแต่ละข้อ: 54 ÷ 9 = 6, 32 ÷ 4 = 8, 35 ÷ 5 = 7, 9 ÷ 3 = 3 จึงตอบ 32 ÷ □ = 4",
+    "hint": "หาผลหารของ 64 ÷ 8 ก่อน แล้วหา □ ทีละข้อ",
+    "difficulty": "challenging",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 13,
+      "item": "ตอนที่ 1 ข้อ 5"
+    },
+    "origin": "adapted",
+    "tags": ["keep-order"],
+    "verification": "needs_review",
+    "publication": "draft",
+    "options": [
+      {
+        "id": "ก",
+        "text": "54 ÷ □ = 9"
+      },
+      {
+        "id": "ข",
+        "text": "32 ÷ □ = 4"
+      },
+      {
+        "id": "ค",
+        "text": "35 ÷ □ = 5"
+      },
+      {
+        "id": "ง",
+        "text": "9 ÷ □ = 3"
+      }
+    ],
+    "answer": "ข"
+  },
+  {
+    "id": "math-rel-005",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.relation",
+    "type": "fill_blank",
+    "prompt": "540 ÷ □ = 4   □ = {{1}}",
+    "explanation": "□ = 540 ÷ 4 = 135 (ตรวจ: 135 × 4 = 540)",
+    "hint": "ตัวหาร = ตัวตั้ง ÷ ผลหาร",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 16,
+      "item": "ตอนที่ 2 ข้อ 1"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "135"
+      }
+    ]
+  },
+  {
+    "id": "math-rel-006",
+    "curriculumId": "p3-2569-t2-midterm",
+    "subjectId": "math",
+    "chapterId": "math.division",
+    "topicId": "math.division.relation",
+    "type": "fill_blank",
+    "prompt": "875 ÷ □ = 125   □ = {{1}}",
+    "explanation": "□ = 875 ÷ 125 = 7 (ตรวจ: 125 × 7 = 875)",
+    "hint": "ลองคูณ 125 ไปเรื่อย ๆ จนได้ 875",
+    "difficulty": "medium",
+    "source": {
+      "sourceId": "SRC-MA-REV",
+      "page": 16,
+      "item": "ตอนที่ 2 ข้อ 2"
+    },
+    "origin": "adapted",
+    "verification": "needs_review",
+    "publication": "draft",
+    "blanks": [
+      {
+        "id": "1",
+        "answer": "7"
+      }
+    ]
+  }
+]
