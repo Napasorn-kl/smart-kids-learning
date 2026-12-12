@@ -16,8 +16,8 @@
       "item": "ตอนที่ 1 โยงเส้นจับคู่"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "left": [
       {
         "id": "l1",
@@ -96,8 +96,8 @@
       "item": "ตอนที่ 2 ข้อ 1"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -122,8 +122,8 @@
       "item": "ตอนที่ 2 ข้อ 2"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -152,8 +152,8 @@
       "item": "ตอนที่ 2 ข้อ 3"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -182,8 +182,8 @@
       "item": "ตอนที่ 2 ข้อ 4"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -208,8 +208,8 @@
       "item": "ตอนที่ 2 ข้อ 5"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -234,8 +234,8 @@
       "item": "ตอนที่ 2 ข้อ 6"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -265,8 +265,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -305,8 +305,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",

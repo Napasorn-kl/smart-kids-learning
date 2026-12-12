@@ -16,8 +16,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 1"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": false
   },
   {
@@ -37,8 +37,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 2"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": true
   },
   {
@@ -58,8 +58,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 3"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": true
   },
   {
@@ -79,8 +79,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 4"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": false
   },
   {
@@ -100,8 +100,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 5"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": true
   },
   {
@@ -121,8 +121,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 6"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": false
   },
   {
@@ -142,8 +142,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 7"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": false
   },
   {
@@ -163,8 +163,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 8"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": true
   },
   {
@@ -184,8 +184,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 9"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": true
   },
   {
@@ -205,8 +205,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 10"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": false
   },
   {
@@ -226,8 +226,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 11"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": false
   },
   {
@@ -247,8 +247,8 @@
       "item": "ข้อ 1 ก้อนเมฆที่ 12"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "answer": true
   },
   {
@@ -268,8 +268,8 @@
       "item": "ข้อ 2 โยงเส้นจับคู่"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "left": [
       {
         "id": "l1",
@@ -330,8 +330,8 @@
       "item": "ข้อ 2 โยงเส้นจับคู่"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "left": [
       {
         "id": "l1",
@@ -383,8 +383,8 @@
       "item": "ข้อ 1 เลือกเค้ก"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -413,8 +413,8 @@
       "item": "ข้อ 2 เลือกเค้ก"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -443,8 +443,8 @@
       "item": "ข้อ 3 เลือกเค้ก"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -473,8 +473,8 @@
       "item": "ข้อ 4 เลือกเค้ก"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -503,8 +503,8 @@
       "item": "ข้อ 5 เลือกเค้ก"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -534,8 +534,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",

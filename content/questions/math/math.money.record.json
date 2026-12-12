@@ -11,8 +11,8 @@
     "hint": "รายรับ = เงินที่ได้รับ (แม่ให้ ยายให้)",
     "difficulty": "easy",
     "origin": "generated",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -32,8 +32,8 @@
     "hint": "รายจ่าย = เงินที่ใช้ซื้อของ",
     "difficulty": "easy",
     "origin": "generated",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -53,8 +53,8 @@
     "hint": "หารายรับรวมและรายจ่ายรวมก่อน",
     "difficulty": "medium",
     "origin": "generated",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -74,8 +74,8 @@
     "hint": "เงินเข้ากระเป๋า = รายรับ · เงินออกจากกระเป๋า = รายจ่าย",
     "difficulty": "easy",
     "origin": "generated",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "categories": [
       {
         "id": "in",
@@ -134,8 +134,8 @@
     "difficulty": "easy",
     "origin": "generated",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -168,8 +168,8 @@
     "hint": "จ่ายออก → ลบ · ได้รับ → บวก",
     "difficulty": "medium",
     "origin": "generated",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",

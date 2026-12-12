@@ -49,13 +49,12 @@ test('navigate from home to a subject and back', async ({ page }) => {
   await expect(page).toHaveURL(/\/subjects$/);
 });
 
-test('math is listed while its content waits for owner approval: honest "being prepared" states', async ({
+test('math is published: lesson, practice and a numeric fill-in with the number keypad', async ({
   page,
 }) => {
-  await page.goto('/subjects/math');
-  await expect(page.getByRole('heading', { level: 1, name: 'คณิตศาสตร์' })).toBeVisible();
   await page.goto('/learn/math/math.division');
-  await expect(page.getByText('สรุปบทเรียนกำลังเตรียมอยู่')).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'การหาร' })).toBeVisible();
+  await expect(page.getByText(/เศษต้องน้อยกว่าตัวหารเสมอ/)).toBeVisible();
   await page.goto('/practice/math/all');
-  await expect(page.getByText('ยังไม่มีแบบฝึกในหัวข้อนี้')).toBeVisible();
+  await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('152');
 });

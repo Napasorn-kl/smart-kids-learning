@@ -12,11 +12,12 @@ const axe = async (page: Page) => {
 };
 
 test.describe('production build', () => {
-  test('all seven subjects are published; a fresh review list is an honest empty state', async ({
+  test('all eight subjects are published; a fresh review list is an honest empty state', async ({
     page,
   }) => {
     const counts: Record<string, number> = {
       thai: 145,
+      math: 152,
       english: 177,
       science: 84,
       social: 61,

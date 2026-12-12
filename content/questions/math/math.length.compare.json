@@ -16,8 +16,8 @@
       "item": "เปรียบเทียบความยาว ข้อ 1–5"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "categories": [
       {
         "id": "gt",
@@ -79,8 +79,8 @@
       "item": "เปรียบเทียบความยาว ข้อ 6–10"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "categories": [
       {
         "id": "gt",
@@ -143,8 +143,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -179,8 +179,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -215,8 +215,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -251,8 +251,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -287,8 +287,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -323,8 +323,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -359,8 +359,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -395,8 +395,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -435,8 +435,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",

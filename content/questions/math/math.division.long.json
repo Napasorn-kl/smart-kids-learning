@@ -16,8 +16,8 @@
       "item": "ข้อ 1 หารยาว"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -42,8 +42,8 @@
       "item": "ข้อ 1 หารยาว"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -68,8 +68,8 @@
       "item": "ข้อ 1 หารยาว"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -94,8 +94,8 @@
       "item": "ข้อ 1 หารยาว"
     },
     "origin": "adapted",
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "blanks": [
       {
         "id": "1",
@@ -121,8 +121,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -161,8 +161,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -201,8 +201,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -241,8 +241,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
@@ -281,8 +281,8 @@
     },
     "origin": "adapted",
     "tags": ["keep-order"],
-    "verification": "needs_review",
-    "publication": "draft",
+    "verification": "verified",
+    "publication": "approved",
     "options": [
       {
         "id": "ก",
