@@ -32,7 +32,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -49,7 +49,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -72,7 +73,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -89,7 +90,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -112,7 +114,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -129,7 +131,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -152,7 +155,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -169,7 +172,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -192,7 +196,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -209,7 +213,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -232,7 +237,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -249,7 +254,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -272,7 +278,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -289,7 +295,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -312,7 +319,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -329,7 +336,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -352,7 +360,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -369,7 +377,8 @@
                   "chī"
                 ]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 12” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -397,7 +406,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ตัวอักษร “可” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
             "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
             "rubric": [
@@ -414,7 +423,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -437,7 +447,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ตัวอักษร “乐” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
             "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
             "rubric": [
@@ -454,7 +464,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -477,7 +488,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ตัวอักษร “汁” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
             "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
             "rubric": [
@@ -494,7 +505,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -517,7 +529,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ตัวอักษร “包” มีทั้งหมด 5 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
             "keyConcepts": ["ครบ 5 ขีด", "ลำดับขีดถูกต้อง"],
             "rubric": [
@@ -534,7 +546,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -557,7 +570,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ตัวอักษร “快” มีทั้งหมด 7 ขีด — เขียนตามลำดับขีดในหนังสือเรียน (บนลงล่าง ซ้ายไปขวา)",
             "keyConcepts": ["ครบ 7 ขีด", "ลำดับขีดถูกต้อง"],
             "rubric": [
@@ -574,7 +587,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ลำดับขีด” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -602,14 +616,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "零食",
                 "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -632,14 +647,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "汉堡包",
                 "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -662,14 +678,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "果汁",
                 "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -692,14 +709,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "喝",
                 "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -722,14 +740,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "可乐",
                 "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -752,14 +771,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "快餐",
                 "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -782,14 +802,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "热狗",
                 "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -812,14 +833,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "糖果",
                 "wordBank": ["快餐", "零食", "喝", "汉堡包", "可乐", "热狗", "糖果", "果汁"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “คำศัพท์บทที่ 13” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -848,7 +870,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -895,7 +917,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -942,7 +964,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -989,7 +1011,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -1040,7 +1062,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เธอชอบกินอะไร",
             "keyConcepts": ["เธอชอบกินอะไร"],
             "rubric": [
@@ -1057,7 +1079,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1080,7 +1103,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์",
             "keyConcepts": ["ฉันชอบกินฮอตดอกและแฮมเบอร์เกอร์"],
             "rubric": [
@@ -1097,7 +1120,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1120,7 +1144,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เธอชอบดื่มอะไร",
             "keyConcepts": ["เธอชอบดื่มอะไร"],
             "rubric": [
@@ -1137,7 +1161,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1160,7 +1185,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ฉันชอบดื่มโคล่าและน้ำผลไม้",
             "keyConcepts": ["ฉันชอบดื่มโคล่าและน้ำผลไม้"],
             "rubric": [
@@ -1177,7 +1202,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1200,7 +1226,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เธอชอบกินขนมอะไร",
             "keyConcepts": ["เธอชอบกินขนมอะไร"],
             "rubric": [
@@ -1217,7 +1243,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “บทสนทนา” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -1247,7 +1274,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1279,7 +1306,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1311,7 +1338,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1343,7 +1370,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1357,5 +1384,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }

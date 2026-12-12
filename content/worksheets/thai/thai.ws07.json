@@ -33,7 +33,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -92,7 +92,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -151,7 +151,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -199,7 +199,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "c1",
@@ -277,7 +277,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "c1",
@@ -421,7 +421,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -464,7 +464,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -511,7 +511,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -558,7 +558,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -605,7 +605,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -652,7 +652,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -699,7 +699,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -746,7 +746,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -793,7 +793,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -840,7 +840,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -883,7 +883,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ครูมะลิ · ตลาดคลองเตย · ทะเลบางแสน",
             "keyConcepts": ["ชื่อเฉพาะ"],
             "rubric": [
@@ -900,7 +900,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “คำนาม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -923,7 +924,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เหมือนกัน: เป็นคำนามที่เรียกชื่อสถานที่ · ต่างกัน: “บ้าน” เป็นชื่อทั่วไป (สามานยนาม) ส่วน “ตลาดคลองเตย” เป็นชื่อเฉพาะ (วิสามานยนาม)",
             "keyConcepts": ["ชื่อสถานที่", "ชื่อทั่วไป/ชื่อเฉพาะ"],
             "rubric": [
@@ -940,7 +941,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “คำนาม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -963,7 +965,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ประโยคจะไม่สมบูรณ์ ไม่รู้ว่าใครทำ หรือทำกับอะไร ที่ไหน เช่น “…กำลังกวาด…ตอนเช้า” อ่านแล้วไม่เข้าใจ",
             "keyConcepts": ["ประโยคไม่สมบูรณ์"],
             "rubric": [
@@ -980,7 +982,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “คำนาม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -1009,7 +1012,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "c1",
@@ -1057,7 +1060,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "c1",
@@ -1110,7 +1113,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "c1",
@@ -1158,7 +1161,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "c1",
@@ -1206,7 +1209,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "c1",
@@ -1259,7 +1262,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "c1",
@@ -1347,7 +1350,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1383,7 +1386,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1419,7 +1422,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1455,7 +1458,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1491,7 +1494,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1510,5 +1513,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }

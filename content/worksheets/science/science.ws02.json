@@ -32,14 +32,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "ควันดำ",
                 "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “มลพิษทางอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -62,14 +63,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "มลพิษ",
                 "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “มลพิษทางอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -92,14 +94,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "มลพิษทางอากาศ",
                 "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “มลพิษทางอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -122,7 +125,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -130,7 +133,8 @@
                 "acceptedAnswers": ["PM 2.5", "PM2.5", "ฝุ่นPM2.5"],
                 "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “มลพิษทางอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -153,14 +157,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "ฝุ่นละออง",
                 "wordBank": ["มลพิษทางอากาศ", "ฝุ่นละออง", "มลพิษ", "ควันดำ", "ฝุ่น PM 2.5"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “มลพิษทางอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -183,7 +188,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ไม่เผาขยะหรือใบไม้ 2) เดิน ปั่นจักรยาน หรือใช้รถโดยสารแทนรถส่วนตัว 3) ประหยัดพลังงาน ปิดไฟและเครื่องใช้ไฟฟ้าเมื่อไม่ใช้ 4) ช่วยกันปลูกต้นไม้",
             "keyConcepts": ["ลดการเผา", "ลดการใช้รถส่วนตัว", "ประหยัดพลังงาน / ปลูกต้นไม้"],
             "rubric": [
@@ -200,7 +205,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “มลพิษทางอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -229,7 +235,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "cause",
@@ -290,5 +296,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }

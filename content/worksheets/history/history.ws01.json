@@ -33,7 +33,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "การก่อตั้งอาณาจักรขึ้นมา โดยมีผู้นำปกครองบ้านเมือง",
             "keyConcepts": ["ก่อตั้ง", "มีผู้นำปกครอง"],
             "rubric": [
@@ -74,7 +74,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เพราะมีน้ำสำหรับดื่ม และใช้ในการเกษตร และเป็นเส้นทางคมนาคม",
             "keyConcepts": ["น้ำดื่ม", "เกษตร", "คมนาคม"],
             "rubric": [
@@ -115,7 +115,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "แม่น้ำช่วยให้มีน้ำในการเพาะปลูก และอุปโภคบริโภค",
             "keyConcepts": ["เพาะปลูก", "อุปโภคบริโภค"],
             "rubric": [
@@ -156,7 +156,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ไม่เหมาะสม เพราะประชาชนจะขาดแคลนน้ำและอาหาร",
             "keyConcepts": ["ไม่เหมาะสม", "ขาดน้ำและอาหาร"],
             "rubric": [
@@ -197,7 +197,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "การเดินทางและขนส่งสินค้าได้สะดวก ทำให้อาณาจักรเจริญรุ่งเรือง",
             "keyConcepts": ["ขนส่งสินค้าสะดวก", "เจริญรุ่งเรือง"],
             "rubric": [
@@ -238,7 +238,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ผลิตอาหารได้ดี ประชาชนมีอาหารเพียงพอ",
             "keyConcepts": ["ผลิตอาหารได้ดี"],
             "rubric": [
@@ -279,7 +279,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "บริเวณใกล้แม่น้ำ มีดินอุดมสมบูรณ์",
             "keyConcepts": ["ใกล้แม่น้ำ", "ดินอุดมสมบูรณ์"],
             "rubric": [
@@ -320,7 +320,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ผู้คนต้องช่วยเหลือกัน",
             "keyConcepts": ["ช่วยเหลือกัน"],
             "rubric": [
@@ -361,7 +361,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "นำทรัพยากรธรรมชาติมาใช้ได้หลายด้าน เช่น ทำอาหาร สร้างบ้าน ค้าขาย",
             "keyConcepts": ["ใช้ทรัพยากรได้หลายด้าน"],
             "rubric": [
@@ -402,7 +402,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "มีความสำคัญ เพราะทำให้ผู้คนอยู่ดีกินดี",
             "keyConcepts": ["สำคัญ", "อยู่ดีกินดี"],
             "rubric": [
@@ -426,5 +426,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }

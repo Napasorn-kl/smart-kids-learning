@@ -33,7 +33,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "สิ่งที่มีสถานะเป็นแก๊ส ไม่มีสี ไม่มีกลิ่น และไม่มีรส ห่อหุ้มโลกของเราไว้ด้วยแรงดึงดูดของโลก",
             "keyConcepts": ["สถานะแก๊ส", "ไม่มีสี ไม่มีกลิ่น ไม่มีรส", "ห่อหุ้มโลก"],
             "rubric": [
@@ -74,7 +74,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -258,7 +258,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ไม่มีสี ไม่มีกลิ่น และไม่มีรส 2) ต้องการที่อยู่และสัมผัสได้ 3) มีมวลและมีน้ำหนัก 4) มีแรงดันทุกทิศทาง 5) ขยายตัวเมื่อได้รับความร้อน และหดตัวเมื่อได้รับความเย็น 6) ไหลได้",
             "keyConcepts": [
               "ไม่มีสี กลิ่น รส",
@@ -282,7 +282,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “สมบัติของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -310,7 +311,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ใช้ในการหายใจ 2) พืชใช้สังเคราะห์ด้วยแสง 3) กรองรังสีอัลตราไวโอเลต (UV) 4) ควบคุมอุณหภูมิโลก 5) ทำให้เกิดวัฏจักรธรรมชาติ",
             "keyConcepts": ["หายใจ", "สังเคราะห์ด้วยแสง", "กรองรังสี UV", "ควบคุมอุณหภูมิ", "วัฏจักรธรรมชาติ"],
             "rubric": [
@@ -327,7 +328,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -356,7 +358,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -394,7 +396,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -432,7 +434,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -470,7 +472,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -508,7 +510,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -549,7 +551,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ไนโตรเจน (78%) หน้าที่: ช่วยเจือจางแก๊สออกซิเจนในอากาศไม่ให้เข้มข้นเกินไป เหมาะกับการดำรงชีวิต 2) ออกซิเจน (21%) หน้าที่: ใช้ในการหายใจของสิ่งมีชีวิต และช่วยในการเผาไหม้ 3) คาร์บอนไดออกไซด์ (ประมาณ 0.04%) หน้าที่: พืชใช้ในการสังเคราะห์ด้วยแสง",
             "keyConcepts": ["ไนโตรเจน", "ออกซิเจน", "คาร์บอนไดออกไซด์"],
             "rubric": [
@@ -566,7 +568,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ส่วนประกอบของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -589,7 +592,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "สิ่งมีชีวิตจะขาดอาหาร และแก๊สออกซิเจนในอากาศจะค่อย ๆ ลดลง เพราะพืชเป็นผู้สร้างอาหารและปล่อยออกซิเจนออกมาเมื่อสังเคราะห์ด้วยแสง",
             "keyConcepts": ["ขาดอาหาร", "ออกซิเจนลดลง เพราะพืชสร้างออกซิเจน"],
             "rubric": [
@@ -606,7 +609,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -629,14 +633,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "แก๊สออกซิเจน",
                 "acceptedAnswers": ["ออกซิเจน"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -659,7 +664,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ชายป่า 2) ชายทะเล 3) สวนสาธารณะ (สวนหย่อม สวนไม้ผล ไม้ดอก)",
             "keyConcepts": ["ที่มีต้นไม้มาก", "ไม่มีควันรถหรือโรงงาน"],
             "rubric": [
@@ -676,7 +681,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “มลพิษทางอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -699,7 +705,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) บริเวณใกล้โรงงานอุตสาหกรรม 2) บริเวณที่การจราจรหนาแน่นติดขัด",
             "keyConcepts": ["โรงงาน", "รถติด"],
             "rubric": [
@@ -716,7 +722,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “มลพิษทางอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -739,14 +746,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "CO2",
                 "acceptedAnswers": ["CO₂", "co2", "Co2"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -769,7 +777,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "อากาศบนยอดเขาสูงเบาบาง มีแก๊สออกซิเจนน้อย และหนาวเย็น จึงควรพกถังออกซิเจนสำรองเพื่อช่วยหายใจ และเสื้อกันหนาว",
             "keyConcepts": ["อากาศเบาบาง ออกซิเจนน้อย", "อากาศหนาวเย็น", "พกถังออกซิเจน เพื่อช่วยหายใจ"],
             "rubric": [
@@ -786,7 +794,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -809,7 +818,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "มี เพราะแก๊สออกซิเจนละลายปนอยู่ในน้ำได้ ปลาและสัตว์ใต้ทะเลจึงนำออกซิเจนไปใช้หายใจได้",
             "keyConcepts": ["มีออกซิเจน", "ออกซิเจนละลายในน้ำได้", "สัตว์น้ำใช้หายใจ"],
             "rubric": [
@@ -826,7 +835,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -849,7 +859,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ยิ่งขึ้นที่สูง อากาศยิ่งเบาบาง ความกดอากาศลดลง และอุณหภูมิต่ำลง อากาศจึงเย็นลง",
             "keyConcepts": ["อุณหภูมิลดลง / อากาศเย็นลง", "อากาศเบาบาง ความกดอากาศลดลง"],
             "rubric": [
@@ -866,7 +876,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “สมบัติของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -889,7 +900,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "พืชใช้ในกระบวนการสังเคราะห์ด้วยแสงเพื่อสร้างอาหาร",
             "keyConcepts": ["พืชสร้างอาหาร"],
             "rubric": [
@@ -906,7 +917,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -929,7 +941,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) มีตัวตนและต้องการที่อยู่ 2) มีน้ำหนักและมีแรงดัน",
             "keyConcepts": ["ต้องการที่อยู่", "มีน้ำหนัก"],
             "rubric": [
@@ -946,7 +958,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “สมบัติของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -969,7 +982,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เพราะอากาศต้องการที่อยู่และมีแรงดันทุกทิศทาง เมื่อเป่าอากาศเข้าไป อากาศจึงดันผิวลูกโป่งให้ขยายพองออก",
             "keyConcepts": ["อากาศต้องการที่อยู่", "อากาศมีแรงดันทุกทิศทาง"],
             "rubric": [
@@ -986,7 +999,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “สมบัติของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -1014,7 +1028,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1022,7 +1036,8 @@
                 "acceptedAnswers": ["ไนโตรเจน"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ส่วนประกอบของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1045,7 +1060,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1053,7 +1068,8 @@
                 "acceptedAnswers": ["ออกซิเจน"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ส่วนประกอบของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1076,7 +1092,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1084,7 +1100,8 @@
                 "acceptedAnswers": ["ออกซิเจน"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1107,7 +1124,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1115,7 +1132,8 @@
                 "acceptedAnswers": ["ออกซิเจน"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1138,7 +1156,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1146,7 +1164,8 @@
                 "acceptedAnswers": ["ออกซิเจน"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1169,7 +1188,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1177,7 +1196,8 @@
                 "acceptedAnswers": ["ออกซิเจน"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1200,7 +1220,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1208,7 +1228,8 @@
                 "acceptedAnswers": ["ไนโตรเจน"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1231,7 +1252,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1239,7 +1260,8 @@
                 "acceptedAnswers": ["ไอน้ำ"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ส่วนประกอบของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1262,7 +1284,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1270,7 +1292,8 @@
                 "acceptedAnswers": ["ไนโตรเจน"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1293,7 +1316,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -1301,7 +1324,8 @@
                 "acceptedAnswers": ["คาร์บอนไดออกไซด์"],
                 "wordBank": ["แก๊สออกซิเจน", "แก๊สไนโตรเจน", "แก๊สคาร์บอนไดออกไซด์", "ไอน้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -1330,7 +1354,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "items": [
               {
                 "id": "s1",
@@ -1372,7 +1396,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ไอน้ำ (ความชื้น) และฝุ่นละออง เช่น เขม่าควัน และฝุ่น PM 2.5",
             "keyConcepts": ["ไอน้ำ หรือ ความชื้น", "ฝุ่นละออง / เขม่าควัน / PM 2.5"],
             "rubric": [
@@ -1389,7 +1413,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ส่วนประกอบของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1412,7 +1437,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ใช้หายใจ สร้างพลังงาน (O₂) 2) พืชใช้สร้างอาหาร (CO₂) 3) ให้ธาตุอาหารแก่พืช (N₂) 4) ช่วยปรับอุณหภูมิโลก",
             "keyConcepts": ["หายใจ", "พืชสร้างอาหาร", "ปรับอุณหภูมิ"],
             "rubric": [
@@ -1429,7 +1454,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1452,7 +1478,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ไม่หมด เพราะพืชสังเคราะห์ด้วยแสงทุกวัน และปล่อยแก๊สออกซิเจนออกมาทดแทนที่สิ่งมีชีวิตใช้ไป (แต่เราต้องช่วยกันรักษาต้นไม้)",
             "keyConcepts": ["ไม่หมด", "พืชสังเคราะห์ด้วยแสง ปล่อยออกซิเจนทดแทน"],
             "rubric": [
@@ -1469,12 +1495,13 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ความสำคัญของอากาศ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
     }
   ],
-  "verification": "needs_review",
-  "publication": "draft"
+  "verification": "verified",
+  "publication": "approved"
 }

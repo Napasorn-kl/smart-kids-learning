@@ -33,7 +33,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -63,7 +63,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ทรัพยากรที่ใช้แล้วไม่หมดไป เช่น อากาศ (ลม) แสงแดด น้ำ 2) ทรัพยากรที่ใช้แล้วหมดไป เช่น น้ำมัน แร่ธาตุ ถ่านหิน 3) ทรัพยากรที่ใช้แล้วสร้างทดแทนได้ เช่น ดิน ป่าไม้ สัตว์ป่า",
             "keyConcepts": ["ใช้แล้วไม่หมดไป", "ใช้แล้วหมดไป", "สร้างทดแทนได้"],
             "rubric": [
@@ -80,7 +80,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประเภทของทรัพยากรธรรมชาติ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -103,7 +104,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -115,7 +116,8 @@
                 "answer": "แหล่งน้ำ",
                 "acceptedAnswers": ["ป่าไม้", "น้ำ"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “ประเภทของทรัพยากรธรรมชาติ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -138,7 +140,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "นำมาผลิตสินค้าส่งออกไปขายต่างประเทศ สร้างรายได้ให้กับประเทศ และคนในประเทศมีอาหารและวัตถุดิบเพียงพอ",
             "keyConcepts": ["ผลิตสินค้าส่งออก", "สร้างรายได้ให้ประเทศ"],
             "rubric": [
@@ -155,7 +157,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประเภทของทรัพยากรธรรมชาติ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -184,7 +187,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -227,7 +230,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -270,7 +273,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -313,7 +316,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -356,7 +359,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -399,7 +402,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -442,7 +445,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -468,5 +471,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }

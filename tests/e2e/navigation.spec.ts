@@ -17,6 +17,7 @@ const deepLinks = [
   '/learn/science/science.air',
   '/practice/thai/thai.grammar.karan',
   '/practice/english/all',
+  '/worksheet/science/science.ws02',
   '/exam/chinese',
   '/review/health',
   '/review/all',
@@ -57,4 +58,18 @@ test('math is published: lesson, practice and a numeric fill-in with the number 
   await expect(page.getByText(/เศษต้องน้อยกว่าตัวหารเสมอ/)).toBeVisible();
   await page.goto('/practice/math/all');
   await expect(page.getByText(/เลือกแบบที่อยากฝึก/)).toContainText('152');
+});
+
+test('worksheet mode: listed on the subject page and played in sheet order with instructions', async ({
+  page,
+}) => {
+  await page.goto('/subjects/science');
+  await expect(page.getByRole('heading', { name: 'แบบฝึกตามใบงาน' })).toBeVisible();
+  await page
+    .getByRole('link', { name: /มลพิษทางอากาศ/ })
+    .first()
+    .click();
+  await expect(page).toHaveURL(/\/worksheet\/science\/science\.ws02$/);
+  await expect(page.getByText('คำสั่ง:')).toBeVisible();
+  await expect(page.getByText(/^ข้อ 1\/\d+$/)).toBeVisible();
 });

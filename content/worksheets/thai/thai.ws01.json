@@ -74,7 +74,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -105,7 +105,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เพราะในสมัยนั้นไม่อนุญาตให้ผู้หญิงเข้าร่วมการแข่งขัน",
             "keyConcepts": ["ไม่อนุญาตให้ผู้หญิงแข่ง"],
             "rubric": [
@@ -146,7 +146,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -183,7 +183,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -255,7 +255,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ภาษาอังกฤษ เช่น คอมพิวเตอร์ อีเมล อินเทอร์เน็ต เซฟข้อมูล พรินต์",
             "keyConcepts": ["ภาษาอังกฤษ"],
             "rubric": [
@@ -301,7 +301,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "อ่านว่า ออ-ทิด-ติก · หมายถึง ภาวะที่เด็กมีพัฒนาการด้านการสื่อสารและการเข้าสังคมแตกต่างจากเด็กทั่วไป",
             "keyConcepts": ["คำอ่าน", "ความหมาย"],
             "rubric": [
@@ -342,7 +342,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "อ่านว่า คอม-พิว-เต้อ · หมายถึง เครื่องคำนวณและประมวลผลข้อมูล",
             "keyConcepts": ["คำอ่าน", "ความหมาย"],
             "rubric": [
@@ -506,7 +506,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "อ่านว่า อิน-เทอ-เน็ด · หมายถึง เครือข่ายที่เชื่อมคอมพิวเตอร์ทั่วโลก",
             "keyConcepts": ["คำอ่าน", "ความหมาย"],
             "rubric": [
@@ -775,6 +775,6 @@
       ]
     }
   ],
-  "verification": "needs_review",
-  "publication": "draft"
+  "verification": "verified",
+  "publication": "approved"
 }

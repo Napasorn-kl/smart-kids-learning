@@ -33,7 +33,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -64,7 +64,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -95,7 +95,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -126,7 +126,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "บ้านเมืองสงบสุข ประชาชนอยู่ดีกินดี",
             "keyConcepts": ["สงบสุข", "อยู่ดีกินดี"],
             "rubric": [
@@ -167,7 +167,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เกิดภาษาไทย (อักษรไทย) และมีสินค้าขึ้นชื่อคือเครื่องปั้นดินเผา",
             "keyConcepts": ["ภาษาไทย", "เครื่องปั้นดินเผา"],
             "rubric": [
@@ -208,7 +208,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "มีความกล้าหาญในการทำความดี ช่วยเหลือผู้อื่น และมีความยุติธรรมกับเพื่อน",
             "keyConcepts": ["กล้าหาญทำความดี", "ช่วยเหลือผู้อื่น / ยุติธรรม"],
             "rubric": [
@@ -249,7 +249,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เสนอให้ส่งเสริมการค้าขายกับเมืองต่าง ๆ พัฒนาการเกษตร และอนุรักษ์ทรัพยากรธรรมชาติ เพื่อให้ประชาชนมีอาชีพและสร้างรายได้เข้าสู่บ้านเมืองมากขึ้น",
             "keyConcepts": ["การค้าขาย", "การเกษตร", "อนุรักษ์ทรัพยากรธรรมชาติ"],
             "rubric": [
@@ -290,7 +290,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เพื่อปลดปล่อยจากการปกครองของขอม และสร้างอาณาจักรที่เป็นอิสระของตนเอง",
             "keyConcepts": ["พ้นจากขอม", "เป็นอิสระ"],
             "rubric": [
@@ -331,7 +331,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ทำให้คนไทยมีอิสระในการปกครองตนเอง มีความเป็นอยู่ที่ดีขึ้น และเกิดความมั่นคงในบ้านเมือง",
             "keyConcepts": ["ปกครองตนเอง", "มั่นคง"],
             "rubric": [
@@ -372,7 +372,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "พุทธศตวรรษที่ 19 เป็นอาณาจักรแรก ๆ ที่มีความสำคัญต่อการสร้างชาติ และเป็นรากฐานประวัติศาสตร์ไทย",
             "keyConcepts": ["พุทธศตวรรษที่ 19", "รากฐานของชาติไทย"],
             "rubric": [
@@ -413,7 +413,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -444,7 +444,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "พ่อขุนผาเมือง เป็นผู้ร่วมมือในการต่อสู้ขับไล่ขอม และช่วยให้สุโขทัยได้รับเอกราช",
             "keyConcepts": ["พ่อขุนผาเมือง", "ขับไล่ขอม"],
             "rubric": [
@@ -485,7 +485,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เพราะต้องการให้สุโขทัยมีเอกราช มีความสงบสุข และสามารถปกครองตนเองได้",
             "keyConcepts": ["เอกราช", "ปกครองตนเอง"],
             "rubric": [
@@ -526,7 +526,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ร่วมมือกับพ่อขุนบางกลางหาวในการต่อสู้ขับไล่ขอม ทำให้สุโขทัยได้รับเอกราช",
             "keyConcepts": ["ร่วมมือ", "ขับไล่ขอม"],
             "rubric": [
@@ -567,7 +567,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -598,7 +598,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "พ่อขุนบางกลางหาวและพ่อขุนผาเมืองร่วมมือกันต่อสู้ขับไล่ขอมออกจากเมืองสุโขทัย และสถาปนาเป็นอาณาจักรอิสระ",
             "keyConcepts": ["ร่วมมือกัน", "ขับไล่ขอม", "อาณาจักรอิสระ"],
             "rubric": [
@@ -639,7 +639,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ทรงเป็นผู้สถาปนาอาณาจักรสุโขทัย และวางรากฐานการปกครองอาณาจักรสุโขทัย",
             "keyConcepts": ["ผู้สถาปนา", "วางรากฐาน"],
             "rubric": [
@@ -680,7 +680,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ก่อนการสถาปนา ดินแดนสุโขทัยอยู่ภายใต้การปกครองและอิทธิพลของอาณาจักรขอม",
             "keyConcepts": ["อยู่ใต้การปกครองของขอม"],
             "rubric": [
@@ -704,5 +704,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }

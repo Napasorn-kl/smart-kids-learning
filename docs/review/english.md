@@ -2051,7 +2051,7 @@
 
 # แบบฝึกตามใบงาน
 
-## Vocabulary Unit 5–6 (6 ข้อ) · SRC-EN-KEY หน้า 2 · ✅ ตรวจกับเฉลยแล้ว / draft
+## Vocabulary Unit 5–6 (6 ข้อ) · SRC-EN-KEY หน้า 2 · ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Match each word with its meaning. Write the letter on the line.
 
@@ -2066,7 +2066,7 @@
 - amazing ↔ **wonderful or surprising**
 
 - อธิบาย: parents = พ่อแม่ · vegetable = ผัก · animals = สัตว์ · travel = เดินทาง · amazing = น่าทึ่ง
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Choose the correct word from the word bank. (children · play · paint · ride · country)
 
@@ -2077,7 +2077,7 @@
 - ช่อง 1: **children** · ตัวเลือก: children / play / paint / ride / country
 
 - อธิบาย: children = เด็ก ๆ (พหูพจน์ของ child) ใช้กับ are
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws01-003 · เติมคำ
 
@@ -2086,7 +2086,7 @@
 - ช่อง 1: **play** · ตัวเลือก: children / play / paint / ride / country
 
 - อธิบาย: play with friends = เล่นกับเพื่อน
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws01-004 · เติมคำ
 
@@ -2095,7 +2095,7 @@
 - ช่อง 1: **paint** · ตัวเลือก: children / play / paint / ride / country
 
 - อธิบาย: paint a picture = วาด/ระบายสีรูปภาพ
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws01-005 · เติมคำ
 
@@ -2104,7 +2104,7 @@
 - ช่อง 1: **ride** · ตัวเลือก: children / play / paint / ride / country
 
 - อธิบาย: ride a bicycle = ขี่จักรยาน
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws01-006 · เติมคำ
 
@@ -2113,9 +2113,9 @@
 - ช่อง 1: **country** · ตัวเลือก: children / play / paint / ride / country
 
 - อธิบาย: country = ประเทศ ประเทศไทยเป็นประเทศที่สวยงาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
-## Subject & Object Pronoun (78 ข้อ) · SRC-EN-KEY หน้า 3, 4, 5, 6, 7, 8 · ✅ ตรวจกับเฉลยแล้ว / draft
+## Subject & Object Pronoun (78 ข้อ) · SRC-EN-KEY หน้า 3, 4, 5, 6, 7, 8 · ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Complete the diagram below. (SUBJECT PRONOUNS → OBJECT PRONOUNS)
 
@@ -2132,7 +2132,7 @@
 - You ↔ **you**
 
 - อธิบาย: I → me · You → you · He → him · She → her · It → it · We → us · They → them
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Choose the correct answer.
 
@@ -2145,7 +2145,7 @@
 -    c. they
 
 - อธิบาย: Anna เป็นผู้หญิง และอยู่หลัง to จึงใช้ her
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws02-003 · ปรนัย
 
@@ -2156,7 +2156,7 @@
 -    c. us
 
 - อธิบาย: children หลายคน อยู่หลังกริยา watches ใช้ them (ไม่ใช่ they)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws02-004 · ปรนัย
 
@@ -2167,7 +2167,7 @@
 -    c. them
 
 - อธิบาย: my sister and me มีตัวเรา อยู่หลังกริยา ใช้ us
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws02-005 · ปรนัย
 
@@ -2178,7 +2178,7 @@
 -    c. they
 
 - อธิบาย: puppy เป็นสัตว์ 1 ตัว ใช้ it
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws02-006 · ปรนัย
 
@@ -2189,7 +2189,7 @@
 - **✔ c. him**
 
 - อธิบาย: your friend คือเพื่อนของเรา 1 คน (ในข้อนี้เป็นผู้ชาย) จึงใช้ him
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Rewrite each sentence. Replace the underlined word(s) with the correct object pronoun.
 
@@ -2200,7 +2200,7 @@
 - ช่อง 1: **him** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: her son (ลูกชาย) เป็นผู้ชาย ใช้ him
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws02-008 · เติมคำ
 
@@ -2209,7 +2209,7 @@
 - ช่อง 1: **her** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: Sarah เป็นผู้หญิง ใช้ her
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws02-009 · เติมคำ
 
@@ -2218,7 +2218,7 @@
 - ช่อง 1: **us** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: my brother and me มีตัวเรา ใช้ us
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws02-010 · เติมคำ
 
@@ -2227,7 +2227,7 @@
 - ช่อง 1: **them** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: grandparents มีหลายคน ใช้ them (ไม่ต้องมี our)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws02-011 · เติมคำ
 
@@ -2236,7 +2236,7 @@
 - ช่อง 1: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: puppy เป็นสัตว์ ใช้ it
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Choose the correct subject pronoun to replace the underlined word(s). (He · She · They · We · I · You · It)
 
@@ -2248,7 +2248,7 @@
 - ช่อง 1: **It** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “The computer” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws02-013 · เติมคำ
 
@@ -2258,7 +2258,7 @@
 - ช่อง 1: **He** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “Grandpa” คือผู้ชาย 1 คน จึงใช้ He
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws02-014 · เติมคำ
 
@@ -2268,7 +2268,7 @@
 - ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “The butterflies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws02-015 · เติมคำ
 
@@ -2278,7 +2278,7 @@
 - ช่อง 1: **We** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “My classmates and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws02-016 · เติมคำ
 
@@ -2288,7 +2288,7 @@
 - ช่อง 1: **She** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “Lily” คือผู้หญิง 1 คน จึงใช้ She
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 6 · en-ws02-017 · เติมคำ
 
@@ -2298,7 +2298,7 @@
 - ช่อง 1: **It** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “The popcorn” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 7 · en-ws02-018 · เติมคำ
 
@@ -2308,7 +2308,7 @@
 - ช่อง 1: **He** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “Mr. Ramirez” คือผู้ชาย 1 คน จึงใช้ He
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 8 · en-ws02-019 · เติมคำ
 
@@ -2318,7 +2318,7 @@
 - ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “The puppies” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 9 · en-ws02-020 · เติมคำ
 
@@ -2328,7 +2328,7 @@
 - ช่อง 1: **We** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “Dad and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 10 · en-ws02-021 · เติมคำ
 
@@ -2338,7 +2338,7 @@
 - ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: “Ben and Sam” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 11 · en-ws02-022 · เติมคำ
 
@@ -2347,7 +2347,7 @@
 - ช่อง 1: **She** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: คำว่า “Anna” คือผู้หญิง 1 คน จึงใช้ She
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 12 · en-ws02-023 · เติมคำ
 
@@ -2356,7 +2356,7 @@
 - ช่อง 1: **He** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: คำว่า “Uncle Tom” คือผู้ชาย 1 คน จึงใช้ He
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 13 · en-ws02-024 · เติมคำ
 
@@ -2365,7 +2365,7 @@
 - ช่อง 1: **We** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: คำว่า “My mother and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 14 · en-ws02-025 · เติมคำ
 
@@ -2374,7 +2374,7 @@
 - ช่อง 1: **It** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: คำว่า “The dog” คือสัตว์หรือสิ่งของ 1 อย่าง จึงใช้ It
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 15 · en-ws02-026 · เติมคำ
 
@@ -2383,7 +2383,7 @@
 - ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: คำว่า “Ben and Jack” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 16 · en-ws02-027 · เติมคำ
 
@@ -2392,7 +2392,7 @@
 - ช่อง 1: **He** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: คำว่า “My father” คือผู้ชาย 1 คน จึงใช้ He
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 17 · en-ws02-028 · เติมคำ
 
@@ -2401,7 +2401,7 @@
 - ช่อง 1: **We** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: คำว่า “Mary and I” คือเรากับคนอื่น (มีตัวเราอยู่ด้วย) จึงใช้ We
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 18 · en-ws02-029 · เติมคำ
 
@@ -2410,7 +2410,7 @@
 - ช่อง 1: **They** · ตัวเลือก: He / She / They / We / I / You / It
 
 - อธิบาย: คำว่า “The flowers” คือหลายคน/หลายสิ่ง (ไม่มีตัวเรา) จึงใช้ They
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Fill in the blanks with the correct subject pronoun. (He, She, They, We, I, You, It)
 
@@ -2421,7 +2421,7 @@
 - ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: My brother and I มีตัวเราอยู่ด้วย จึงใช้ We
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws02-031 · เติมคำ
 
@@ -2430,7 +2430,7 @@
 - ช่อง 1: **She** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: Miss Anna เป็นผู้หญิง 1 คน ใช้ She
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws02-032 · เติมคำ
 
@@ -2439,7 +2439,7 @@
 - ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: Henry เป็นผู้ชาย 1 คน ใช้ He
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws02-033 · เติมคำ
 
@@ -2448,7 +2448,7 @@
 - ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: birds มีหลายตัว ใช้ They
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws02-034 · เติมคำ
 
@@ -2457,7 +2457,7 @@
 - ช่อง 1: **I** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: ผู้พูดเล่าเรื่องตัวเอง และกริยาคือ am จึงใช้ I
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 6 · en-ws02-035 · เติมคำ
 
@@ -2466,7 +2466,7 @@
 - ช่อง 1: **It** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: car เป็นสิ่งของ 1 อย่าง ใช้ It
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 7 · en-ws02-036 · เติมคำ
 
@@ -2475,7 +2475,7 @@
 - ช่อง 1: **you** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: เรากำลังพูดกับ Ben โดยตรง จึงใช้ you
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 8 · en-ws02-037 · เติมคำ
 
@@ -2484,7 +2484,7 @@
 - ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: Pam and Nene มี 2 คน และไม่มีตัวเรา ใช้ They
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 9 · en-ws02-038 · เติมคำ
 
@@ -2493,7 +2493,7 @@
 - ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: You and I มีตัวเราอยู่ด้วย ใช้ We
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 10 · en-ws02-039 · เติมคำ
 
@@ -2502,7 +2502,7 @@
 - ช่อง 1: **It** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: pizza เป็นสิ่งของ ใช้ It
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 11 · en-ws02-040 · เติมคำ
 
@@ -2511,7 +2511,7 @@
 - ช่อง 1: **I** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: กริยา am ใช้กับ I เท่านั้น
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 12 · en-ws02-041 · เติมคำ
 
@@ -2520,7 +2520,7 @@
 - ช่อง 1: **She** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: mother (แม่) เป็นผู้หญิง ใช้ She
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 13 · en-ws02-042 · เติมคำ
 
@@ -2529,7 +2529,7 @@
 - ช่อง 1: **He** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: brother (พี่ชาย/น้องชาย) เป็นผู้ชาย ใช้ He
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 14 · en-ws02-043 · เติมคำ
 
@@ -2538,7 +2538,7 @@
 - ช่อง 1: **It** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: cap (หมวก) เป็นสิ่งของ ใช้ It
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 15 · en-ws02-044 · เติมคำ
 
@@ -2547,7 +2547,7 @@
 - ช่อง 1: **You** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: your hands (มือของคุณ) บอกว่ากำลังพูดกับ you
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 16 · en-ws02-045 · เติมคำ
 
@@ -2556,7 +2556,7 @@
 - ช่อง 1: **We** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: Jane and I มีตัวเราอยู่ด้วย ใช้ We
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 17 · en-ws02-046 · เติมคำ
 
@@ -2565,7 +2565,7 @@
 - ช่อง 1: **They** · ตัวเลือก: I / You / He / She / It / We / They
 
 - อธิบาย: Ann and Pat มี 2 คน ใช้ They
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Fill in the gaps with the corresponding object pronoun.
 
@@ -2576,7 +2576,7 @@
 - ช่อง 1: **me** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ผู้พูดขอปากกาให้ตัวเอง ใช้ me
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws02-048 · เติมคำ
 
@@ -2585,7 +2585,7 @@
 - ช่อง 1: **her** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประโยคต่อมาบอก She จึงใช้ her
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws02-049 · เติมคำ
 
@@ -2594,7 +2594,7 @@
 - ช่อง 1: **him** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: John เป็นผู้ชาย ใช้ him
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws02-050 · เติมคำ
 
@@ -2603,7 +2603,7 @@
 - ช่อง 1: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ทีมฟุตบอล 1 ทีมถือเป็นสิ่ง 1 อย่าง ใช้ it
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws02-051 · เติมคำ
 
@@ -2612,7 +2612,7 @@
 - ช่อง 1: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: pizza เป็นสิ่งของ ใช้ it
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 6 · en-ws02-052 · เติมคำ
 
@@ -2621,7 +2621,7 @@
 - ช่อง 1: **you** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: พูดกับ Tom โดยตรง ใช้ you
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 7 · en-ws02-053 · เติมคำ
 
@@ -2630,7 +2630,7 @@
 - ช่อง 1: **us** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: We อยากไป → เชิญ us
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 8 · en-ws02-054 · เติมคำ
 
@@ -2639,7 +2639,7 @@
 - ช่อง 1: **us** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: Jenny and me มีตัวเรา ใช้ us
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 9 · en-ws02-055 · เติมคำ
 
@@ -2648,7 +2648,7 @@
 - ช่อง 1: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: pasta เป็นอาหาร ใช้ it
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 10 · en-ws02-056 · เติมคำ
 
@@ -2657,7 +2657,7 @@
 - ช่อง 1: **them** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: students หลายคน ใช้ them
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 11 · en-ws02-057 · เติมคำ
 
@@ -2666,7 +2666,7 @@
 - ช่อง 1: **her** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: sister เป็นผู้หญิง ใช้ her
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 12 · en-ws02-058 · เติมคำ
 
@@ -2675,7 +2675,7 @@
 - ช่อง 1: **him** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: Mr. Ben เป็นผู้ชาย ใช้ him
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Rewrite the sentences by using Subject and Object Pronoun.
 
@@ -2688,7 +2688,7 @@
 - ช่อง 2: **them** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws02-060 · เติมคำ
 
@@ -2699,7 +2699,7 @@
 - ช่อง 2: **her** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws02-061 · เติมคำ
 
@@ -2710,7 +2710,7 @@
 - ช่อง 2: **her** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws02-062 · เติมคำ
 
@@ -2721,7 +2721,7 @@
 - ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws02-063 · เติมคำ
 
@@ -2732,7 +2732,7 @@
 - ช่อง 2: **us** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “It” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 6 · en-ws02-064 · เติมคำ
 
@@ -2743,7 +2743,7 @@
 - ช่อง 2: **him** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 7 · en-ws02-065 · เติมคำ
 
@@ -2754,7 +2754,7 @@
 - ช่อง 2: **him** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 8 · en-ws02-066 · เติมคำ
 
@@ -2765,7 +2765,7 @@
 - ช่อง 2: **you** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “you” — “... and you” รวมคนที่เราพูดด้วย จึงใช้ you
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 9 · en-ws02-067 · เติมคำ
 
@@ -2776,7 +2776,7 @@
 - ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 10 · en-ws02-068 · เติมคำ
 
@@ -2787,7 +2787,7 @@
 - ช่อง 2: **her** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 11 · en-ws02-069 · เติมคำ
 
@@ -2798,7 +2798,7 @@
 - ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 12 · en-ws02-070 · เติมคำ
 
@@ -2809,7 +2809,7 @@
 - ช่อง 2: **them** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 13 · en-ws02-071 · เติมคำ
 
@@ -2820,7 +2820,7 @@
 - ช่อง 2: **you** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “It” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “you” — “... and you” รวมคนที่เราพูดด้วย จึงใช้ you
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 14 · en-ws02-072 · เติมคำ
 
@@ -2831,7 +2831,7 @@
 - ช่อง 2: **us** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 15 · en-ws02-073 · เติมคำ
 
@@ -2842,7 +2842,7 @@
 - ช่อง 2: **him** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “him”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 16 · en-ws02-074 · เติมคำ
 
@@ -2853,7 +2853,7 @@
 - ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “They” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 17 · en-ws02-075 · เติมคำ
 
@@ -2864,7 +2864,7 @@
 - ช่อง 2: **them** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “She” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “them”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 18 · en-ws02-076 · เติมคำ
 
@@ -2875,7 +2875,7 @@
 - ช่อง 2: **it** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “it”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 19 · en-ws02-077 · เติมคำ
 
@@ -2886,7 +2886,7 @@
 - ช่อง 2: **her** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “We” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “her”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 20 · en-ws02-078 · เติมคำ
 
@@ -2897,9 +2897,9 @@
 - ช่อง 2: **us** · ตัวเลือก: me / you / him / her / it / us / them
 
 - อธิบาย: ประธานใช้ subject pronoun “He” และกรรม (หลังกริยา/คำบุพบท) ใช้ object pronoun “us”
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
-## Possessive Adjective (62 ข้อ) · SRC-EN-KEY หน้า 9, 10, 11 · ✅ ตรวจกับเฉลยแล้ว / draft
+## Possessive Adjective (62 ข้อ) · SRC-EN-KEY หน้า 9, 10, 11 · ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Fill in the blanks with correct possessive adjectives. (my, your, his, her, its, our, their)
 
@@ -2910,7 +2910,7 @@
 - ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws03-002 · เติมคำ
 
@@ -2919,7 +2919,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws03-003 · เติมคำ
 
@@ -2928,7 +2928,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws03-004 · เติมคำ
 
@@ -2937,7 +2937,7 @@
 - ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws03-005 · เติมคำ
 
@@ -2946,7 +2946,7 @@
 - ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 6 · en-ws03-006 · เติมคำ
 
@@ -2955,7 +2955,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 7 · en-ws03-007 · เติมคำ
 
@@ -2964,7 +2964,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 8 · en-ws03-008 · เติมคำ
 
@@ -2973,7 +2973,7 @@
 - ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 9 · en-ws03-009 · เติมคำ
 
@@ -2982,7 +2982,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 10 · en-ws03-010 · เติมคำ
 
@@ -2991,7 +2991,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 11 · en-ws03-011 · เติมคำ
 
@@ -3000,7 +3000,7 @@
 - ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 12 · en-ws03-012 · เติมคำ
 
@@ -3009,7 +3009,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 13 · en-ws03-013 · เติมคำ
 
@@ -3018,7 +3018,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 14 · en-ws03-014 · เติมคำ
 
@@ -3027,7 +3027,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 15 · en-ws03-015 · เติมคำ
 
@@ -3036,7 +3036,7 @@
 - ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 16 · en-ws03-016 · เติมคำ
 
@@ -3045,7 +3045,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 17 · en-ws03-017 · เติมคำ
 
@@ -3054,7 +3054,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 18 · en-ws03-018 · เติมคำ
 
@@ -3063,7 +3063,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 19 · en-ws03-019 · เติมคำ
 
@@ -3072,7 +3072,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 20 · en-ws03-020 · เติมคำ
 
@@ -3081,7 +3081,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 21 · en-ws03-021 · เติมคำ
 
@@ -3090,7 +3090,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 22 · en-ws03-022 · เติมคำ
 
@@ -3099,7 +3099,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 23 · en-ws03-023 · เติมคำ
 
@@ -3108,7 +3108,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 24 · en-ws03-024 · เติมคำ
 
@@ -3117,7 +3117,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 25 · en-ws03-025 · เติมคำ
 
@@ -3126,7 +3126,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 26 · en-ws03-026 · เติมคำ
 
@@ -3135,7 +3135,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 27 · en-ws03-027 · เติมคำ
 
@@ -3144,7 +3144,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 28 · en-ws03-028 · เติมคำ
 
@@ -3153,7 +3153,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 29 · en-ws03-029 · เติมคำ
 
@@ -3162,7 +3162,7 @@
 - ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 30 · en-ws03-030 · เติมคำ
 
@@ -3171,7 +3171,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 31 · en-ws03-031 · เติมคำ
 
@@ -3180,7 +3180,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 32 · en-ws03-032 · เติมคำ
 
@@ -3189,7 +3189,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 33 · en-ws03-033 · เติมคำ
 
@@ -3198,7 +3198,7 @@
 - ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 34 · en-ws03-034 · เติมคำ
 
@@ -3207,7 +3207,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 35 · en-ws03-035 · เติมคำ
 
@@ -3216,7 +3216,7 @@
 - ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 36 · en-ws03-036 · เติมคำ
 
@@ -3225,7 +3225,7 @@
 - ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 37 · en-ws03-037 · เติมคำ
 
@@ -3234,7 +3234,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 38 · en-ws03-038 · เติมคำ
 
@@ -3243,7 +3243,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 39 · en-ws03-039 · เติมคำ
 
@@ -3252,7 +3252,7 @@
 - ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 40 · en-ws03-040 · เติมคำ
 
@@ -3261,7 +3261,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 41 · en-ws03-041 · เติมคำ
 
@@ -3270,7 +3270,7 @@
 - ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 42 · en-ws03-042 · เติมคำ
 
@@ -3279,7 +3279,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 43 · en-ws03-043 · เติมคำ
 
@@ -3288,7 +3288,7 @@
 - ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 44 · en-ws03-044 · เติมคำ
 
@@ -3297,7 +3297,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 45 · en-ws03-045 · เติมคำ
 
@@ -3306,7 +3306,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 46 · en-ws03-046 · เติมคำ
 
@@ -3315,7 +3315,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 47 · en-ws03-047 · เติมคำ
 
@@ -3324,7 +3324,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 48 · en-ws03-048 · เติมคำ
 
@@ -3333,7 +3333,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 49 · en-ws03-049 · เติมคำ
 
@@ -3342,7 +3342,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือสัตว์/สิ่งของ/สถานที่ (it) จึงใช้ its + คำนาม (its ไม่มี ' — ถ้าเขียน it's จะแปลว่า it is)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 50 · en-ws03-050 · เติมคำ
 
@@ -3351,7 +3351,7 @@
 - ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือyou (คุณ) จึงใช้ your + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 51 · en-ws03-051 · เติมคำ
 
@@ -3360,7 +3360,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้หญิง 1 คน (she) จึงใช้ her + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 52 · en-ws03-052 · เติมคำ
 
@@ -3369,7 +3369,7 @@
 - ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือเรา รวมตัวผู้พูด (we) จึงใช้ our + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 53 · en-ws03-053 · เติมคำ
 
@@ -3378,7 +3378,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือหลายคน/หลายสิ่ง (they) จึงใช้ their + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 54 · en-ws03-054 · เติมคำ
 
@@ -3387,7 +3387,7 @@
 - ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือI (ฉัน) จึงใช้ my + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 55 · en-ws03-055 · เติมคำ
 
@@ -3396,7 +3396,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เจ้าของคือผู้ชาย 1 คน (he) จึงใช้ his + คำนาม
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** Complete the sentences from the pictures by using possessive adjective. (my · its · his · her · their · your · our)
 
@@ -3407,7 +3407,7 @@
 - ช่อง 1: **my** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: ผู้พูดเป็นเจ้าของสุนัขเอง ใช้ My
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 2 · en-ws03-057 · เติมคำ
 
@@ -3416,7 +3416,7 @@
 - ช่อง 1: **its** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: บ้านเป็นของสุนัข (it) ใช้ Its
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 3 · en-ws03-058 · เติมคำ
 
@@ -3425,7 +3425,7 @@
 - ช่อง 1: **his** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เด็กผู้ชายเป็นเจ้าของจักรยาน ใช้ his
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 4 · en-ws03-059 · เติมคำ
 
@@ -3434,7 +3434,7 @@
 - ช่อง 1: **her** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: เด็กผู้หญิงเป็นเจ้าของจักรยาน ใช้ her
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5 · en-ws03-060 · เติมคำ
 
@@ -3443,7 +3443,7 @@
 - ช่อง 1: **their** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: มี 2 คน (they) ใช้ their
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 6 · en-ws03-061 · เติมคำ
 
@@ -3452,7 +3452,7 @@
 - ช่อง 1: **your** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: สุนัขเป็นของเพื่อนที่เรากำลังพูดด้วย ใช้ Your
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 7 · en-ws03-062 · เติมคำ
 
@@ -3461,9 +3461,9 @@
 - ช่อง 1: **our** · ตัวเลือก: my / your / his / her / its / our / their
 
 - อธิบาย: ผู้พูดคือ We จึงใช้ our
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
-## Unseen Passage (6 ข้อ) · SRC-EN-KEY หน้า 12, 13, 14, 15, 16 · ✅ ตรวจกับเฉลยแล้ว / draft
+## Unseen Passage (6 ข้อ) · SRC-EN-KEY หน้า 12, 13, 14, 15, 16 · ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** The Funny Pony — Complete each sentence with the correct word from the box.
 
@@ -3489,7 +3489,7 @@
   - ช่อง 1: **say** · ตัวเลือก: animal / tail / say / children / favorite / ride / parents / paint
 
 - อธิบาย: คำตอบทุกข้ออยู่ในเรื่อง อ่านแล้วเทียบประโยคทีละข้อ
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** My Family — Answer the questions.
 
@@ -3514,7 +3514,7 @@
   - ช่อง 1: **My little sister** (รับ: my little sister, little sister, the little sister, her little sister)
 
 - อธิบาย: คำตอบทุกข้ออยู่ในเรื่อง
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** The Lost Puppy — Questions
 
@@ -3539,7 +3539,7 @@ Answer: {{1}}
   - ช่อง 1: **so it would feel safe** (รับ: it would feel safe, to make it feel safe, so that it would feel safe)
 
 - อธิบาย: คำถาม Who/What/Where/When/Why ตอบได้จากเรื่อง
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** The Secret Waterfall Adventure — Read the passage carefully. Choose the correct words from the Word Bank to complete the sentences. Use each word only once.
 
@@ -3554,7 +3554,7 @@ Answer: {{1}}
 - ช่อง 4: **canoe** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
 
 - อธิบาย: village = หมู่บ้าน · forest = ป่า · First = อย่างแรก · canoe = เรือแคนู (ใช้พาย)
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 ### ข้อ 5–8 · en-ws04-005 · เติมคำ
 
@@ -3567,7 +3567,7 @@ Answer: {{1}}
 - ช่อง 4: **river** · ตัวเลือก: village / forest / First / canoe / donkey / Second / waterfall / river
 
 - อธิบาย: donkey = ลา · Second = อย่างที่สอง · waterfall = น้ำตก · river = แม่น้ำ
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved
 
 **คำสั่ง:** King of the Beasts — Choose the correct answer.
 
@@ -3592,4 +3592,4 @@ Answer: {{1}}
   -    d. with their head and teeth
 
 - อธิบาย: คำตอบอยู่ในย่อหน้าแรก
-- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / draft
+- ที่มา: original · สถานะ: ✅ ตรวจกับเฉลยแล้ว / approved

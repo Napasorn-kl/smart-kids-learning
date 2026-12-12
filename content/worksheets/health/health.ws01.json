@@ -33,7 +33,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "g1",
@@ -173,7 +173,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "g1",
@@ -309,7 +309,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -352,7 +352,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -395,7 +395,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -443,7 +443,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -486,7 +486,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -529,7 +529,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -577,7 +577,7 @@
             "origin": "adapted",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "yes",
@@ -633,5 +633,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }

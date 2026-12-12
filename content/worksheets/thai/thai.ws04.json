@@ -33,7 +33,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ถือเสียงข้างมาก และเคารพเสียงข้างน้อย",
             "keyConcepts": ["เสียงข้างมาก", "เคารพเสียงข้างน้อย"],
             "rubric": [
@@ -156,7 +156,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เป็นคนมีน้ำใจนักประชาธิปไตย กล้าแสดงความคิดเห็น และยอมรับเสียงส่วนใหญ่",
             "keyConcepts": ["ยอมรับเสียงส่วนใหญ่"],
             "rubric": [
@@ -197,7 +197,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ประชาธิปไตย",
             "keyConcepts": ["ประชาธิปไตย"],
             "rubric": [
@@ -279,7 +279,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "พูดคุยด้วยเหตุผล · รับฟังความคิดเห็นของกันและกัน · ลงคะแนนเสียง",
             "keyConcepts": ["พูดคุยด้วยเหตุผล", "รับฟังกัน"],
             "rubric": [
@@ -366,7 +366,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "กฎหมายสูงสุดของประเทศ",
             "keyConcepts": ["กฎหมายสูงสุดของประเทศ"],
             "rubric": [
@@ -407,7 +407,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "การปกครองที่อำนาจเป็นของประชาชน",
             "keyConcepts": ["การปกครองที่อำนาจเป็นของประชาชน"],
             "rubric": [
@@ -489,7 +489,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "แนวทางหรือแผนที่จะทำ",
             "keyConcepts": ["แนวทางหรือแผนที่จะทำ"],
             "rubric": [
@@ -530,7 +530,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "อิสระ ไม่มีใครบังคับ",
             "keyConcepts": ["อิสระ"],
             "rubric": [
@@ -594,6 +594,6 @@
       ]
     }
   ],
-  "verification": "needs_review",
-  "publication": "draft"
+  "verification": "verified",
+  "publication": "approved"
 }

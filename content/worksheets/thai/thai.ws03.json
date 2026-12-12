@@ -115,7 +115,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ช่วยให้ถูกสุขอนามัย ไม่แพร่เชื้อโรคถึงกัน",
             "keyConcepts": ["ถูกสุขอนามัย", "ไม่แพร่เชื้อโรค"],
             "rubric": [
@@ -156,7 +156,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ดูจากมารยาท โดยเฉพาะมารยาทในการรับประทานอาหาร",
             "keyConcepts": ["มารยาท"],
             "rubric": [
@@ -197,7 +197,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เพราะขวางทางคนอื่นที่จะมาตักอาหาร",
             "keyConcepts": ["ขวางทางคนอื่น"],
             "rubric": [
@@ -238,7 +238,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เพื่อให้แขกเดินพบปะพูดคุยกันได้ทั่วถึง",
             "keyConcepts": ["พบปะพูดคุย"],
             "rubric": [
@@ -279,7 +279,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ขอช้อนกลางจากผู้ให้บริการ หรือใช้ช้อนที่ยังไม่ได้ใช้ตักแบ่งอาหาร",
             "keyConcepts": ["ขอช้อนกลาง"],
             "rubric": [
@@ -343,6 +343,6 @@
       ]
     }
   ],
-  "verification": "needs_review",
-  "publication": "draft"
+  "verification": "verified",
+  "publication": "approved"
 }

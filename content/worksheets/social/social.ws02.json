@@ -32,7 +32,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -44,7 +44,8 @@
                 "answer": "มนุษย์สร้างขึ้น",
                 "acceptedAnswers": ["มนุษย์สร้าง", "คนสร้างขึ้น"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “สิ่งแวดล้อมทางธรรมชาติ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -67,7 +68,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ความเจริญก้าวหน้าทางเทคโนโลยี 2) คนมีการศึกษามากขึ้น 3) ความเจริญทางเศรษฐกิจจากในเมืองกระจายเข้าสู่ชุมชน 4) การเปลี่ยนแปลงตามธรรมชาติของสภาพแวดล้อม 5) จำนวนประชากรที่เพิ่มมากขึ้น",
             "keyConcepts": ["เทคโนโลยี", "ประชากรเพิ่ม", "เศรษฐกิจ"],
             "rubric": [
@@ -84,7 +85,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “สิ่งแวดล้อมทางสังคม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -107,7 +109,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ใช้น้ำจากแม่น้ำในการอุปโภคบริโภค และใช้ป่าไม้เป็นแหล่งอาหารและวัสดุสร้างบ้าน",
             "keyConcepts": ["น้ำจากแม่น้ำ", "ป่าไม้เป็นแหล่งอาหาร/สร้างบ้าน"],
             "rubric": [
@@ -124,7 +126,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “สิ่งแวดล้อมทางธรรมชาติ” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -147,7 +150,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "ใช้บ้านเป็นที่อยู่อาศัย ใช้ถนนในการเดินทาง ใช้โรงเรียนเป็นที่เรียน ใช้ตลาดซื้ออาหาร",
             "keyConcepts": ["บ้าน", "ถนน", "โรงเรียน / ตลาด"],
             "rubric": [
@@ -164,7 +167,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “สิ่งแวดล้อมทางสังคม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -187,7 +191,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) เปลี่ยนความคิดว่าทรัพยากรมีจำกัด ต้องใช้อย่างประหยัด 2) เลือกใช้ทรัพยากรเท่าที่จำเป็น 3) นำสิ่งของกลับมาใช้ซ้ำ 4) แปรรูปเพื่อนำกลับมาใช้ใหม่ 5) ซ่อมแซมสิ่งของที่ชำรุด 6) ไม่ใช้ผลิตภัณฑ์ที่ทำลายสิ่งแวดล้อม 7) เพิ่มปริมาณทรัพยากรธรรมชาติ เช่น ปลูกต้นไม้",
             "keyConcepts": ["ใช้ประหยัด", "ใช้ซ้ำ", "แปรรูปใช้ใหม่", "ซ่อมแซม", "ปลูกเพิ่ม"],
             "rubric": [
@@ -204,7 +208,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “การจัดการสิ่งแวดล้อม 7R” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         }
       ]
@@ -233,7 +238,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -276,7 +281,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -319,7 +324,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -362,7 +367,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -405,7 +410,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -448,7 +453,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -491,7 +496,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -534,7 +539,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -577,7 +582,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -620,7 +625,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -663,7 +668,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -706,7 +711,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -749,7 +754,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -792,7 +797,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -835,7 +840,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -878,7 +883,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -921,7 +926,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -964,7 +969,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -990,5 +995,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }

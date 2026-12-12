@@ -32,14 +32,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "เคลื่อนที่",
                 "acceptedAnswers": ["เคลื่อนไหว", "เคลื่อนที่ไป"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -62,7 +63,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "เพราะลมพัดมาปะทะใบพัดของกังหัน แรงลมผลักใบพัดให้หมุน",
             "keyConcepts": ["ลมปะทะใบพัด", "แรงลมผลักให้หมุน"],
             "rubric": [
@@ -79,7 +80,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -102,7 +104,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) อากาศร้อนอบอ้าว ไม่ถ่ายเท 2) กังหันลมผลิตไฟฟ้าไม่ได้ เรือใบแล่นไม่ได้ 3) พืชที่อาศัยลมกระจายเกสรและเมล็ดขยายพันธุ์ได้ยาก 4) ผ้าที่ตากแห้งช้า",
             "keyConcepts": [
               "อากาศร้อนอบอ้าว ไม่ถ่ายเท",
@@ -123,7 +125,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "self"
+            "review": "self",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -147,7 +150,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -182,7 +185,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "modelAnswer": "1) ใช้ผลิตกระแสไฟฟ้า 2) ช่วยพัดพาความร้อน ทำให้อากาศเย็นสบาย 3) ใช้แล่นเรือใบ 4) ช่วยให้ผ้าที่ตากแห้งเร็วขึ้น 5) ช่วยผสมเกสรและกระจายเมล็ดพันธุ์พืช",
             "keyConcepts": ["ผลิตไฟฟ้า", "คลายร้อน", "เรือใบ", "ตากผ้า", "ผสมเกสร"],
             "rubric": [
@@ -199,7 +202,8 @@
                 "description": "ยังไม่ตรงกับแนวคำตอบ ลองอ่านแนวคำตอบแล้วทำใหม่"
               }
             ],
-            "review": "parent"
+            "review": "parent",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -222,14 +226,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "ศรลม",
                 "wordBank": ["ศรลม", "แอนิมอมิเตอร์"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -252,14 +257,15 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
                 "answer": "แอนิมอมิเตอร์",
                 "wordBank": ["ศรลม", "แอนิมอมิเตอร์"]
               }
-            ]
+            ],
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -283,7 +289,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "blanks": [
               {
                 "id": "1",
@@ -320,7 +326,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "categories": [
               {
                 "id": "use",
@@ -425,7 +431,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -444,7 +450,8 @@
                 "text": "ฝน"
               }
             ],
-            "answer": "ค"
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -467,7 +474,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -486,7 +493,8 @@
                 "text": "อุณหภูมิสูงไปอุณหภูมิต่ำ"
               }
             ],
-            "answer": "ค"
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -509,7 +517,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -528,7 +536,8 @@
                 "text": "เมฆ"
               }
             ],
-            "answer": "ข"
+            "answer": "ข",
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -551,7 +560,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -570,7 +579,8 @@
                 "text": "หยุดนิ่ง"
               }
             ],
-            "answer": "ค"
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -593,7 +603,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -612,7 +622,8 @@
                 "text": "ภูเขา"
               }
             ],
-            "answer": "ข"
+            "answer": "ข",
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -635,7 +646,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -654,7 +665,8 @@
                 "text": "จากทะเล – ภูเขา"
               }
             ],
-            "answer": "ก"
+            "answer": "ก",
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -678,7 +690,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -720,7 +732,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -739,7 +751,8 @@
                 "text": "ขนาดเชือกของว่าว"
               }
             ],
-            "answer": "ค"
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -762,7 +775,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -781,7 +794,8 @@
                 "text": "พระอาทิตย์ขึ้น"
               }
             ],
-            "answer": "ค"
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -804,7 +818,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -823,7 +837,8 @@
                 "text": "ขี่จักรยานเร็ว"
               }
             ],
-            "answer": "ค"
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -846,7 +861,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -865,7 +880,8 @@
                 "text": "ช่วยพัดใบไม้แห้ง"
               }
             ],
-            "answer": "ค"
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -888,7 +904,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -907,7 +923,8 @@
                 "text": "ขับรถเร็วเพื่อรีบกลับบ้าน"
               }
             ],
-            "answer": "ง"
+            "answer": "ง",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -930,7 +947,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -949,7 +966,8 @@
                 "text": "ข้อ 1., 2. และ 3."
               }
             ],
-            "answer": "ค"
+            "answer": "ค",
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -972,7 +990,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -991,7 +1009,8 @@
                 "text": "พายุดีเปรสชัน"
               }
             ],
-            "answer": "ง"
+            "answer": "ง",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1014,7 +1033,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -1033,7 +1052,8 @@
                 "text": "ลมพัดจากบริเวณที่อยู่ต่ำกว่าไปยังบริเวณที่อยู่สูงกว่า"
               }
             ],
-            "answer": "ก"
+            "answer": "ก",
+            "hint": "นึกถึงบทเรียนเรื่อง “การเกิดลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1056,7 +1076,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -1075,7 +1095,8 @@
                 "text": "ทำให้เรือเคลื่อนที่"
               }
             ],
-            "answer": "ข"
+            "answer": "ข",
+            "hint": "นึกถึงบทเรียนเรื่อง “ประโยชน์และโทษของลม” แล้วอ่านคำสั่งของตอนนี้อีกครั้ง"
           }
         },
         {
@@ -1099,7 +1120,7 @@
             "origin": "original",
             "tags": ["keep-order", "worksheet"],
             "verification": "verified",
-            "publication": "draft",
+            "publication": "approved",
             "options": [
               {
                 "id": "ก",
@@ -1125,5 +1146,5 @@
     }
   ],
   "verification": "verified",
-  "publication": "draft"
+  "publication": "approved"
 }
